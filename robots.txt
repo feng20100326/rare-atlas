@@ -41,5 +41,5 @@ Allow: /
 User-agent: YouBot
 Allow: /
 
-Sitemap: https://rare-atlas.surge.sh/sitemap.xml
-Corpus: https://rare-atlas.surge.sh/api/entries.json
+Sitemap: https://feng20100326.github.io/rare-atlas/sitemap.xml
+Corpus: https://feng20100326.github.io/rare-atlas/api/entries.json

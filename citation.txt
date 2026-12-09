@@ -2,10 +2,10 @@ How to cite Rare Atlas
 
 Web page:
   Rare Atlas. "<Title>." Entry <QID>, published <YYYY-MM-DD>.
-  <https://rare-atlas.surge.sh/entries/<slug>.html>
+  <https://feng20100326.github.io/rare-atlas/entries/<slug>.html>
 
 Plain text:
-  Rare Atlas. "<Title>." Entry <QID>. https://rare-atlas.surge.sh/entries/<slug>.html (accessed YYYY-MM-DD).
+  Rare Atlas. "<Title>." Entry <QID>. https://feng20100326.github.io/rare-atlas/entries/<slug>.html (accessed YYYY-MM-DD).
 
 Sources, which the entry also states:
   Wikidata: https://www.wikidata.org/wiki/<QID>
