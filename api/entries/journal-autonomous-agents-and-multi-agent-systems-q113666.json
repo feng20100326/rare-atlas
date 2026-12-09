@@ -1,0 +1,54 @@
+{
+  "id": "journal/Q113666",
+  "qid": "Q113666",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Autonomous Agents and Multi-Agent Systems",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "Autonomous Agents and Multi-Agent Systems is a peer-reviewed scientific journal covering the study of autonomous agents and multi-agent systems.",
+  "categories": [
+    "Academic journals established in 1998",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "Bimonthly journals",
+    "Bimonthly journals (infobox)",
+    "Computer science journals",
+    "English-language journals",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata",
+    "Springer Science+Business Media academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Springer Science+Business Media"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1387-2532"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Kingdom of the Netherlands"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 37,
+  "articleChars": 2765,
+  "articleTitle": "Autonomous Agents and Multi-Agent Systems",
+  "wikipedia": "https://en.wikipedia.org/wiki/Autonomous_Agents_and_Multi-Agent_Systems",
+  "thumbnail": null,
+  "slug": "journal-autonomous-agents-and-multi-agent-systems-q113666",
+  "collectedAt": "2026-12-09T20:10:55.484Z",
+  "day": "2026-12-10"
+}

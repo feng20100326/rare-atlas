@@ -1,0 +1,56 @@
+{
+  "id": "church/Q926529",
+  "qid": "Q926529",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Hermitage of Santa María la Antigua",
+  "titleZh": null,
+  "description": "cultural property in Madrid, Spain",
+  "descriptionZh": null,
+  "extract": "The Hermitage of Santa María la Antigua is a hermitage located in Madrid, Spain. It was declared Bien de Interés Cultural in 1981.",
+  "categories": [
+    "All articles lacking sources",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles containing Spanish-language text",
+    "Articles lacking sources from May 2026",
+    "Articles with short description",
+    "Articles with unsourced statements from November 2016",
+    "Bien de Interés Cultural landmarks in Madrid",
+    "Christian hermitages in Spain",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Vista Alegre"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1200-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 1220,
+  "articleTitle": "Hermitage of Santa María la Antigua (Madrid)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hermitage_of_Santa_Mar%C3%ADa_la_Antigua_(Madrid)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ermita_de_Santa_Mar%C3%ADa_la_Antigua_%28Madrid%29_01.jpg/330px-Ermita_de_Santa_Mar%C3%ADa_la_Antigua_%28Madrid%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-hermitage-of-santa-maria-la-antigua-q926529",
+  "collectedAt": "2026-12-09T20:12:01.955Z",
+  "day": "2026-12-10"
+}

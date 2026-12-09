@@ -1,0 +1,44 @@
+{
+  "id": "ship/Q5014293",
+  "qid": "Q5014293",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CSS General Polk",
+  "titleZh": null,
+  "description": "confederate warship",
+  "descriptionZh": null,
+  "extract": "CSS General Polk was a sidewheel steamer used as a warship by the Confederate States Navy during the American Civil War. launched in 1852 at New Albany, Indiana, as Ed Howard, the vessel was originally a packet steamer between Nashville, Tennessee, and New Orleans, Louisiana. After the outbreak of the war, the Confederate government purchased her for $8,000. She was commissioned into military service on October 22, 1861, and sent to Columbus, Kentucky the following month. On January 11, 1862, General Polk participated in the Battle of Lucas Bend. After the Confederates abandoned Columbus, General Polk served in the Island No. 10 and New Madrid, Missouri, area, until those positions as well fell. She was then stationed at Fort Pillow and Memphis, Tennessee, before withdrawing up the Yazoo River. On June 26, General Polk was burned at Liverpool Landing, Mississippi, along with two other Confederate ships, to prevent their capture by Union forces.",
+  "categories": [
+    "1852 ships",
+    "Articles with short description",
+    "Good articles",
+    "Gunboats of the Confederate States Navy",
+    "Maritime incidents in June 1862",
+    "Ship infoboxes without an image",
+    "Ships built in New Albany, Indiana",
+    "Shipwrecks of the American Civil War",
+    "Shipwrecks of the Yazoo River",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "New Albany"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 138,
+  "articleChars": 14232,
+  "articleTitle": "CSS General Polk",
+  "wikipedia": "https://en.wikipedia.org/wiki/CSS_General_Polk",
+  "thumbnail": null,
+  "slug": "ship-css-general-polk-q5014293",
+  "collectedAt": "2026-12-09T20:10:51.030Z",
+  "day": "2026-12-10"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "journal/Q908328",
+  "qid": "Q908328",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Macromolecular Chemistry and Physics",
+  "titleZh": "高分子化学与物理",
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "Macromolecular Chemistry and Physics is a biweekly peer-reviewed scientific journal covering polymer science. It publishes full papers, talents, trends, and highlights in all areas of polymer science, from chemistry to physical chemistry, physics, and materials science.",
+  "categories": [
+    "Academic journals established in 1947",
+    "All stub articles",
+    "Articles with outdated impact factors from 2021",
+    "Articles with short description",
+    "Biweekly journals",
+    "Biweekly journals (infobox)",
+    "Chemistry journal stubs",
+    "English-language journals",
+    "Hybrid open access journals (infobox)",
+    "Materials science journal stubs",
+    "Materials science journals",
+    "Physical chemistry journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Wiley-VCH"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1521-3935"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 45,
+  "articleChars": 2914,
+  "articleTitle": "Macromolecular Chemistry and Physics",
+  "wikipedia": "https://en.wikipedia.org/wiki/Macromolecular_Chemistry_and_Physics",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/04/MCP_cover1709.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-macromolecular-chemistry-and-physics-q908328",
+  "collectedAt": "2026-12-09T20:11:12.604Z",
+  "day": "2026-12-10"
+}

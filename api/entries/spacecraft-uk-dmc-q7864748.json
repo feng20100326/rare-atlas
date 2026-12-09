@@ -1,0 +1,41 @@
+{
+  "id": "spacecraft/Q7864748",
+  "qid": "Q7864748",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "UK-DMC",
+  "titleZh": null,
+  "description": "British remote sensing satellite",
+  "descriptionZh": null,
+  "extract": "UK-DMC or UK-DMC 1, also known as BNSCSAT-1, was a British satellite that formed part of the Disaster Monitoring Constellation (DMC). It was built by Surrey Satellite Technology, who operated it via DMC International Imaging on behalf of the British National Space Centre and later the UK Space Agency. It was launched alongside other DMC satellites on a Kosmos-3M rocket from Plesetsk on 27 September 2003, and was retired from service in November 2011.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles with short description",
+    "European spacecraft stubs",
+    "Satellites of the United Kingdom",
+    "Short description matches Wikidata",
+    "Space programme of the United Kingdom",
+    "Spacecraft launched in 2003",
+    "United Kingdom stubs",
+    "Use British English from March 2015",
+    "Use dmy dates from March 2015",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 78,
+  "articleChars": 5040,
+  "articleTitle": "UK-DMC",
+  "wikipedia": "https://en.wikipedia.org/wiki/UK-DMC",
+  "thumbnail": null,
+  "slug": "spacecraft-uk-dmc-q7864748",
+  "collectedAt": "2026-12-09T20:11:00.358Z",
+  "day": "2026-12-10"
+}

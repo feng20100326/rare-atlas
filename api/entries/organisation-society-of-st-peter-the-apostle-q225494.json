@@ -1,0 +1,32 @@
+{
+  "id": "organisation/Q225494",
+  "qid": "Q225494",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Society of St. Peter the Apostle",
+  "titleZh": null,
+  "description": "Catholic pontifical mission society",
+  "descriptionZh": null,
+  "extract": "The Society of St. Peter the Apostle (SPA) is one of the four Pontifical Mission Societies. It is the Catholic Church's official fundraising body for the training of clergy and religious in mission countries.",
+  "categories": [
+    "Articles with short description",
+    "Catholic Church organizations",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1889-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 13,
+  "articleChars": 3120,
+  "articleTitle": "Society of St. Peter the Apostle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Society_of_St._Peter_the_Apostle",
+  "thumbnail": null,
+  "slug": "organisation-society-of-st-peter-the-apostle-q225494",
+  "collectedAt": "2026-12-09T20:11:13.476Z",
+  "day": "2026-12-10"
+}

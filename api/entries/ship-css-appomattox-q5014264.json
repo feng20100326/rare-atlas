@@ -1,0 +1,41 @@
+{
+  "id": "ship/Q5014264",
+  "qid": "Q5014264",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CSS Appomattox",
+  "titleZh": null,
+  "description": "Confederate States Navy steam gunboat",
+  "descriptionZh": null,
+  "extract": "CSS Appomattox was a small screw-steam gunboat used early in the American Civil War by the Confederate States Navy to patrol the sounds of northeastern North Carolina.",
+  "categories": [
+    "1850 ships",
+    "Articles with short description",
+    "Good articles",
+    "Gunboats of the Confederate States Navy",
+    "Maritime incidents in February 1862",
+    "Ship fires",
+    "Ships built by William Cramp & Sons",
+    "Shipwrecks in rivers",
+    "Shipwrecks of the American Civil War",
+    "Shipwrecks of the Carolina coast",
+    "Short description matches Wikidata",
+    "Use mdy dates from July 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 171,
+  "articleChars": 28957,
+  "articleTitle": "CSS Appomattox",
+  "wikipedia": "https://en.wikipedia.org/wiki/CSS_Appomattox",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Empire_%281850_steamboat%29_as_Confederate_flag-of-truce_boat%2C_arriving_at_Fort_Monroe%2C_1861.jpg/330px-Empire_%281850_steamboat%29_as_Confederate_flag-of-truce_boat%2C_arriving_at_Fort_Monroe%2C_1861.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-css-appomattox-q5014264",
+  "collectedAt": "2026-12-09T20:11:11.735Z",
+  "day": "2026-12-10"
+}

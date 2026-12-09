@@ -1,0 +1,46 @@
+{
+  "id": "church/Q925627",
+  "qid": "Q925627",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Saurbæjarkirkja",
+  "titleZh": null,
+  "description": "church in Iceland",
+  "descriptionZh": null,
+  "extract": "Saurbæjarkirkja is a church in the Eyjafjörður region of Iceland. It is located about 26 kilometres (16 mi) south of Akureyri.\n",
+  "categories": [
+    "All stub articles",
+    "Articles containing Icelandic-language text",
+    "Articles with short description",
+    "Churches in Iceland",
+    "Coordinates on Wikidata",
+    "European church stubs",
+    "Icelandic building and structure stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Pages with Icelandic IPA",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iceland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Eyjafjarðarsýsla"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 2682,
+  "articleTitle": "Saurbæjarkirkja",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saurb%C3%A6jarkirkja",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Saurb%C3%A6jarkirkja-Church-Iceland-3.jpg/330px-Saurb%C3%A6jarkirkja-Church-Iceland-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-saurb-jarkirkja-q925627",
+  "collectedAt": "2026-12-09T20:11:51.360Z",
+  "day": "2026-12-10"
+}

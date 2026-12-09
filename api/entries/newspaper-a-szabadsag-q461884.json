@@ -1,0 +1,40 @@
+{
+  "id": "newspaper/Q461884",
+  "qid": "Q461884",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "A Szabadság",
+  "titleZh": "自由周刊",
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "The Hungarian Workers' Party is a Marxist-Leninist party in Hungary led by Gyula Thürmer. Established after the fall of the communist Hungarian People's Republic, the party has yet to win a seat in the Hungarian parliament. Until May 2009, it was a member of the Party of the European Left. It was formed from, and considers itself the successor to, the former ruling Hungarian Socialist Workers' Party. Despite having run in every parliamentary election since 1990, the party has never won seats.",
+  "categories": [
+    "Redirects connected to a Wikidata item"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1989-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Hungarian"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 38,
+  "articleTitle": "A Szabadság",
+  "wikipedia": "https://en.wikipedia.org/wiki/A_Szabads%C3%A1g",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a0/Hungarian_Workers%27_Party_logo.png/330px-Hungarian_Workers%27_Party_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-a-szabadsag-q461884",
+  "collectedAt": "2026-12-09T20:11:10.722Z",
+  "day": "2026-12-10"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "video-game/Q57622",
+  "qid": "Q57622",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "All or Nothing",
+  "titleZh": null,
+  "description": "computer game for the ZX Spectrum",
+  "descriptionZh": null,
+  "extract": "All or Nothing is an action-adventure game written by Paul Reynolds for the ZX Spectrum and released in 1984 by Abbex. The mission in All or Nothing is to retrieve secret files from an enemy camp and escape, all within a time limit. The game has an oblique display that utilises four cameras. If the character is obscured by an object, the camera will change automatically to keep the character in view.",
+  "categories": [
+    "1984 video games",
+    "Action-adventure games",
+    "All articles needing additional references",
+    "Articles needing additional references from October 2017",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Europe-exclusive video games",
+    "Short description is different from Wikidata",
+    "Single-player video games",
+    "Stealth video games",
+    "Video games developed in the United Kingdom"
+  ],
+  "facts": [
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "action-adventure game"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 12,
+  "articleChars": 3331,
+  "articleTitle": "All or Nothing (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/All_or_Nothing_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f4/All_or_Nothing_Spectrum_ZX_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-all-or-nothing-q57622",
+  "collectedAt": "2026-12-09T20:12:28.015Z",
+  "day": "2026-12-10"
+}

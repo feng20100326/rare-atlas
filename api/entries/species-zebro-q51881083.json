@@ -1,0 +1,39 @@
+{
+  "id": "species/Q51881083",
+  "qid": "Q51881083",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Zebro",
+  "titleZh": null,
+  "description": "unidentifed wild or feral equine",
+  "descriptionZh": null,
+  "extract": "A zebro was a wild horse or horse-like animal that many medieval authors reported living in the Iberian Peninsula until the 16th century. Medieval sources described it as an ashen-colored animal with a dorsal stripe, smaller than domesticated horses, and difficult to tame. It is not certain if they had stripes on other areas. They were hunted as a game animal during the medieval period. Their hides were used to make shoes and shields. Their meat was described as delicious and reported to cure laziness. The zebro likely went extinct by the 16th century.",
+  "categories": [
+    "Articles with short description",
+    "CS1: long volume value",
+    "CS1 Brazilian Portuguese-language sources (pt-br)",
+    "CS1 Spanish-language sources (es)",
+    "Fauna of the Iberian Peninsula",
+    "Legendary horses",
+    "Pages using multiple image with auto scaled images",
+    "Purported mammals",
+    "Short description is different from Wikidata",
+    "Use dmy dates from July 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P171",
+      "label": "taxon parent",
+      "value": "Equidae"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 44,
+  "articleChars": 25823,
+  "articleTitle": "Zebro",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zebro",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/GrulloFoalCoatStripes.jpg/330px-GrulloFoalCoatStripes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "species-zebro-q51881083",
+  "collectedAt": "2026-12-09T20:12:15.779Z",
+  "day": "2026-12-10"
+}

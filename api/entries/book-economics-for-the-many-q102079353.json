@@ -1,0 +1,30 @@
+{
+  "id": "book/Q102079353",
+  "qid": "Q102079353",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Economics for the Many",
+  "titleZh": null,
+  "description": "British book",
+  "descriptionZh": null,
+  "extract": "Economics for the Many is a 2018 collection of essays edited by the British Labour politician John McDonnell. The book contains left-wing perspectives on topics such as industry, housing, tax and devolution. It was published by Verso Books.",
+  "categories": [
+    "2018 non-fiction books",
+    "Articles with short description",
+    "British non-fiction books",
+    "CS1 Danish-language sources (da)",
+    "Economics books",
+    "Short description matches Wikidata",
+    "Verso Books books"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 6044,
+  "articleTitle": "Economics for the Many",
+  "wikipedia": "https://en.wikipedia.org/wiki/Economics_for_the_Many",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d4/Economics_for_the_Many.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-economics-for-the-many-q102079353",
+  "collectedAt": "2026-12-09T20:11:18.940Z",
+  "day": "2026-12-10"
+}

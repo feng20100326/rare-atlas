@@ -1,0 +1,51 @@
+{
+  "id": "video-game/Q57631",
+  "qid": "Q57631",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Angler",
+  "titleZh": null,
+  "description": "1983 video game",
+  "descriptionZh": null,
+  "extract": "Angler is a fishing video game written by Dirk Olivier for the ZX Spectrum and published 1983 by Virgin Games. The player controls a fishing trawler along the top of the screen and has 100 casts to catch as many fish as possible.",
+  "categories": [
+    "1983 video games",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from May 2012",
+    "Articles needing additional references from September 2023",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Europe-exclusive video games",
+    "Fishing stubs",
+    "Fishing video games"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1983-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "sports video game"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 10,
+  "articleChars": 1258,
+  "articleTitle": "Angler (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Angler_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f1/Angler_ZX_Spectrum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-angler-q57631",
+  "collectedAt": "2026-12-09T20:11:15.951Z",
+  "day": "2026-12-10"
+}

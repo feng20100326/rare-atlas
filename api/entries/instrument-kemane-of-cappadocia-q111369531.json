@@ -1,0 +1,33 @@
+{
+  "id": "instrument/Q111369531",
+  "qid": "Q111369531",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Kemane of Cappadocia",
+  "titleZh": null,
+  "description": "large lyre of the Cappadocian Greeks",
+  "descriptionZh": null,
+  "extract": "Kemane of Cappadocia or Cappadocian lyra is named a large lyre of the Cappadocian Greeks, in Anatolia.",
+  "categories": [
+    "Articles with short description",
+    "Greek musical instruments",
+    "Short description matches Wikidata",
+    "String instruments"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 7,
+  "articleChars": 3151,
+  "articleTitle": "Kemane of Cappadocia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kemane_of_Cappadocia",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Kemane_Benaki.jpg/330px-Kemane_Benaki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-kemane-of-cappadocia-q111369531",
+  "collectedAt": "2026-12-09T20:11:54.958Z",
+  "day": "2026-12-10"
+}

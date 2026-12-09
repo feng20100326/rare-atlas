@@ -1,0 +1,46 @@
+{
+  "id": "building/Q507134",
+  "qid": "Q507134",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Dépôt des marbres",
+  "titleZh": null,
+  "description": "building",
+  "descriptionZh": null,
+  "extract": "The Dépôt des marbres of the French Ministry of Public Works was founded on île des Cygnes in Paris by French minister of finance Jean-Baptiste Colbert. It was used to store marble due to be allocated to artists with state commissions, as well as statues formerly displayed but removed for political and other reasons.",
+  "categories": [
+    "All articles lacking sources",
+    "All articles needing coordinates",
+    "All stub articles",
+    "Art organization stubs",
+    "Articles lacking sources from February 2026",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Buildings and structures in Paris",
+    "France articles missing geocoordinate data",
+    "French building and structure stubs",
+    "Sculpture stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Paris"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 8,
+  "articleChars": 1507,
+  "articleTitle": "Dépôt des marbres",
+  "wikipedia": "https://en.wikipedia.org/wiki/D%C3%A9p%C3%B4t_des_marbres",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Isle_Maquerelle_ou_des_Cignes.jpg/330px-Isle_Maquerelle_ou_des_Cignes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-depot-des-marbres-q507134",
+  "collectedAt": "2026-12-09T20:12:12.203Z",
+  "day": "2026-12-10"
+}

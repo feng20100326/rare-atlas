@@ -1,0 +1,38 @@
+{
+  "id": "ship/Q5014290",
+  "qid": "Q5014290",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CSS General Beauregard",
+  "titleZh": "博勒加德将军号撞击舰",
+  "description": "Confederate Nave ship",
+  "descriptionZh": null,
+  "extract": "CSS General Beauregard was a cottonclad ram operated by the Confederate States Army as part of the River Defense Fleet during the American Civil War. Built in 1847 as the sidewheel towboat Ocean, the vessel was operated by the Ocean Towboat Company and the Union Towboat Company until the Confederacy acquired her in early 1862. Ocean was converted into a cottonclad by the Confederates and renamed after P. G. T. Beauregard. This process was completed on April 5, 1862, after which General Beauregard was sent up the Mississippi River. On May 10, General Beauregard arrived at the end of the Battle of Plum Point Bend. The Confederates abandoned Fort Pillow on June 4, after which the River Defense Fleet vessels present there withdrew to Memphis, Tennessee. The River Defense Fleet made a fighting stand against the Union Navy at the First Battle of Memphis on June 6. During the battle, General Beauregard attempted to ram the Union ram Monarch but missed and collided with CSS General Sterling Price, taking off one of the struck ship's paddle wheels. General Beauregard fired a shot at the ironclad USS Benton and missed; return fire from Benton caused a boiler explosion which sunk General Beauregard.",
+  "categories": [
+    "1847 ships",
+    "American Civil War shipwrecks in the Mississippi River",
+    "Articles with short description",
+    "Cottonclad rams of the Confederate States Navy",
+    "Good articles",
+    "Maritime boiler explosions",
+    "Maritime incidents in June 1862",
+    "Ships built in New Orleans",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 131,
+  "articleChars": 12351,
+  "articleTitle": "CSS General Beauregard",
+  "wikipedia": "https://en.wikipedia.org/wiki/CSS_General_Beauregard",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Appearance_of_the_Rebel_Ram_Beauregard_and_Jeff_Thompson_After_the_Fight.png/330px-Appearance_of_the_Rebel_Ram_Beauregard_and_Jeff_Thompson_After_the_Fight.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-css-general-beauregard-q5014290",
+  "collectedAt": "2026-12-09T20:11:14.361Z",
+  "day": "2026-12-10"
+}

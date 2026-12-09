@@ -1,0 +1,43 @@
+{
+  "id": "church/Q151571",
+  "qid": "Q151571",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Church of St Mary & All Saints",
+  "titleZh": null,
+  "description": "church in Broomfield, Somerset, England, UK",
+  "descriptionZh": null,
+  "extract": "The Church of St Mary & All Saints in Broomfield, Somerset, England, was built in the 15th and 16th centuries and has been designated as a Grade I listed building.",
+  "categories": [
+    "16th-century Church of England church buildings",
+    "Articles with short description",
+    "Church of England church buildings in Sedgemoor",
+    "Commons category link is on Wikidata",
+    "Grade I listed buildings in Sedgemoor",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Broomfield"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 13,
+  "articleChars": 4095,
+  "articleTitle": "Church of St Mary & All Saints, Broomfield",
+  "wikipedia": "https://en.wikipedia.org/wiki/Church_of_St_Mary_%26_All_Saints,_Broomfield",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Broomfield_church.jpg/330px-Broomfield_church.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-church-of-st-mary-all-saints-q151571",
+  "collectedAt": "2026-12-09T20:12:04.771Z",
+  "day": "2026-12-10"
+}

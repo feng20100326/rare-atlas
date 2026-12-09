@@ -1,0 +1,40 @@
+{
+  "id": "aircraft/Q832341",
+  "qid": "Q832341",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "DFS 332",
+  "titleZh": null,
+  "description": "German experimental aircraft, 1945",
+  "descriptionZh": null,
+  "extract": "The DFS 332 was an experimental aircraft, built by the Deutsche Forschungsanstalt für Segelflug (DFS).",
+  "categories": [
+    "1940s German experimental aircraft",
+    "Aircraft first flown in 1945",
+    "Articles with short description",
+    "DFS aircraft",
+    "Glider aircraft",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Deutsche Forschungsanstalt für Segelflug"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 353,
+  "articleChars": 4362,
+  "articleTitle": "DFS 332",
+  "wikipedia": "https://en.wikipedia.org/wiki/DFS_332",
+  "thumbnail": null,
+  "slug": "aircraft-dfs-332-q832341",
+  "collectedAt": "2026-12-09T20:12:26.189Z",
+  "day": "2026-12-10"
+}

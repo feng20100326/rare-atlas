@@ -1,0 +1,51 @@
+{
+  "id": "bridge/Q5883187",
+  "qid": "Q5883187",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Holman's Bridge",
+  "titleZh": null,
+  "description": "bridge on the A413 to the north of Aylesbury in Buckinghamshire, England",
+  "descriptionZh": null,
+  "extract": "Holman's Bridge is a brick-built bridge on the A413 to the north of Aylesbury in Buckinghamshire, England. It is where the A413 road crosses the River Thame. Aylesbury's first Charter of Incorporation in 1554 marked Holman's Bridge as the northernmost boundary of the town.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles with short description",
+    "Aylesbury",
+    "Bridges in Buckinghamshire",
+    "Buckinghamshire building and structure stubs",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "United Kingdom bridge (structure) stubs",
+    "Use British English from May 2017",
+    "Use dmy dates from May 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Buckinghamshire"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.8300°, -0.8147°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 8,
+  "articleChars": 3252,
+  "articleTitle": "Holman's Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Holman%27s_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Tombstone_for_247_persons._-_geograph.org.uk_-_904452.jpg/330px-Tombstone_for_247_persons._-_geograph.org.uk_-_904452.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-holman-s-bridge-q5883187",
+  "collectedAt": "2026-12-09T20:11:19.845Z",
+  "day": "2026-12-10"
+}

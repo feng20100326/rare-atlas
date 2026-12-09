@@ -1,0 +1,29 @@
+{
+  "id": "book/Q104865459",
+  "qid": "Q104865459",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Two-Sided Matching",
+  "titleZh": null,
+  "description": "Economics book",
+  "descriptionZh": null,
+  "extract": "Two-Sided Matching: A Study in Game-Theoretic Modeling and Analysis is a book on matching markets in economics and game theory, particularly concentrating on the stable marriage problem. It was written by Alvin E. Roth and Marilda Sotomayor, with a preface by Robert Aumann, and published in 1990 by the Cambridge University Press as volume 18 in their series of Econometric Society monographs. For this work, Roth and Sotomayor won the 1990 Frederick W. Lanchester Prize of the Institute for Operations Research and the Management Sciences.",
+  "categories": [
+    "1990 non-fiction books",
+    "Articles with short description",
+    "Economics books",
+    "Mathematics books",
+    "Short description matches Wikidata",
+    "Stable matching"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 8,
+  "articleChars": 6604,
+  "articleTitle": "Two-Sided Matching",
+  "wikipedia": "https://en.wikipedia.org/wiki/Two-Sided_Matching",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/ae/Two-Sided_Matching.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-two-sided-matching-q104865459",
+  "collectedAt": "2026-12-09T20:11:21.594Z",
+  "day": "2026-12-10"
+}

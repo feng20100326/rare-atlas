@@ -1,0 +1,42 @@
+{
+  "id": "instrument/Q116881019",
+  "qid": "Q116881019",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Bülban",
+  "titleZh": null,
+  "description": "historical musical instrument",
+  "descriptionZh": null,
+  "extract": "The bülban is a historical musical instrument from the Caucasus, Middle East and Central Asia. It was a reed pipe, with an apricot wood body and tipped with a tubular single-reed. It had 7 fingerholes and a thumbhole and played a diatonic scale from E♭1 to E♭3. By half-covering fingerholes, it could play a chromatic scale. The instrument has been documented in Azerbaijan, and one can be seen in a photo from the mid-19th-century Russian Turkestan.",
+  "categories": [
+    "Articles with short description",
+    "Azerbaijani musical instruments",
+    "CS1 Azerbaijani-language sources (az)",
+    "CS1 maint: location missing publisher",
+    "Clarinets",
+    "Short description matches Wikidata",
+    "Single-reed instruments",
+    "Uzbekistani musical instruments"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "single-reed instrument"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 119,
+  "articleChars": 4670,
+  "articleTitle": "Bülban",
+  "wikipedia": "https://en.wikipedia.org/wiki/B%C3%BClban",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/de/Zurna%2C_b%C3%BClban%2C_and_ko%C5%9Fnai%2C_Russian_Turkestan_1865_to_1872.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "instrument-bulban-q116881019",
+  "collectedAt": "2026-12-09T20:10:52.797Z",
+  "day": "2026-12-10"
+}

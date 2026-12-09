@@ -1,0 +1,56 @@
+{
+  "id": "person/Q117718135",
+  "qid": "Q117718135",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Carter Efe",
+  "titleZh": null,
+  "description": "Nigerian singer & comedian",
+  "descriptionZh": null,
+  "extract": "Oderhohwo Joseph Efe better known as Carter Efe, is a Nigerian comedian, online streamer, singer and songwriter.",
+  "categories": [
+    "1995 births",
+    "21st-century Nigerian male singers",
+    "All Wikipedia articles written in Nigerian English",
+    "Articles with hCards",
+    "Articles with short description",
+    "Living people",
+    "Nigerian Afrobeats musicians",
+    "Nigerian male comedians",
+    "Nigerian male singers",
+    "People from Ogun State",
+    "Short description is different from Wikidata",
+    "Use Nigerian English from October 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "2001-09-29"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Ughelli"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "singer"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Nigeria"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 38,
+  "articleChars": 7735,
+  "articleTitle": "Carter Efe",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carter_Efe",
+  "thumbnail": null,
+  "slug": "person-carter-efe-q117718135",
+  "collectedAt": "2026-12-09T20:11:58.481Z",
+  "day": "2026-12-10"
+}

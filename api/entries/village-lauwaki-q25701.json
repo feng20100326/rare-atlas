@@ -1,0 +1,51 @@
+{
+  "id": "village/Q25701",
+  "qid": "Q25701",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Lauwaki",
+  "titleZh": null,
+  "description": "village in Fiji",
+  "descriptionZh": null,
+  "extract": "Lauwaki is the second largest village in the Vuda district, Ba Province in the Western side of Viti Levu, Fiji.",
+  "categories": [
+    "All Wikipedia articles needing clarification",
+    "All articles needing additional references",
+    "Articles needing additional references from April 2026",
+    "Articles with short description",
+    "Ba Province",
+    "Pages including recorded pronunciations",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages using the Phonos extension",
+    "Pages with Fijian IPA",
+    "Populated places in Fiji",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Fiji"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ba"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-17.6500°, 177.4167°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 3509,
+  "articleTitle": "Lauwaki",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lauwaki",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/VitiLevu2021OSM.png/330px-VitiLevu2021OSM.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-lauwaki-q25701",
+  "collectedAt": "2026-12-09T20:11:31.046Z",
+  "day": "2026-12-10"
+}

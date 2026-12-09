@@ -1,0 +1,41 @@
+{
+  "id": "organisation/Q138792",
+  "qid": "Q138792",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Austrian Zoo Organization",
+  "titleZh": null,
+  "description": "Austrian Organisation",
+  "descriptionZh": null,
+  "extract": "The Austrian Zoo Organization is the union of the Austrian, scientifically lead zoos, which keep to the international guidelines of the EAZA.",
+  "categories": [
+    "All articles needing coordinates",
+    "All stub articles",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Austria articles missing geocoordinate data",
+    "Austria stubs",
+    "European organization stubs",
+    "Nature conservation in Austria",
+    "Short description matches Wikidata",
+    "Zoo associations",
+    "Zoo stubs",
+    "Zoos in Austria"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 1700,
+  "articleTitle": "Austrian Zoo Organization",
+  "wikipedia": "https://en.wikipedia.org/wiki/Austrian_Zoo_Organization",
+  "thumbnail": null,
+  "slug": "organisation-austrian-zoo-organization-q138792",
+  "collectedAt": "2026-12-09T20:11:23.776Z",
+  "day": "2026-12-10"
+}

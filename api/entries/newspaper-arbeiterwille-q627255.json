@@ -1,0 +1,50 @@
+{
+  "id": "newspaper/Q627255",
+  "qid": "Q627255",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Arbeiterwille",
+  "titleZh": null,
+  "description": "magazine",
+  "descriptionZh": null,
+  "extract": "Arbeiterwille was social democratic paper published in Graz, Styria, Austria, from 1890 to 1934.",
+  "categories": [
+    "All stub articles",
+    "Defunct newspapers published in Austria",
+    "German-language newspapers published in Austria",
+    "Mass media in Austria stubs",
+    "Mass media in Graz",
+    "Newspapers disestablished in 1934",
+    "Newspapers established in 1890",
+    "Newspapers published in Europe stubs",
+    "Social Democratic Party of Austria",
+    "Socialist newspapers",
+    "Use dmy dates from March 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria–Hungary"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1890-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 2,
+  "articleChars": 1912,
+  "articleTitle": "Arbeiterwille",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arbeiterwille",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Arbeiterwille_Banner_1890-11-26.png/330px-Arbeiterwille_Banner_1890-11-26.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-arbeiterwille-q627255",
+  "collectedAt": "2026-12-09T20:11:43.892Z",
+  "day": "2026-12-10"
+}

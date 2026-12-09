@@ -1,0 +1,33 @@
+{
+  "id": "species/Q5162998",
+  "qid": "Q5162998",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Conservation reliant species",
+  "titleZh": "依賴保護的物種",
+  "description": "Type of species requiring human intervention",
+  "descriptionZh": null,
+  "extract": "Conservation-reliant species are animal or plant species that require continuing species-specific wildlife management intervention such as predator control, habitat management and parasite control to survive, even when a self-sustainable recovery in population is achieved.",
+  "categories": [
+    "Articles with short description",
+    "Biota by conservation status",
+    "Conservation-reliant species",
+    "Conservation biology",
+    "Ecological restoration",
+    "Ecology",
+    "Endangered species",
+    "Environmental conservation",
+    "Habitat",
+    "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 5,
+  "inboundLinks": 104,
+  "articleChars": 11219,
+  "articleTitle": "Conservation-reliant species",
+  "wikipedia": "https://en.wikipedia.org/wiki/Conservation-reliant_species",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Conservation_reliant_species08.jpg/330px-Conservation_reliant_species08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "species-conservation-reliant-species-q5162998",
+  "collectedAt": "2026-12-09T20:12:16.693Z",
+  "day": "2026-12-10"
+}

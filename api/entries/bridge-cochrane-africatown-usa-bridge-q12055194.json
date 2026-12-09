@@ -1,0 +1,56 @@
+{
+  "id": "bridge/Q12055194",
+  "qid": "Q12055194",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Cochrane–Africatown USA Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Cochrane–Africatown USA Bridge is a cable-stayed bridge carrying US 90/US 98 Truck across the Mobile River from the mainland to Blakeley Island in Mobile, Alabama.",
+  "categories": [
+    "1991 establishments in Alabama",
+    "Alabama building and structure stubs",
+    "Alabama transportation stubs",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Bridges completed in 1991",
+    "Bridges in Mobile, Alabama",
+    "Bridges of the United States Numbered Highway System",
+    "Bridges over the Mobile River",
+    "Cable-stayed bridges in the United States",
+    "Commons category link is on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Alabama"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1991-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "30.7333°, -88.0428°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 27,
+  "articleChars": 5992,
+  "articleTitle": "Cochrane–Africatown USA Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cochrane%E2%80%93Africatown_USA_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cochrane-Africatown_USA_Bridge_May_2012.jpg/330px-Cochrane-Africatown_USA_Bridge_May_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-cochrane-africatown-usa-bridge-q12055194",
+  "collectedAt": "2026-12-09T20:11:55.830Z",
+  "day": "2026-12-10"
+}

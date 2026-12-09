@@ -1,0 +1,45 @@
+{
+  "id": "castle/Q116652",
+  "qid": "Q116652",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Liebenstein Castle",
+  "titleZh": null,
+  "description": "castle in Germany",
+  "descriptionZh": null,
+  "extract": "Liebenstein Castle is a castle in Liebenstein in the Ilm-Kreis, Thuringia, Germany. It was originally built in the 12th century by the counts of Käfernburg; the castellans were the counts' ministeriales, the lords of Liebenstein.",
+  "categories": [
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Buildings and structures in Ilm-Kreis",
+    "Castles in Thuringia",
+    "German castle stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Thuringia building and structure stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Liebenstein"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 1257,
+  "articleTitle": "Liebenstein Castle (Thuringia)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Liebenstein_Castle_(Thuringia)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Burg_Liebenstein_%28Th%C3%BCringen%29.jpg/330px-Burg_Liebenstein_%28Th%C3%BCringen%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-liebenstein-castle-q116652",
+  "collectedAt": "2026-12-09T20:12:19.935Z",
+  "day": "2026-12-10"
+}

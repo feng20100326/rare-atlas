@@ -1,0 +1,35 @@
+{
+  "id": "instrument/Q111940704",
+  "qid": "Q111940704",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Flapamba",
+  "titleZh": null,
+  "description": "Wooden keyboard percussion instrument",
+  "descriptionZh": null,
+  "extract": "The flapamba is a musical instrument in the percussion family. It consists of tuned wooden bars pinched on one side over the node and mounted over resonator boxes. Sliding the bars slightly forward or backward affects their tuning. Unlike the marimba or xylophone, the sound is not as focused tonally. It is a bit more percussive, sounding closer to tuned log drums.",
+  "categories": [
+    "American musical instruments",
+    "Articles with short description",
+    "Keyboard percussion instruments",
+    "Short description matches Wikidata",
+    "Stick percussion idiophones",
+    "Use mdy dates from December 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 22,
+  "articleChars": 4463,
+  "articleTitle": "Flapamba",
+  "wikipedia": "https://en.wikipedia.org/wiki/Flapamba",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Flapamba_%28from_Emil_Richards_Collection%29.jpg/330px-Flapamba_%28from_Emil_Richards_Collection%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-flapamba-q111940704",
+  "collectedAt": "2026-12-09T20:10:58.604Z",
+  "day": "2026-12-10"
+}

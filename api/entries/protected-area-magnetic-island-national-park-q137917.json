@@ -1,0 +1,54 @@
+{
+  "id": "protected-area/Q137917",
+  "qid": "Q137917",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Magnetic Island National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Magnetic Island is an island 8 kilometres (5 mi) offshore from the city of Townsville, Queensland, Australia. This 52 km2 (20.1 sq mi) mountainous island in Cleveland Bay has effectively become a suburb of Townsville. The island is accessible from Townsville Breakwater to Nelly Bay Harbour by ferry. There is a 39.5 km2 (15.3 sq mi) national park and bird sanctuary, and walking tracks can be taken both between the populated bays and to a number of tourist destinations, such as the World War II forts.",
+  "categories": [
+    "Magnetic Island",
+    "National parks of Queensland",
+    "Printworthy redirects",
+    "Redirects connected to a Wikidata item",
+    "Redirects with possibilities"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1954-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-19.1358°, 146.8422°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "39.360751953125"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 288,
+  "articleChars": 125,
+  "articleTitle": "Magnetic Island National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Magnetic_Island_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Magnetic_Island%2C_Queensland.jpg/330px-Magnetic_Island%2C_Queensland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-magnetic-island-national-park-q137917",
+  "collectedAt": "2026-12-09T20:12:17.606Z",
+  "day": "2026-12-10"
+}

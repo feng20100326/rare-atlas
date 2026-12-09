@@ -1,0 +1,47 @@
+{
+  "id": "newspaper/Q517477",
+  "qid": "Q517477",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Télé Poche",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Télé Poche is a weekly television listings magazine published in France.",
+  "categories": [
+    "1966 establishments in France",
+    "French-language magazines",
+    "Listings magazines",
+    "Magazines established in 1966",
+    "Magazines published in France",
+    "Television magazines",
+    "Use dmy dates from May 2026",
+    "Weekly magazines published in France"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1966-01-12"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 20,
+  "articleChars": 4926,
+  "articleTitle": "Télé Poche",
+  "wikipedia": "https://en.wikipedia.org/wiki/T%C3%A9l%C3%A9_Poche",
+  "thumbnail": null,
+  "slug": "newspaper-tele-poche-q517477",
+  "collectedAt": "2026-12-09T20:12:25.293Z",
+  "day": "2026-12-10"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "aircraft/Q914230",
+  "qid": "Q914230",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Raab Doppelraab",
+  "titleZh": null,
+  "description": "German two-seat glider, 1951",
+  "descriptionZh": null,
+  "extract": "The Raab Doppelraab is a German training glider produced in the early 1950s which proved popular with gliding clubs. A student pilot was accompanied by an instructor in a small space behind him, sharing the control column and with a dual rudder bar. The Doppelraab could be flown solo for later basic training.",
+  "categories": [
+    "1950s German sailplanes",
+    "Aircraft first flown in 1951",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Glider aircraft",
+    "Raab aircraft",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 23,
+  "articleChars": 12264,
+  "articleTitle": "Raab Doppelraab",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raab_Doppelraab",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Doppelraab_IV.jpg/330px-Doppelraab_IV.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-raab-doppelraab-q914230",
+  "collectedAt": "2026-12-09T20:10:59.489Z",
+  "day": "2026-12-10"
+}

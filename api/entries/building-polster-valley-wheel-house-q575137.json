@@ -1,0 +1,43 @@
+{
+  "id": "building/Q575137",
+  "qid": "Q575137",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Polster Valley Wheel House",
+  "titleZh": null,
+  "description": "human settlement in Germany",
+  "descriptionZh": null,
+  "extract": "The Polster Valley Wheel House lies in the Polster valley about three kilometres from Altenau in the Upper Harz region of Germany and is surrounded by a campsite.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles needing additional references from March 2026",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Lower Saxony geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Upper Harz Water Regale"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Altenau"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 2,
+  "articleChars": 887,
+  "articleTitle": "Polster Valley Wheel House",
+  "wikipedia": "https://en.wikipedia.org/wiki/Polster_Valley_Wheel_House",
+  "thumbnail": null,
+  "slug": "building-polster-valley-wheel-house-q575137",
+  "collectedAt": "2026-12-09T20:12:13.970Z",
+  "day": "2026-12-10"
+}

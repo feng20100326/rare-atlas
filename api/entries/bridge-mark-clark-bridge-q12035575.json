@@ -1,0 +1,51 @@
+{
+  "id": "bridge/Q12035575",
+  "qid": "Q12035575",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Mark Clark Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Mark Clark Bridge was a girder bridge that carried a State Route 532 across the Stillaguamish River between Stanwood, Washington, and Camano Island. It was the only form of road access to Camano Island from 1950 until 2010, when it was demolished. The bridge was named for Mark W. Clark, a U.S. Army officer who spent time on Camano Island. The water surrounding Camano Island is too shallow for ferry service, which made this bridge a critical link for island residents and visitors.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All articles with dead external links",
+    "All stub articles",
+    "Articles with dead external links from June 2017",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Bridges completed in 1950",
+    "Buildings and structures demolished in 2010",
+    "CS1 maint: archived copy as title",
+    "Coordinates on Wikidata",
+    "Demolished bridges in the United States",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Washington"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "48.2403°, -122.3830°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 15,
+  "articleChars": 5822,
+  "articleTitle": "Mark Clark Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Clark_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/MarkClarkBridge2.jpg/330px-MarkClarkBridge2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-mark-clark-bridge-q12035575",
+  "collectedAt": "2026-12-09T20:11:08.750Z",
+  "day": "2026-12-10"
+}

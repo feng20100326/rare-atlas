@@ -1,0 +1,45 @@
+{
+  "id": "instrument/Q4695064",
+  "qid": "Q4695064",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "ahenk",
+  "titleZh": null,
+  "description": "Turkish musical instrument",
+  "descriptionZh": null,
+  "extract": "The ahenk is a fretless stringed instrument from Turkey, invented by Süleyman Suat Sezgin in 1929. It was designed to be played like the oud. The instrument is similar to a banjo; like the banjo it uses has a reflector bowl as a resonator. On the ahenk, the bowl is made of wood. The front resembles a banjo, with a bridge between the strings and a skin head, similar to that used on a kanun. The skin head does not cover the whole front of the instrument, instead the instrument has a wooden front with a hole for the skin, and two or more sound holes. It is similar to the Cumbus by having an adjustable neck, adjusted by turning a wing-nut.",
+  "categories": [
+    "Articles with short description",
+    "Short description is different from Wikidata",
+    "String instruments",
+    "Turkish inventions",
+    "Turkish musical instruments",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "plucked string instrument"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Turkey"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 54,
+  "articleChars": 3544,
+  "articleTitle": "Ahenk",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ahenk",
+  "thumbnail": null,
+  "slug": "instrument-ahenk-q4695064",
+  "collectedAt": "2026-12-09T20:11:45.876Z",
+  "day": "2026-12-10"
+}

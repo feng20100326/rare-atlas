@@ -1,0 +1,56 @@
+{
+  "id": "journal/Q919621",
+  "qid": "Q919621",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "British Journal of Medical Hypnotism",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "The British Journal of Medical Hypnotism was a peer-reviewed medical journal and an official journal of the British Society of Medical Hypnotists. It was established in 1949 and ceased publication in 1966. It was indexed in PubMed/MEDLINE.",
+  "categories": [
+    "1949 establishments in the United Kingdom",
+    "1966 disestablishments in the United Kingdom",
+    "Academic journals associated with learned and professional societies of the United Kingdom",
+    "Academic journals established in 1949",
+    "All stub articles",
+    "Articles with short description",
+    "Defunct journals of the United Kingdom",
+    "English-language journals",
+    "General medical journal stubs",
+    "General medical journals",
+    "Hypnosis",
+    "Pages calling infobox journal with no website parameter"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "British Society of Medical Hypnotists"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0572-7065"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 23,
+  "articleChars": 2513,
+  "articleTitle": "British Journal of Medical Hypnotism",
+  "wikipedia": "https://en.wikipedia.org/wiki/British_Journal_of_Medical_Hypnotism",
+  "thumbnail": null,
+  "slug": "journal-british-journal-of-medical-hypnotism-q919621",
+  "collectedAt": "2026-12-09T20:11:06.145Z",
+  "day": "2026-12-10"
+}

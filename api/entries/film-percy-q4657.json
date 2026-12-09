@@ -1,0 +1,56 @@
+{
+  "id": "film/Q4657",
+  "qid": "Q4657",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Percy",
+  "titleZh": "第二春",
+  "description": "1971 film directed by Ralph Thomas",
+  "descriptionZh": null,
+  "extract": "Percy is a 1971 British comedy film directed by Ralph Thomas starring Hywel Bennett, Denholm Elliott, Elke Sommer and Britt Ekland.",
+  "categories": [
+    "1971 British films",
+    "1971 English-language films",
+    "1971 films",
+    "1971 sex comedy films",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "British comedy films",
+    "British sex comedy films",
+    "EMI Films films",
+    "English-language sex comedy films",
+    "Films about organ transplantation",
+    "Films based on British novels"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Ralph Thomas"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1971-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Tony Haygarth"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "101"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 107,
+  "articleChars": 12362,
+  "articleTitle": "Percy (1971 film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Percy_(1971_film)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/07/Percy_VideoCover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-percy-q4657",
+  "collectedAt": "2026-12-09T20:11:42.313Z",
+  "day": "2026-12-10"
+}

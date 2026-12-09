@@ -1,0 +1,36 @@
+{
+  "id": "aircraft/Q1475612",
+  "qid": "Q1475612",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Future Strategic Tanker Aircraft",
+  "titleZh": null,
+  "description": "British project",
+  "descriptionZh": null,
+  "extract": "Future Strategic Tanker Aircraft (FSTA) was the name given to a British project to procure a fleet of Airbus A330 MRTT aerial refuelling (AR) and air transport (AT) aircraft for the Royal Air Force (RAF), to replace their then existing older models such as the Lockheed TriStars and Vickers VC10s.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Short description is different from Wikidata",
+    "United Kingdom defence procurement",
+    "United Kingdom military aircraft procurement program",
+    "Use British English from January 2017",
+    "Use dmy dates from January 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 37,
+  "articleChars": 17264,
+  "articleTitle": "Future Strategic Tanker Aircraft",
+  "wikipedia": "https://en.wikipedia.org/wiki/Future_Strategic_Tanker_Aircraft",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Royal_Air_Force_Airbus_A330-243.jpg/330px-Royal_Air_Force_Airbus_A330-243.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-future-strategic-tanker-aircraft-q1475612",
+  "collectedAt": "2026-12-09T20:11:24.689Z",
+  "day": "2026-12-10"
+}

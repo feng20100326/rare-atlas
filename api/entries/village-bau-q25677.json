@@ -1,0 +1,46 @@
+{
+  "id": "village/Q25677",
+  "qid": "Q25677",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Bau",
+  "titleZh": null,
+  "description": "village on Bau Island, Fiji",
+  "descriptionZh": null,
+  "extract": "Bau is the main village on Bau Island, Fiji. Once integral to the power and economy of the chiefly village, the villages of Lasakau and Soso are also located on the twenty-two acre island which became the centre of traditional power throughout the Fiji Islands in the nineteenth century.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from August 2015",
+    "Articles with short description",
+    "Fiji geography stubs",
+    "Pages including recorded pronunciations",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages using the Phonos extension",
+    "Pages with Fijian IPA",
+    "Populated places in Fiji",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Fiji"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-17.9726°, 178.6154°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 9,
+  "articleChars": 5452,
+  "articleTitle": "Bau (village)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bau_(village)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/VitiLevu2021OSM.png/330px-VitiLevu2021OSM.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-bau-q25677",
+  "collectedAt": "2026-12-09T20:11:31.939Z",
+  "day": "2026-12-10"
+}

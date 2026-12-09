@@ -1,0 +1,56 @@
+{
+  "id": "journal/Q127656",
+  "qid": "Q127656",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Mathematics of Control, Signals, and Systems",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "Mathematics of Control, Signals, and Systems is a peer-reviewed scientific journal that covers research concerned with mathematically rigorous system theoretic aspects of control and signal processing. The journal was founded by Eduardo Sontag and Bradley Dickinson in 1988. The editors-in-chief are Lars Gruene, Eduardo Sontag, and Jan H. van Schuppen.",
+  "categories": [
+    "Academic journals established in 1988",
+    "Articles with outdated impact factors from 2011",
+    "Articles with short description",
+    "Control theory journals",
+    "English-language journals",
+    "Mathematics journals",
+    "Official website different in Wikidata and Wikipedia",
+    "Quarterly journals",
+    "Quarterly journals (infobox)",
+    "Short description is different from Wikidata",
+    "Signal processing journals",
+    "Springer Science+Business Media academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Springer Science+Business Media"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0932-4194"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 36,
+  "articleChars": 2635,
+  "articleTitle": "Mathematics of Control, Signals, and Systems",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mathematics_of_Control,_Signals,_and_Systems",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/4c/Mathematics_of_Control%2C_Signals%2C_and_Systems.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-mathematics-of-control-signals-and-systems-q127656",
+  "collectedAt": "2026-12-09T20:10:50.152Z",
+  "day": "2026-12-10"
+}

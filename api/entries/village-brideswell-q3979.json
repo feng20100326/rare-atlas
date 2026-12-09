@@ -1,0 +1,48 @@
+{
+  "id": "village/Q3979",
+  "qid": "Q3979",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Brideswell",
+  "titleZh": null,
+  "description": "village in Aberdeenshire, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "\nBrideswell is a village in Aberdeenshire, Scotland. It is named in honour of Brigid of Ireland.",
+  "categories": [
+    "Aberdeenshire geography stubs",
+    "All stub articles",
+    "Articles containing Scottish Gaelic-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Use dmy dates from April 2022",
+    "Villages in Aberdeenshire"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Aberdeenshire"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "57.4411°, -2.7003°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 86,
+  "articleChars": 931,
+  "articleTitle": "Brideswell, Aberdeenshire",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brideswell,_Aberdeenshire",
+  "thumbnail": null,
+  "slug": "village-brideswell-q3979",
+  "collectedAt": "2026-12-09T20:12:01.093Z",
+  "day": "2026-12-10"
+}

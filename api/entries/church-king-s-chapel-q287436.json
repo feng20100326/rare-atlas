@@ -1,0 +1,46 @@
+{
+  "id": "church/Q287436",
+  "qid": "Q287436",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "King's Chapel",
+  "titleZh": null,
+  "description": "church in Gibraltar",
+  "descriptionZh": null,
+  "extract": "The King's Chapel is a small chapel in the British Overseas Territory of Gibraltar. It is located at the southern end of Main Street and adjoins the Governor of Gibraltar's residence, The Convent. What nowadays is King's Chapel was the first purpose-built church to be constructed in Gibraltar. Originally part of a Franciscan friary, the chapel was built in the 1530s but was given to the Church of England by the British after the capture of Gibraltar in 1704. It was badly damaged in the late 18th century during the Great Siege of Gibraltar and in the explosion of an ammunition ship in Gibraltar harbour in 1951, but was restored on both occasions. From 1844 to 1990 it served as the principal church of the British Army in Gibraltar; since then it has been used by all three services of the British Armed Forces.",
+  "categories": [
+    "1500s establishments in Gibraltar",
+    "1531 establishments in Spain",
+    "16th-century Church of England church buildings",
+    "All accuracy disputes",
+    "All articles with vague or ambiguous time",
+    "Articles containing video clips",
+    "Articles with disputed statements from November 2012",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Chapels in Europe",
+    "Churches in Gibraltar",
+    "Commons category link is on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gibraltar"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 289,
+  "articleChars": 14393,
+  "articleTitle": "King's Chapel, Gibraltar",
+  "wikipedia": "https://en.wikipedia.org/wiki/King%27s_Chapel,_Gibraltar",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/King%27s_Chapel_Gibraltar_interior.jpg/330px-King%27s_Chapel_Gibraltar_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-king-s-chapel-q287436",
+  "collectedAt": "2026-12-09T20:12:27.156Z",
+  "day": "2026-12-10"
+}

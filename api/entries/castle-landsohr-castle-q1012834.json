@@ -1,0 +1,44 @@
+{
+  "id": "castle/Q1012834",
+  "qid": "Q1012834",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Landsöhr Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Landsöhr Castle, also called Landseer Castle or Bertaburg, is a lost spur castle on a northern spur, 739.2 m above sea level (NHN), of the Kornberg near Bad Boll in the county of Göppingen in Baden-Württemberg.",
+  "categories": [
+    "Articles containing German-language text",
+    "Castles in Göppingen (district)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bad Boll"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1502-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 12,
+  "articleChars": 2387,
+  "articleTitle": "Landsöhr Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lands%C3%B6hr_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Bad-Boll-Bertaburg.jpg/330px-Bad-Boll-Bertaburg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-landsohr-castle-q1012834",
+  "collectedAt": "2026-12-09T20:12:08.622Z",
+  "day": "2026-12-10"
+}

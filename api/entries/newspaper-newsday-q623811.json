@@ -1,0 +1,44 @@
+{
+  "id": "newspaper/Q623811",
+  "qid": "Q623811",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "NewsDay",
+  "titleZh": null,
+  "description": "Zimbabwe newspaper (2010-)",
+  "descriptionZh": null,
+  "extract": "NewsDay is a Harare-based Zimbabwean independent daily newspaper published since 2010. It began publishing on 4 June 2010 and is based in Harare. It carries the slogan \"Everyday News for Everyday People\" on its logo.",
+  "categories": [
+    "2010 establishments in Zimbabwe",
+    "All stub articles",
+    "Articles with short description",
+    "Mass media in Harare",
+    "Newspapers established in 2010",
+    "Newspapers published in Africa stubs",
+    "Newspapers published in Zimbabwe",
+    "Short description is different from Wikidata",
+    "Use dmy dates from December 2020",
+    "Zimbabwe stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Zimbabwe"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2010-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 118,
+  "articleChars": 3031,
+  "articleTitle": "NewsDay (Zimbabwean newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/NewsDay_(Zimbabwean_newspaper)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/NewsDay-Zimbabwe-20-April-2020.png/330px-NewsDay-Zimbabwe-20-April-2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-newsday-q623811",
+  "collectedAt": "2026-12-09T20:11:01.247Z",
+  "day": "2026-12-10"
+}

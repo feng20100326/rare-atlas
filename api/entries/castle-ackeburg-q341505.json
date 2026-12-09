@@ -1,0 +1,51 @@
+{
+  "id": "castle/Q341505",
+  "qid": "Q341505",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Ackeburg",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Ackeburg, also called the Ackenburg, in the Harz Mountains of central Germany, is the site of a high medieval hill castle, 333.2 m above sea level (NN), in the borough of Falkenstein/Harz in Harz district in the state of Saxony-Anhalt. It was first mentioned in 1216 and was abandoned or destroyed in 1400. There was also a village associated with it, known as Akkeburg.",
+  "categories": [
+    "All articles with dead external links",
+    "Articles containing German-language text",
+    "Articles with dead external links from October 2018",
+    "Articles with permanently dead external links",
+    "CS1 German-language sources (de)",
+    "Castles in Saxony-Anhalt",
+    "Castles in the Harz",
+    "Coordinates on Wikidata",
+    "Deprecated archive template links",
+    "Falkenstein, Saxony-Anhalt",
+    "Harz (district)",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Falkenstein/Harz"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1216-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 11,
+  "articleChars": 5917,
+  "articleTitle": "Ackeburg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ackeburg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/The_Selke_Valley_from_the_Selkesicht.JPG/330px-The_Selke_Valley_from_the_Selkesicht.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-ackeburg-q341505",
+  "collectedAt": "2026-12-09T20:11:41.395Z",
+  "day": "2026-12-10"
+}

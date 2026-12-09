@@ -1,0 +1,38 @@
+{
+  "id": "ship/Q5014277",
+  "qid": "Q5014277",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CSS Cotton Plant",
+  "titleZh": null,
+  "description": "Confederate Navy's sternwheel steamer",
+  "descriptionZh": null,
+  "extract": "CSS Cotton Plant, sometimes referred to as Cotton Planter, was built at Philadelphia, Pennsylvania in 1860 and reportedly carried troops in the Pamlico River as early as September 1861. She sailed with CSS Albemarle when that ironclad ram attacked Union forces at Plymouth, North Carolina, sank USS Southfield and drove off USS Miami, USS Ceres and USS Whitehead on April 18–19, 1864. On May 5, 1864, she steamed as convoy to Albemarle from the Roanoke River en route to the Alligator River. The convoy was engaged by ships of the North Atlantic Blockading Squadron in the Battle of Albemarle Sound, but both the ram and Cotton Plant with several launches in tow escaped into the Roanoke River.",
+  "categories": [
+    "1860 ships",
+    "All articles needing additional references",
+    "All stub articles",
+    "American Civil War ship stubs",
+    "Articles needing additional references from December 2018",
+    "Ship infoboxes without an image",
+    "Ships built in Philadelphia",
+    "Ships of the Confederate States Navy",
+    "Wikipedia articles incorporating text from the Dictionary of American Naval Fighting Ships"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 14,
+  "articleChars": 3300,
+  "articleTitle": "CSS Cotton Plant",
+  "wikipedia": "https://en.wikipedia.org/wiki/CSS_Cotton_Plant",
+  "thumbnail": null,
+  "slug": "ship-css-cotton-plant-q5014277",
+  "collectedAt": "2026-12-09T20:11:03.893Z",
+  "day": "2026-12-10"
+}

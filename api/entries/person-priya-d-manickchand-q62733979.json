@@ -1,0 +1,46 @@
+{
+  "id": "person/Q62733979",
+  "qid": "Q62733979",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Priya D. Manickchand",
+  "titleZh": null,
+  "description": "politician in Guyana",
+  "descriptionZh": null,
+  "extract": "Priya Manickchand is a Guyanese politician. She was the former Minister of Human Services and Social Security from 2006-2011. She also held the position of Minister of Education in Guyana between 2011-2015 and 2020-2025. She was appointed Minister of Local Government and Regional Development on September 15th, 2025, by President Irfaan Ali.",
+  "categories": [
+    "21st-century Guyanese politicians",
+    "21st-century Guyanese women politicians",
+    "Articles with short description",
+    "CS1 maint: url-status",
+    "Education ministers of Guyana",
+    "Guyanese politicians of Indian descent",
+    "Indo-Guyanese people",
+    "Living people",
+    "Members of the National Assembly (Guyana)",
+    "Short description is different from Wikidata",
+    "Women government ministers of Guyana",
+    "Year of birth missing (living people)"
+  ],
+  "facts": [
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Guyana"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 49,
+  "articleChars": 47614,
+  "articleTitle": "Priya Manickchand",
+  "wikipedia": "https://en.wikipedia.org/wiki/Priya_Manickchand",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Priya_Manickchand.jpg/330px-Priya_Manickchand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-priya-d-manickchand-q62733979",
+  "collectedAt": "2026-12-09T20:11:47.842Z",
+  "day": "2026-12-10"
+}

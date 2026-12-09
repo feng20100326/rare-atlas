@@ -1,0 +1,41 @@
+{
+  "id": "spacecraft/Q3022231",
+  "qid": "Q3022231",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Demonstration and Science Experiments",
+  "titleZh": null,
+  "description": "spacecraft",
+  "descriptionZh": null,
+  "extract": "Demonstration and Science Experiments (DSX) was a small spacecraft developed by the U.S. Air Force Research Laboratory's Space Vehicles Directorate to perform experiments to study the radiation environment in medium Earth orbit.",
+  "categories": [
+    "Air Force Research Laboratory projects",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "American spacecraft stubs",
+    "Articles with short description",
+    "Satellites of the United States",
+    "Short description matches Wikidata",
+    "Source attribution",
+    "SpaceX military payloads",
+    "Spacecraft launched in 2019",
+    "Use American English from July 2021",
+    "Use dmy dates from July 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 229,
+  "articleChars": 6206,
+  "articleTitle": "Demonstration and Science Experiments",
+  "wikipedia": "https://en.wikipedia.org/wiki/Demonstration_and_Science_Experiments",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Demonstration_and_Science_Experiments_%28DSX%29.jpg/330px-Demonstration_and_Science_Experiments_%28DSX%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-demonstration-and-science-experiments-q3022231",
+  "collectedAt": "2026-12-09T20:12:09.514Z",
+  "day": "2026-12-10"
+}

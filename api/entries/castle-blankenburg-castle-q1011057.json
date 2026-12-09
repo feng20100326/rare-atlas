@@ -1,0 +1,49 @@
+{
+  "id": "castle/Q1011057",
+  "qid": "Q1011057",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Blankenburg Castle",
+  "titleZh": null,
+  "description": "former small castle in Lower Saxony",
+  "descriptionZh": null,
+  "extract": "Blankenburg Castle was a small castle in the village of Engehausen in the municipality of Essel in the German state of Lower Saxony. It dates roughly to the 13th century. All that remains are parts of the surrounding rampart. Today a rural farmstead, formerly a manor house, stands on the site of the old castle.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Buildings and structures in Heidekreis",
+    "Castles in Lower Saxony",
+    "Coordinates on Wikidata",
+    "Heidekreis geography stubs",
+    "Heidmark",
+    "Lowland castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Essel"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1200-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 53,
+  "articleChars": 2257,
+  "articleTitle": "Blankenburg Castle (Essel)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Blankenburg_Castle_(Essel)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Blankenburg_Hof.jpg/330px-Blankenburg_Hof.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-blankenburg-castle-q1011057",
+  "collectedAt": "2026-12-09T20:11:17.120Z",
+  "day": "2026-12-10"
+}

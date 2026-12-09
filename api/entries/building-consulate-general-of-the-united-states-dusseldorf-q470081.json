@@ -1,0 +1,45 @@
+{
+  "id": "building/Q470081",
+  "qid": "Q470081",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Consulate General of the United States, Düsseldorf",
+  "titleZh": "美國駐杜塞道夫總領事館",
+  "description": "architectural structure",
+  "descriptionZh": null,
+  "extract": "The Consulate General of the United States, Düsseldorf is a consular post located in Golzheim, Düsseldorf, Germany. It was built in 1953, designed by Skidmore, Owings & Merrill in the 1950s International Style. The architect Otto Apel implemented the design on-site.",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures in Düsseldorf",
+    "Coordinates on Wikidata",
+    "Diplomatic missions in Germany",
+    "Diplomatic missions of the United States",
+    "Government buildings completed in 1953",
+    "International Style architecture in Europe",
+    "Modernist architecture in Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Düsseldorf"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 146,
+  "articleChars": 2022,
+  "articleTitle": "Consulate General of the United States, Düsseldorf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Consulate_General_of_the_United_States,_D%C3%BCsseldorf",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Haus_Cecilienallee_5_in_Duesseldorf-Golzheim%2C_von_Suedwesten.jpg/330px-Haus_Cecilienallee_5_in_Duesseldorf-Golzheim%2C_von_Suedwesten.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-consulate-general-of-the-united-states-dusseldorf-q470081",
+  "collectedAt": "2026-12-09T20:11:09.848Z",
+  "day": "2026-12-10"
+}

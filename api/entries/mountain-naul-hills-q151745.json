@@ -1,0 +1,56 @@
+{
+  "id": "mountain/Q151745",
+  "qid": "Q151745",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Naul Hills",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "The Naul Hills, or Man-of-War Hills are low-lying hills in north County Dublin, Ireland, close to the village of Naul, formerly called The Naul,. They lie beside the County Meath border, 30 kilometres north of Dublin City, 16 km north-northwest of Swords, and 8 km southwest of Balbriggan.",
+  "categories": [
+    "All Wikipedia articles written in Hiberno-English",
+    "All stub articles",
+    "Articles containing Irish-language text",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "County Dublin geography stubs",
+    "Mountains and hills of Fingal",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mountain with language parameter",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use Hiberno-English from February 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Ireland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Fingal"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "176"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "53.5745°, -6.2837°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 123,
+  "articleChars": 4017,
+  "articleTitle": "Naul Hills",
+  "wikipedia": "https://en.wikipedia.org/wiki/Naul_Hills",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bales_at_Flemingtown%2C_Co._Meath_-_geograph.org.uk_-_1002256.jpg/330px-Bales_at_Flemingtown%2C_Co._Meath_-_geograph.org.uk_-_1002256.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-naul-hills-q151745",
+  "collectedAt": "2026-12-09T20:11:27.162Z",
+  "day": "2026-12-10"
+}

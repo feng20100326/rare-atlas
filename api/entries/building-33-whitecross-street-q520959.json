@@ -1,0 +1,51 @@
+{
+  "id": "building/Q520959",
+  "qid": "Q520959",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "33 Whitecross Street",
+  "titleZh": null,
+  "description": "listed building in Monmouth, Monmouthshire, Wales",
+  "descriptionZh": null,
+  "extract": "33 Whitecross Street is a grade II listed building in Monmouth, Wales in the area of St James Square. The property was the site of an archaeological excavation in 2009, which found evidence of Neolithic (prehistoric), Roman, and Medieval activity. The following year, archaeological excavation in the square discovered the first evidence of Mesolithic human settlement in Monmouth.",
+  "categories": [
+    "Archaeological sites in Monmouthshire",
+    "Articles with short description",
+    "Cadw",
+    "Coordinates on Wikidata",
+    "Grade II listed buildings in Monmouthshire",
+    "Grade II listed houses in Wales",
+    "History of Monmouth, Wales",
+    "Houses in Monmouth, Wales",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Prehistoric Wales"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Monmouth"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Monmouth"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 110,
+  "articleChars": 10155,
+  "articleTitle": "33 Whitecross Street, Monmouth",
+  "wikipedia": "https://en.wikipedia.org/wiki/33_Whitecross_Street,_Monmouth",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/33_Whitecross_Street%2C_Monmouth.jpg/330px-33_Whitecross_Street%2C_Monmouth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-33-whitecross-street-q520959",
+  "collectedAt": "2026-12-09T20:11:57.611Z",
+  "day": "2026-12-10"
+}

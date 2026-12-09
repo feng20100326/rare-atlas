@@ -1,0 +1,51 @@
+{
+  "id": "film/Q372",
+  "qid": "Q372",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "We Live in Public",
+  "titleZh": "众目睽睽",
+  "description": "2009 documentary film",
+  "descriptionZh": null,
+  "extract": "We Live In Public is a 2009 documentary film by Ondi Timoner about Internet pioneer Josh Harris, indirectly highlighting the loss of privacy in the Internet age.",
+  "categories": [
+    "2009 American films",
+    "2009 English-language films",
+    "2009 documentary films",
+    "2009 films",
+    "All Wikipedia articles written in American English",
+    "American documentary films",
+    "American films with live action and animation",
+    "Articles with short description",
+    "CS1 maint: archived copy as title",
+    "CS1 maint: bot: original URL status unknown",
+    "Documentary films about computer and internet entrepreneurs",
+    "Documentary films about the Internet"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Ondi Timoner"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2009-01-19"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "90"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 83,
+  "articleChars": 7897,
+  "articleTitle": "We Live in Public",
+  "wikipedia": "https://en.wikipedia.org/wiki/We_Live_in_Public",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/05/We_Live_in_Public_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-we-live-in-public-q372",
+  "collectedAt": "2026-12-09T20:12:10.432Z",
+  "day": "2026-12-10"
+}

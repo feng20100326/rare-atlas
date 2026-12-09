@@ -1,0 +1,48 @@
+{
+  "id": "castle/Q1010986",
+  "qid": "Q1010986",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Bevergern Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Bevergern Castle is a Burgstall, or a castle of which little remains, in the present centre of the farming village of Bevergern within the borough of Hörstel in the Westphalian region of Tecklenburg Land in the county of Steinfurt. It was blown up in 1680 by Ferdinand II of Fürstenberg, Bishop of Münster.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Castles in North Rhine-Westphalia",
+    "Coordinates on Wikidata",
+    "County of Steinfurt",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Steinfurt (district)"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hörstel"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1100-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 53,
+  "articleChars": 3920,
+  "articleTitle": "Bevergern Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bevergern_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Zeichnung_Burg_Bevergern.jpg/330px-Zeichnung_Burg_Bevergern.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-bevergern-castle-q1010986",
+  "collectedAt": "2026-12-09T20:11:59.360Z",
+  "day": "2026-12-10"
+}

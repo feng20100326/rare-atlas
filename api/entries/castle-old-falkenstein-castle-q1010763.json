@@ -1,0 +1,46 @@
+{
+  "id": "castle/Q1010763",
+  "qid": "Q1010763",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Old Falkenstein Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Old Falkenstein Castle in the Harz Mountains of Germany is the castle site or burgstall of a high medieval hill castle. It lies on the territory of Falkenstein/Harz in the state of Saxony-Anhalt in the district of Harz. It was built in the 11th century A.D. and destroyed in 1115.",
+  "categories": [
+    "1110s disestablishments in the Holy Roman Empire",
+    "1115 disestablishments in Europe",
+    "11th-century establishments in the Holy Roman Empire",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures completed in the 11th century",
+    "Buildings and structures demolished in the 12th century",
+    "CS1 German-language sources (de)",
+    "Castles in Saxony-Anhalt",
+    "Castles in the Harz",
+    "Falkenstein, Saxony-Anhalt",
+    "Imperial castles"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Falkenstein/Harz"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 16,
+  "articleChars": 5037,
+  "articleTitle": "Old Falkenstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Old_Falkenstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Selketal-alter-falkenstein.jpg/330px-Selketal-alter-falkenstein.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-old-falkenstein-castle-q1010763",
+  "collectedAt": "2026-12-09T20:11:26.276Z",
+  "day": "2026-12-10"
+}

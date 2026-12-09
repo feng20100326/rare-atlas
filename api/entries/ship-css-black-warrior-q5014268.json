@@ -1,0 +1,41 @@
+{
+  "id": "ship/Q5014268",
+  "qid": "Q5014268",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CSS Black Warrior",
+  "titleZh": null,
+  "description": "Confederate two-masted schooner",
+  "descriptionZh": null,
+  "extract": "Black Warrior was a Confederate two-masted schooner that participated in the defense of Roanoke Island in North Carolina during the Civil War. Its brief wartime career ended with its burning at Elizabeth City, North Carolina.",
+  "categories": [
+    "1859 ships",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Gunboats of the Confederate States Navy",
+    "Maritime incidents in February 1862",
+    "NRHPweekly errors",
+    "National Register of Historic Places in Camden County, North Carolina",
+    "Pages using gadget WikiMiniAtlas",
+    "Shipwrecks of the American Civil War",
+    "Shipwrecks on the National Register of Historic Places in North Carolina",
+    "Short description matches Wikidata",
+    "Use mdy dates from October 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 122,
+  "articleChars": 7637,
+  "articleTitle": "CSS Black Warrior",
+  "wikipedia": "https://en.wikipedia.org/wiki/CSS_Black_Warrior",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Schooner.png/330px-Schooner.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-css-black-warrior-q5014268",
+  "collectedAt": "2026-12-09T20:10:54.553Z",
+  "day": "2026-12-10"
+}

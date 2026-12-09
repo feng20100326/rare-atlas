@@ -1,0 +1,46 @@
+{
+  "id": "organisation/Q631151",
+  "qid": "Q631151",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Sight and Life",
+  "titleZh": null,
+  "description": "organization in Basel, Switzerland",
+  "descriptionZh": null,
+  "extract": "Sight and Life is a think tank that focuses on eliminating malnutrition in children and women of childbearing age.",
+  "categories": [
+    "All articles lacking sources",
+    "All articles with a promotional tone",
+    "All articles with topics of unclear notability",
+    "All articles with unsourced statements",
+    "Articles lacking sources from September 2021",
+    "Articles with a promotional tone from November 2020",
+    "Articles with multiple maintenance issues",
+    "Articles with topics of unclear notability from November 2020",
+    "Articles with unsourced statements from June 2024",
+    "Medical research organizations",
+    "Non-profit organisations based in Switzerland",
+    "Organization articles with topics of unclear notability"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1986-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 3466,
+  "articleTitle": "Sight and Life",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sight_and_Life",
+  "thumbnail": null,
+  "slug": "organisation-sight-and-life-q631151",
+  "collectedAt": "2026-12-09T20:10:56.744Z",
+  "day": "2026-12-10"
+}

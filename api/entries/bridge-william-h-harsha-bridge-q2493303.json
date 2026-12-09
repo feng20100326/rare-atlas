@@ -1,0 +1,51 @@
+{
+  "id": "bridge/Q2493303",
+  "qid": "Q2493303",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "William H. Harsha Bridge",
+  "titleZh": null,
+  "description": "bridge over the Ohio River between Kentucky and Ohio",
+  "descriptionZh": null,
+  "extract": "The William H. Harsha Bridge is a cable-stayed bridge carrying U.S. Route 68 that connects Maysville, Kentucky, and Aberdeen, Ohio, over the Ohio River. It is named for William Harsha, who represented the Ohio portion of the area in the United States House of Representatives. Construction on the bridge started in 1997 and it opened in 2000. The bridge has a main span of 1,050 feet and a total span of 2,100 feet (640 m). The Simon Kenton Bridge, a suspension bridge built in 1932, is located nearby.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from February 2019",
+    "Articles with short description",
+    "Bridges completed in 2001",
+    "Bridges of the United States Numbered Highway System",
+    "Bridges over the Ohio River",
+    "Buildings and structures in Brown County, Ohio",
+    "Buildings and structures in Maysville, Kentucky",
+    "Cable-stayed bridges in the United States",
+    "Commons category link from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ohio"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "38.6846°, -83.7819°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 28,
+  "articleChars": 3716,
+  "articleTitle": "William H. Harsha Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/William_H._Harsha_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Harsha_Bridge.jpg/330px-Harsha_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-william-h-harsha-bridge-q2493303",
+  "collectedAt": "2026-12-09T20:12:22.616Z",
+  "day": "2026-12-10"
+}

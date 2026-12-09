@@ -1,0 +1,51 @@
+{
+  "id": "painting/Q3210007",
+  "qid": "Q3210007",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Prince Baltasar Carlos in the Riding School",
+  "titleZh": null,
+  "description": "painting by Diego Velázquez",
+  "descriptionZh": null,
+  "extract": "Prince Baltasar Carlos in the Riding School, Spanish: La lección de equitación del príncipe Baltasar Carlos, is a painting by Diego Velázquez, painted at the Palacio del Buen Retiro outside Madrid, probably in 1636. There are two versions of the painting, one on loan to the National Gallery in London, the other in the Wallace Collection in the same city; the latter is sometimes attributed to the studio of Velázquez, sometimes to Velázquez himself.",
+  "categories": [
+    "1636 paintings",
+    "All Wikipedia articles written in British English",
+    "Articles containing Spanish-language text",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Equestrian portraits",
+    "Oil paintings on canvas",
+    "Pages containing links to subscription-only content",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Diego Velázquez",
+    "Paintings in the National Gallery, London",
+    "Paintings in the Wallace Collection"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Diego Velázquez"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1636-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "equestrianism"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 96,
+  "articleChars": 5746,
+  "articleTitle": "Prince Baltasar Carlos in the Riding School",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prince_Baltasar_Carlos_in_the_Riding_School",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Lecci%C3%B3n_de_equitaci%C3%B3n_del_pr%C3%ADncipe_Baltasar_Carlos%2C_by_Diego_Vel%C3%A1zquez.jpg/330px-Lecci%C3%B3n_de_equitaci%C3%B3n_del_pr%C3%ADncipe_Baltasar_Carlos%2C_by_Diego_Vel%C3%A1zquez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-prince-baltasar-carlos-in-the-riding-school-q3210007",
+  "collectedAt": "2026-12-09T20:12:11.319Z",
+  "day": "2026-12-10"
+}

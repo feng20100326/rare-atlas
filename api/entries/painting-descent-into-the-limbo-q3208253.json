@@ -1,0 +1,51 @@
+{
+  "id": "painting/Q3208253",
+  "qid": "Q3208253",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Descent into the limbo",
+  "titleZh": null,
+  "description": "painting by Andrea Mantegna",
+  "descriptionZh": null,
+  "extract": "Descent into Limbo is a 1492 painting in tempera and gold on panel by Andrea Mantegna, formerly in the Barbara Piasecka Johnson Collection in Princeton, New Jersey. It depicts the Descent into Limbo of Jesus Christ. There are also drawings of the subject by Mantegna in the École Supérieure des Beaux-Arts in Paris, whilst Giovanni Bellini also painted the subject.",
+  "categories": [
+    "1492 paintings",
+    "Articles with Italian-language sources (it)",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Lost paintings",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Andrea Mantegna",
+    "Paintings of the Harrowing of Hell",
+    "Recovered works of art",
+    "Short description is different from Wikidata",
+    "Tempera paintings on panel",
+    "Use dmy dates from October 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Andrea Mantegna"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1475-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Jesus Christ"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 66,
+  "articleChars": 3513,
+  "articleTitle": "Descent into Limbo (Mantegna)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Descent_into_Limbo_(Mantegna)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/MantegnaDescentLimbo.jpg/330px-MantegnaDescentLimbo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-descent-into-the-limbo-q3208253",
+  "collectedAt": "2026-12-09T20:11:54.104Z",
+  "day": "2026-12-10"
+}

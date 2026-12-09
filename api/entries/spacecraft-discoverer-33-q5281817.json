@@ -1,0 +1,35 @@
+{
+  "id": "spacecraft/Q5281817",
+  "qid": "Q5281817",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Discoverer 33",
+  "titleZh": null,
+  "description": "Reconnaissance satellite",
+  "descriptionZh": null,
+  "extract": "Discoverer 33, also known as Corona 9026, was an American optical reconnaissance satellite which was lost in a launch failure in 1961. It was the eighth of ten Corona KH-2 satellites, based on the Agena-B.",
+  "categories": [
+    "All stub articles",
+    "American spacecraft stubs",
+    "Articles with short description",
+    "Satellite launch failures",
+    "Short description matches Wikidata",
+    "Spacecraft launched in 1961"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 91,
+  "articleChars": 4062,
+  "articleTitle": "Discoverer 33",
+  "wikipedia": "https://en.wikipedia.org/wiki/Discoverer_33",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/KH-2_CORONA.jpg/330px-KH-2_CORONA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-discoverer-33-q5281817",
+  "collectedAt": "2026-12-09T20:11:03.017Z",
+  "day": "2026-12-10"
+}

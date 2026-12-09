@@ -1,0 +1,44 @@
+{
+  "id": "ship/Q805868",
+  "qid": "Q805868",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMIS Kumaon",
+  "titleZh": null,
+  "description": "Bangor class minesweeper",
+  "descriptionZh": null,
+  "extract": "HMIS Kumaon (J164) was a Bangor-class minesweeper built for the Royal Navy, but transferred to the Royal Indian Navy (RIN) during the Second World War.",
+  "categories": [
+    "1942 ships",
+    "All Wikipedia articles written in Indian English",
+    "Bangor-class minesweepers of the Royal Indian Navy",
+    "Naval ships commissioned in 1942",
+    "Naval ships decommissioned in 1949",
+    "Ship infoboxes without an image",
+    "Ships built on the River Clyde",
+    "Use Indian English from March 2018",
+    "Use dmy dates from March 2018",
+    "World War II minesweepers of India"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "William Hamilton and Company"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 121,
+  "articleChars": 5517,
+  "articleTitle": "HMIS Kumaon",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMIS_Kumaon",
+  "thumbnail": null,
+  "slug": "ship-hmis-kumaon-q805868",
+  "collectedAt": "2026-12-09T20:11:45.008Z",
+  "day": "2026-12-10"
+}

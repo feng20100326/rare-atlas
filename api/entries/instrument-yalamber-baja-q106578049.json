@@ -1,0 +1,33 @@
+{
+  "id": "instrument/Q106578049",
+  "qid": "Q106578049",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Yalamber Baja",
+  "titleZh": null,
+  "description": "Nepali tube zither",
+  "descriptionZh": null,
+  "extract": "The Yalamber or Yahamber Baja is a Nepali tube zither in the Kirati tradition. It is one of three tube-zithers documented in Nepal by the Nepali Folk Musical Instruments Museum in 2004.",
+  "categories": [
+    "Articles with short description",
+    "Nepalese musical instruments",
+    "Short description matches Wikidata",
+    "Tube zithers"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 40,
+  "articleChars": 3673,
+  "articleTitle": "Yalamber Baja",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yalamber_Baja",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Yalaken_Or_Yalamber_Baja_Kirat_Rai_Folk_Instrument.jpg/330px-Yalaken_Or_Yalamber_Baja_Kirat_Rai_Folk_Instrument.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-yalamber-baja-q106578049",
+  "collectedAt": "2026-12-09T20:11:56.696Z",
+  "day": "2026-12-10"
+}

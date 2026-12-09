@@ -1,0 +1,35 @@
+{
+  "id": "instrument/Q76761529",
+  "qid": "Q76761529",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Amyrga",
+  "titleZh": null,
+  "description": "musical instrument",
+  "descriptionZh": null,
+  "extract": "The amyrga is a horn in Tuvan culture originally used as a hunting horn for hunting stags, but is also used in Tuvan music as a musical instrument, such as by Huun-Huur-Tu.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Horns",
+    "Musical instrument stubs",
+    "Short description matches Wikidata",
+    "Tuvan musical instruments"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 2,
+  "articleChars": 1663,
+  "articleTitle": "Amyrga",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amyrga",
+  "thumbnail": null,
+  "slug": "instrument-amyrga-q76761529",
+  "collectedAt": "2026-12-09T20:11:52.258Z",
+  "day": "2026-12-10"
+}

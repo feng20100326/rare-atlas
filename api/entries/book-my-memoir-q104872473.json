@@ -1,0 +1,33 @@
+{
+  "id": "book/Q104872473",
+  "qid": "Q104872473",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "My Memoir",
+  "titleZh": null,
+  "description": "memoir by Edith Wilson",
+  "descriptionZh": null,
+  "extract": "My Memoir is a 1938 memoir by Edith Wilson, a First Lady of the United States and the wife of Woodrow Wilson. She wrote the book as an apologia to defend her husband from perceived attacks, and to preserve his legacy. Critics generally considered the book to be \"delightful\" as a \"collection of episodes,” but especially those writing at publication predicted it would be of little historical value except for its account of Woodrow Wilson's stroke and last days in office. However it has been used by academic historians in the late 20th and early 21st centuries to examine a variety of topics related to Edith Wilson.",
+  "categories": [
+    "1930s memoirs",
+    "1938 English-language non-fiction books",
+    "1938 non-fiction books",
+    "American memoirs",
+    "Articles with short description",
+    "Bobbs-Merrill Company books",
+    "Books about Woodrow Wilson",
+    "Books written by first ladies of the United States",
+    "Short description matches Wikidata",
+    "Use mdy dates from December 2020"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 23,
+  "articleChars": 11703,
+  "articleTitle": "My Memoir",
+  "wikipedia": "https://en.wikipedia.org/wiki/My_Memoir",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d2/My_Memoir_cover_by_Edith_Bolling_Wilson.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-my-memoir-q104872473",
+  "collectedAt": "2026-12-09T20:11:20.716Z",
+  "day": "2026-12-10"
+}

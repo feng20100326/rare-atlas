@@ -1,0 +1,46 @@
+{
+  "id": "ship/Q1062366",
+  "qid": "Q1062366",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CHANT",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "A CHANT was a type of prefabricated coastal tanker that was built in the United Kingdom during the Second World War due to a perceived need for coastal tankers after the invasion of France. Some CHANTs were adapted to carry dry cargos. These were known as the Empire F type coasters.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from September 2021",
+    "Cargo ships of the United Kingdom",
+    "Ministry of War Transport ships",
+    "Pages using gadget WikiMiniAtlas",
+    "Ship infoboxes without an image",
+    "Short description is different from Wikidata",
+    "Tankers",
+    "Use British English from May 2017",
+    "Use dmy dates from May 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P607",
+      "label": "P607",
+      "value": "World War II"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 49,
+  "articleChars": 15694,
+  "articleTitle": "CHANT (ship type)",
+  "wikipedia": "https://en.wikipedia.org/wiki/CHANT_(ship_type)",
+  "thumbnail": null,
+  "slug": "ship-chant-q1062366",
+  "collectedAt": "2026-12-09T20:11:02.132Z",
+  "day": "2026-12-10"
+}

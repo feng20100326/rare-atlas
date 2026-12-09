@@ -1,0 +1,34 @@
+{
+  "id": "spacecraft/Q60785991",
+  "qid": "Q60785991",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Castalia",
+  "titleZh": "卡斯塔利亞",
+  "description": "proposed comet/asteroid exploration spacecraft",
+  "descriptionZh": null,
+  "extract": "Castalia is a proposed mission concept for a robotic spacecraft to explore the main-belt comet 7968 Elst–Pizarro and make the first in situ measurements of water in the asteroid belt, and thus, help solve the mystery of the origin of Earth's water. The lead is Colin Snodgrass, from The Open University in UK.",
+  "categories": [
+    "Articles with short description",
+    "European Space Agency space probes",
+    "Missions to comets",
+    "Proposed spacecraft",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 85,
+  "articleChars": 8081,
+  "articleTitle": "Castalia (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Castalia_(spacecraft)",
+  "thumbnail": null,
+  "slug": "spacecraft-castalia-q60785991",
+  "collectedAt": "2026-12-09T20:10:47.794Z",
+  "day": "2026-12-10"
+}

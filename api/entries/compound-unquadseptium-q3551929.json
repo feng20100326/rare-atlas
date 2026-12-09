@@ -1,0 +1,40 @@
+{
+  "id": "compound/Q3551929",
+  "qid": "Q3551929",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "unquadseptium",
+  "titleZh": "Uqs",
+  "description": "hypothetical chemical element with the atomic number 147",
+  "descriptionZh": null,
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+    "Avoided double redirects",
+    "Hypothetical chemical elements",
+    "Printworthy redirects",
+    "Redirects connected to a Wikidata item",
+    "Redirects from subtopics",
+    "Redirects with possibilities"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "hypothetical chemical element"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "period 8"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 63,
+  "articleChars": 232,
+  "articleTitle": "Unquadseptium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unquadseptium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-unquadseptium-q3551929",
+  "collectedAt": "2026-12-09T20:12:00.215Z",
+  "day": "2026-12-10"
+}

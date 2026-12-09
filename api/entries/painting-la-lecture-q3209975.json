@@ -1,0 +1,49 @@
+{
+  "id": "painting/Q3209975",
+  "qid": "Q3209975",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "La Lecture",
+  "titleZh": null,
+  "description": "painting by Pablo Picasso",
+  "descriptionZh": null,
+  "extract": "La Lecture is a painting by Spanish artist Pablo Picasso completed in January 1932. The oil painting depicts Picasso's mistress and muse, Marie-Thérèse Walter, asleep with a book upon her lap. The painting led to the breakup of Picasso's marriage to Olga Khokhlova after she saw it at a retrospective exhibition and realised that the facial features were not her own. The painting went to auction in 1989 and in 1996, where it failed to sell. In January 2011, it was announced that La Lecture would be going to auction on 8 February. The painting, which had not been seen in Europe since the exhibition, was then displayed at Sotheby's in Paris.",
+  "categories": [
+    "1932 paintings",
+    "20th-century portraits",
+    "Articles containing French-language text",
+    "Articles with short description",
+    "Books in art",
+    "Oil paintings on panel",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Pablo Picasso",
+    "Portraits of women",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Pablo Picasso"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1932-12-11"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "woman"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 187,
+  "articleChars": 9768,
+  "articleTitle": "La Lecture",
+  "wikipedia": "https://en.wikipedia.org/wiki/La_Lecture",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/3e/La_lecture.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "painting-la-lecture-q3209975",
+  "collectedAt": "2026-12-09T20:11:46.969Z",
+  "day": "2026-12-10"
+}

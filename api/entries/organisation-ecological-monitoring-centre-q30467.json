@@ -1,0 +1,42 @@
+{
+  "id": "organisation/Q30467",
+  "qid": "Q30467",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Ecological Monitoring Centre",
+  "titleZh": null,
+  "description": "Senegalese environmental institution",
+  "descriptionZh": null,
+  "extract": "The Ecological Monitoring Centre (Centre de Suivi Écologique is a Senegalese environmental institution. It is dedicated to genomics and ecological data observation in Senegal. CSE is responsible for managing the adaptation fund in Senegal. The adaptation fund was created by the Kyoto Protocol to help developing nations offset the effects of global warming. CSE receives \"proposals, distribute the money and monitor funded projects\". Arona Soumare, who is the conservation director with the West African Marine Ecoregion of the World Wildlife Fund, works with CSE as an expert.",
+  "categories": [
+    "All stub articles",
+    "Environment of Senegal",
+    "Senegal stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Senegal"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1986-01-01"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "International Union for Conservation of Nature"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 7,
+  "articleChars": 1541,
+  "articleTitle": "Ecological Monitoring Centre, Senegal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ecological_Monitoring_Centre,_Senegal",
+  "thumbnail": null,
+  "slug": "organisation-ecological-monitoring-centre-q30467",
+  "collectedAt": "2026-12-09T20:11:28.455Z",
+  "day": "2026-12-10"
+}

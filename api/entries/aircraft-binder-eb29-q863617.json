@@ -1,0 +1,41 @@
+{
+  "id": "aircraft/Q863617",
+  "qid": "Q863617",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Binder EB29",
+  "titleZh": null,
+  "description": "single-seat German motor glider, 2009",
+  "descriptionZh": null,
+  "extract": "The Binder EB29 is a German single-seat, open-class self-launching powered sailplane designed and built by Binder Motorenbau. Its wings are based on those of the earlier EB28, while the fuselage is newly designed.",
+  "categories": [
+    "2000s German sailplanes",
+    "2000s aircraft stubs",
+    "Aircraft first flown in 2009",
+    "All Wikipedia articles written in British English",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles with short description",
+    "Articles with unsourced statements from February 2023",
+    "Binder aircraft",
+    "Motor gliders",
+    "Short description matches Wikidata",
+    "Use British English from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 12,
+  "articleChars": 6984,
+  "articleTitle": "Binder EB29",
+  "wikipedia": "https://en.wikipedia.org/wiki/Binder_EB29",
+  "thumbnail": null,
+  "slug": "aircraft-binder-eb29-q863617",
+  "collectedAt": "2026-12-09T20:12:24.419Z",
+  "day": "2026-12-10"
+}

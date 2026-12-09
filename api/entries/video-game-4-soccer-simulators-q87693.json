@@ -1,0 +1,56 @@
+{
+  "id": "video-game/Q87693",
+  "qid": "Q87693",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "4 Soccer Simulators",
+  "titleZh": null,
+  "description": "1988 video game",
+  "descriptionZh": null,
+  "extract": "4 Soccer Simulators is a collection of four association football video games developed by Codemasters and published in 1988. It includes 11-a-Side Soccer, Indoor Soccer, Soccer Skills and Street Soccer. The games all have vertically scrolling fields. The collection was released for ZX Spectrum, Amstrad CPC, MS-DOS, Nintendo Entertainment System and Commodore 64. It was advertised for Atari ST and Amiga, but these versions were never released.",
+  "categories": [
+    "1988 video games",
+    "All stub articles",
+    "Amstrad CPC games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Association football video game stubs",
+    "Association football video games",
+    "Codemasters games",
+    "Commodore 64 games",
+    "DOS games",
+    "Nintendo Entertainment System games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Codemasters"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1988-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Commodore 64"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "association football video game"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 15,
+  "articleChars": 2614,
+  "articleTitle": "4 Soccer Simulators",
+  "wikipedia": "https://en.wikipedia.org/wiki/4_Soccer_Simulators",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/12/4_Soccer_Simulators.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-4-soccer-simulators-q87693",
+  "collectedAt": "2026-12-09T20:11:04.751Z",
+  "day": "2026-12-10"
+}

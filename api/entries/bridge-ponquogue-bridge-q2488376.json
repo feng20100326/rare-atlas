@@ -1,0 +1,51 @@
+{
+  "id": "bridge/Q2488376",
+  "qid": "Q2488376",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponquogue Bridge",
+  "titleZh": null,
+  "description": "highway in New York",
+  "descriptionZh": null,
+  "extract": "The Ponquogue Bridge is a 2,812-foot-long (857 m) bridge over Shinnecock Bay in Hampton Bays, New York. Maintained by the Department of Public Works for Suffolk County, the 29-span bridge carries two lanes of County Route 32 over the bay, connecting Hampton Bays to the eastern end of Westhampton Island. The bridge, which is made of concrete, has a 55-foot (17 m) vertical clearance above Shinnecock Bay. Constructed in 1986 at the cost of $14 million, the bridge replaced an older span over the bay, which was a 1,000-foot-long (300 m) wooden drawbridge built in 1930. The former Ponquogue Bridge currently serves as a fishing pier under the current span. However, the fishing pier was reconstructed numerous times and little remains of the original bridge.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Bridges in Suffolk County, New York",
+    "Bridges on Long Island",
+    "CS1 maint: deprecated archival service",
+    "Concrete bridges in the United States",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with clearance",
+    "Pages using infobox bridge with id",
+    "Pages using the Kartographer extension",
+    "Road bridges in New York (state)"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New York"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.8439°, -72.5011°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 12,
+  "articleChars": 10001,
+  "articleTitle": "Ponquogue Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponquogue_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ponquogue_Bridge_at_sunset_%2892811p%29.jpg/330px-Ponquogue_Bridge_at_sunset_%2892811p%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponquogue-bridge-q2488376",
+  "collectedAt": "2026-12-09T20:10:46.926Z",
+  "day": "2026-12-10"
+}

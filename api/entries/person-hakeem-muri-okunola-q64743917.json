@@ -1,0 +1,51 @@
+{
+  "id": "person/Q64743917",
+  "qid": "Q64743917",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Hakeem Muri-Okunola",
+  "titleZh": null,
+  "description": "Head of service of Lagos state civil service",
+  "descriptionZh": null,
+  "extract": "Hakeem Muri-Okunola is a Nigerian lawyer, public administrator, technocrat and currently the Principal Secretary to President Bola Ahmed Tinubu of Nigeria. He also served as the 22nd Lagos State Head of Service. He is the first son of the late respected Justice Muritala Okunola.",
+  "categories": [
+    "1972 births",
+    "All Wikipedia articles written in Nigerian English",
+    "Articles with short description",
+    "CS1 maint: numeric names: authors list",
+    "Lagos State University alumni",
+    "Lagos State civil servants",
+    "Living people",
+    "Pages including recorded pronunciations",
+    "Pages using the Phonos extension",
+    "Pages with plain IPA",
+    "People from Lagos State",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1972-01-07"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Lagos Island"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 7751,
+  "articleTitle": "Hakeem Muri-Okunola",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hakeem_Muri-Okunola",
+  "thumbnail": null,
+  "slug": "person-hakeem-muri-okunola-q64743917",
+  "collectedAt": "2026-12-09T20:11:33.385Z",
+  "day": "2026-12-10"
+}

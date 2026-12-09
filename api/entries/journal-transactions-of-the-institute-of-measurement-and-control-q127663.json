@@ -1,0 +1,55 @@
+{
+  "id": "journal/Q127663",
+  "qid": "Q127663",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Transactions of the Institute of Measurement and Control",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "Transactions of the Institute of Measurement and Control is a peer-reviewed academic journal that covers the field of measurement and control systems. The editors-in-chief are Frank L. Lewis, John O'Gray, Steve Thompson, and Mehmet Önder Efe. It was established in 1979 and is published by SAGE Publications on behalf of the Institute of Measurement and Control.",
+  "categories": [
+    "8 times per year journals",
+    "8 times per year journals (infobox)",
+    "Academic journals established in 1979",
+    "Articles with outdated impact factors from 2017",
+    "Articles with short description",
+    "CS1 errors: periodical ignored",
+    "Engineering journals",
+    "English-language journals",
+    "Official website different in Wikidata and Wikipedia",
+    "Sage Publishing academic journals",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Sage Publishing"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0142-3312"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 15,
+  "articleChars": 2518,
+  "articleTitle": "Transactions of the Institute of Measurement and Control",
+  "wikipedia": "https://en.wikipedia.org/wiki/Transactions_of_the_Institute_of_Measurement_and_Control",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/62/Transactions_of_the_Institute_of_Measurement_and_Control.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-transactions-of-the-institute-of-measurement-and-control-q127663",
+  "collectedAt": "2026-12-09T20:10:49.001Z",
+  "day": "2026-12-10"
+}

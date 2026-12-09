@@ -1,0 +1,46 @@
+{
+  "id": "ship/Q1703705",
+  "qid": "Q1703705",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS Coco",
+  "titleZh": null,
+  "description": "United States Navy patrol boat",
+  "descriptionZh": null,
+  "extract": "USS Coco (SP-110) was an armed motorboat that served in the United States Navy as a Section patrol vessel from 1917 to 1919.",
+  "categories": [
+    "1917 ships",
+    "All articles needing coordinates",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Atlantic Ocean articles missing geocoordinate data",
+    "Maritime incidents in 1919",
+    "Patrol boats of the United States Navy",
+    "Ships built in New York (state)",
+    "Shipwrecks of the Florida Keys",
+    "Short description is different from Wikidata",
+    "Use dmy dates from December 2021",
+    "World War I patrol boats of the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P607",
+      "label": "P607",
+      "value": "World War I"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 128,
+  "articleChars": 5435,
+  "articleTitle": "USS Coco",
+  "wikipedia": "https://en.wikipedia.org/wiki/USS_Coco",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Motorboat_Coco_%281917%29.jpg/330px-Motorboat_Coco_%281917%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-uss-coco-q1703705",
+  "collectedAt": "2026-12-09T20:11:40.227Z",
+  "day": "2026-12-10"
+}

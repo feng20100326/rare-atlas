@@ -1,0 +1,40 @@
+{
+  "id": "book/Q104875557",
+  "qid": "Q104875557",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "On My Own",
+  "titleZh": null,
+  "description": "1958 memoir by Eleanor Roosevelt",
+  "descriptionZh": null,
+  "extract": "On My Own: The Years since the White House is a 1958 memoir by Eleanor Roosevelt, an American political figure, diplomat, activist and First Lady of the United States while her husband, Franklin D. Roosevelt, was President of the United States. On My Own was the third of four memoirs written by Roosevelt, the other three being: This Is My Story, This I Remember, and The Autobiography of Eleanor Roosevelt.",
+  "categories": [
+    "1950s memoirs",
+    "1958 English-language non-fiction books",
+    "1958 non-fiction books",
+    "American memoirs",
+    "Articles with short description",
+    "Books written by first ladies of the United States",
+    "CS1 maint: periodical has ISBN",
+    "Eleanor Roosevelt",
+    "Harper & Brothers books",
+    "Political memoirs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Eleanor Roosevelt"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 22,
+  "articleChars": 7325,
+  "articleTitle": "On My Own (memoir)",
+  "wikipedia": "https://en.wikipedia.org/wiki/On_My_Own_(memoir)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d2/On_My_Own_by_Eleanor_Roosevelt_1st_US_edition.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-on-my-own-q104875557",
+  "collectedAt": "2026-12-09T20:11:29.325Z",
+  "day": "2026-12-10"
+}

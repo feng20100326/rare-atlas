@@ -1,0 +1,61 @@
+{
+  "id": "person/Q64867091",
+  "qid": "Q64867091",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Beverley Shore Bennett",
+  "titleZh": null,
+  "description": "New Zealand artist (1928–2024)",
+  "descriptionZh": null,
+  "extract": "Beverley Doris Shore Bennett was a New Zealand portrait artist and glass artist. Her work is included in the collection of the New Zealand Portrait Gallery and she was a Fellow of the British Society of Master Glass Painters.",
+  "categories": [
+    "1928 births",
+    "2024 deaths",
+    "20th-century New Zealand artists",
+    "All Wikipedia articles written in New Zealand English",
+    "Articles with hCards",
+    "Articles with short description",
+    "Artists from Wellington City",
+    "New Zealand Members of the Order of the British Empire",
+    "New Zealand glass artists",
+    "People educated at Samuel Marsden Collegiate School",
+    "Short description is different from Wikidata",
+    "Use New Zealand English from March 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1928-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Wellington"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "painter"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "New Zealand"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "Waikanae"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 12,
+  "articleChars": 8270,
+  "articleTitle": "Beverley Shore Bennett",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beverley_Shore_Bennett",
+  "thumbnail": null,
+  "slug": "person-beverley-shore-bennett-q64867091",
+  "collectedAt": "2026-12-09T20:12:03.907Z",
+  "day": "2026-12-10"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "church/Q501567",
+  "qid": "Q501567",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Andreasstift",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "The Andreasstift was a building complex in Worms, Germany, now housing Worms City Museum. It is located near Worms Cathedral and the Magnuskirche.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from February 2017",
+    "Churches in Worms, Germany",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Roman Catholic church buildings in Rhineland-Palatinate",
+    "Romanesque architecture in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Worms"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 3330,
+  "articleTitle": "Andreasstift",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andreasstift",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/St._Andreas_Worms_1.JPG/330px-St._Andreas_Worms_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-andreasstift-q501567",
+  "collectedAt": "2026-12-09T20:11:49.609Z",
+  "day": "2026-12-10"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "newspaper/Q385079",
+  "qid": "Q385079",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Daily Sport",
+  "titleZh": "每日體育",
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "The Daily Sport was a tabloid newspaper published in the United Kingdom by Daily Sport Ltd., which specialised in celebrity news and softcore pornographic stories and images. The daily paper was launched in 1991 by David Sullivan, following its former Sunday sister title, Sunday Sport. It ceased publication and entered administration on 1 April 2011.",
+  "categories": [
+    "1991 establishments in the United Kingdom",
+    "2011 disestablishments in the United Kingdom",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Daily newspapers published in the United Kingdom",
+    "Defunct daily newspapers",
+    "Defunct newspapers published in the United Kingdom",
+    "Deprecated archive template links",
+    "National newspapers published in the United Kingdom",
+    "Newspapers disestablished in 2011",
+    "Newspapers established in 1991",
+    "Nude photography showing women"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1991-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 237,
+  "articleChars": 10036,
+  "articleTitle": "Daily Sport",
+  "wikipedia": "https://en.wikipedia.org/wiki/Daily_Sport",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a4/Daily_Sport_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-daily-sport-q385079",
+  "collectedAt": "2026-12-09T20:12:21.713Z",
+  "day": "2026-12-10"
+}

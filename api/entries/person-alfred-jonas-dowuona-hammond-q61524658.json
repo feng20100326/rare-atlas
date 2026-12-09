@@ -1,0 +1,56 @@
+{
+  "id": "person/Q61524658",
+  "qid": "Q61524658",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Alfred Jonas Dowuona-Hammond",
+  "titleZh": null,
+  "description": "Ghanaian politician",
+  "descriptionZh": null,
+  "extract": "Alfred Jonas Dowuona-Hammond was a Ghanaian politician and a state minister in the first republic. He served as Minister of Education and Social Welfare and Minister of Communications in the Nkrumah government.",
+  "categories": [
+    "1920 births",
+    "All Wikipedia articles written in British English",
+    "All articles with unsourced statements",
+    "Alumni of the Accra Academy",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2024",
+    "Ghanaian MPs 1954–1956",
+    "Ghanaian MPs 1956–1965",
+    "Mfantsipim School alumni",
+    "Possibly living people",
+    "Short description matches Wikidata",
+    "Use British English from January 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1920-06-17"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Pampanso"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Ghana"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 21,
+  "articleChars": 7310,
+  "articleTitle": "Alfred Jonas Dowuona-Hammond",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Jonas_Dowuona-Hammond",
+  "thumbnail": null,
+  "slug": "person-alfred-jonas-dowuona-hammond-q61524658",
+  "collectedAt": "2026-12-09T20:10:53.674Z",
+  "day": "2026-12-10"
+}

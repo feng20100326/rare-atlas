@@ -1,0 +1,51 @@
+{
+  "id": "organisation/Q628125",
+  "qid": "Q628125",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Scientology Task Force of the Hamburg Interior Authority",
+  "titleZh": null,
+  "description": "German government agency",
+  "descriptionZh": null,
+  "extract": "The Scientology Task Force of the Hamburg Interior Authority was founded in 1992 to monitor the activities and publications of Scientology, raise public awareness about the organization, and serve as a resource to Scientology members who may wish to exit the group. The Hamburg government made the decision to form the task force in 1991, after claiming in public statements that the Church of Scientology's aims included world domination and the destruction of society. Other German politicians stated that Scientology planned to infiltrate businesses and the government.",
+  "categories": [
+    "1992 establishments in Germany",
+    "2010 disestablishments in Germany",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Critics of Scientology",
+    "Government agencies disestablished in 2010",
+    "Government agencies established in 1992",
+    "Organisations based in Hamburg",
+    "Politics of Hamburg",
+    "Short description is different from Wikidata",
+    "Use dmy dates from December 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1992-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Hamburg"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 88,
+  "articleChars": 9914,
+  "articleTitle": "Scientology Task Force of the Hamburg Interior Authority",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scientology_Task_Force_of_the_Hamburg_Interior_Authority",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Deutschland_Lage_von_Hamburg.svg/330px-Deutschland_Lage_von_Hamburg.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-scientology-task-force-of-the-hamburg-interior-authority-q628125",
+  "collectedAt": "2026-12-09T20:12:20.827Z",
+  "day": "2026-12-10"
+}

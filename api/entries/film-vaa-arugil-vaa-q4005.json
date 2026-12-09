@@ -1,0 +1,46 @@
+{
+  "id": "film/Q4005",
+  "qid": "Q4005",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Vaa Arugil Vaa",
+  "titleZh": null,
+  "description": "1991 film directed by Kalaivanan Kannadasan",
+  "descriptionZh": null,
+  "extract": "Vaa Arugil Vaa is a 1991 Indian Tamil-language supernatural horror film starring Ramya Krishnan, Raja and Vaishnavi in lead roles. The film's concept was inspired from the American film Child's Play (1988). It was remade in Kannada in 1992 as Aathma Bandhana.",
+  "categories": [
+    "1991 Indian films",
+    "1991 Tamil-language films",
+    "1991 films",
+    "1991 supernatural horror films",
+    "All Wikipedia articles written in Indian English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from February 2024",
+    "CS1 Tamil-language sources (ta)",
+    "CS1 maint: deprecated archival service",
+    "Films about witchcraft",
+    "Indian remakes of American films"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1991-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Raja"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 25,
+  "articleChars": 10240,
+  "articleTitle": "Vaa Arugil Vaa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vaa_Arugil_Vaa",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fc/Vaa_Arugil_Vaa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-vaa-arugil-vaa-q4005",
+  "collectedAt": "2026-12-09T20:11:48.725Z",
+  "day": "2026-12-10"
+}

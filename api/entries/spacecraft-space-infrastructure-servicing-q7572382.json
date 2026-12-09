@@ -1,0 +1,46 @@
+{
+  "id": "spacecraft/Q7572382",
+  "qid": "Q7572382",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Space Infrastructure Servicing",
+  "titleZh": null,
+  "description": "proposed in-space refueling spacecraft",
+  "descriptionZh": null,
+  "extract": "Space Infrastructure Servicing (SIS) is a spacecraft concept being developed by Canadian aerospace firm MDA to operate as a small-scale in-space refueling depot for communication satellites in geosynchronous orbit.",
+  "categories": [
+    "All Wikipedia articles in need of updating",
+    "All Wikipedia articles written in Canadian English",
+    "All articles containing potentially dated statements",
+    "Articles containing potentially dated statements from 2012",
+    "Articles containing potentially dated statements from March 2010",
+    "Articles containing potentially dated statements from March 2011",
+    "Articles containing potentially dated statements from November 2011",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Deprecated archive template links",
+    "Proposed spacecraft",
+    "Satellite servicing missions"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "MDA Space Missions"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 20,
+  "articleChars": 19422,
+  "articleTitle": "Space Infrastructure Servicing",
+  "wikipedia": "https://en.wikipedia.org/wiki/Space_Infrastructure_Servicing",
+  "thumbnail": null,
+  "slug": "spacecraft-space-infrastructure-servicing-q7572382",
+  "collectedAt": "2026-12-09T20:10:44.840Z",
+  "day": "2026-12-10"
+}

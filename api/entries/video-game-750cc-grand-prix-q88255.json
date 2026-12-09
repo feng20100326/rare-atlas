@@ -1,0 +1,51 @@
+{
+  "id": "video-game/Q88255",
+  "qid": "Q88255",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "750cc Grand Prix",
+  "titleZh": null,
+  "description": "1989 video game",
+  "descriptionZh": null,
+  "extract": "750cc Grand Prix is a video game originally developed by Ken Murfitt of Scope Soft and published by Codemasters in 1989 for the Amstrad CPC. It was later ported for ZX Spectrum in 1991 by WASP.",
+  "categories": [
+    "1989 video games",
+    "All articles needing additional references",
+    "Amstrad CPC games",
+    "Articles needing additional references from October 2017",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Codemasters games",
+    "Racing video games",
+    "Short description matches Wikidata",
+    "Single-player video games",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1989-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "racing video game"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 12,
+  "articleChars": 2617,
+  "articleTitle": "750cc Grand Prix",
+  "wikipedia": "https://en.wikipedia.org/wiki/750cc_Grand_Prix",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/df/750cc_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-750cc-grand-prix-q88255",
+  "collectedAt": "2026-12-09T20:11:50.481Z",
+  "day": "2026-12-10"
+}

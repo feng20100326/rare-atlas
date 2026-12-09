@@ -1,0 +1,51 @@
+{
+  "id": "bridge/Q12053346",
+  "qid": "Q12053346",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Frances Appleton Bridge",
+  "titleZh": "弗兰西斯·阿普尔顿人行桥",
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Frances Appleton Pedestrian Bridge is a pedestrian bridge in Boston, Massachusetts that opened on August 31, 2018. The bridge, which crosses Storrow Drive, is named in recognition of the celebrated courtship and marriage of Frances “Fanny” Appleton and Henry Wadsworth Longfellow, after whom an adjacent larger bridge is named.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Arch bridges in the United States",
+    "Articles with short description",
+    "Bridges in Boston",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pedestrian bridges in Massachusetts",
+    "Short description is different from Wikidata",
+    "Steel bridges in the United States",
+    "Use American English from January 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Massachusetts"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "42.3606°, -71.0724°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 5561,
+  "articleTitle": "Frances Appleton Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Frances_Appleton_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Frances_Appleton_Footbridge_03.jpg/330px-Frances_Appleton_Footbridge_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-frances-appleton-bridge-q12053346",
+  "collectedAt": "2026-12-09T20:12:07.761Z",
+  "day": "2026-12-10"
+}

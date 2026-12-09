@@ -812,3 +812,828 @@ Description: Pharmacy in Dortmund
 country: Germany
 located in: Dortmund
 The Adler Apotheke, in Dortmund, is the oldest existing pharmacy in its original location in North Rhine-Westphalia.
+
+## unoctquadium
+QID: Q116976565 | Type: Chemical compound | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/compound-unoctquadium-q116976565.html
+Description: hypothetical chemical element with the atomic number 184
+instance of: hypothetical chemical element
+An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.
+
+## Space Infrastructure Servicing
+QID: Q7572382 | Type: Spacecraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-space-infrastructure-servicing-q7572382.html
+Description: proposed in-space refueling spacecraft
+instance of: spacecraft
+manufacturer: MDA Space Missions
+Space Infrastructure Servicing (SIS) is a spacecraft concept being developed by Canadian aerospace firm MDA to operate as a small-scale in-space refueling depot for communication satellites in geosynchronous orbit.
+
+## Anarchist Immigrants in Spain and Argentina
+QID: Q104650514 | Type: Book | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/book-anarchist-immigrants-in-spain-and-argentina-q104650514.html
+Description: 2015 book
+
+Anarchist Immigrants in Spain and Argentina is a 2015 history book by James A. Baer on the intertwined anarchist movements of Spain and Argentina. The book delves into the period between 1868 and 1939, illuminating the transnational migration of anarchists between Spain and Argentina. Through the lives of key figures like Diego Abad de Santillán and Manuel Villar, Baer explores how these migrations shaped anarchist ideology and influenced the movement's growth in both countries. With insights drawn from extensive interviews and access to anarchist records, the book highlights the interconnectedness of anarchist migrants, their pursuit of jobs and political goals, and their significant impact on the histories of Spain and Argentina, particularly during the Spanish Civil War.
+
+## Ponquogue Bridge
+QID: Q2488376 | Type: Bridge | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-ponquogue-bridge-q2488376.html
+Description: highway in New York
+country: United States
+located in: New York
+coordinates: 40.8439°, -72.5011°
+The Ponquogue Bridge is a 2,812-foot-long (857 m) bridge over Shinnecock Bay in Hampton Bays, New York. Maintained by the Department of Public Works for Suffolk County, the 29-span bridge carries two lanes of County Route 32 over the bay, connecting Hampton Bays to the eastern end of Westhampton Island. The bridge, which is made of concrete, has a 55-foot (17 m) vertical clearance above Shinnecock Bay. Constructed in 1986 at the cost of $14 million, the bridge replaced an older span over the bay, which was a 1,000-foot-long (300 m) wooden drawbridge built in 1930. The former Ponquogue Bridge currently serves as a fishing pier under the current span. However, the fishing pier was reconstructed numerous times and little remains of the original bridge.
+
+## Castalia
+QID: Q60785991 | Type: Spacecraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-castalia-q60785991.html
+Description: proposed comet/asteroid exploration spacecraft
+instance of: spacecraft
+Castalia is a proposed mission concept for a robotic spacecraft to explore the main-belt comet 7968 Elst–Pizarro and make the first in situ measurements of water in the asteroid belt, and thus, help solve the mystery of the origin of Earth's water. The lead is Colin Snodgrass, from The Open University in UK.
+
+## Transactions of the Institute of Measurement and Control
+QID: Q127663 | Type: Academic journal | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-transactions-of-the-institute-of-measurement-and-control-q127663.html
+Description: scientific journal
+publisher: Sage Publishing
+language of work: English
+ISSN: 0142-3312
+country of origin: United States
+Transactions of the Institute of Measurement and Control is a peer-reviewed academic journal that covers the field of measurement and control systems. The editors-in-chief are Frank L. Lewis, John O'Gray, Steve Thompson, and Mehmet Önder Efe. It was established in 1979 and is published by SAGE Publications on behalf of the Institute of Measurement and Control.
+
+## Mathematics of Control, Signals, and Systems
+QID: Q127656 | Type: Academic journal | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-mathematics-of-control-signals-and-systems-q127656.html
+Description: journal
+publisher: Springer Science+Business Media
+language of work: English
+ISSN: 0932-4194
+country of origin: United Kingdom
+Mathematics of Control, Signals, and Systems is a peer-reviewed scientific journal that covers research concerned with mathematically rigorous system theoretic aspects of control and signal processing. The journal was founded by Eduardo Sontag and Bradley Dickinson in 1988. The editors-in-chief are Lars Gruene, Eduardo Sontag, and Jan H. van Schuppen.
+
+## CSS General Polk
+QID: Q5014293 | Type: Ship | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-css-general-polk-q5014293.html
+Description: confederate warship
+instance of: ship
+manufacturer: New Albany
+CSS General Polk was a sidewheel steamer used as a warship by the Confederate States Navy during the American Civil War. launched in 1852 at New Albany, Indiana, as Ed Howard, the vessel was originally a packet steamer between Nashville, Tennessee, and New Orleans, Louisiana. After the outbreak of the war, the Confederate government purchased her for $8,000. She was commissioned into military service on October 22, 1861, and sent to Columbus, Kentucky the following month. On January 11, 1862, General Polk participated in the Battle of Lucas Bend. After the Confederates abandoned Columbus, General Polk served in the Island No. 10 and New Madrid, Missouri, area, until those positions as well fell. She was then stationed at Fort Pillow and Memphis, Tennessee, before withdrawing up the Yazoo River. On June 26, General Polk was burned at Liverpool Landing, Mississippi, along with two other Confederate ships, to prevent their capture by Union forces.
+
+## unseptbium
+QID: Q16307164 | Type: Chemical compound | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/compound-unseptbium-q16307164.html
+Description: hypothetical chemical element with the atomic number 172
+instance of: chemical element
+An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.
+
+## Bülban
+QID: Q116881019 | Type: Musical instrument | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-bulban-q116881019.html
+Description: historical musical instrument
+instance of: musical instrument
+subclass of: single-reed instrument
+The bülban is a historical musical instrument from the Caucasus, Middle East and Central Asia. It was a reed pipe, with an apricot wood body and tipped with a tubular single-reed. It had 7 fingerholes and a thumbhole and played a diatonic scale from E♭1 to E♭3. By half-covering fingerholes, it could play a chromatic scale. The instrument has been documented in Azerbaijan, and one can be seen in a photo from the mid-19th-century Russian Turkestan.
+
+## Alfred Jonas Dowuona-Hammond
+QID: Q61524658 | Type: Person | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/person-alfred-jonas-dowuona-hammond-q61524658.html
+Description: Ghanaian politician
+date of birth: 1920-06-17
+place of birth: Pampanso
+occupation: politician
+citizenship: Ghana
+Alfred Jonas Dowuona-Hammond was a Ghanaian politician and a state minister in the first republic. He served as Minister of Education and Social Welfare and Minister of Communications in the Nkrumah government.
+
+## CSS Black Warrior
+QID: Q5014268 | Type: Ship | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-css-black-warrior-q5014268.html
+Description: Confederate two-masted schooner
+instance of: ship
+Black Warrior was a Confederate two-masted schooner that participated in the defense of Roanoke Island in North Carolina during the Civil War. Its brief wartime career ended with its burning at Elizabeth City, North Carolina.
+
+## Autonomous Agents and Multi-Agent Systems
+QID: Q113666 | Type: Academic journal | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-autonomous-agents-and-multi-agent-systems-q113666.html
+Description: journal
+publisher: Springer Science+Business Media
+language of work: English
+ISSN: 1387-2532
+country of origin: Kingdom of the Netherlands
+Autonomous Agents and Multi-Agent Systems is a peer-reviewed scientific journal covering the study of autonomous agents and multi-agent systems.
+
+## Sight and Life
+QID: Q631151 | Type: Organisation | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-sight-and-life-q631151.html
+Description: organization in Basel, Switzerland
+country: Switzerland
+inception: 1986-01-01
+Sight and Life is a think tank that focuses on eliminating malnutrition in children and women of childbearing age.
+
+## White Dwarf (dirigible)
+QID: Q2566864 | Type: Aircraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-white-dwarf-dirigible-q2566864.html
+Description: name of human-powered airship
+instance of: human-powered airship
+The White Dwarf is a human-powered dirigible built in 1984 that set several world records.
+
+## Flapamba
+QID: Q111940704 | Type: Musical instrument | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-flapamba-q111940704.html
+Description: Wooden keyboard percussion instrument
+instance of: musical instrument
+The flapamba is a musical instrument in the percussion family. It consists of tuned wooden bars pinched on one side over the node and mounted over resonator boxes. Sliding the bars slightly forward or backward affects their tuning. Unlike the marimba or xylophone, the sound is not as focused tonally. It is a bit more percussive, sounding closer to tuned log drums.
+
+## Raab Doppelraab
+QID: Q914230 | Type: Aircraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-raab-doppelraab-q914230.html
+Description: German two-seat glider, 1951
+instance of: aircraft
+The Raab Doppelraab is a German training glider produced in the early 1950s which proved popular with gliding clubs. A student pilot was accompanied by an instructor in a small space behind him, sharing the control column and with a dual rudder bar. The Doppelraab could be flown solo for later basic training.
+
+## UK-DMC
+QID: Q7864748 | Type: Spacecraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-uk-dmc-q7864748.html
+Description: British remote sensing satellite
+instance of: spacecraft
+UK-DMC or UK-DMC 1, also known as BNSCSAT-1, was a British satellite that formed part of the Disaster Monitoring Constellation (DMC). It was built by Surrey Satellite Technology, who operated it via DMC International Imaging on behalf of the British National Space Centre and later the UK Space Agency. It was launched alongside other DMC satellites on a Kosmos-3M rocket from Plesetsk on 27 September 2003, and was retired from service in November 2011.
+
+## NewsDay
+QID: Q623811 | Type: Newspaper | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-newsday-q623811.html
+Description: Zimbabwe newspaper (2010-)
+country: Zimbabwe
+inception: 2010-01-01
+NewsDay is a Harare-based Zimbabwean independent daily newspaper published since 2010. It began publishing on 4 June 2010 and is based in Harare. It carries the slogan "Everyday News for Everyday People" on its logo.
+
+## CHANT
+QID: Q1062366 | Type: Ship | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-chant-q1062366.html
+Description: ship
+instance of: ship
+P607: World War II
+A CHANT was a type of prefabricated coastal tanker that was built in the United Kingdom during the Second World War due to a perceived need for coastal tankers after the invasion of France. Some CHANTs were adapted to carry dry cargos. These were known as the Empire F type coasters.
+
+## Discoverer 33
+QID: Q5281817 | Type: Spacecraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-discoverer-33-q5281817.html
+Description: Reconnaissance satellite
+instance of: spacecraft
+Discoverer 33, also known as Corona 9026, was an American optical reconnaissance satellite which was lost in a launch failure in 1961. It was the eighth of ten Corona KH-2 satellites, based on the Agena-B.
+
+## CSS Cotton Plant
+QID: Q5014277 | Type: Ship | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-css-cotton-plant-q5014277.html
+Description: Confederate Navy's sternwheel steamer
+instance of: ship
+CSS Cotton Plant, sometimes referred to as Cotton Planter, was built at Philadelphia, Pennsylvania in 1860 and reportedly carried troops in the Pamlico River as early as September 1861. She sailed with CSS Albemarle when that ironclad ram attacked Union forces at Plymouth, North Carolina, sank USS Southfield and drove off USS Miami, USS Ceres and USS Whitehead on April 18–19, 1864. On May 5, 1864, she steamed as convoy to Albemarle from the Roanoke River en route to the Alligator River. The convoy was engaged by ships of the North Atlantic Blockading Squadron in the Battle of Albemarle Sound, but both the ram and Cotton Plant with several launches in tow escaped into the Roanoke River.
+
+## 4 Soccer Simulators
+QID: Q87693 | Type: Video game | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-4-soccer-simulators-q87693.html
+Description: 1988 video game
+developer: Codemasters
+date of publication: 1988-01-01
+platform: Commodore 64
+genre: association football video game
+4 Soccer Simulators is a collection of four association football video games developed by Codemasters and published in 1988. It includes 11-a-Side Soccer, Indoor Soccer, Soccer Skills and Street Soccer. The games all have vertically scrolling fields. The collection was released for ZX Spectrum, Amstrad CPC, MS-DOS, Nintendo Entertainment System and Commodore 64. It was advertised for Atari ST and Amiga, but these versions were never released.
+
+## British Journal of Medical Hypnotism
+QID: Q919621 | Type: Academic journal | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-british-journal-of-medical-hypnotism-q919621.html
+Description: scientific journal
+publisher: British Society of Medical Hypnotists
+language of work: English
+ISSN: 0572-7065
+country of origin: United Kingdom
+The British Journal of Medical Hypnotism was a peer-reviewed medical journal and an official journal of the British Society of Medical Hypnotists. It was established in 1949 and ceased publication in 1966. It was indexed in PubMed/MEDLINE.
+
+## Final Solutions
+QID: Q104152347 | Type: Book | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/book-final-solutions-q104152347.html
+Description: 2003 book
+author: Benjamin Valentino
+Final Solutions: Mass Killing and Genocide in the 20th Century is a 2003 book by Benjamin Valentino on the political factors of mass killing and genocide.
+
+## unhexoctium
+QID: Q16307168 | Type: Chemical compound | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/compound-unhexoctium-q16307168.html
+Description: hypothetical chemical element with the atomic number 168
+instance of: chemical element
+An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.
+
+## Mark Clark Bridge
+QID: Q12035575 | Type: Bridge | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-mark-clark-bridge-q12035575.html
+Description: bridge in United States of America
+country: United States
+located in: Washington
+coordinates: 48.2403°, -122.3830°
+The Mark Clark Bridge was a girder bridge that carried a State Route 532 across the Stillaguamish River between Stanwood, Washington, and Camano Island. It was the only form of road access to Camano Island from 1950 until 2010, when it was demolished. The bridge was named for Mark W. Clark, a U.S. Army officer who spent time on Camano Island. The water surrounding Camano Island is too shallow for ferry service, which made this bridge a critical link for island residents and visitors.
+
+## Consulate General of the United States, Düsseldorf
+QID: Q470081 | Type: Building | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/building-consulate-general-of-the-united-states-dusseldorf-q470081.html
+Description: architectural structure
+country: Germany
+located in: Düsseldorf
+The Consulate General of the United States, Düsseldorf is a consular post located in Golzheim, Düsseldorf, Germany. It was built in 1953, designed by Skidmore, Owings & Merrill in the 1950s International Style. The architect Otto Apel implemented the design on-site.
+
+## A Szabadság
+QID: Q461884 | Type: Newspaper | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-a-szabadsag-q461884.html
+Description: newspaper
+country: Hungary
+inception: 1989-01-01
+language of work: Hungarian
+The Hungarian Workers' Party is a Marxist-Leninist party in Hungary led by Gyula Thürmer. Established after the fall of the communist Hungarian People's Republic, the party has yet to win a seat in the Hungarian parliament. Until May 2009, it was a member of the Party of the European Left. It was formed from, and considers itself the successor to, the former ruling Hungarian Socialist Workers' Party. Despite having run in every parliamentary election since 1990, the party has never won seats.
+
+## CSS Appomattox
+QID: Q5014264 | Type: Ship | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-css-appomattox-q5014264.html
+Description: Confederate States Navy steam gunboat
+instance of: ship
+CSS Appomattox was a small screw-steam gunboat used early in the American Civil War by the Confederate States Navy to patrol the sounds of northeastern North Carolina.
+
+## Macromolecular Chemistry and Physics
+QID: Q908328 | Type: Academic journal | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-macromolecular-chemistry-and-physics-q908328.html
+Description: journal
+publisher: Wiley-VCH
+language of work: English
+ISSN: 1521-3935
+country of origin: Germany
+Macromolecular Chemistry and Physics is a biweekly peer-reviewed scientific journal covering polymer science. It publishes full papers, talents, trends, and highlights in all areas of polymer science, from chemistry to physical chemistry, physics, and materials science.
+
+## Society of St. Peter the Apostle
+QID: Q225494 | Type: Organisation | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-society-of-st-peter-the-apostle-q225494.html
+Description: Catholic pontifical mission society
+inception: 1889-01-01
+The Society of St. Peter the Apostle (SPA) is one of the four Pontifical Mission Societies. It is the Catholic Church's official fundraising body for the training of clergy and religious in mission countries.
+
+## CSS General Beauregard
+QID: Q5014290 | Type: Ship | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-css-general-beauregard-q5014290.html
+Description: Confederate Nave ship
+instance of: ship
+CSS General Beauregard was a cottonclad ram operated by the Confederate States Army as part of the River Defense Fleet during the American Civil War. Built in 1847 as the sidewheel towboat Ocean, the vessel was operated by the Ocean Towboat Company and the Union Towboat Company until the Confederacy acquired her in early 1862. Ocean was converted into a cottonclad by the Confederates and renamed after P. G. T. Beauregard. This process was completed on April 5, 1862, after which General Beauregard was sent up the Mississippi River. On May 10, General Beauregard arrived at the end of the Battle of Plum Point Bend. The Confederates abandoned Fort Pillow on June 4, after which the River Defense Fleet vessels present there withdrew to Memphis, Tennessee. The River Defense Fleet made a fighting stand against the Union Navy at the First Battle of Memphis on June 6. During the battle, General Beauregard attempted to ram the Union ram Monarch but missed and collided with CSS General Sterling Price, taking off one of the struck ship's paddle wheels. General Beauregard fired a shot at the ironclad USS Benton and missed; return fire from Benton caused a boiler explosion which sunk General Beauregard.
+
+## Angler
+QID: Q57631 | Type: Video game | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-angler-q57631.html
+Description: 1983 video game
+date of publication: 1983-01-01
+platform: ZX Spectrum
+genre: sports video game
+Angler is a fishing video game written by Dirk Olivier for the ZX Spectrum and published 1983 by Virgin Games. The player controls a fishing trawler along the top of the screen and has 100 casts to catch as many fish as possible.
+
+## Blankenburg Castle
+QID: Q1011057 | Type: Castle | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-blankenburg-castle-q1011057.html
+Description: former small castle in Lower Saxony
+country: Germany
+located in: Essel
+inception: 1200-01-01
+Blankenburg Castle was a small castle in the village of Engehausen in the municipality of Essel in the German state of Lower Saxony. It dates roughly to the 13th century. All that remains are parts of the surrounding rampart. Today a rural farmstead, formerly a manor house, stands on the site of the old castle.
+
+## Transnational Radicals
+QID: Q104650448 | Type: Book | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/book-transnational-radicals-q104650448.html
+Description: 2015 book
+
+Transnational Radicals: Italian Anarchists in Canada and the U.S., 1915–1940, is a book by historian Travis Tomchuk on early 20th century Italian anarchists in Canada and the United States.
+
+## Economics for the Many
+QID: Q102079353 | Type: Book | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/book-economics-for-the-many-q102079353.html
+Description: British book
+
+Economics for the Many is a 2018 collection of essays edited by the British Labour politician John McDonnell. The book contains left-wing perspectives on topics such as industry, housing, tax and devolution. It was published by Verso Books.
+
+## Holman's Bridge
+QID: Q5883187 | Type: Bridge | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-holman-s-bridge-q5883187.html
+Description: bridge on the A413 to the north of Aylesbury in Buckinghamshire, England
+country: United Kingdom
+located in: Buckinghamshire
+coordinates: 51.8300°, -0.8147°
+Holman's Bridge is a brick-built bridge on the A413 to the north of Aylesbury in Buckinghamshire, England. It is where the A413 road crosses the River Thame. Aylesbury's first Charter of Incorporation in 1554 marked Holman's Bridge as the northernmost boundary of the town.
+
+## My Memoir
+QID: Q104872473 | Type: Book | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/book-my-memoir-q104872473.html
+Description: memoir by Edith Wilson
+
+My Memoir is a 1938 memoir by Edith Wilson, a First Lady of the United States and the wife of Woodrow Wilson. She wrote the book as an apologia to defend her husband from perceived attacks, and to preserve his legacy. Critics generally considered the book to be "delightful" as a "collection of episodes,” but especially those writing at publication predicted it would be of little historical value except for its account of Woodrow Wilson's stroke and last days in office. However it has been used by academic historians in the late 20th and early 21st centuries to examine a variety of topics related to Edith Wilson.
+
+## Two-Sided Matching
+QID: Q104865459 | Type: Book | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/book-two-sided-matching-q104865459.html
+Description: Economics book
+
+Two-Sided Matching: A Study in Game-Theoretic Modeling and Analysis is a book on matching markets in economics and game theory, particularly concentrating on the stable marriage problem. It was written by Alvin E. Roth and Marilda Sotomayor, with a preface by Robert Aumann, and published in 1990 by the Cambridge University Press as volume 18 in their series of Econometric Society monographs. For this work, Roth and Sotomayor won the 1990 Frederick W. Lanchester Prize of the Institute for Operations Research and the Management Sciences.
+
+## Austrian Zoo Organization
+QID: Q138792 | Type: Organisation | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-austrian-zoo-organization-q138792.html
+Description: Austrian Organisation
+country: Austria
+The Austrian Zoo Organization is the union of the Austrian, scientifically lead zoos, which keep to the international guidelines of the EAZA.
+
+## Future Strategic Tanker Aircraft
+QID: Q1475612 | Type: Aircraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-future-strategic-tanker-aircraft-q1475612.html
+Description: British project
+instance of: aircraft
+Future Strategic Tanker Aircraft (FSTA) was the name given to a British project to procure a fleet of Airbus A330 MRTT aerial refuelling (AR) and air transport (AT) aircraft for the Royal Air Force (RAF), to replace their then existing older models such as the Lockheed TriStars and Vickers VC10s.
+
+## Old Falkenstein Castle
+QID: Q1010763 | Type: Castle | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-old-falkenstein-castle-q1010763.html
+Description: castle
+country: Germany
+located in: Falkenstein/Harz
+Old Falkenstein Castle in the Harz Mountains of Germany is the castle site or burgstall of a high medieval hill castle. It lies on the territory of Falkenstein/Harz in the state of Saxony-Anhalt in the district of Harz. It was built in the 11th century A.D. and destroyed in 1115.
+
+## Naul Hills
+QID: Q151745 | Type: Mountain | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-naul-hills-q151745.html
+Description: mountain
+country: Ireland
+located in: Fingal
+elevation: 176
+coordinates: 53.5745°, -6.2837°
+The Naul Hills, or Man-of-War Hills are low-lying hills in north County Dublin, Ireland, close to the village of Naul, formerly called The Naul,. They lie beside the County Meath border, 30 kilometres north of Dublin City, 16 km north-northwest of Swords, and 8 km southwest of Balbriggan.
+
+## Ecological Monitoring Centre
+QID: Q30467 | Type: Organisation | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-ecological-monitoring-centre-q30467.html
+Description: Senegalese environmental institution
+country: Senegal
+inception: 1986-01-01
+member of: International Union for Conservation of Nature
+The Ecological Monitoring Centre (Centre de Suivi Écologique is a Senegalese environmental institution. It is dedicated to genomics and ecological data observation in Senegal. CSE is responsible for managing the adaptation fund in Senegal. The adaptation fund was created by the Kyoto Protocol to help developing nations offset the effects of global warming. CSE receives "proposals, distribute the money and monitor funded projects". Arona Soumare, who is the conservation director with the West African Marine Ecoregion of the World Wildlife Fund, works with CSE as an expert.
+
+## On My Own
+QID: Q104875557 | Type: Book | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/book-on-my-own-q104875557.html
+Description: 1958 memoir by Eleanor Roosevelt
+author: Eleanor Roosevelt
+On My Own: The Years since the White House is a 1958 memoir by Eleanor Roosevelt, an American political figure, diplomat, activist and First Lady of the United States while her husband, Franklin D. Roosevelt, was President of the United States. On My Own was the third of four memoirs written by Roosevelt, the other three being: This Is My Story, This I Remember, and The Autobiography of Eleanor Roosevelt.
+
+## Lauwaki
+QID: Q25701 | Type: Village | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/village-lauwaki-q25701.html
+Description: village in Fiji
+country: Fiji
+located in: Ba
+coordinates: -17.6500°, 177.4167°
+Lauwaki is the second largest village in the Vuda district, Ba Province in the Western side of Viti Levu, Fiji.
+
+## Bau
+QID: Q25677 | Type: Village | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/village-bau-q25677.html
+Description: village on Bau Island, Fiji
+country: Fiji
+coordinates: -17.9726°, 178.6154°
+Bau is the main village on Bau Island, Fiji. Once integral to the power and economy of the chiefly village, the villages of Lasakau and Soso are also located on the twenty-two acre island which became the centre of traditional power throughout the Fiji Islands in the nineteenth century.
+
+## Hakeem Muri-Okunola
+QID: Q64743917 | Type: Person | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/person-hakeem-muri-okunola-q64743917.html
+Description: Head of service of Lagos state civil service
+date of birth: 1972-01-07
+place of birth: Lagos Island
+occupation: politician
+Hakeem Muri-Okunola is a Nigerian lawyer, public administrator, technocrat and currently the Principal Secretary to President Bola Ahmed Tinubu of Nigeria. He also served as the 22nd Lagos State Head of Service. He is the first son of the late respected Justice Muritala Okunola.
+
+## The World Encompassed by Sir Francis Drake
+QID: Q102079254 | Type: Book | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/book-the-world-encompassed-by-sir-francis-drake-q102079254.html
+Description: 1628 book
+
+The World Encompassed by Sir Francis Drake is the earliest detailed account of Francis Drake's circumnavigation. It was compiled by Drake's nephew, also named Francis Drake, based on his uncle's journal, the notes of Francis Fletcher, and other sources. It was first published in London in 1628 by Nicholas Bourne.
+
+## ICAN-II
+QID: Q5969325 | Type: Spacecraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-ican-ii-q5969325.html
+Description: proposed crewed interplanetary spacecraft
+instance of: proposed entity
+ICAN-II was a proposed crewed interplanetary spacecraft that used the antimatter-catalyzed micro-fission (ACMF) engine as its main form of propulsion.
+
+## Pilatus P-5
+QID: Q2094865 | Type: Aircraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-pilatus-p-5-q2094865.html
+Description: Swiss aircraft type
+instance of: aircraft
+manufacturer: Pilatus Aircraft
+The Pilatus P-5 was a single-engined artillery observation aircraft project from Pilatus Aircraft in Switzerland.
+
+## USS Coco
+QID: Q1703705 | Type: Ship | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-uss-coco-q1703705.html
+Description: United States Navy patrol boat
+instance of: ship
+P607: World War I
+USS Coco (SP-110) was an armed motorboat that served in the United States Navy as a Section patrol vessel from 1917 to 1919.
+
+## Ackeburg
+QID: Q341505 | Type: Castle | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-ackeburg-q341505.html
+Description: castle
+country: Germany
+located in: Falkenstein/Harz
+inception: 1216-01-01
+The Ackeburg, also called the Ackenburg, in the Harz Mountains of central Germany, is the site of a high medieval hill castle, 333.2 m above sea level (NN), in the borough of Falkenstein/Harz in Harz district in the state of Saxony-Anhalt. It was first mentioned in 1216 and was abandoned or destroyed in 1400. There was also a village associated with it, known as Akkeburg.
+
+## Percy
+QID: Q4657 | Type: Film | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/film-percy-q4657.html
+Description: 1971 film directed by Ralph Thomas
+director: Ralph Thomas
+date of publication: 1971-01-01
+cast member: Tony Haygarth
+duration: 101
+Percy is a 1971 British comedy film directed by Ralph Thomas starring Hywel Bennett, Denholm Elliott, Elke Sommer and Britt Ekland.
+
+## Arbeiterwille
+QID: Q627255 | Type: Newspaper | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-arbeiterwille-q627255.html
+Description: magazine
+country: Austria–Hungary
+inception: 1890-01-01
+language of work: German
+Arbeiterwille was social democratic paper published in Graz, Styria, Austria, from 1890 to 1934.
+
+## HMIS Kumaon
+QID: Q805868 | Type: Ship | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-hmis-kumaon-q805868.html
+Description: Bangor class minesweeper
+instance of: ship
+manufacturer: William Hamilton and Company
+HMIS Kumaon (J164) was a Bangor-class minesweeper built for the Royal Navy, but transferred to the Royal Indian Navy (RIN) during the Second World War.
+
+## ahenk
+QID: Q4695064 | Type: Musical instrument | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-ahenk-q4695064.html
+Description: Turkish musical instrument
+instance of: musical instrument
+subclass of: plucked string instrument
+country of origin: Turkey
+The ahenk is a fretless stringed instrument from Turkey, invented by Süleyman Suat Sezgin in 1929. It was designed to be played like the oud. The instrument is similar to a banjo; like the banjo it uses has a reflector bowl as a resonator. On the ahenk, the bowl is made of wood. The front resembles a banjo, with a bridge between the strings and a skin head, similar to that used on a kanun. The skin head does not cover the whole front of the instrument, instead the instrument has a wooden front with a hole for the skin, and two or more sound holes. It is similar to the Cumbus by having an adjustable neck, adjusted by turning a wing-nut.
+
+## La Lecture
+QID: Q3209975 | Type: Painting | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-la-lecture-q3209975.html
+Description: painting by Pablo Picasso
+creator: Pablo Picasso
+inception: 1932-12-11
+depicts: woman
+La Lecture is a painting by Spanish artist Pablo Picasso completed in January 1932. The oil painting depicts Picasso's mistress and muse, Marie-Thérèse Walter, asleep with a book upon her lap. The painting led to the breakup of Picasso's marriage to Olga Khokhlova after she saw it at a retrospective exhibition and realised that the facial features were not her own. The painting went to auction in 1989 and in 1996, where it failed to sell. In January 2011, it was announced that La Lecture would be going to auction on 8 February. The painting, which had not been seen in Europe since the exhibition, was then displayed at Sotheby's in Paris.
+
+## Priya D. Manickchand
+QID: Q62733979 | Type: Person | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/person-priya-d-manickchand-q62733979.html
+Description: politician in Guyana
+occupation: politician
+citizenship: Guyana
+Priya Manickchand is a Guyanese politician. She was the former Minister of Human Services and Social Security from 2006-2011. She also held the position of Minister of Education in Guyana between 2011-2015 and 2020-2025. She was appointed Minister of Local Government and Regional Development on September 15th, 2025, by President Irfaan Ali.
+
+## Vaa Arugil Vaa
+QID: Q4005 | Type: Film | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/film-vaa-arugil-vaa-q4005.html
+Description: 1991 film directed by Kalaivanan Kannadasan
+date of publication: 1991-01-01
+cast member: Raja
+Vaa Arugil Vaa is a 1991 Indian Tamil-language supernatural horror film starring Ramya Krishnan, Raja and Vaishnavi in lead roles. The film's concept was inspired from the American film Child's Play (1988). It was remade in Kannada in 1992 as Aathma Bandhana.
+
+## Andreasstift
+QID: Q501567 | Type: Church building | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/church-andreasstift-q501567.html
+Description: church
+country: Germany
+located in: Worms
+The Andreasstift was a building complex in Worms, Germany, now housing Worms City Museum. It is located near Worms Cathedral and the Magnuskirche.
+
+## 750cc Grand Prix
+QID: Q88255 | Type: Video game | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-750cc-grand-prix-q88255.html
+Description: 1989 video game
+date of publication: 1989-01-01
+platform: ZX Spectrum
+genre: racing video game
+750cc Grand Prix is a video game originally developed by Ken Murfitt of Scope Soft and published by Codemasters in 1989 for the Amstrad CPC. It was later ported for ZX Spectrum in 1991 by WASP.
+
+## Saurbæjarkirkja
+QID: Q925627 | Type: Church building | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/church-saurb-jarkirkja-q925627.html
+Description: church in Iceland
+country: Iceland
+located in: Eyjafjarðarsýsla
+Saurbæjarkirkja is a church in the Eyjafjörður region of Iceland. It is located about 26 kilometres (16 mi) south of Akureyri.
+
+
+## Amyrga
+QID: Q76761529 | Type: Musical instrument | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-amyrga-q76761529.html
+Description: musical instrument
+instance of: musical instrument
+The amyrga is a horn in Tuvan culture originally used as a hunting horn for hunting stags, but is also used in Tuvan music as a musical instrument, such as by Huun-Huur-Tu.
+
+## Carrollton–Prestonville Bridge
+QID: Q2493234 | Type: Bridge | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-carrollton-prestonville-bridge-q2493234.html
+Description: bridge in United States of America
+country: United States
+located in: Kentucky
+coordinates: 38.6803°, -85.1875°
+The Carrollton–Prestonville Bridge is a continuous truss bridge that carries U.S. Route 42 and Kentucky Route 36 across the Kentucky River between Carrollton and Prestonville, Kentucky. It carries approximately 9,640 cars a day as of 2009. The bridge is located just south of the confluence of the Ohio and Kentucky rivers. The original bridge was toll bridge that opened in 1900. In 1952, it was replaced by a new bridge just a few feet downstream. The piers and eastern approach of the original bridge remain.
+
+## Descent into the limbo
+QID: Q3208253 | Type: Painting | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-descent-into-the-limbo-q3208253.html
+Description: painting by Andrea Mantegna
+creator: Andrea Mantegna
+inception: 1475-01-01
+depicts: Jesus Christ
+Descent into Limbo is a 1492 painting in tempera and gold on panel by Andrea Mantegna, formerly in the Barbara Piasecka Johnson Collection in Princeton, New Jersey. It depicts the Descent into Limbo of Jesus Christ. There are also drawings of the subject by Mantegna in the École Supérieure des Beaux-Arts in Paris, whilst Giovanni Bellini also painted the subject.
+
+## Kemane of Cappadocia
+QID: Q111369531 | Type: Musical instrument | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-kemane-of-cappadocia-q111369531.html
+Description: large lyre of the Cappadocian Greeks
+instance of: musical instrument
+Kemane of Cappadocia or Cappadocian lyra is named a large lyre of the Cappadocian Greeks, in Anatolia.
+
+## Cochrane–Africatown USA Bridge
+QID: Q12055194 | Type: Bridge | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-cochrane-africatown-usa-bridge-q12055194.html
+Description: bridge in United States of America
+country: United States
+located in: Alabama
+inception: 1991-01-01
+coordinates: 30.7333°, -88.0428°
+The Cochrane–Africatown USA Bridge is a cable-stayed bridge carrying US 90/US 98 Truck across the Mobile River from the mainland to Blakeley Island in Mobile, Alabama.
+
+## Yalamber Baja
+QID: Q106578049 | Type: Musical instrument | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-yalamber-baja-q106578049.html
+Description: Nepali tube zither
+instance of: musical instrument
+The Yalamber or Yahamber Baja is a Nepali tube zither in the Kirati tradition. It is one of three tube-zithers documented in Nepal by the Nepali Folk Musical Instruments Museum in 2004.
+
+## 33 Whitecross Street
+QID: Q520959 | Type: Building | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/building-33-whitecross-street-q520959.html
+Description: listed building in Monmouth, Monmouthshire, Wales
+country: United Kingdom
+located in: Monmouth
+location: Monmouth
+33 Whitecross Street is a grade II listed building in Monmouth, Wales in the area of St James Square. The property was the site of an archaeological excavation in 2009, which found evidence of Neolithic (prehistoric), Roman, and Medieval activity. The following year, archaeological excavation in the square discovered the first evidence of Mesolithic human settlement in Monmouth.
+
+## Carter Efe
+QID: Q117718135 | Type: Person | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/person-carter-efe-q117718135.html
+Description: Nigerian singer & comedian
+date of birth: 2001-09-29
+place of birth: Ughelli
+occupation: singer
+citizenship: Nigeria
+Oderhohwo Joseph Efe better known as Carter Efe, is a Nigerian comedian, online streamer, singer and songwriter.
+
+## Bevergern Castle
+QID: Q1010986 | Type: Castle | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-bevergern-castle-q1010986.html
+Description: castle
+country: Germany
+located in: Hörstel
+inception: 1100-01-01
+Bevergern Castle is a Burgstall, or a castle of which little remains, in the present centre of the farming village of Bevergern within the borough of Hörstel in the Westphalian region of Tecklenburg Land in the county of Steinfurt. It was blown up in 1680 by Ferdinand II of Fürstenberg, Bishop of Münster.
+
+## unquadseptium
+QID: Q3551929 | Type: Chemical compound | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/compound-unquadseptium-q3551929.html
+Description: hypothetical chemical element with the atomic number 147
+instance of: hypothetical chemical element
+subclass of: period 8
+An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.
+
+## Brideswell
+QID: Q3979 | Type: Village | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/village-brideswell-q3979.html
+Description: village in Aberdeenshire, Scotland, UK
+country: United Kingdom
+located in: Aberdeenshire
+coordinates: 57.4411°, -2.7003°
+
+Brideswell is a village in Aberdeenshire, Scotland. It is named in honour of Brigid of Ireland.
+
+## Hermitage of Santa María la Antigua
+QID: Q926529 | Type: Church building | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/church-hermitage-of-santa-maria-la-antigua-q926529.html
+Description: cultural property in Madrid, Spain
+country: Spain
+located in: Vista Alegre
+architectural style: Romanesque architecture
+inception: 1200-01-01
+The Hermitage of Santa María la Antigua is a hermitage located in Madrid, Spain. It was declared Bien de Interés Cultural in 1981.
+
+## Beverley Shore Bennett
+QID: Q64867091 | Type: Person | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/person-beverley-shore-bennett-q64867091.html
+Description: New Zealand artist (1928–2024)
+date of birth: 1928-01-01
+place of birth: Wellington
+occupation: painter
+citizenship: New Zealand
+place of death: Waikanae
+Beverley Doris Shore Bennett was a New Zealand portrait artist and glass artist. Her work is included in the collection of the New Zealand Portrait Gallery and she was a Fellow of the British Society of Master Glass Painters.
+
+## Church of St Mary & All Saints
+QID: Q151571 | Type: Church building | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/church-church-of-st-mary-all-saints-q151571.html
+Description: church in Broomfield, Somerset, England, UK
+country: United Kingdom
+located in: Broomfield
+The Church of St Mary & All Saints in Broomfield, Somerset, England, was built in the 15th and 16th centuries and has been designated as a Grade I listed building.
+
+## Aastrup Church
+QID: Q130152 | Type: Church building | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/church-aastrup-church-q130152.html
+Description: church in Falster, Denmark
+country: Denmark
+located in: Guldborgsund Municipality
+Aastrup Church, located on the top of a steep hill in the village of Aastrup, 6 kilometres (3.7 mi) southwest of Stubbekøbing on the Danish island of Falster, dates from c. 1200. Built in the Late Romanesque style, it has frescos from the 13th and 15th centuries.
+
+## Frances Appleton Bridge
+QID: Q12053346 | Type: Bridge | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-frances-appleton-bridge-q12053346.html
+Description: bridge in United States of America
+country: United States
+located in: Massachusetts
+coordinates: 42.3606°, -71.0724°
+The Frances Appleton Pedestrian Bridge is a pedestrian bridge in Boston, Massachusetts that opened on August 31, 2018. The bridge, which crosses Storrow Drive, is named in recognition of the celebrated courtship and marriage of Frances “Fanny” Appleton and Henry Wadsworth Longfellow, after whom an adjacent larger bridge is named.
+
+## Landsöhr Castle
+QID: Q1012834 | Type: Castle | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-landsohr-castle-q1012834.html
+Description: castle
+country: Germany
+located in: Bad Boll
+inception: 1502-01-01
+Landsöhr Castle, also called Landseer Castle or Bertaburg, is a lost spur castle on a northern spur, 739.2 m above sea level (NHN), of the Kornberg near Bad Boll in the county of Göppingen in Baden-Württemberg.
+
+## Demonstration and Science Experiments
+QID: Q3022231 | Type: Spacecraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-demonstration-and-science-experiments-q3022231.html
+Description: spacecraft
+instance of: spacecraft
+Demonstration and Science Experiments (DSX) was a small spacecraft developed by the U.S. Air Force Research Laboratory's Space Vehicles Directorate to perform experiments to study the radiation environment in medium Earth orbit.
+
+## We Live in Public
+QID: Q372 | Type: Film | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/film-we-live-in-public-q372.html
+Description: 2009 documentary film
+director: Ondi Timoner
+date of publication: 2009-01-19
+duration: 90
+We Live In Public is a 2009 documentary film by Ondi Timoner about Internet pioneer Josh Harris, indirectly highlighting the loss of privacy in the Internet age.
+
+## Prince Baltasar Carlos in the Riding School
+QID: Q3210007 | Type: Painting | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-prince-baltasar-carlos-in-the-riding-school-q3210007.html
+Description: painting by Diego Velázquez
+creator: Diego Velázquez
+inception: 1636-01-01
+depicts: equestrianism
+Prince Baltasar Carlos in the Riding School, Spanish: La lección de equitación del príncipe Baltasar Carlos, is a painting by Diego Velázquez, painted at the Palacio del Buen Retiro outside Madrid, probably in 1636. There are two versions of the painting, one on loan to the National Gallery in London, the other in the Wallace Collection in the same city; the latter is sometimes attributed to the studio of Velázquez, sometimes to Velázquez himself.
+
+## Dépôt des marbres
+QID: Q507134 | Type: Building | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/building-depot-des-marbres-q507134.html
+Description: building
+country: France
+located in: Paris
+The Dépôt des marbres of the French Ministry of Public Works was founded on île des Cygnes in Paris by French minister of finance Jean-Baptiste Colbert. It was used to store marble due to be allocated to artists with state commissions, as well as statues formerly displayed but removed for political and other reasons.
+
+## Polster Valley Wheel House
+QID: Q575137 | Type: Building | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/building-polster-valley-wheel-house-q575137.html
+Description: human settlement in Germany
+country: Germany
+located in: Altenau
+The Polster Valley Wheel House lies in the Polster valley about three kilometres from Altenau in the Upper Harz region of Germany and is surrounded by a campsite.
+
+## Deaf Theatre Network Europe Vienna
+QID: Q240207 | Type: Organisation | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-deaf-theatre-network-europe-vienna-q240207.html
+Description: organization
+
+The Deaf Theatre Network Europe is an open platform of professional deaf theatres. This network was established in 2001 in Vienna during the European Deaf Theatre Conference. The mission of the platform is to bring deaf artists and deaf theatre to a bigger audience.
+
+## Zebro
+QID: Q51881083 | Type: Species | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/species-zebro-q51881083.html
+Description: unidentifed wild or feral equine
+taxon parent: Equidae
+A zebro was a wild horse or horse-like animal that many medieval authors reported living in the Iberian Peninsula until the 16th century. Medieval sources described it as an ashen-colored animal with a dorsal stripe, smaller than domesticated horses, and difficult to tame. It is not certain if they had stripes on other areas. They were hunted as a game animal during the medieval period. Their hides were used to make shoes and shields. Their meat was described as delicious and reported to cure laziness. The zebro likely went extinct by the 16th century.
+
+## Conservation reliant species
+QID: Q5162998 | Type: Species | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/species-conservation-reliant-species-q5162998.html
+Description: Type of species requiring human intervention
+
+Conservation-reliant species are animal or plant species that require continuing species-specific wildlife management intervention such as predator control, habitat management and parasite control to survive, even when a self-sustainable recovery in population is achieved.
+
+## Magnetic Island National Park
+QID: Q137917 | Type: Protected area | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-magnetic-island-national-park-q137917.html
+Description: national park in Australia
+country: Australia
+located in: Queensland
+inception: 1954-01-01
+coordinates: -19.1358°, 146.8422°
+area: 39.360751953125
+Magnetic Island is an island 8 kilometres (5 mi) offshore from the city of Townsville, Queensland, Australia. This 52 km2 (20.1 sq mi) mountainous island in Cleveland Bay has effectively become a suburb of Townsville. The island is accessible from Townsville Breakwater to Nelly Bay Harbour by ferry. There is a 39.5 km2 (15.3 sq mi) national park and bird sanctuary, and walking tracks can be taken both between the populated bays and to a number of tourist destinations, such as the World War II forts.
+
+## Liebenstein Castle
+QID: Q116652 | Type: Castle | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-liebenstein-castle-q116652.html
+Description: castle in Germany
+country: Germany
+located in: Liebenstein
+Liebenstein Castle is a castle in Liebenstein in the Ilm-Kreis, Thuringia, Germany. It was originally built in the 12th century by the counts of Käfernburg; the castellans were the counts' ministeriales, the lords of Liebenstein.
+
+## Scientology Task Force of the Hamburg Interior Authority
+QID: Q628125 | Type: Organisation | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-scientology-task-force-of-the-hamburg-interior-authority-q628125.html
+Description: German government agency
+country: Germany
+inception: 1992-01-01
+headquarters: Hamburg
+The Scientology Task Force of the Hamburg Interior Authority was founded in 1992 to monitor the activities and publications of Scientology, raise public awareness about the organization, and serve as a resource to Scientology members who may wish to exit the group. The Hamburg government made the decision to form the task force in 1991, after claiming in public statements that the Church of Scientology's aims included world domination and the destruction of society. Other German politicians stated that Scientology planned to infiltrate businesses and the government.
+
+## Daily Sport
+QID: Q385079 | Type: Newspaper | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-daily-sport-q385079.html
+Description: newspaper
+inception: 1991-01-01
+language of work: English
+The Daily Sport was a tabloid newspaper published in the United Kingdom by Daily Sport Ltd., which specialised in celebrity news and softcore pornographic stories and images. The daily paper was launched in 1991 by David Sullivan, following its former Sunday sister title, Sunday Sport. It ceased publication and entered administration on 1 April 2011.
+
+## William H. Harsha Bridge
+QID: Q2493303 | Type: Bridge | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-william-h-harsha-bridge-q2493303.html
+Description: bridge over the Ohio River between Kentucky and Ohio
+country: United States
+located in: Ohio
+coordinates: 38.6846°, -83.7819°
+The William H. Harsha Bridge is a cable-stayed bridge carrying U.S. Route 68 that connects Maysville, Kentucky, and Aberdeen, Ohio, over the Ohio River. It is named for William Harsha, who represented the Ohio portion of the area in the United States House of Representatives. Construction on the bridge started in 1997 and it opened in 2000. The bridge has a main span of 1,050 feet and a total span of 2,100 feet (640 m). The Simon Kenton Bridge, a suspension bridge built in 1932, is located nearby.
+
+## Atheist Union of Greece
+QID: Q75359 | Type: Organisation | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-atheist-union-of-greece-q75359.html
+Description: organization
+country: Greece
+member of: European Humanist Federation
+The Atheist Union of Greece is a non-profit organization (union) dedicated to the defense of the rights of Greek atheists, the separation of church and state and the secularization of the state. It is based in Athens, having thousands of members from all over Greece and abroad.
+
+## Binder EB29
+QID: Q863617 | Type: Aircraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-binder-eb29-q863617.html
+Description: single-seat German motor glider, 2009
+instance of: aircraft
+The Binder EB29 is a German single-seat, open-class self-launching powered sailplane designed and built by Binder Motorenbau. Its wings are based on those of the earlier EB28, while the fuselage is newly designed.
+
+## Télé Poche
+QID: Q517477 | Type: Newspaper | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-tele-poche-q517477.html
+Description: newspaper
+country: France
+inception: 1966-01-12
+language of work: French
+Télé Poche is a weekly television listings magazine published in France.
+
+## DFS 332
+QID: Q832341 | Type: Aircraft | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-dfs-332-q832341.html
+Description: German experimental aircraft, 1945
+instance of: aircraft
+manufacturer: Deutsche Forschungsanstalt für Segelflug
+The DFS 332 was an experimental aircraft, built by the Deutsche Forschungsanstalt für Segelflug (DFS).
+
+## King's Chapel
+QID: Q287436 | Type: Church building | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/church-king-s-chapel-q287436.html
+Description: church in Gibraltar
+country: United Kingdom
+located in: Gibraltar
+The King's Chapel is a small chapel in the British Overseas Territory of Gibraltar. It is located at the southern end of Main Street and adjoins the Governor of Gibraltar's residence, The Convent. What nowadays is King's Chapel was the first purpose-built church to be constructed in Gibraltar. Originally part of a Franciscan friary, the chapel was built in the 1530s but was given to the Church of England by the British after the capture of Gibraltar in 1704. It was badly damaged in the late 18th century during the Great Siege of Gibraltar and in the explosion of an ammunition ship in Gibraltar harbour in 1951, but was restored on both occasions. From 1844 to 1990 it served as the principal church of the British Army in Gibraltar; since then it has been used by all three services of the British Armed Forces.
+
+## All or Nothing
+QID: Q57622 | Type: Video game | Day: 2026-12-10
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-all-or-nothing-q57622.html
+Description: computer game for the ZX Spectrum
+platform: ZX Spectrum
+genre: action-adventure game
+All or Nothing is an action-adventure game written by Paul Reynolds for the ZX Spectrum and released in 1984 by Abbex. The mission in All or Nothing is to retrieve secret files from an enemy camp and escape, all within a time limit. The game has an oblique display that utilises four cameras. If the character is obscured by an object, the camera will change automatically to keep the character in view.

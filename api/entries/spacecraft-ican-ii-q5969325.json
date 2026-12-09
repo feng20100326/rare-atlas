@@ -1,0 +1,39 @@
+{
+  "id": "spacecraft/Q5969325",
+  "qid": "Q5969325",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "ICAN-II",
+  "titleZh": null,
+  "description": "proposed crewed interplanetary spacecraft",
+  "descriptionZh": null,
+  "extract": "ICAN-II was a proposed crewed interplanetary spacecraft that used the antimatter-catalyzed micro-fission (ACMF) engine as its main form of propulsion.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles that may contain original research",
+    "Articles needing additional references from March 2014",
+    "Articles that may contain original research from March 2014",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Nuclear spacecraft propulsion",
+    "Pennsylvania State University",
+    "Proposed spacecraft",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "proposed entity"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 3245,
+  "articleTitle": "ICAN-II",
+  "wikipedia": "https://en.wikipedia.org/wiki/ICAN-II",
+  "thumbnail": null,
+  "slug": "spacecraft-ican-ii-q5969325",
+  "collectedAt": "2026-12-09T20:11:36.099Z",
+  "day": "2026-12-10"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "church/Q130152",
+  "qid": "Q130152",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Aastrup Church",
+  "titleZh": null,
+  "description": "church in Falster, Denmark",
+  "descriptionZh": null,
+  "extract": "Aastrup Church, located on the top of a steep hill in the village of Aastrup, 6 kilometres (3.7 mi) southwest of Stubbekøbing on the Danish island of Falster, dates from c. 1200. Built in the Late Romanesque style, it has frescos from the 13th and 15th centuries.",
+  "categories": [
+    "Articles containing Danish-language text",
+    "Articles with Danish-language sources (da)",
+    "Articles with short description",
+    "CS1 Danish-language sources (da)",
+    "Church frescos in Denmark",
+    "Churches in Falster",
+    "Churches in the Diocese of Lolland–Falster",
+    "Coordinates on Wikidata",
+    "Lutheran churches converted from Roman Catholicism",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Denmark"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Guldborgsund Municipality"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 86,
+  "articleChars": 6095,
+  "articleTitle": "Aastrup Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aastrup_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Nordenskirker_Aastedfalst01.jpg/330px-Nordenskirker_Aastedfalst01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-aastrup-church-q130152",
+  "collectedAt": "2026-12-09T20:12:06.523Z",
+  "day": "2026-12-10"
+}

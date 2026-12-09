@@ -1,0 +1,43 @@
+{
+  "id": "aircraft/Q2094865",
+  "qid": "Q2094865",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Pilatus P-5",
+  "titleZh": null,
+  "description": "Swiss aircraft type",
+  "descriptionZh": null,
+  "extract": "The Pilatus P-5 was a single-engined artillery observation aircraft project from Pilatus Aircraft in Switzerland.",
+  "categories": [
+    "1950s Swiss military utility aircraft",
+    "Abandoned military aircraft projects of Switzerland",
+    "Aircraft specs templates using more performance parameter",
+    "Aircraft with fixed conventional landing gear",
+    "CS1 German-language sources (de)",
+    "Commons category link from Wikidata",
+    "High-wing aircraft",
+    "Pilatus aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Pilatus Aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 24,
+  "articleChars": 7186,
+  "articleTitle": "Pilatus P-5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pilatus_P-5",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pilatus_P-5.jpeg/330px-Pilatus_P-5.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-pilatus-p-5-q2094865",
+  "collectedAt": "2026-12-09T20:11:38.043Z",
+  "day": "2026-12-10"
+}
