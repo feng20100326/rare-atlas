@@ -1,0 +1,36 @@
+{
+  "id": "spacecraft/Q7391781",
+  "qid": "Q7391781",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "SNAP-1",
+  "titleZh": null,
+  "description": "26386",
+  "descriptionZh": null,
+  "extract": "SNAP-1 is a British nanosatellite in low Earth orbit. The satellite was built at the Surrey Space Centre by Surrey Satellite Technology Ltd (SSTL) and members of the University of Surrey. It was launched on 28 June 2000 on board a Kosmos-3M rocket from the Plesetsk Cosmodrome in northern Russia. It shared the launch with a Russian Nadezhda search and relay spacecraft and the Chinese Tsinghua-1 microsatellite.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Satellites of the United Kingdom",
+    "Satellites orbiting Earth",
+    "Spacecraft launched in 2000",
+    "University of Surrey",
+    "Use British English from April 2014",
+    "Use dmy dates from April 2014"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 64,
+  "articleChars": 6356,
+  "articleTitle": "SNAP-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/SNAP-1",
+  "thumbnail": null,
+  "slug": "spacecraft-snap-1-q7391781",
+  "collectedAt": "2026-12-09T12:07:37.671Z",
+  "day": "2026-12-09"
+}

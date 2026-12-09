@@ -1,0 +1,46 @@
+{
+  "id": "species/Q130400943",
+  "qid": "Q130400943",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Kentrocapros spilonotus",
+  "titleZh": null,
+  "description": "Species of fish",
+  "descriptionZh": null,
+  "extract": "Kentrocapros spilonotus, the Hawaiian basketfish, is a species of marine ray-finned fish belonging to the family Aracanidae, the temperate boxfishes or deepwater boxfishes. This species is known from two places in the Hawaiian Islands, one near Laysan and the other is the Penguin Bank.",
+  "categories": [
+    "Articles with 'species' microformats",
+    "Articles with short description",
+    "Fish described in 1905",
+    "IUCN Red List data deficient species",
+    "Kentrocapros",
+    "Short description matches Wikidata",
+    "Taxa named by Charles Henry Gilbert"
+  ],
+  "facts": [
+    {
+      "prop": "P171",
+      "label": "taxon parent",
+      "value": "Kentrocapros"
+    },
+    {
+      "prop": "P141",
+      "label": "conservation status",
+      "value": "Data Deficient"
+    },
+    {
+      "prop": "P225",
+      "label": "taxon name",
+      "value": "Kentrocapros spilonotus"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 2,
+  "articleChars": 4920,
+  "articleTitle": "Kentrocapros spilonotus",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kentrocapros_spilonotus",
+  "thumbnail": null,
+  "slug": "species-kentrocapros-spilonotus-q130400943",
+  "collectedAt": "2026-12-09T12:07:39.293Z",
+  "day": "2026-12-09"
+}

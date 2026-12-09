@@ -1,0 +1,50 @@
+{
+  "id": "village/Q25694",
+  "qid": "Q25694",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Koro-ni-O",
+  "titleZh": null,
+  "description": "village in Fiji",
+  "descriptionZh": null,
+  "extract": "Koro-ni-O is a village in Fiji, noted as the centre of the country's hydroelectric industry. The Monasavu Dam hydroelectric scheme, built between 1978 and 1983, features an 82-meter high earthen dam on the Nanuka River. A 5.4-kilometer long tunnel joins the Wailoa River Power Station to the dam, 625 meters above. At F$234 million, it was the most expensive project ever initiated by the Fijian government. The river has an accompanying lake, one of two in Fiji.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from January 2026",
+    "Articles with short description",
+    "Ba Province",
+    "Fiji geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages with Fijian IPA",
+    "Populated places in Fiji",
+    "Short description is different from Wikidata",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Fiji"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ba"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-17.7333°, 178.0167°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 2880,
+  "articleTitle": "Koro-ni-O",
+  "wikipedia": "https://en.wikipedia.org/wiki/Koro-ni-O",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/VitiLevu2021OSM.png/330px-VitiLevu2021OSM.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-koro-ni-o-q25694",
+  "collectedAt": "2026-12-09T12:08:49.888Z",
+  "day": "2026-12-09"
+}

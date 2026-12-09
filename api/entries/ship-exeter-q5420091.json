@@ -1,0 +1,44 @@
+{
+  "id": "ship/Q5420091",
+  "qid": "Q5420091",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Exeter",
+  "titleZh": null,
+  "description": "ship operated by the East India Company",
+  "descriptionZh": null,
+  "extract": "Exeter was a three-decker East Indiaman built by Perry and launched in 1792. She made eight voyages to the East Indies for the East India Company (EIC). More unusually, on separate voyages she captured a French frigate and participated in the Battle of Pulo Aura. She was sold for breaking up in 1811.",
+  "categories": [
+    "1792 ships",
+    "Age of Sail merchant ships",
+    "All Wikipedia articles written in British English",
+    "Individual sailing vessels",
+    "Merchant ships of the United Kingdom",
+    "Pages using gadget WikiMiniAtlas",
+    "Ship infoboxes without an image",
+    "Ships of the British East India Company",
+    "Use British English from December 2016",
+    "Use dmy dates from December 2016"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1792-01-01"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 34,
+  "articleChars": 14921,
+  "articleTitle": "Exeter (1792 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Exeter_(1792_ship)",
+  "thumbnail": null,
+  "slug": "ship-exeter-q5420091",
+  "collectedAt": "2026-12-09T12:08:10.625Z",
+  "day": "2026-12-09"
+}

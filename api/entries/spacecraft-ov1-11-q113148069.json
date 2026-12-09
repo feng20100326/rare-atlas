@@ -1,0 +1,34 @@
+{
+  "id": "spacecraft/Q113148069",
+  "qid": "Q113148069",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "OV1-11",
+  "titleZh": null,
+  "description": "US Air Force satellite",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 1-11 was an American satellite launched 27 July 1967 to study a range of environmental conditions in the upper atmosphere. Part of the OV1 series of USAF satellites, using standardized designs and sent to orbit on decommissioned Atlas ICBMs to reduce development and launching costs, OV1-12 was launched with two other satellites in the series, OV1-12 and OV1-86, in the first triple launch of the program. The satellite was lost during launch when its onboard propulsion module failed.",
+  "categories": [
+    "Articles with short description",
+    "Military satellites",
+    "Short description matches Wikidata",
+    "Spacecraft launched in 1967",
+    "Spacecraft which reentered in 1972"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 68,
+  "articleChars": 8633,
+  "articleTitle": "OV1-11",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV1-11",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Ov1-1.jpg/330px-Ov1-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-ov1-11-q113148069",
+  "collectedAt": "2026-12-09T12:08:21.611Z",
+  "day": "2026-12-09"
+}

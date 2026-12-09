@@ -1,0 +1,46 @@
+{
+  "id": "building/Q10138",
+  "qid": "Q10138",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Cité Scolaire Internationale de Lyon",
+  "titleZh": null,
+  "description": "international school",
+  "descriptionZh": null,
+  "extract": "The Cité Scolaire Internationale de Lyon, also known as the Lycée International de Lyon or Lycée de Gerland, is an international school located near the confluence of the Rhône and the Saône in the city of Lyon, France. It provides education combining regular French classes with classes in the second language of the student. The international sections include English, Italian, Spanish, Polish, German, Portuguese, Chinese, Arabic and Japanese. The classes are taught from primary level all the way up to the high school diploma, the Baccalauréat, which is available with the International Option.",
+  "categories": [
+    "7th arrondissement of Lyon",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from March 2025",
+    "CS1 French-language sources (fr)",
+    "Coordinates on Wikidata",
+    "International schools in France",
+    "Lycées in Auvergne-Rhône-Alpes",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using infobox school with a linked country",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "7th arrondissement of Lyon"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 101,
+  "articleChars": 5008,
+  "articleTitle": "Cité Scolaire Internationale de Lyon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cit%C3%A9_Scolaire_Internationale_de_Lyon",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0c/CsidelyonFrance.png/330px-CsidelyonFrance.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-cite-scolaire-internationale-de-lyon-q10138",
+  "collectedAt": "2026-12-09T12:09:48.215Z",
+  "day": "2026-12-09"
+}

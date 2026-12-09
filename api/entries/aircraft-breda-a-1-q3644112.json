@@ -1,0 +1,44 @@
+{
+  "id": "aircraft/Q3644112",
+  "qid": "Q3644112",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Breda A.1",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Breda A.1 was a touring aircraft developed in Italy in 1924.",
+  "categories": [
+    "1920s Italian civil trainer aircraft",
+    "1920s aircraft stubs",
+    "Aircraft first flown in 1924",
+    "All stub articles",
+    "Articles with short description",
+    "Biplanes",
+    "Breda aircraft",
+    "CS1 Russian-language sources (ru)",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Breda"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 37,
+  "articleChars": 4311,
+  "articleTitle": "Breda A.1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Breda_A.1",
+  "thumbnail": null,
+  "slug": "aircraft-breda-a-1-q3644112",
+  "collectedAt": "2026-12-09T12:09:11.486Z",
+  "day": "2026-12-09"
+}

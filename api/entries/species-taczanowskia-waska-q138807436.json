@@ -1,0 +1,40 @@
+{
+  "id": "species/Q138807436",
+  "qid": "Q138807436",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Taczanowskia waska",
+  "titleZh": "瓦斯卡塔氏蛛",
+  "description": "species of spider",
+  "descriptionZh": "园蛛科塔氏蛛属蜘蛛",
+  "extract": "Taczanowskia waska is a species of spider, first formally described in 2026. Discovered in Ecuador, it is known for having growths on its exoskeleton that mimic the signs of Cordyceps infection.",
+  "categories": [
+    "Araneidae",
+    "Articles with 'species' microformats",
+    "Articles with short description",
+    "Short description matches Wikidata",
+    "Spiders described in 2026",
+    "Taxonbars on possible non-taxon pages"
+  ],
+  "facts": [
+    {
+      "prop": "P171",
+      "label": "taxon parent",
+      "value": "Taczanowskia"
+    },
+    {
+      "prop": "P225",
+      "label": "taxon name",
+      "value": "Taczanowskia waska"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 2234,
+  "articleTitle": "Taczanowskia waska",
+  "wikipedia": "https://en.wikipedia.org/wiki/Taczanowskia_waska",
+  "thumbnail": null,
+  "slug": "species-taczanowskia-waska-q138807436",
+  "collectedAt": "2026-12-09T12:10:16.737Z",
+  "day": "2026-12-09"
+}

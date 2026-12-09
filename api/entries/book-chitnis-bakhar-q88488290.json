@@ -1,0 +1,40 @@
+{
+  "id": "book/Q88488290",
+  "qid": "Q88488290",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Chitnis Bakhar",
+  "titleZh": null,
+  "description": "Marathi language biography of Shivaji",
+  "descriptionZh": null,
+  "extract": "Shakakarte Chhatrapati Shri Shivaji Maharaj yanche Saptaprakaranatmak Charitra, better known as Chitnis Bakhar, is a Marathi language biography of Shivaji, the founder of the Maratha Empire. It was written by Malhar Ram Rao Chitnis, whose ancestor Balaji Avaji held the position of Chitnis under Shivaji.",
+  "categories": [
+    "1811 non-fiction books",
+    "19th-century Indian books",
+    "All stub articles",
+    "Articles containing Marathi-language text",
+    "Articles with short description",
+    "Bakhars",
+    "Biographies of Shivaji",
+    "Books with missing cover",
+    "Marathi-language books",
+    "Royalty book stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Marathi"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 3974,
+  "articleTitle": "Chitnis Bakhar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chitnis_Bakhar",
+  "thumbnail": null,
+  "slug": "book-chitnis-bakhar-q88488290",
+  "collectedAt": "2026-12-09T12:07:33.535Z",
+  "day": "2026-12-09"
+}

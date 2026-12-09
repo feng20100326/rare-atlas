@@ -1,0 +1,49 @@
+{
+  "id": "village/Q25696",
+  "qid": "Q25696",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Vunikavikaloa",
+  "titleZh": null,
+  "description": "village in Ra Province, Fiji",
+  "descriptionZh": null,
+  "extract": "Vunikavikaloa is a settlement on the northern coasts of the Ra Province in Viti Levu, Fiji. It consists of a few schools and a hospitals, and sporting grounds. It is situated in the district of Nalawa. The area also consists of the ancient tombs of Fijian cannibal chiefs, and pottery has been found at this time going back to 1000 BC.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from January 2020",
+    "Articles with short description",
+    "Pages including recorded pronunciations",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Phonos extension",
+    "Pages with Fijian IPA",
+    "Populated places in Fiji",
+    "Ra Province",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Fiji"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ra"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-17.5197°, 178.2437°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 3351,
+  "articleTitle": "Vunikavikaloa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vunikavikaloa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/VitiLevu2021OSM.png/330px-VitiLevu2021OSM.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-vunikavikaloa-q25696",
+  "collectedAt": "2026-12-09T12:07:44.190Z",
+  "day": "2026-12-09"
+}

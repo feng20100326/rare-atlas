@@ -1,0 +1,36 @@
+{
+  "id": "spacecraft/Q136085368",
+  "qid": "Q136085368",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "LightShip",
+  "titleZh": null,
+  "description": "planned European interplanetary space tug supporting Mars missions",
+  "descriptionZh": null,
+  "extract": "LightShip is a proposed class of uncrewed interplanetary spacecraft under development by the European Space Agency (ESA) that will serve as a space tug for transporting payloads to Mars and provide communication, navigation, and weather monitoring services from a high Mars orbit. It will use its onboard solar electric propulsion to transport other spacecraft to vicinity of Mars and after the payload separates, LightShip will move to a high orbit of nearly 6000 km above the surface to form part of the Mars Communication and Navigation Infrastructure (MARCONI).",
+  "categories": [
+    "2030s in spaceflight",
+    "Articles with short description",
+    "European Space Agency space probes",
+    "Proposed Mars orbiters",
+    "Proposed missions to Mars",
+    "Proposed space probes",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 475,
+  "articleChars": 4829,
+  "articleTitle": "LightShip (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/LightShip_(spacecraft)",
+  "thumbnail": null,
+  "slug": "spacecraft-lightship-q136085368",
+  "collectedAt": "2026-12-09T12:07:19.508Z",
+  "day": "2026-12-09"
+}

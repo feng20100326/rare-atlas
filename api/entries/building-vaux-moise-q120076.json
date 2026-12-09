@@ -1,0 +1,30 @@
+{
+  "id": "building/Q120076",
+  "qid": "Q120076",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Vaux Moise",
+  "titleZh": null,
+  "description": "fortified building in Jordan",
+  "descriptionZh": null,
+  "extract": "Wu'ayra Castle is a ruined Crusader castle located in Wadi Musa, Jordan, 1 kilometre (0.62 mi) north of the main entrance to Petra. It was founded by Baldwin I of Jerusalem as an outpost of the larger Montreal Castle, which stands about 34 kilometres (21 mi) north of it at Shoubak. The area is extremely rugged and difficult to access. The site rises about 1,050 metres (3,440 ft) above sea level and is surrounded by a natural valley.",
+  "categories": [
+    "Redirects connected to a Wikidata item"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Jordan"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 7,
+  "articleChars": 28,
+  "articleTitle": "Vaux Moise",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vaux_Moise",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Wu%E2%80%99era_Castle_%28Interior%29.jpg/330px-Wu%E2%80%99era_Castle_%28Interior%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-vaux-moise-q120076",
+  "collectedAt": "2026-12-09T12:09:49.854Z",
+  "day": "2026-12-09"
+}

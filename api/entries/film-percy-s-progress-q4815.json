@@ -1,0 +1,56 @@
+{
+  "id": "film/Q4815",
+  "qid": "Q4815",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Percy's Progress",
+  "titleZh": "喜迎春",
+  "description": "1974 film directed by Ralph Thomas",
+  "descriptionZh": null,
+  "extract": "Percy's Progress is a 1974 British comedy film directed by Ralph Thomas and starring Leigh Lawson, Elke Sommer, Denholm Elliott, Judy Geeson and Harry H. Corbett. It was written by Sid Colin, Harry H. Corbett and Ian La Frenais. The film is a sequel to Percy (1971).",
+  "categories": [
+    "1974 British films",
+    "1974 English-language films",
+    "1974 films",
+    "1974 sex comedy films",
+    "All Wikipedia articles written in British English",
+    "All articles lacking reliable references",
+    "Articles lacking reliable references from December 2023",
+    "Articles with short description",
+    "British comedy films",
+    "British sequel films",
+    "British sex comedy films",
+    "English-language sex comedy films"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Ralph Thomas"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1974-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Marianne Stone"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "90"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 148,
+  "articleChars": 9576,
+  "articleTitle": "Percy's Progress",
+  "wikipedia": "https://en.wikipedia.org/wiki/Percy%27s_Progress",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/bc/Percy%27s_Progress_%281974%29_Film_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-percy-s-progress-q4815",
+  "collectedAt": "2026-12-09T12:09:15.025Z",
+  "day": "2026-12-09"
+}

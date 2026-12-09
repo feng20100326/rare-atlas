@@ -1,0 +1,49 @@
+{
+  "id": "village/Q32802",
+  "qid": "Q32802",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Stadel (Herrieden)",
+  "titleZh": null,
+  "description": "village in Germany",
+  "descriptionZh": null,
+  "extract": "Stadel bei Herrieden is a farm village of approximately 120 residents that is administratively part of the large town of Herrieden and administratively within the city/district of Ansbach. Stadel is situated in the Middle Franconia region of Bavaria, Germany. It is 2 km west of the upper Altmühl river on the main road between the small cities of Herrieden and Aurach. Stadel is about 11 km (7 mi) southwest of the city of Ansbach, 49 km southwest of the city of Nürnberg, 93 km east of Heilbronn and 143 km northwest of Munich. It is situated immediately east of the village of Stegbruck, west of the town of Aurach, north of the village of Schönau and south of the village of Hillsbach. Stadel is the seventh largest village under the town of Herrieden.",
+  "categories": [
+    "All stub articles",
+    "Ansbach (district)",
+    "Coordinates on Wikidata",
+    "Middle Franconia geography stubs",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Herrieden"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "81"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "49.2286°, 10.4439°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 1298,
+  "articleTitle": "Stadel bei Herrieden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stadel_bei_Herrieden",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Stadel_2015-03_%282%29.JPG/330px-Stadel_2015-03_%282%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-stadel-herrieden-q32802",
+  "collectedAt": "2026-12-09T12:08:25.536Z",
+  "day": "2026-12-09"
+}

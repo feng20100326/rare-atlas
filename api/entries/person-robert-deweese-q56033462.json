@@ -1,0 +1,61 @@
+{
+  "id": "person/Q56033462",
+  "qid": "Q56033462",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Robert DeWeese",
+  "titleZh": null,
+  "description": "American painter (1920-1990)",
+  "descriptionZh": null,
+  "extract": "Robert Kennel DeWeese (1920–1990) was a Modernist artist in Montana who taught art at Montana State University and produced his own works with a focus in painting and printmaking.",
+  "categories": [
+    "1920 births",
+    "1990 deaths",
+    "20th-century American artists",
+    "American modern artists",
+    "Articles with hCards",
+    "Articles with short description",
+    "Artists from Billings, Montana",
+    "Artists from Montana",
+    "Montana State University faculty",
+    "Ohio State University College of Arts and Sciences alumni",
+    "People from Troy, Ohio",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1920-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Troy"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "artist"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "Billings"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 15,
+  "articleChars": 9414,
+  "articleTitle": "Bob DeWeese (artist)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bob_DeWeese_(artist)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fb/Photo_of_Bob_DeWeese_%28artist%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "person-robert-deweese-q56033462",
+  "collectedAt": "2026-12-09T12:07:29.943Z",
+  "day": "2026-12-09"
+}

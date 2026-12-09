@@ -1,0 +1,46 @@
+{
+  "id": "building/Q358157",
+  "qid": "Q358157",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Adler Apotheke",
+  "titleZh": null,
+  "description": "Pharmacy in Dortmund",
+  "descriptionZh": null,
+  "extract": "The Adler Apotheke, in Dortmund, is the oldest existing pharmacy in its original location in North Rhine-Westphalia.",
+  "categories": [
+    "1390s establishments in the Holy Roman Empire",
+    "All stub articles",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Deprecated archive template links",
+    "German museum stubs",
+    "Medical museums in Germany",
+    "Museums in Dortmund",
+    "North Rhine-Westphalia building and structure stubs",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dortmund"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 1638,
+  "articleTitle": "Adler Apotheke (Dortmund)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adler_Apotheke_(Dortmund)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Dortmund-alter-markt-reinoldikirche_%28mb%29.jpg/330px-Dortmund-alter-markt-reinoldikirche_%28mb%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-adler-apotheke-q358157",
+  "collectedAt": "2026-12-09T12:10:26.905Z",
+  "day": "2026-12-09"
+}

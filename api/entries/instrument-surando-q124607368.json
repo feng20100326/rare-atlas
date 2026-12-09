@@ -1,0 +1,39 @@
+{
+  "id": "instrument/Q124607368",
+  "qid": "Q124607368",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Surando",
+  "titleZh": null,
+  "description": "musical instrument from south Asia",
+  "descriptionZh": null,
+  "extract": "The Surando is an ancient traditional Sindhi musical instrument. It is played by musicians in Sindh, Kutch, Rajasthan, and Balochistan. The term \"Surando\" is derived from the Persian word \"Surayindah,\" meaning \"producer of tunes.\"",
+  "categories": [
+    "All articles lacking sources containing significant coverage",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles lacking sources containing significant coverage from June 2024",
+    "Articles needing additional references from June 2024",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Folk instruments of Sindh",
+    "Musical instrument stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 7,
+  "articleChars": 2371,
+  "articleTitle": "Surando",
+  "wikipedia": "https://en.wikipedia.org/wiki/Surando",
+  "thumbnail": null,
+  "slug": "instrument-surando-q124607368",
+  "collectedAt": "2026-12-09T12:08:43.434Z",
+  "day": "2026-12-09"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "village/Q25705",
+  "qid": "Q25705",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Coqeloa",
+  "titleZh": null,
+  "description": "village in Fiji",
+  "descriptionZh": null,
+  "extract": "Coqeloa is a small village in Macuata Province, Fiji, on the island of Vanua Levu. It has a population of about 1,000. It is located 30 kilometres (19 mi) from Labasa and the trip takes around 50 minutes by bus.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Fiji geography stubs",
+    "Macuata Province",
+    "Pages including recorded pronunciations",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages using the Phonos extension",
+    "Pages with Fijian IPA",
+    "Populated places in Fiji",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Fiji"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-16.3744°, 179.4629°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 4579,
+  "articleTitle": "Coqeloa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Coqeloa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/VanuaLevu2021OSM.png/330px-VanuaLevu2021OSM.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-coqeloa-q25705",
+  "collectedAt": "2026-12-09T12:07:26.395Z",
+  "day": "2026-12-09"
+}

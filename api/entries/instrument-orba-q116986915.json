@@ -1,0 +1,35 @@
+{
+  "id": "instrument/Q116986915",
+  "qid": "Q116986915",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Orba",
+  "titleZh": null,
+  "description": "crowdfunded electronic musical instrument",
+  "descriptionZh": null,
+  "extract": "Orba is an electronic musical instrument developed by the American music technology company Artiphon. It is a small synthesiser released in 2020 via a successful Kickstarter campaign. Orba has been used as a tool for musical education in various capacities.",
+  "categories": [
+    "Articles with short description",
+    "Digital synthesizers",
+    "Electronic musical instruments",
+    "Kickstarter projects",
+    "Music education in the United States",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 8849,
+  "articleTitle": "Orba (instrument)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Orba_(instrument)",
+  "thumbnail": null,
+  "slug": "instrument-orba-q116986915",
+  "collectedAt": "2026-12-09T12:08:41.788Z",
+  "day": "2026-12-09"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "newspaper/Q5173173",
+  "qid": "Q5173173",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Corsicana Daily Sun",
+  "titleZh": "科西嘉纳晨报",
+  "description": "newspaper in Corsicana, Texas",
+  "descriptionZh": null,
+  "extract": "The Corsicana Daily Sun is a morning daily newspaper published in Corsicana, Texas, covering Navarro County. It is now published two days a week. It is owned by Community Newspaper Holdings Inc.",
+  "categories": [
+    "1895 establishments in Texas",
+    "All stub articles",
+    "Articles with short description",
+    "CNHI newspapers",
+    "Daily newspapers published in Texas",
+    "Navarro County, Texas",
+    "Newspapers established in 1895",
+    "Newspapers published in Texas stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1895-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 204,
+  "articleChars": 2060,
+  "articleTitle": "Corsicana Daily Sun",
+  "wikipedia": "https://en.wikipedia.org/wiki/Corsicana_Daily_Sun",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Corsicana_September_2017_14_%28Corsicana_Daily_Sun%29.jpg/330px-Corsicana_September_2017_14_%28Corsicana_Daily_Sun%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-corsicana-daily-sun-q5173173",
+  "collectedAt": "2026-12-09T12:08:55.094Z",
+  "day": "2026-12-09"
+}

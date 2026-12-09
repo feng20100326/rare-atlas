@@ -1,0 +1,51 @@
+{
+  "id": "building/Q280375",
+  "qid": "Q280375",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "1 Monk Street",
+  "titleZh": null,
+  "description": "building in Monmouth, Wales",
+  "descriptionZh": null,
+  "extract": "1 Monk Street, Monmouth was built as a Working Men's Free Institute. It is a Grade II Listed building in Monmouth, Wales and located next to Monmouth Baptist Church.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Buildings and structures in Monmouth, Wales",
+    "Coordinates on Wikidata",
+    "Grade II listed buildings in Monmouthshire",
+    "History of Monmouthshire",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use British English from April 2014",
+    "Use dmy dates from August 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Monmouth"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Monmouth"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 99,
+  "articleChars": 5713,
+  "articleTitle": "1 Monk Street, Monmouth",
+  "wikipedia": "https://en.wikipedia.org/wiki/1_Monk_Street,_Monmouth",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/1_Monk_Street%2C_Monmouth_former_Working_Men%27s_Free_Institute.JPG/330px-1_Monk_Street%2C_Monmouth_former_Working_Men%27s_Free_Institute.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-1-monk-street-q280375",
+  "collectedAt": "2026-12-09T12:09:51.489Z",
+  "day": "2026-12-09"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "species/Q141965218",
+  "qid": "Q141965218",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Pelagella felis",
+  "titleZh": null,
+  "description": "species of mollusc",
+  "descriptionZh": null,
+  "extract": "Pelagella felis is a species of sea slug, a dorid nudibranch, a marine gastropod mollusc in the family Goniodorididae.",
+  "categories": [
+    "Articles with 'species' microformats",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Gastropods described in 1949",
+    "Goniodorididae",
+    "Short description is different from Wikidata",
+    "Taxa named by Kikutaro Baba",
+    "Taxonbars on possible non-taxon pages",
+    "Taxonbars with multiple manual Wikidata items"
+  ],
+  "facts": [
+    {
+      "prop": "P171",
+      "label": "taxon parent",
+      "value": "Pelagella"
+    },
+    {
+      "prop": "P225",
+      "label": "taxon name",
+      "value": "Pelagella felis"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 2373,
+  "articleTitle": "Pelagella felis",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pelagella_felis",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/24/Goniodoris_felis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "species-pelagella-felis-q141965218",
+  "collectedAt": "2026-12-09T12:08:51.520Z",
+  "day": "2026-12-09"
+}

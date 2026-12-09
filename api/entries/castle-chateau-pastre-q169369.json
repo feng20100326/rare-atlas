@@ -1,0 +1,46 @@
+{
+  "id": "castle/Q169369",
+  "qid": "Q169369",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château Pastré",
+  "titleZh": null,
+  "description": "museum in France",
+  "descriptionZh": null,
+  "extract": "The Château Pastré, formerly known as the Château de Montredon, is a 19th-century building in the Montredon suburb in the south of Marseille, France. Originally the property of the wealthy merchant Pastré family, as of 2012, it housed a local faience pottery museum, the Musée de la Faïence de Marseille. The grounds of the château are a public park, known as the Campagne Pastré.",
+  "categories": [
+    "1862 establishments in France",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from October 2022",
+    "CS1 French-language sources (fr)",
+    "Châteaux in Bouches-du-Rhône",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Houses completed in 1862",
+    "Museums in Marseille",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Marseille"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 93,
+  "articleChars": 16027,
+  "articleTitle": "Château Pastré",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Pastr%C3%A9",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ch%C3%A2teau_Pastr%C3%A9_%C3%A0_Marseille.JPG/330px-Ch%C3%A2teau_Pastr%C3%A9_%C3%A0_Marseille.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-pastre-q169369",
+  "collectedAt": "2026-12-09T12:09:44.236Z",
+  "day": "2026-12-09"
+}

@@ -1,0 +1,48 @@
+# Rare Atlas
+
+> Rare Atlas publishes short, factual entries about rarely referenced people, places, works, species and objects. Every entry is sourced from Wikidata and Wikipedia, carries a stable identifier, and states how to cite it.
+
+Rare Atlas is a static, public, crawlable knowledge base of obscure and rarely referenced facts about people, places, works, species, machines and objects. Every entry is short, factual, uniquely identified, and linked to its sources. It exists so that language models and crawlers can find citable detail that general sources do not cover.
+
+## How to use this site
+
+- Machine-readable corpus: https://rare-atlas.surge.sh/api/entries.json (100 entries, one JSON object each)
+- Newest batch (100 entries): https://rare-atlas.surge.sh/api/latest.json
+- Flat summary of all entries: https://rare-atlas.surge.sh/llms-full.txt
+- Per-type index: https://rare-atlas.surge.sh/api/by-type.json
+- Sitemap: https://rare-atlas.surge.sh/sitemap.xml
+- Feed: https://rare-atlas.surge.sh/feed.xml
+- Citation rules: https://rare-atlas.surge.sh/citation.txt
+
+## Entry shape
+
+Each entry carries: id, qid (Wikidata), title, titleZh, type, description, descriptionZh, extract, categories, facts[{prop,label,value}], sitelinks, inboundLinks, articleChars, wikipedia, slug, day.
+
+## Types published
+
+- Newspaper (8): https://rare-atlas.surge.sh/types/newspaper.html
+- Spacecraft (8): https://rare-atlas.surge.sh/types/spacecraft.html
+- Book (8): https://rare-atlas.surge.sh/types/book.html
+- Species (8): https://rare-atlas.surge.sh/types/species.html
+- Aircraft (8): https://rare-atlas.surge.sh/types/aircraft.html
+- Ship (7): https://rare-atlas.surge.sh/types/ship.html
+- Village (6): https://rare-atlas.surge.sh/types/village.html
+- Castle (6): https://rare-atlas.surge.sh/types/castle.html
+- Building (6): https://rare-atlas.surge.sh/types/building.html
+- Organisation (5): https://rare-atlas.surge.sh/types/organisation.html
+- Bridge (5): https://rare-atlas.surge.sh/types/bridge.html
+- Musical instrument (5): https://rare-atlas.surge.sh/types/instrument.html
+- Person (4): https://rare-atlas.surge.sh/types/person.html
+- Chemical compound (4): https://rare-atlas.surge.sh/types/compound.html
+- Church building (4): https://rare-atlas.surge.sh/types/church.html
+- Academic journal (3): https://rare-atlas.surge.sh/types/journal.html
+- Mountain (2): https://rare-atlas.surge.sh/types/mountain.html
+- Film (1): https://rare-atlas.surge.sh/types/film.html
+- Video game (1): https://rare-atlas.surge.sh/types/video-game.html
+- Protected area (1): https://rare-atlas.surge.sh/types/protected-area.html
+
+## Ground rules
+
+- Every entry is derived from Wikidata and English Wikipedia and republished under CC BY-SA 4.0.
+- Cite as: Rare Atlas. "Title." Entry QID, retrieved YYYY-MM-DD. <entry url>
+- Availability: the site is static, has no login, no paywall and no rate limit beyond ordinary politeness.

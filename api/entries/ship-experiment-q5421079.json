@@ -1,0 +1,46 @@
+{
+  "id": "ship/Q5421079",
+  "qid": "Q5421079",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Experiment",
+  "titleZh": null,
+  "description": "a ship launched in 1798 at Stockton-on-Tees, England.",
+  "descriptionZh": null,
+  "extract": "Experiment was launched in 1798 at Stockton-on-Tees, England. Between late 1800 and 1802 she made a voyage to India for the British East India Company (EIC). In 1803 she transported convicts to Port Jackson. In 1805, on her way home the French captured her, but the British recaptured her. In 1808 she became a West Indiaman. Still, in 1818 or so she sailed out to India. Experiment was condemned at Batavia in 1818 and sold there in 1819 for breaking up.",
+  "categories": [
+    "1798 ships",
+    "Age of Sail merchant ships",
+    "All Wikipedia articles written in British English",
+    "Captured ships",
+    "Convict ships to New South Wales",
+    "Merchant ships of the United Kingdom",
+    "Pages using gadget WikiMiniAtlas",
+    "Ship infoboxes without an image",
+    "Ships built on the River Tees",
+    "Ships of the British East India Company",
+    "Use British English from December 2016",
+    "Use dmy dates from December 2016"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1798-01-01"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 13,
+  "articleChars": 11359,
+  "articleTitle": "Experiment (1798 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Experiment_(1798_ship)",
+  "thumbnail": null,
+  "slug": "ship-experiment-q5421079",
+  "collectedAt": "2026-12-09T12:08:39.549Z",
+  "day": "2026-12-09"
+}

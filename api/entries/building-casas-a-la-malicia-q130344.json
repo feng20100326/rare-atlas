@@ -1,0 +1,39 @@
+{
+  "id": "building/Q130344",
+  "qid": "Q130344",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Casas a la malicia",
+  "titleZh": null,
+  "description": "building in Madrid, Spain",
+  "descriptionZh": null,
+  "extract": "Casas a la malicia, also called casas de difícil/incómoda partición are a form of residential architecture built in Madrid from the 16th to 18th centuries using techniques to avoid housing royal officials as legally required under the Regalía de aposento.",
+  "categories": [
+    "Architecture of Madrid",
+    "Articles with short description",
+    "History of Madrid",
+    "Short description is different from Wikidata",
+    "Wikipedia articles needing clarification from September 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Madrid"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 3485,
+  "articleTitle": "Casas a la malicia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Casas_a_la_malicia",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Casa_a_la_malicia%2C_calle_Redondilla.jpg/330px-Casa_a_la_malicia%2C_calle_Redondilla.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-casas-a-la-malicia-q130344",
+  "collectedAt": "2026-12-09T12:09:04.106Z",
+  "day": "2026-12-09"
+}

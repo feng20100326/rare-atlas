@@ -1,0 +1,44 @@
+{
+  "id": "organisation/Q46322",
+  "qid": "Q46322",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Quaife",
+  "titleZh": null,
+  "description": "British manufacturer of automotive drivetrain products",
+  "descriptionZh": null,
+  "extract": "R.T. Quaife Engineering, Ltd. is a British manufacturer of automotive drivetrain products. It designs and manufactures motorsport and performance orientated gearboxes, gearkits, differentials, steering racks and axle kits, along with many other associated drivetrain products.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles with topics of unclear notability",
+    "Articles needing additional references from June 2023",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Articles with topics of unclear notability from June 2023",
+    "Automotive transmission technologies",
+    "Company articles with topics of unclear notability",
+    "Short description is different from Wikidata",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1965-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 328,
+  "articleChars": 7177,
+  "articleTitle": "Quaife",
+  "wikipedia": "https://en.wikipedia.org/wiki/Quaife",
+  "thumbnail": null,
+  "slug": "organisation-quaife-q46322",
+  "collectedAt": "2026-12-09T12:09:54.998Z",
+  "day": "2026-12-09"
+}

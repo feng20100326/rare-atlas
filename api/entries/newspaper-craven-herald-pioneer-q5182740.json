@@ -1,0 +1,51 @@
+{
+  "id": "newspaper/Q5182740",
+  "qid": "Q5182740",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Craven Herald & Pioneer",
+  "titleZh": null,
+  "description": "British weekly newspaper",
+  "descriptionZh": null,
+  "extract": "The Craven Herald & Pioneer is a weekly newspaper covering the Craven area of North Yorkshire as well as part of the Pendle area of Lancashire. Until 29 October 2009 it remained one of only two weekly papers in the United Kingdom that continued to have a front page consisting wholly of advertisements. On 22 October 2009 it was announced that the edition on 29 October 2009 would be the last broadsheet edition with adverts on the front cover. From 5 November 2009 the format was changed to a tabloid size, or compact as the then-editor described it, with news on page one and the adverts moved to page two.",
+  "categories": [
+    "1853 establishments in England",
+    "All Wikipedia articles written in British English",
+    "All articles containing potentially dated statements",
+    "Articles containing potentially dated statements from February 2024",
+    "Articles with short description",
+    "Craven, Yorkshire",
+    "Mass media in the Borough of Pendle",
+    "Newspapers established in 1853",
+    "Newspapers published by Newsquest",
+    "Newspapers published in Yorkshire",
+    "Short description is different from Wikidata",
+    "Use British English from September 2014"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1853-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 500,
+  "articleChars": 9164,
+  "articleTitle": "Craven Herald & Pioneer",
+  "wikipedia": "https://en.wikipedia.org/wiki/Craven_Herald_%26_Pioneer",
+  "thumbnail": null,
+  "slug": "newspaper-craven-herald-pioneer-q5182740",
+  "collectedAt": "2026-12-09T12:10:18.965Z",
+  "day": "2026-12-09"
+}

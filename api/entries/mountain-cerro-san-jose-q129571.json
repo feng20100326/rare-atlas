@@ -1,0 +1,51 @@
+{
+  "id": "mountain/Q129571",
+  "qid": "Q129571",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Cerro San José",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Cerro San José is a mountain found on the boundary between the Mexican states of Chihuahua and Sonora. The peak is 2,700 metres (8,858 ft) above sea level. The mountain is located in Janos Municipality in Chihuahua, and Bavispe Municipality in Sonora.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Mexican Spanish-language sources (es-mx)",
+    "Chihuahua (state) geography stubs",
+    "Coordinates on Wikidata",
+    "Landforms of Chihuahua (state)",
+    "Landforms of Sonora",
+    "Mountains of Mexico",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Sonora geography stubs",
+    "Two-thousanders of North America"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Mexico"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2700"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "30.5500°, -108.6500°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 1595,
+  "articleTitle": "Cerro San José",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cerro_San_Jos%C3%A9",
+  "thumbnail": null,
+  "slug": "mountain-cerro-san-jose-q129571",
+  "collectedAt": "2026-12-09T12:10:04.368Z",
+  "day": "2026-12-09"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "bridge/Q4848871",
+  "qid": "Q4848871",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Bajer Bridge",
+  "titleZh": null,
+  "description": "bridge in Croatia",
+  "descriptionZh": null,
+  "extract": "Bajer Bridge is located between the Vrata and Oštrovica interchanges of the A6 motorway in Gorski Kotar, Croatia, spanning Lake Bajer. It is 520 metres (1,710 ft) long. The bridge consists of two parallel structures: The first one was completed in 1995, and the second one in 2008. The bridge is tolled within the A6 motorway ticket system and there are no separate toll plazas associated with use of the bridge. The bridge was constructed by Viadukt.",
+  "categories": [
+    "Articles with short description",
+    "Box girder bridges in Croatia",
+    "Bridges completed in 1995",
+    "Buildings and structures in Primorje-Gorski Kotar County",
+    "CS1 Croatian-language sources (hr)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with clearance",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Toll bridges in Croatia",
+    "Transport in Primorje-Gorski Kotar County"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Croatia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1995-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "45.3168°, 14.7108°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 25,
+  "articleChars": 6440,
+  "articleTitle": "Bajer Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bajer_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Bajer_lake%2C_Gorsko_Kotar%2C_Croatia.JPG/330px-Bajer_lake%2C_Gorsko_Kotar%2C_Croatia.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-bajer-bridge-q4848871",
+  "collectedAt": "2026-12-09T12:09:42.213Z",
+  "day": "2026-12-09"
+}

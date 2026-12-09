@@ -1,0 +1,56 @@
+{
+  "id": "person/Q6085233",
+  "qid": "Q6085233",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Iso Szajewicz",
+  "titleZh": null,
+  "description": "Polish Jewish conductor and composer",
+  "descriptionZh": null,
+  "extract": "Israel \"Iso\" Szajewicz (1910–1941) was a Polish-Jewish composer and conductor born in Kutno, Poland. His parents, Dineh and Józef Szajewicz, were Yiddish actors, on the road with a wandering Jewish theatre troupe. He was raised by his step-father, the actor Avrom Kurtz. He worked as a hairdresser and taught himself music in his young years.",
+  "categories": [
+    "1910 births",
+    "1941 deaths",
+    "20th-century Polish comedians",
+    "20th-century Polish composers",
+    "20th-century Polish conductors (music)",
+    "20th-century Polish male composers",
+    "Articles with short description",
+    "Cabaret performers",
+    "Jewish cabaret performers",
+    "Jewish composers",
+    "People from Kutno",
+    "Polish Jews who died in the Holocaust"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1910-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Kutno"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "musician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Poland"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 4650,
+  "articleTitle": "Iso Szajewicz",
+  "wikipedia": "https://en.wikipedia.org/wiki/Iso_Szajewicz",
+  "thumbnail": null,
+  "slug": "person-iso-szajewicz-q6085233",
+  "collectedAt": "2026-12-09T12:08:05.686Z",
+  "day": "2026-12-09"
+}

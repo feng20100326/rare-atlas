@@ -1,0 +1,46 @@
+{
+  "id": "castle/Q1012134",
+  "qid": "Q1012134",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Gödersheim",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Gödersheim Castle is a ruined, Late Gothic, water castle a few kilometres from Wollersheim, a village in the borough of Nideggen, in the county of Düren in the German state of North Rhine-Westphalia. It is located in the valley of the Neffelbach and has been protected as an historic monument since 22 October 1993. The owners of the castle ruins and surrounding land were the Rhineland Regional Association but, in 2016, an immediate neighbour, Helmut Waldmann, owner of the Gödersheim Mill, bought the ruins and adjacent buildings. He intends to demolish the buildings and build flats in the gatehouse and the ruins.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Düren (district)",
+    "Castles in North Rhine-Westphalia",
+    "Castles in the Eifel",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in North Rhine-Westphalia",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Water castles",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nideggen"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 52,
+  "articleChars": 2975,
+  "articleTitle": "Gödersheim Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/G%C3%B6dersheim_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Burg_G%C3%B6dersheim_005-.jpg/330px-Burg_G%C3%B6dersheim_005-.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-godersheim-q1012134",
+  "collectedAt": "2026-12-09T12:09:40.581Z",
+  "day": "2026-12-09"
+}

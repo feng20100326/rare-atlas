@@ -1,0 +1,54 @@
+{
+  "id": "journal/Q26008",
+  "qid": "Q26008",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Wave Motion",
+  "titleZh": null,
+  "description": "peer-reviewed scientific journal",
+  "descriptionZh": null,
+  "extract": "Wave Motion is a peer-reviewed scientific journal published by Elsevier. It covers research on the physics of waves, with emphasis on the areas of acoustics, optics, geophysics, seismology, electromagnetic theory, solid and fluid mechanics. Original research articles on analytical, numerical and experimental aspects of wave motion are covered.",
+  "categories": [
+    "8 times per year journals",
+    "8 times per year journals (infobox)",
+    "Academic journals established in 1979",
+    "Articles with outdated impact factors from 2022",
+    "Articles with short description",
+    "Elsevier academic journals",
+    "English-language journals",
+    "Physics journals",
+    "Short description is different from Wikidata",
+    "Waves"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Elsevier"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1878-433X"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Kingdom of the Netherlands"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 30,
+  "articleChars": 3073,
+  "articleTitle": "Wave Motion (journal)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wave_Motion_(journal)",
+  "thumbnail": null,
+  "slug": "journal-wave-motion-q26008",
+  "collectedAt": "2026-12-09T12:08:08.992Z",
+  "day": "2026-12-09"
+}

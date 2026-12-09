@@ -1,0 +1,41 @@
+{
+  "id": "ship/Q5427342",
+  "qid": "Q5427342",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "FV Northern Belle",
+  "titleZh": null,
+  "description": "American fishing vessel",
+  "descriptionZh": null,
+  "extract": "FV Northern Belle was a fishing vessel that sank in the Gulf of Alaska on April 20, 2010. Three of her four crew were rescued alive; her captain, Robert Royer, died before rescue teams arrived.",
+  "categories": [
+    "1979 ships",
+    "2010 in Alaska",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Fishing ships of the United States",
+    "Individual ship or boat stubs",
+    "Maritime incidents in 2010",
+    "Pages using gadget WikiMiniAtlas",
+    "Ship infoboxes without an image",
+    "Shipwrecks of the Alaska coast",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 35,
+  "articleChars": 3734,
+  "articleTitle": "FV Northern Belle",
+  "wikipedia": "https://en.wikipedia.org/wiki/FV_Northern_Belle",
+  "thumbnail": null,
+  "slug": "ship-fv-northern-belle-q5427342",
+  "collectedAt": "2026-12-09T12:08:19.218Z",
+  "day": "2026-12-09"
+}

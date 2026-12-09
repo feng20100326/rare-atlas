@@ -1,0 +1,45 @@
+{
+  "id": "newspaper/Q5177661",
+  "qid": "Q5177661",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "County Down Spectator",
+  "titleZh": null,
+  "description": "newspaper in United Kingdom",
+  "descriptionZh": null,
+  "extract": "The County Down Spectator and Ulster Standard is a weekly tabloid-sized newspaper based in Bangor, County Down, Northern Ireland, UK. It generally serves the area covered by the North Down and Ards council areas. It is published by Spectator Newspapers and comes in three versions, for Bangor, Newtownards and Holywood. From 1955 to 1983, the newspaper was edited by Annie Roycroft, the first woman in Ireland to be the editor.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bangor, County Down",
+    "Mass media in County Down",
+    "Mass media in Northern Ireland stubs",
+    "Newspapers published in Ireland stubs",
+    "Newspapers published in Northern Ireland",
+    "Newspapers published in the United Kingdom stubs",
+    "Newtownards",
+    "Short description is different from Wikidata",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 64,
+  "articleChars": 1809,
+  "articleTitle": "County Down Spectator",
+  "wikipedia": "https://en.wikipedia.org/wiki/County_Down_Spectator",
+  "thumbnail": null,
+  "slug": "newspaper-county-down-spectator-q5177661",
+  "collectedAt": "2026-12-09T12:07:17.469Z",
+  "day": "2026-12-09"
+}

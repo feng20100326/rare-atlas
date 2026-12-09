@@ -1,0 +1,56 @@
+{
+  "id": "journal/Q26150",
+  "qid": "Q26150",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "European Physical Journal C",
+  "titleZh": "欧洲物理学杂志C辑",
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "The European Physical Journal C (EPJ C) is a biweekly peer-reviewed, scientific journal covering theoretical and experimental physics. It is part of the SCOAP3 initiative since 2014, after which articles are accessible via open access.",
+  "categories": [
+    "Academic journals established in 1998",
+    "All stub articles",
+    "Articles with outdated impact factors from 2021",
+    "Articles with short description",
+    "EDP Sciences academic journals",
+    "English-language journals",
+    "Particle physics journals",
+    "Particle physics stubs",
+    "Physics journal stubs",
+    "Physics journals",
+    "Semi-monthly journals",
+    "Semi-monthly journals (infobox)"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "SpringerOpen"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1434-6052"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 78,
+  "articleChars": 1524,
+  "articleTitle": "European Physical Journal C",
+  "wikipedia": "https://en.wikipedia.org/wiki/European_Physical_Journal_C",
+  "thumbnail": null,
+  "slug": "journal-european-physical-journal-c-q26150",
+  "collectedAt": "2026-12-09T12:08:47.344Z",
+  "day": "2026-12-09"
+}

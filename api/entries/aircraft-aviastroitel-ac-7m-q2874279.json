@@ -1,0 +1,41 @@
+{
+  "id": "aircraft/Q2874279",
+  "qid": "Q2874279",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Aviastroitel AC-7M",
+  "titleZh": null,
+  "description": "Russian motorglider",
+  "descriptionZh": null,
+  "extract": "The Aviastroitel AC-7M is a Russian mid-wing, T-tailed, two-seats in side-by-side configuration motor glider that was designed by Vladimir Egorovich Fedorov and produced by Aviastroitel, now Glider Air Craft.",
+  "categories": [
+    "2000s Russian sailplanes",
+    "Aircraft first flown in 2005",
+    "Aircraft with fixed quad landing gear",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Aviastroitel aircraft",
+    "Mid-wing aircraft",
+    "Motor gliders",
+    "Short description matches Wikidata",
+    "Single-engined piston aircraft",
+    "Single-engined pusher aircraft",
+    "T-tail aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 18,
+  "articleChars": 8517,
+  "articleTitle": "Aviastroitel AC-7M",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aviastroitel_AC-7M",
+  "thumbnail": null,
+  "slug": "aircraft-aviastroitel-ac-7m-q2874279",
+  "collectedAt": "2026-12-09T12:09:20.299Z",
+  "day": "2026-12-09"
+}

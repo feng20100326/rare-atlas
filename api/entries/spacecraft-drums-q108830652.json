@@ -1,0 +1,41 @@
+{
+  "id": "spacecraft/Q108830652",
+  "qid": "Q108830652",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "DRUMS",
+  "titleZh": null,
+  "description": "Japanese experimental satellite",
+  "descriptionZh": null,
+  "extract": "DRUMS is an experimental spacecraft that will test proximity operation near space debris. The microsatellite carries two 'mock space debris' which once deployed will be used as a target for demonstrating approach and contact.",
+  "categories": [
+    "All Wikipedia articles in need of updating",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "CS1 Japanese-language sources (ja)",
+    "CS1 uses Japanese-language script (ja)",
+    "November 2021 in Japan",
+    "Satellites of Japan",
+    "Short description matches Wikidata",
+    "Space debris removal missions",
+    "Spacecraft launched in 2021",
+    "Use American English from October 2021",
+    "Use dmy dates from October 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 299,
+  "articleChars": 7239,
+  "articleTitle": "DRUMS",
+  "wikipedia": "https://en.wikipedia.org/wiki/DRUMS",
+  "thumbnail": null,
+  "slug": "spacecraft-drums-q108830652",
+  "collectedAt": "2026-12-09T12:07:55.116Z",
+  "day": "2026-12-09"
+}

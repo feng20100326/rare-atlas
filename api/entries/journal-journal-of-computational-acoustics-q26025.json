@@ -1,0 +1,56 @@
+{
+  "id": "journal/Q26025",
+  "qid": "Q26025",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Journal of Computational Acoustics",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "The Journal of Theoretical and Computational Acoustics is a triannual scientific journal in the field of computational acoustics, covering ocean, seismo- and aeroacoustics, as well as computational methods and supercomputing. It was established in 1993 as the Journal of Computational Acoustics and is published by World Scientific Publishing. It obtained its current name in 2018.",
+  "categories": [
+    "Academic journals established in 1993",
+    "Acoustics journals",
+    "Acoustics stubs",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles needing additional references from June 2025",
+    "Articles with outdated impact factors from 2021",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2025",
+    "English-language journals",
+    "Physics journal stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "World Scientific"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0218-396X"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Singapore"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 16,
+  "articleChars": 2023,
+  "articleTitle": "Journal of Theoretical and Computational Acoustics",
+  "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Theoretical_and_Computational_Acoustics",
+  "thumbnail": null,
+  "slug": "journal-journal-of-computational-acoustics-q26025",
+  "collectedAt": "2026-12-09T12:08:37.907Z",
+  "day": "2026-12-09"
+}

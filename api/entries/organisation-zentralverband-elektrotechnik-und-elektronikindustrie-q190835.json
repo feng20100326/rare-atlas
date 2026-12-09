@@ -1,0 +1,51 @@
+{
+  "id": "organisation/Q190835",
+  "qid": "Q190835",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Zentralverband Elektrotechnik- und Elektronikindustrie",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "ZVEI e. V., the German Electrical and Electronic Manufacturers' Association, represents the economic, technological and environmental interests of the German electrical and digital industry. With 910,400 employees across Germany and a total turnover of 242 billion euros, the electrical industry is the second largest industrial sector in Germany - behind mechanical engineering. With an additional 811,000 employees abroad, its value creation is highly globally networked (2021). In 2023, the industry spent 22.1 billion euros on research and development and nine billion euros on investments.",
+  "categories": [
+    "1918 establishments",
+    "Articles with short description",
+    "Automation organizations",
+    "Business organisations based in Germany",
+    "CS1 German-language sources (de)",
+    "Electrical engineering organizations",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1918-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Frankfurt"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Bundesverband der Deutschen Industrie"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 6845,
+  "articleTitle": "Association of the Electrical and Digital Industry",
+  "wikipedia": "https://en.wikipedia.org/wiki/Association_of_the_Electrical_and_Digital_Industry",
+  "thumbnail": null,
+  "slug": "organisation-zentralverband-elektrotechnik-und-elektronikindustrie-q190835",
+  "collectedAt": "2026-12-09T12:09:22.239Z",
+  "day": "2026-12-09"
+}

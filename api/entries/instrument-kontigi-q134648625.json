@@ -1,0 +1,51 @@
+{
+  "id": "instrument/Q134648625",
+  "qid": "Q134648625",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "kontigi",
+  "titleZh": null,
+  "description": "The Kontigi is fundamentally a lute, a stringed instrument characterized by a neck and a resonating body.",
+  "descriptionZh": null,
+  "extract": "A kontigi or kuntigi is a one-stringed African lute played by the Hausa, Songhai, and Djerma. A 3-string version teharden is used among the Tamashek.",
+  "categories": [
+    "African musical instruments",
+    "All stub articles",
+    "Articles with short description",
+    "Chordophones",
+    "Ghanaian musical instruments",
+    "Hausa musical instruments",
+    "Lute stubs",
+    "Lutes",
+    "Nigerian musical instruments",
+    "Nigerien musical instruments",
+    "Short description is different from Wikidata",
+    "String instruments"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "music"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "string instrument"
+    },
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Hausa people"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 20,
+  "articleChars": 4476,
+  "articleTitle": "Kontigi",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kontigi",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Guitar_%28kutigi%29.jpg/330px-Guitar_%28kutigi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-kontigi-q134648625",
+  "collectedAt": "2026-12-09T12:07:24.762Z",
+  "day": "2026-12-09"
+}

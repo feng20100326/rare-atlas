@@ -1,0 +1,51 @@
+{
+  "id": "bridge/Q4873238",
+  "qid": "Q4873238",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Battleship Parkway",
+  "titleZh": "战舰公园大道",
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "Battleship Parkway, commonly referred to locally and in the media as the \"Causeway\", is a 7-mile (11.3 km) long causeway that carries US 90 and US 98 eastbound across Mobile Bay from the Bankhead Tunnel on Blakeley Island in Mobile, Alabama to Spanish Fort, Alabama. The roadway itself is a four-lane divided highway for most of its length. It is very susceptible to flooding and is usually submerged during hurricane storm surges. The Battleship Parkway is home to Battleship Memorial Park and to many of the Mobile area's more prominent seafood restaurants.",
+  "categories": [
+    "1926 establishments in Alabama",
+    "Alabama road stubs",
+    "All Wikipedia articles written in American English",
+    "All articles with dead external links",
+    "All stub articles",
+    "Articles with dead external links from October 2010",
+    "Articles with short description",
+    "Bridges completed in 1926",
+    "Bridges in Mobile, Alabama",
+    "Bridges of the United States Numbered Highway System",
+    "Concrete bridges in the United States",
+    "Mobile Bay"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1926-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "30.6748°, -87.9658°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 28,
+  "articleChars": 3259,
+  "articleTitle": "Battleship Parkway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battleship_Parkway",
+  "thumbnail": null,
+  "slug": "bridge-battleship-parkway-q4873238",
+  "collectedAt": "2026-12-09T12:07:23.116Z",
+  "day": "2026-12-09"
+}

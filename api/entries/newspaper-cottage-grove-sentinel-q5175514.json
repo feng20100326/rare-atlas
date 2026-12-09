@@ -1,0 +1,43 @@
+{
+  "id": "newspaper/Q5175514",
+  "qid": "Q5175514",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Cottage Grove Sentinel",
+  "titleZh": null,
+  "description": "newspaper in Cottage Grove, Oregon",
+  "descriptionZh": null,
+  "extract": "The Cottage Grove Sentinel is a weekly newspaper serving the city of Cottage Grove, Oregon, United States. It was established in 1889 and is published on Wednesdays with a circulation of 2,829.",
+  "categories": [
+    "1889 establishments in Oregon",
+    "Articles with short description",
+    "Cottage Grove, Oregon",
+    "Newspapers established in 1889",
+    "Newspapers published in Oregon",
+    "Oregon Newspaper Publishers Association",
+    "Short description is different from Wikidata",
+    "Use mdy dates from February 2025",
+    "Weekly newspapers published in the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1889-01-01"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 115,
+  "articleChars": 8244,
+  "articleTitle": "Cottage Grove Sentinel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cottage_Grove_Sentinel",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/ab/Cottage_Grove_Sentinel_front_page.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-cottage-grove-sentinel-q5175514",
+  "collectedAt": "2026-12-09T12:09:23.883Z",
+  "day": "2026-12-09"
+}

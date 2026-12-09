@@ -1,0 +1,43 @@
+{
+  "id": "newspaper/Q5176610",
+  "qid": "Q5176610",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Counsel",
+  "titleZh": null,
+  "description": "monthly Journal of the Bar of England and Wales",
+  "descriptionZh": null,
+  "extract": "Counsel is the monthly journal of the General Council of the Bar of England and Wales. As the Bar Council's own magazine, it is largely written by and for barristers. It covers issues facing the bar and legal system, in addition to profiles, conference reports, personal finance, arts reviews, chambers' announcements and the \"agony uncle\" column for lighter moments.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from May 2024",
+    "Articles with short description",
+    "British law journals",
+    "Law journal stubs",
+    "LexisNexis academic journals",
+    "Short description is different from Wikidata",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1985-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 230,
+  "articleChars": 2453,
+  "articleTitle": "Counsel (journal)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Counsel_(journal)",
+  "thumbnail": null,
+  "slug": "newspaper-counsel-q5176610",
+  "collectedAt": "2026-12-09T12:08:01.485Z",
+  "day": "2026-12-09"
+}

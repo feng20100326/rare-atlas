@@ -1,0 +1,38 @@
+{
+  "id": "instrument/Q134376481",
+  "qid": "Q134376481",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Mi.Mu Gloves",
+  "titleZh": null,
+  "description": "musical instrument",
+  "descriptionZh": null,
+  "extract": "Mi.Mu Gloves are a wearable musical instrument designed to enable musicians to control sound and music through hand and finger gestures. The gloves were developed by British musician Imogen Heap and her team, aiming to create an innovative way of interacting with music technology during live performances and music composition.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles with dead external links",
+    "Articles needing additional references from April 2025",
+    "Articles with dead external links from September 2025",
+    "Articles with short description",
+    "Electronic musical instruments",
+    "Musical instruments invented in the 2010s",
+    "Official website not in Wikidata",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 27,
+  "articleChars": 3655,
+  "articleTitle": "Mi.Mu Gloves",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mi.Mu_Gloves",
+  "thumbnail": null,
+  "slug": "instrument-mi-mu-gloves-q134376481",
+  "collectedAt": "2026-12-09T12:09:09.835Z",
+  "day": "2026-12-09"
+}

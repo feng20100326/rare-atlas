@@ -1,0 +1,45 @@
+{
+  "id": "building/Q439161",
+  "qid": "Q439161",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Altes Brauhaus Dudeldorf",
+  "titleZh": null,
+  "description": "house in Dudeldorf, Germany",
+  "descriptionZh": null,
+  "extract": "The Old Brauhaus is a listed building of civil architecture in the Lord alley of Dudeldorf, a local church in the district of Bitburg-Prüm. In the three-storey ensemble is the one built in 1700 to a corner building with mansard roof. In the mid-18th century it was rebuilt and probably also enlarged. A biaxial construction erected on Church Street, probably in the middle of the 18th century, completes the house ensemble.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from October 2024",
+    "Articles with short description",
+    "Buildings and structures in Bitburg-Prüm",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Houses in Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dudeldorf"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 1,
+  "articleChars": 6274,
+  "articleTitle": "Altes Brauhaus Dudeldorf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Altes_Brauhaus_Dudeldorf",
+  "thumbnail": null,
+  "slug": "building-altes-brauhaus-dudeldorf-q439161",
+  "collectedAt": "2026-12-09T12:10:00.320Z",
+  "day": "2026-12-09"
+}

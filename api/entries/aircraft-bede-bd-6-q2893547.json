@@ -1,0 +1,35 @@
+{
+  "id": "aircraft/Q2893547",
+  "qid": "Q2893547",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Bede BD-6",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Bede BD-6 is a single-seat light aircraft first flown in the United States in 1974. Similar in design to the Bede BD-4, it is a high-wing cantilever monoplane of conventional configuration. The BD-6 is marketed as a kit homebuilt.",
+  "categories": [
+    "1970s United States civil utility aircraft",
+    "Aircraft first flown in 1974",
+    "Bede aircraft",
+    "High-wing aircraft",
+    "Homebuilt aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 30,
+  "articleChars": 3434,
+  "articleTitle": "Bede BD-6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bede_BD-6",
+  "thumbnail": null,
+  "slug": "aircraft-bede-bd-6-q2893547",
+  "collectedAt": "2026-12-09T12:08:35.863Z",
+  "day": "2026-12-09"
+}

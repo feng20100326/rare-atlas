@@ -1,0 +1,35 @@
+{
+  "id": "ship/Q5421076",
+  "qid": "Q5421076",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Experiment",
+  "titleZh": null,
+  "description": "ship built 1802",
+  "descriptionZh": null,
+  "extract": "Experiment was built in 1802 in Georgia, United States of America. She came into British ownership circa 1806. She made one voyage to New South Wales in 1809–1810 transporting female convicts. She was last listed in 1818.",
+  "categories": [
+    "1802 ships",
+    "Age of Sail merchant ships of England",
+    "Convict ships to New South Wales",
+    "Ship infoboxes without an image",
+    "Ships built in Georgia (U.S. state)",
+    "Use dmy dates from July 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 3722,
+  "articleTitle": "Experiment (1802 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Experiment_(1802_ship)",
+  "thumbnail": null,
+  "slug": "ship-experiment-q5421076",
+  "collectedAt": "2026-12-09T12:07:21.471Z",
+  "day": "2026-12-09"
+}

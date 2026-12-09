@@ -1,0 +1,34 @@
+{
+  "id": "compound/Q16307178",
+  "qid": "Q16307178",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "unhexpentium",
+  "titleZh": null,
+  "description": "hypothetical chemical element with the atomic number 165",
+  "descriptionZh": null,
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+    "Hypothetical chemical elements",
+    "Printworthy redirects",
+    "Redirects connected to a Wikidata item",
+    "Redirects from subtopics",
+    "Redirects with possibilities"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "chemical element"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 59,
+  "articleChars": 212,
+  "articleTitle": "Unhexpentium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unhexpentium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-unhexpentium-q16307178",
+  "collectedAt": "2026-12-09T12:09:00.403Z",
+  "day": "2026-12-09"
+}

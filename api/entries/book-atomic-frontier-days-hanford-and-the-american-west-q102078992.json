@@ -1,0 +1,30 @@
+{
+  "id": "book/Q102078992",
+  "qid": "Q102078992",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Atomic Frontier Days: Hanford and the American West",
+  "titleZh": null,
+  "description": "nonfiction book describing the history of the Hanford Site",
+  "descriptionZh": null,
+  "extract": "Atomic Frontier Days: Hanford and the American West is a nonfiction book describing the history of the Hanford Site. It details the history of Hanford and the neighboring Tri-Cities region during World War II and the Cold War. A review in the Journal of American History called it \"a narrative of tangled, contending motives and complex consequences that does not end happily\" and noted its writing \"with the broad view of western-regional as well as local and national concerns\" compared to other more locally-oriented works such as On the Home Front: The Cold War Legacy of the Hanford Nuclear Site, Made in Hanford: The Bomb That Changed the World and Working on the Bomb: An Oral History of WWII Hanford.",
+  "categories": [
+    "2011 non-fiction books",
+    "Articles with short description",
+    "Books about the Cold War",
+    "Cold War military history of the United States",
+    "Hanford Site",
+    "Short description matches Wikidata",
+    "University of Washington Press books"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 4207,
+  "articleTitle": "Atomic Frontier Days",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atomic_Frontier_Days",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/6c/Atomic_Frontier_Days_Book.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-atomic-frontier-days-hanford-and-the-american-west-q102078992",
+  "collectedAt": "2026-12-09T12:07:46.918Z",
+  "day": "2026-12-09"
+}

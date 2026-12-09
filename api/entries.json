@@ -1,0 +1,4322 @@
+[
+ {
+  "id": "organisation/Q49899",
+  "qid": "Q49899",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Robogals",
+  "titleZh": null,
+  "description": "Australian non-profit",
+  "descriptionZh": null,
+  "extract": "Robogals is an international student-run organisation that aims to inspire, engage and empower young women to consider studying engineering and related fields. Its primary activity is interactive, engineering based workshops for girls aged between 8-18. Robogals has chapters at 25 universities across the world including Australia, Canada, the United Kingdom, the United States, Japan, Kenya, South Africa, New Zealand, Indonesia and the Philippines. These chapters fall into three regions - Robogals Asia Pacific, Robogals EMEA, and Robogals North America.",
+  "categories": [
+   "Articles with short description",
+   "Coordinates not on Wikidata",
+   "Organisations based in Melbourne",
+   "Organizations established in 2008",
+   "Pages using gadget WikiMiniAtlas",
+   "Robotics organizations",
+   "Short description is different from Wikidata",
+   "Student organisations in Australia",
+   "Use dmy dates from November 2019",
+   "Women in technology"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Australia"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "2008-01-01"
+   },
+   {
+    "prop": "P159",
+    "label": "headquarters",
+    "value": "Parkville"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 23,
+  "articleChars": 16085,
+  "articleTitle": "Robogals",
+  "wikipedia": "https://en.wikipedia.org/wiki/Robogals",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Robogals_Logo.svg/330px-Robogals_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-robogals-q49899",
+  "collectedAt": "2026-12-09T12:07:15.758Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "newspaper/Q5177661",
+  "qid": "Q5177661",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "County Down Spectator",
+  "titleZh": null,
+  "description": "newspaper in United Kingdom",
+  "descriptionZh": null,
+  "extract": "The County Down Spectator and Ulster Standard is a weekly tabloid-sized newspaper based in Bangor, County Down, Northern Ireland, UK. It generally serves the area covered by the North Down and Ards council areas. It is published by Spectator Newspapers and comes in three versions, for Bangor, Newtownards and Holywood. From 1955 to 1983, the newspaper was edited by Annie Roycroft, the first woman in Ireland to be the editor.",
+  "categories": [
+   "All stub articles",
+   "Articles with short description",
+   "Bangor, County Down",
+   "Mass media in County Down",
+   "Mass media in Northern Ireland stubs",
+   "Newspapers published in Ireland stubs",
+   "Newspapers published in Northern Ireland",
+   "Newspapers published in the United Kingdom stubs",
+   "Newtownards",
+   "Short description is different from Wikidata",
+   "Use dmy dates from April 2022"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United Kingdom"
+   },
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "English"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 64,
+  "articleChars": 1809,
+  "articleTitle": "County Down Spectator",
+  "wikipedia": "https://en.wikipedia.org/wiki/County_Down_Spectator",
+  "thumbnail": null,
+  "slug": "newspaper-county-down-spectator-q5177661",
+  "collectedAt": "2026-12-09T12:07:17.469Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "spacecraft/Q136085368",
+  "qid": "Q136085368",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "LightShip",
+  "titleZh": null,
+  "description": "planned European interplanetary space tug supporting Mars missions",
+  "descriptionZh": null,
+  "extract": "LightShip is a proposed class of uncrewed interplanetary spacecraft under development by the European Space Agency (ESA) that will serve as a space tug for transporting payloads to Mars and provide communication, navigation, and weather monitoring services from a high Mars orbit. It will use its onboard solar electric propulsion to transport other spacecraft to vicinity of Mars and after the payload separates, LightShip will move to a high orbit of nearly 6000 km above the surface to form part of the Mars Communication and Navigation Infrastructure (MARCONI).",
+  "categories": [
+   "2030s in spaceflight",
+   "Articles with short description",
+   "European Space Agency space probes",
+   "Proposed Mars orbiters",
+   "Proposed missions to Mars",
+   "Proposed space probes",
+   "Short description matches Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "spacecraft"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 475,
+  "articleChars": 4829,
+  "articleTitle": "LightShip (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/LightShip_(spacecraft)",
+  "thumbnail": null,
+  "slug": "spacecraft-lightship-q136085368",
+  "collectedAt": "2026-12-09T12:07:19.508Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "ship/Q5421076",
+  "qid": "Q5421076",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Experiment",
+  "titleZh": null,
+  "description": "ship built 1802",
+  "descriptionZh": null,
+  "extract": "Experiment was built in 1802 in Georgia, United States of America. She came into British ownership circa 1806. She made one voyage to New South Wales in 1809–1810 transporting female convicts. She was last listed in 1818.",
+  "categories": [
+   "1802 ships",
+   "Age of Sail merchant ships of England",
+   "Convict ships to New South Wales",
+   "Ship infoboxes without an image",
+   "Ships built in Georgia (U.S. state)",
+   "Use dmy dates from July 2026"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "ship"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 3722,
+  "articleTitle": "Experiment (1802 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Experiment_(1802_ship)",
+  "thumbnail": null,
+  "slug": "ship-experiment-q5421076",
+  "collectedAt": "2026-12-09T12:07:21.471Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "bridge/Q4873238",
+  "qid": "Q4873238",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Battleship Parkway",
+  "titleZh": "战舰公园大道",
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "Battleship Parkway, commonly referred to locally and in the media as the \"Causeway\", is a 7-mile (11.3 km) long causeway that carries US 90 and US 98 eastbound across Mobile Bay from the Bankhead Tunnel on Blakeley Island in Mobile, Alabama to Spanish Fort, Alabama. The roadway itself is a four-lane divided highway for most of its length. It is very susceptible to flooding and is usually submerged during hurricane storm surges. The Battleship Parkway is home to Battleship Memorial Park and to many of the Mobile area's more prominent seafood restaurants.",
+  "categories": [
+   "1926 establishments in Alabama",
+   "Alabama road stubs",
+   "All Wikipedia articles written in American English",
+   "All articles with dead external links",
+   "All stub articles",
+   "Articles with dead external links from October 2010",
+   "Articles with short description",
+   "Bridges completed in 1926",
+   "Bridges in Mobile, Alabama",
+   "Bridges of the United States Numbered Highway System",
+   "Concrete bridges in the United States",
+   "Mobile Bay"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United States"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1926-01-01"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "30.6748°, -87.9658°"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 28,
+  "articleChars": 3259,
+  "articleTitle": "Battleship Parkway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Battleship_Parkway",
+  "thumbnail": null,
+  "slug": "bridge-battleship-parkway-q4873238",
+  "collectedAt": "2026-12-09T12:07:23.116Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "instrument/Q134648625",
+  "qid": "Q134648625",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "kontigi",
+  "titleZh": null,
+  "description": "The Kontigi is fundamentally a lute, a stringed instrument characterized by a neck and a resonating body.",
+  "descriptionZh": null,
+  "extract": "A kontigi or kuntigi is a one-stringed African lute played by the Hausa, Songhai, and Djerma. A 3-string version teharden is used among the Tamashek.",
+  "categories": [
+   "African musical instruments",
+   "All stub articles",
+   "Articles with short description",
+   "Chordophones",
+   "Ghanaian musical instruments",
+   "Hausa musical instruments",
+   "Lute stubs",
+   "Lutes",
+   "Nigerian musical instruments",
+   "Nigerien musical instruments",
+   "Short description is different from Wikidata",
+   "String instruments"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "music"
+   },
+   {
+    "prop": "P279",
+    "label": "subclass of",
+    "value": "string instrument"
+   },
+   {
+    "prop": "P170",
+    "label": "creator",
+    "value": "Hausa people"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 20,
+  "articleChars": 4476,
+  "articleTitle": "Kontigi",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kontigi",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Guitar_%28kutigi%29.jpg/330px-Guitar_%28kutigi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-kontigi-q134648625",
+  "collectedAt": "2026-12-09T12:07:24.762Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "village/Q25705",
+  "qid": "Q25705",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Coqeloa",
+  "titleZh": null,
+  "description": "village in Fiji",
+  "descriptionZh": null,
+  "extract": "Coqeloa is a small village in Macuata Province, Fiji, on the island of Vanua Levu. It has a population of about 1,000. It is located 30 kilometres (19 mi) from Labasa and the trip takes around 50 minutes by bus.",
+  "categories": [
+   "All stub articles",
+   "Articles with short description",
+   "Fiji geography stubs",
+   "Macuata Province",
+   "Pages including recorded pronunciations",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using the Kartographer extension",
+   "Pages using the Phonos extension",
+   "Pages with Fijian IPA",
+   "Populated places in Fiji",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Fiji"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "-16.3744°, 179.4629°"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 4579,
+  "articleTitle": "Coqeloa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Coqeloa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/VanuaLevu2021OSM.png/330px-VanuaLevu2021OSM.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-coqeloa-q25705",
+  "collectedAt": "2026-12-09T12:07:26.395Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "newspaper/Q5178129",
+  "qid": "Q5178129",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Courier-Post",
+  "titleZh": "樱桃山信使邮报",
+  "description": "newspaper published in Cherry Hill, New Jersey",
+  "descriptionZh": null,
+  "extract": "The Courier-Post is a morning daily newspaper that serves South Jersey in the Philadelphia metropolitan area. It is based in Cherry Hill, New Jersey, and serves most of Burlington, Camden, and Gloucester counties. The paper has 30,313 daily paid subscribers and 41,078 on Sunday.",
+  "categories": [
+   "1875 establishments in New Jersey",
+   "All stub articles",
+   "Articles with short description",
+   "CS1 maint: deprecated archival service",
+   "Camden County, New Jersey",
+   "Cherry Hill, New Jersey",
+   "Coordinates on Wikidata",
+   "New Jersey stubs",
+   "Newspapers established in 1875",
+   "Newspapers published in New Jersey",
+   "Newspapers published in the Northeastern United States stubs",
+   "Official website different in Wikidata and Wikipedia"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United States"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1875-01-01"
+   },
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "English"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 500,
+  "articleChars": 4440,
+  "articleTitle": "Courier-Post",
+  "wikipedia": "https://en.wikipedia.org/wiki/Courier-Post",
+  "thumbnail": null,
+  "slug": "newspaper-courier-post-q5178129",
+  "collectedAt": "2026-12-09T12:07:28.295Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "person/Q56033462",
+  "qid": "Q56033462",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Robert DeWeese",
+  "titleZh": null,
+  "description": "American painter (1920-1990)",
+  "descriptionZh": null,
+  "extract": "Robert Kennel DeWeese (1920–1990) was a Modernist artist in Montana who taught art at Montana State University and produced his own works with a focus in painting and printmaking.",
+  "categories": [
+   "1920 births",
+   "1990 deaths",
+   "20th-century American artists",
+   "American modern artists",
+   "Articles with hCards",
+   "Articles with short description",
+   "Artists from Billings, Montana",
+   "Artists from Montana",
+   "Montana State University faculty",
+   "Ohio State University College of Arts and Sciences alumni",
+   "People from Troy, Ohio",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P569",
+    "label": "date of birth",
+    "value": "1920-01-01"
+   },
+   {
+    "prop": "P19",
+    "label": "place of birth",
+    "value": "Troy"
+   },
+   {
+    "prop": "P106",
+    "label": "occupation",
+    "value": "artist"
+   },
+   {
+    "prop": "P27",
+    "label": "citizenship",
+    "value": "United States"
+   },
+   {
+    "prop": "P20",
+    "label": "place of death",
+    "value": "Billings"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 15,
+  "articleChars": 9414,
+  "articleTitle": "Bob DeWeese (artist)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bob_DeWeese_(artist)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fb/Photo_of_Bob_DeWeese_%28artist%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "person-robert-deweese-q56033462",
+  "collectedAt": "2026-12-09T12:07:29.943Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "bridge/Q4878028",
+  "qid": "Q4878028",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Beaver Creek Bridge",
+  "titleZh": null,
+  "description": "structure in Electra (vicinity), Wichita County, Texas",
+  "descriptionZh": null,
+  "extract": "Beaver Creek Bridge, also known as FM 2326 Bridge at Beaver Creek or WC2215-02-002, is a historic bridge built during 1925-1926 near Electra in Wichita County, Texas. It brings Farm-to-Market Road over Beaver Creek, connecting the Beaver Creek community with the Rock Crossing oilfield area in Wilbarger County.",
+  "categories": [
+   "1926 establishments in Texas",
+   "All Wikipedia articles written in American English",
+   "All stub articles",
+   "Articles using NRISref without a reference number",
+   "Articles with short description",
+   "Bridges completed in 1926",
+   "Buildings and structures in Wichita County, Texas",
+   "Coordinates on Wikidata",
+   "National Register of Historic Places in Wichita County, Texas",
+   "North Texas Registered Historic Place stubs",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using the Kartographer extension"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United States"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Wichita County"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "33.9058°, -98.9047°"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 16,
+  "articleChars": 3037,
+  "articleTitle": "Beaver Creek Bridge (Electra, Texas)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beaver_Creek_Bridge_(Electra,_Texas)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Beaver_Creek_Bridge.JPG/330px-Beaver_Creek_Bridge.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-beaver-creek-bridge-q4878028",
+  "collectedAt": "2026-12-09T12:07:31.583Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "book/Q88488290",
+  "qid": "Q88488290",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Chitnis Bakhar",
+  "titleZh": null,
+  "description": "Marathi language biography of Shivaji",
+  "descriptionZh": null,
+  "extract": "Shakakarte Chhatrapati Shri Shivaji Maharaj yanche Saptaprakaranatmak Charitra, better known as Chitnis Bakhar, is a Marathi language biography of Shivaji, the founder of the Maratha Empire. It was written by Malhar Ram Rao Chitnis, whose ancestor Balaji Avaji held the position of Chitnis under Shivaji.",
+  "categories": [
+   "1811 non-fiction books",
+   "19th-century Indian books",
+   "All stub articles",
+   "Articles containing Marathi-language text",
+   "Articles with short description",
+   "Bakhars",
+   "Biographies of Shivaji",
+   "Books with missing cover",
+   "Marathi-language books",
+   "Royalty book stubs",
+   "Short description matches Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "Marathi"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 3974,
+  "articleTitle": "Chitnis Bakhar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chitnis_Bakhar",
+  "thumbnail": null,
+  "slug": "book-chitnis-bakhar-q88488290",
+  "collectedAt": "2026-12-09T12:07:33.535Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "spacecraft/Q96397036",
+  "qid": "Q96397036",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "OV1-3",
+  "titleZh": null,
+  "description": "US Air Force satellite",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 1-3, was the second satellite in the OV1 series of the United States Air Force's Orbiting Vehicle program. OV1-3 was an American life science research satellite designed to measure the effects of orbital radiation on the human body. Launched 28 May 1965, the mission resulted in failure when its Atlas booster exploded two minutes after launch.",
+  "categories": [
+   "Articles with short description",
+   "Biosatellites",
+   "Military satellites",
+   "Short description matches Wikidata",
+   "Spacecraft launched in 1965"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "spacecraft"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 85,
+  "articleChars": 8187,
+  "articleTitle": "OV1-3",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV1-3",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Ov1-1.jpg/330px-Ov1-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-ov1-3-q96397036",
+  "collectedAt": "2026-12-09T12:07:35.661Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "spacecraft/Q7391781",
+  "qid": "Q7391781",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "SNAP-1",
+  "titleZh": null,
+  "description": "26386",
+  "descriptionZh": null,
+  "extract": "SNAP-1 is a British nanosatellite in low Earth orbit. The satellite was built at the Surrey Space Centre by Surrey Satellite Technology Ltd (SSTL) and members of the University of Surrey. It was launched on 28 June 2000 on board a Kosmos-3M rocket from the Plesetsk Cosmodrome in northern Russia. It shared the launch with a Russian Nadezhda search and relay spacecraft and the Chinese Tsinghua-1 microsatellite.",
+  "categories": [
+   "All Wikipedia articles written in British English",
+   "Satellites of the United Kingdom",
+   "Satellites orbiting Earth",
+   "Spacecraft launched in 2000",
+   "University of Surrey",
+   "Use British English from April 2014",
+   "Use dmy dates from April 2014"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "spacecraft"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 64,
+  "articleChars": 6356,
+  "articleTitle": "SNAP-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/SNAP-1",
+  "thumbnail": null,
+  "slug": "spacecraft-snap-1-q7391781",
+  "collectedAt": "2026-12-09T12:07:37.671Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "species/Q130400943",
+  "qid": "Q130400943",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Kentrocapros spilonotus",
+  "titleZh": null,
+  "description": "Species of fish",
+  "descriptionZh": null,
+  "extract": "Kentrocapros spilonotus, the Hawaiian basketfish, is a species of marine ray-finned fish belonging to the family Aracanidae, the temperate boxfishes or deepwater boxfishes. This species is known from two places in the Hawaiian Islands, one near Laysan and the other is the Penguin Bank.",
+  "categories": [
+   "Articles with 'species' microformats",
+   "Articles with short description",
+   "Fish described in 1905",
+   "IUCN Red List data deficient species",
+   "Kentrocapros",
+   "Short description matches Wikidata",
+   "Taxa named by Charles Henry Gilbert"
+  ],
+  "facts": [
+   {
+    "prop": "P171",
+    "label": "taxon parent",
+    "value": "Kentrocapros"
+   },
+   {
+    "prop": "P141",
+    "label": "conservation status",
+    "value": "Data Deficient"
+   },
+   {
+    "prop": "P225",
+    "label": "taxon name",
+    "value": "Kentrocapros spilonotus"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 2,
+  "articleChars": 4920,
+  "articleTitle": "Kentrocapros spilonotus",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kentrocapros_spilonotus",
+  "thumbnail": null,
+  "slug": "species-kentrocapros-spilonotus-q130400943",
+  "collectedAt": "2026-12-09T12:07:39.293Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "instrument/Q17009544",
+  "qid": "Q17009544",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "cue",
+  "titleZh": null,
+  "description": "Act of determining starting point for audio",
+  "descriptionZh": null,
+  "extract": "To cue audio is to determine the desired initial playback point in a piece of recorded music. It is a technique often used in radio broadcasting and DJing. One dictionary definition is to \"Set a piece of audio or video equipment in readiness to play .\"",
+  "categories": [
+   "Articles with short description",
+   "Audio mixing",
+   "DJing",
+   "Short description matches Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "music performance technique"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 41,
+  "articleChars": 2710,
+  "articleTitle": "Cue (audio)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cue_(audio)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/DJ_SPANGDAHLEM_AIR_BASE.jpg/330px-DJ_SPANGDAHLEM_AIR_BASE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-cue-q17009544",
+  "collectedAt": "2026-12-09T12:07:40.926Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "ship/Q5380422",
+  "qid": "Q5380422",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Enterprize Replica",
+  "titleZh": null,
+  "description": "replica of the 1829 Enterprize",
+  "descriptionZh": null,
+  "extract": "The Enterprize is a replica topsail schooner built in Melbourne, Australia. It is currently operated by a not-for-profit group for the purpose of providing the people of Melbourne with a means of experiencing nineteenth century sailing and the city's history.",
+  "categories": [
+   "All articles containing potentially dated statements",
+   "Articles containing potentially dated statements from 2023",
+   "Articles with short description",
+   "Replica ships",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "preserved watercraft"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 4859,
+  "articleTitle": "Enterprize (replica)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Enterprize_(replica)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/The_Enterprize_replica.JPG/330px-The_Enterprize_replica.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-enterprize-replica-q5380422",
+  "collectedAt": "2026-12-09T12:07:42.556Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "village/Q25696",
+  "qid": "Q25696",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Vunikavikaloa",
+  "titleZh": null,
+  "description": "village in Ra Province, Fiji",
+  "descriptionZh": null,
+  "extract": "Vunikavikaloa is a settlement on the northern coasts of the Ra Province in Viti Levu, Fiji. It consists of a few schools and a hospitals, and sporting grounds. It is situated in the district of Nalawa. The area also consists of the ancient tombs of Fijian cannibal chiefs, and pottery has been found at this time going back to 1000 BC.",
+  "categories": [
+   "All articles needing additional references",
+   "Articles needing additional references from January 2020",
+   "Articles with short description",
+   "Pages including recorded pronunciations",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using the Phonos extension",
+   "Pages with Fijian IPA",
+   "Populated places in Fiji",
+   "Ra Province",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Fiji"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Ra"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "-17.5197°, 178.2437°"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 3351,
+  "articleTitle": "Vunikavikaloa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vunikavikaloa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/VitiLevu2021OSM.png/330px-VitiLevu2021OSM.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-vunikavikaloa-q25696",
+  "collectedAt": "2026-12-09T12:07:44.190Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "book/Q102078992",
+  "qid": "Q102078992",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Atomic Frontier Days: Hanford and the American West",
+  "titleZh": null,
+  "description": "nonfiction book describing the history of the Hanford Site",
+  "descriptionZh": null,
+  "extract": "Atomic Frontier Days: Hanford and the American West is a nonfiction book describing the history of the Hanford Site. It details the history of Hanford and the neighboring Tri-Cities region during World War II and the Cold War. A review in the Journal of American History called it \"a narrative of tangled, contending motives and complex consequences that does not end happily\" and noted its writing \"with the broad view of western-regional as well as local and national concerns\" compared to other more locally-oriented works such as On the Home Front: The Cold War Legacy of the Hanford Nuclear Site, Made in Hanford: The Bomb That Changed the World and Working on the Bomb: An Oral History of WWII Hanford.",
+  "categories": [
+   "2011 non-fiction books",
+   "Articles with short description",
+   "Books about the Cold War",
+   "Cold War military history of the United States",
+   "Hanford Site",
+   "Short description matches Wikidata",
+   "University of Washington Press books"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 4207,
+  "articleTitle": "Atomic Frontier Days",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atomic_Frontier_Days",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/6c/Atomic_Frontier_Days_Book.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-atomic-frontier-days-hanford-and-the-american-west-q102078992",
+  "collectedAt": "2026-12-09T12:07:46.918Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "book/Q102079150",
+  "qid": "Q102079150",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "After Piketty",
+  "titleZh": null,
+  "description": "2017 economics essay collection edited by Boushey, DeLong, and Steinbaum",
+  "descriptionZh": null,
+  "extract": "After Piketty: The Agenda for Economics and Inequality is a 2017 collection of essays edited by the economists Heather Boushey, J. Bradford DeLong, and Marshall Steinbaum. The essays center on how to integrate inequality into economic thinking. Common themes are Thomas Piketty’s influence on academia and policy, the need for better wealth data, inequality in the United States, and the reasons for the process of wealth accumulation and rising inequality discussed by Piketty in his book Capital in the Twenty-First Century (2013). In the final entry, Piketty himself responds to the essays.",
+  "categories": [
+   "2017 in economic history",
+   "2017 non-fiction books",
+   "Articles with short description",
+   "Books about wealth distribution",
+   "French-language non-fiction books",
+   "Harvard University Press books",
+   "Short description matches Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "French"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 6670,
+  "articleTitle": "After Piketty",
+  "wikipedia": "https://en.wikipedia.org/wiki/After_Piketty",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/1d/After_Piketty.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-after-piketty-q102079150",
+  "collectedAt": "2026-12-09T12:07:48.938Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "ship/Q5427337",
+  "qid": "Q5427337",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "FV Big Valley",
+  "titleZh": null,
+  "description": "shipwrecked American boat",
+  "descriptionZh": null,
+  "extract": "F/V Big Valley was a 92-foot (28 m) crab fishing vessel. The vessel capsized and sank on January 15, 2005, in the Bering Sea in an area 70 miles (110 km) west of Saint Paul Island, Alaska. Only one member of the crew survived of the six people on board.",
+  "categories": [
+   "2005 in Alaska",
+   "Articles with short description",
+   "CS1 maint: deprecated archival service",
+   "Coordinates on Wikidata",
+   "Deadliest Catch",
+   "Fishing ships of the United States",
+   "IMO numbers",
+   "Maritime incidents in 2005",
+   "Pages using gadget WikiMiniAtlas",
+   "Ships built in Mobile, Alabama",
+   "Shipwrecks of the Alaska coast",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "ship"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 38,
+  "articleChars": 4807,
+  "articleTitle": "FV Big Valley",
+  "wikipedia": "https://en.wikipedia.org/wiki/FV_Big_Valley",
+  "thumbnail": null,
+  "slug": "ship-fv-big-valley-q5427337",
+  "collectedAt": "2026-12-09T12:07:50.577Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "castle/Q435459",
+  "qid": "Q435459",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Alte Burg (Lommersdorf)",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Alte Burg near Lommersdorf in the municipality of Blankenheim in the county of Euskirchen in the German state of North Rhine-Westphalia is a levelled mediaeval castle site.",
+  "categories": [
+   "Articles containing German-language text",
+   "Articles with short description",
+   "Buildings and structures in Euskirchen (district)",
+   "CS1 German-language sources (de)",
+   "Castles in North Rhine-Westphalia",
+   "Castles in the Eifel",
+   "Coordinates on Wikidata",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using the Kartographer extension",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Germany"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Blankenheim"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 3110,
+  "articleTitle": "Alte Burg (Lommersdorf)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alte_Burg_(Lommersdorf)",
+  "thumbnail": null,
+  "slug": "castle-alte-burg-lommersdorf-q435459",
+  "collectedAt": "2026-12-09T12:07:53.221Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "spacecraft/Q108830652",
+  "qid": "Q108830652",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "DRUMS",
+  "titleZh": null,
+  "description": "Japanese experimental satellite",
+  "descriptionZh": null,
+  "extract": "DRUMS is an experimental spacecraft that will test proximity operation near space debris. The microsatellite carries two 'mock space debris' which once deployed will be used as a target for demonstrating approach and contact.",
+  "categories": [
+   "All Wikipedia articles in need of updating",
+   "All Wikipedia articles written in American English",
+   "Articles with short description",
+   "CS1 Japanese-language sources (ja)",
+   "CS1 uses Japanese-language script (ja)",
+   "November 2021 in Japan",
+   "Satellites of Japan",
+   "Short description matches Wikidata",
+   "Space debris removal missions",
+   "Spacecraft launched in 2021",
+   "Use American English from October 2021",
+   "Use dmy dates from October 2021"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "spacecraft"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 299,
+  "articleChars": 7239,
+  "articleTitle": "DRUMS",
+  "wikipedia": "https://en.wikipedia.org/wiki/DRUMS",
+  "thumbnail": null,
+  "slug": "spacecraft-drums-q108830652",
+  "collectedAt": "2026-12-09T12:07:55.116Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "spacecraft/Q106630000",
+  "qid": "Q106630000",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "USA-197",
+  "titleZh": null,
+  "description": "32287",
+  "descriptionZh": null,
+  "extract": "USA-197, also known as DSP-23, is a missile detection satellite and part of the Defense Support Program that was launched in 2007.",
+  "categories": [
+   "All stub articles",
+   "American spacecraft stubs",
+   "Articles with short description",
+   "Early warning satellites",
+   "Short description is different from Wikidata",
+   "Spacecraft launched by Delta IV rockets",
+   "Spacecraft launched in 2007",
+   "USA satellites"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "spacecraft"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 76,
+  "articleChars": 1432,
+  "articleTitle": "USA-197",
+  "wikipedia": "https://en.wikipedia.org/wiki/USA-197",
+  "thumbnail": null,
+  "slug": "spacecraft-usa-197-q106630000",
+  "collectedAt": "2026-12-09T12:07:57.106Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "castle/Q1012433",
+  "qid": "Q1012433",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Hohennagold Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Hohennagold Castle is a ruined castle situated on a hill, the so-called Schlossberg, overlooking the Black Forest town of Nagold. The hill consists predominantly of porphyritic rock. The ruins represent a relatively well-preserved 12th-century castle. The keep behind the curtain walls, a tower in the north-western corner of the complex as well as the outer ward with half-round and angular towers, are still visible. Around the castle there appears to have been a moat.",
+  "categories": [
+   "Articles with German-language sources (de)",
+   "Articles with short description",
+   "CS1 German-language sources (de)",
+   "Castles in Calw (district)",
+   "Commons link is locally defined",
+   "Coordinates on Wikidata",
+   "Pages using gadget WikiMiniAtlas",
+   "Ruined castles in Germany",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Germany"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Nagold"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 15,
+  "articleChars": 3539,
+  "articleTitle": "Hohennagold Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hohennagold_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nagolt.jpg/330px-Nagolt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-hohennagold-castle-q1012433",
+  "collectedAt": "2026-12-09T12:07:58.980Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "newspaper/Q5176610",
+  "qid": "Q5176610",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Counsel",
+  "titleZh": null,
+  "description": "monthly Journal of the Bar of England and Wales",
+  "descriptionZh": null,
+  "extract": "Counsel is the monthly journal of the General Council of the Bar of England and Wales. As the Bar Council's own magazine, it is largely written by and for barristers. It covers issues facing the bar and legal system, in addition to profiles, conference reports, personal finance, arts reviews, chambers' announcements and the \"agony uncle\" column for lighter moments.",
+  "categories": [
+   "All articles needing additional references",
+   "All stub articles",
+   "Articles needing additional references from May 2024",
+   "Articles with short description",
+   "British law journals",
+   "Law journal stubs",
+   "LexisNexis academic journals",
+   "Short description is different from Wikidata",
+   "Use dmy dates from April 2022"
+  ],
+  "facts": [
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1985-01-01"
+   },
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "English"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 230,
+  "articleChars": 2453,
+  "articleTitle": "Counsel (journal)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Counsel_(journal)",
+  "thumbnail": null,
+  "slug": "newspaper-counsel-q5176610",
+  "collectedAt": "2026-12-09T12:08:01.485Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "newspaper/Q5181783",
+  "qid": "Q5181783",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Crain's Chicago Business",
+  "titleZh": null,
+  "description": "weekly business newspaper based in Chicago, Illinois",
+  "descriptionZh": null,
+  "extract": "Crain's Chicago Business is a weekly business newspaper in Chicago, IL. It is owned by Detroit-based Crain Communications.",
+  "categories": [
+   "1978 establishments in Illinois",
+   "All articles lacking reliable references",
+   "All articles needing additional references",
+   "All articles with a promotional tone",
+   "All articles with style issues",
+   "All articles with unsourced statements",
+   "Articles lacking reliable references from January 2015",
+   "Articles needing additional references from January 2015",
+   "Articles with a promotional tone from January 2015",
+   "Articles with multiple maintenance issues",
+   "Articles with short description",
+   "Articles with unsourced statements from January 2015"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United States"
+   },
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "English"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 500,
+  "articleChars": 25907,
+  "articleTitle": "Crain's Chicago Business",
+  "wikipedia": "https://en.wikipedia.org/wiki/Crain%27s_Chicago_Business",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/88/Crain%27s_Chicago_Business_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-crain-s-chicago-business-q5181783",
+  "collectedAt": "2026-12-09T12:08:03.404Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "person/Q6085233",
+  "qid": "Q6085233",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Iso Szajewicz",
+  "titleZh": null,
+  "description": "Polish Jewish conductor and composer",
+  "descriptionZh": null,
+  "extract": "Israel \"Iso\" Szajewicz (1910–1941) was a Polish-Jewish composer and conductor born in Kutno, Poland. His parents, Dineh and Józef Szajewicz, were Yiddish actors, on the road with a wandering Jewish theatre troupe. He was raised by his step-father, the actor Avrom Kurtz. He worked as a hairdresser and taught himself music in his young years.",
+  "categories": [
+   "1910 births",
+   "1941 deaths",
+   "20th-century Polish comedians",
+   "20th-century Polish composers",
+   "20th-century Polish conductors (music)",
+   "20th-century Polish male composers",
+   "Articles with short description",
+   "Cabaret performers",
+   "Jewish cabaret performers",
+   "Jewish composers",
+   "People from Kutno",
+   "Polish Jews who died in the Holocaust"
+  ],
+  "facts": [
+   {
+    "prop": "P569",
+    "label": "date of birth",
+    "value": "1910-01-01"
+   },
+   {
+    "prop": "P19",
+    "label": "place of birth",
+    "value": "Kutno"
+   },
+   {
+    "prop": "P106",
+    "label": "occupation",
+    "value": "musician"
+   },
+   {
+    "prop": "P27",
+    "label": "citizenship",
+    "value": "Poland"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 4650,
+  "articleTitle": "Iso Szajewicz",
+  "wikipedia": "https://en.wikipedia.org/wiki/Iso_Szajewicz",
+  "thumbnail": null,
+  "slug": "person-iso-szajewicz-q6085233",
+  "collectedAt": "2026-12-09T12:08:05.686Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "aircraft/Q2892869",
+  "qid": "Q2892869",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Beardmore W.B.1",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Beardmore W.B.1 was a British single-engine bomber biplane of World War I developed by Beardmore.",
+  "categories": [
+   "1910s British bomber aircraft",
+   "Aircraft first flown in 1917",
+   "All Wikipedia articles written in British English",
+   "Beardmore aircraft",
+   "Biplanes",
+   "Single-engined tractor aircraft",
+   "Use British English from March 2017",
+   "Use dmy dates from March 2017"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "aircraft"
+   },
+   {
+    "prop": "P176",
+    "label": "manufacturer",
+    "value": "William Beardmore and Company"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 29,
+  "articleChars": 5260,
+  "articleTitle": "Beardmore W.B.1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beardmore_W.B.1",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Beardmore_WB1.jpg/330px-Beardmore_WB1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-beardmore-w-b-1-q2892869",
+  "collectedAt": "2026-12-09T12:08:07.318Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "journal/Q26008",
+  "qid": "Q26008",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Wave Motion",
+  "titleZh": null,
+  "description": "peer-reviewed scientific journal",
+  "descriptionZh": null,
+  "extract": "Wave Motion is a peer-reviewed scientific journal published by Elsevier. It covers research on the physics of waves, with emphasis on the areas of acoustics, optics, geophysics, seismology, electromagnetic theory, solid and fluid mechanics. Original research articles on analytical, numerical and experimental aspects of wave motion are covered.",
+  "categories": [
+   "8 times per year journals",
+   "8 times per year journals (infobox)",
+   "Academic journals established in 1979",
+   "Articles with outdated impact factors from 2022",
+   "Articles with short description",
+   "Elsevier academic journals",
+   "English-language journals",
+   "Physics journals",
+   "Short description is different from Wikidata",
+   "Waves"
+  ],
+  "facts": [
+   {
+    "prop": "P123",
+    "label": "publisher",
+    "value": "Elsevier"
+   },
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "English"
+   },
+   {
+    "prop": "P236",
+    "label": "ISSN",
+    "value": "1878-433X"
+   },
+   {
+    "prop": "P495",
+    "label": "country of origin",
+    "value": "Kingdom of the Netherlands"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 30,
+  "articleChars": 3073,
+  "articleTitle": "Wave Motion (journal)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wave_Motion_(journal)",
+  "thumbnail": null,
+  "slug": "journal-wave-motion-q26008",
+  "collectedAt": "2026-12-09T12:08:08.992Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "ship/Q5420091",
+  "qid": "Q5420091",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Exeter",
+  "titleZh": null,
+  "description": "ship operated by the East India Company",
+  "descriptionZh": null,
+  "extract": "Exeter was a three-decker East Indiaman built by Perry and launched in 1792. She made eight voyages to the East Indies for the East India Company (EIC). More unusually, on separate voyages she captured a French frigate and participated in the Battle of Pulo Aura. She was sold for breaking up in 1811.",
+  "categories": [
+   "1792 ships",
+   "Age of Sail merchant ships",
+   "All Wikipedia articles written in British English",
+   "Individual sailing vessels",
+   "Merchant ships of the United Kingdom",
+   "Pages using gadget WikiMiniAtlas",
+   "Ship infoboxes without an image",
+   "Ships of the British East India Company",
+   "Use British English from December 2016",
+   "Use dmy dates from December 2016"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "ship"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1792-01-01"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 34,
+  "articleChars": 14921,
+  "articleTitle": "Exeter (1792 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Exeter_(1792_ship)",
+  "thumbnail": null,
+  "slug": "ship-exeter-q5420091",
+  "collectedAt": "2026-12-09T12:08:10.625Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "ship/Q5427104",
+  "qid": "Q5427104",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "FS-255",
+  "titleZh": null,
+  "description": "WWII Freight and Supply ship",
+  "descriptionZh": null,
+  "extract": "FS-255 was one of the U.S. Coast Guard-manned U.S. Army Freight and Supply (FS) ships of World War II.",
+  "categories": [
+   "All Wikipedia articles written in American English",
+   "Articles with short description",
+   "Design 381 coastal freighters",
+   "Ships of the United States Army",
+   "Short description matches Wikidata",
+   "Use American English from September 2026",
+   "Use dmy dates from October 2020"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "ship"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 3,
+  "articleChars": 6185,
+  "articleTitle": "FS-255",
+  "wikipedia": "https://en.wikipedia.org/wiki/FS-255",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/U.S._Army_Design_381_coastal_freighter_FP-343_underway_in_1944_%28NH_74691%29.jpg/330px-U.S._Army_Design_381_coastal_freighter_FP-343_underway_in_1944_%28NH_74691%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-fs-255-q5427104",
+  "collectedAt": "2026-12-09T12:08:12.263Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "book/Q96409477",
+  "qid": "Q96409477",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Mathematics of Chip-Firing",
+  "titleZh": null,
+  "description": "2018 mathematics text",
+  "descriptionZh": null,
+  "extract": "\nThe Mathematics of Chip-Firing is a textbook in mathematics on chip-firing games and abelian sandpile models. It was written by Caroline Klivans, and published in 2018 by the CRC Press.",
+  "categories": [
+   "2018 non-fiction books",
+   "Articles with short description",
+   "CRC Press books",
+   "Cellular automata",
+   "Critical phenomena",
+   "Graph theory",
+   "Mathematics textbooks",
+   "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 8,
+  "articleChars": 5151,
+  "articleTitle": "The Mathematics of Chip-Firing",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Mathematics_of_Chip-Firing",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/ae/The_Mathematics_of_Chip-Firing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-mathematics-of-chip-firing-q96409477",
+  "collectedAt": "2026-12-09T12:08:13.891Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "species/Q16882554",
+  "qid": "Q16882554",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Saltbush",
+  "titleZh": null,
+  "description": "vernacular plant name that most often refers to Atriplex, a genus of about 250 plants distributed worldwide",
+  "descriptionZh": null,
+  "extract": "Saltbush is a vernacular plant name that most often refers to Atriplex, a genus of about 250 plants distributed worldwide from subtropical to subarctic regions. Atriplex species are native to Australia, North and South America, and Eurasia. Many Atriplex species are halophytes and are adapted to dry environments with salty soils.",
+  "categories": [
+   "All set index articles",
+   "Articles with short description",
+   "Set index articles on plant common names",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P171",
+    "label": "taxon parent",
+    "value": "Atriplex"
+   },
+   {
+    "prop": "P225",
+    "label": "taxon name",
+    "value": "Saltbush"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 123,
+  "articleChars": 1319,
+  "articleTitle": "Saltbush",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saltbush",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Atriplex_canescens_habit.jpg/330px-Atriplex_canescens_habit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "species-saltbush-q16882554",
+  "collectedAt": "2026-12-09T12:08:15.555Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "book/Q97705412",
+  "qid": "Q97705412",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Haymarket Conspiracy",
+  "titleZh": null,
+  "description": "2012 book",
+  "descriptionZh": null,
+  "extract": "The Haymarket Conspiracy: Transatlantic Anarchist Networks is a 2012 book by historian Timothy Messer-Kruse on the Haymarket affair and the origins of American anarchism.",
+  "categories": [
+   "2012 English-language non-fiction books",
+   "2012 non-fiction books",
+   "All Wikipedia articles written in American English",
+   "All stub articles",
+   "Anarchism book stubs",
+   "Articles with short description",
+   "History books about anarchism",
+   "History books about the 19th century",
+   "History books about the United States",
+   "Short description is different from Wikidata",
+   "University of Illinois Press books",
+   "Use American English from July 2020"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 35,
+  "articleChars": 4758,
+  "articleTitle": "The Haymarket Conspiracy",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Haymarket_Conspiracy",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9b/The_Haymarket_Conspiracy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-haymarket-conspiracy-q97705412",
+  "collectedAt": "2026-12-09T12:08:17.512Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "ship/Q5427342",
+  "qid": "Q5427342",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "FV Northern Belle",
+  "titleZh": null,
+  "description": "American fishing vessel",
+  "descriptionZh": null,
+  "extract": "FV Northern Belle was a fishing vessel that sank in the Gulf of Alaska on April 20, 2010. Three of her four crew were rescued alive; her captain, Robert Royer, died before rescue teams arrived.",
+  "categories": [
+   "1979 ships",
+   "2010 in Alaska",
+   "All stub articles",
+   "Articles with short description",
+   "Coordinates on Wikidata",
+   "Fishing ships of the United States",
+   "Individual ship or boat stubs",
+   "Maritime incidents in 2010",
+   "Pages using gadget WikiMiniAtlas",
+   "Ship infoboxes without an image",
+   "Shipwrecks of the Alaska coast",
+   "Short description matches Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "ship"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 35,
+  "articleChars": 3734,
+  "articleTitle": "FV Northern Belle",
+  "wikipedia": "https://en.wikipedia.org/wiki/FV_Northern_Belle",
+  "thumbnail": null,
+  "slug": "ship-fv-northern-belle-q5427342",
+  "collectedAt": "2026-12-09T12:08:19.218Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "spacecraft/Q113148069",
+  "qid": "Q113148069",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "OV1-11",
+  "titleZh": null,
+  "description": "US Air Force satellite",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 1-11 was an American satellite launched 27 July 1967 to study a range of environmental conditions in the upper atmosphere. Part of the OV1 series of USAF satellites, using standardized designs and sent to orbit on decommissioned Atlas ICBMs to reduce development and launching costs, OV1-12 was launched with two other satellites in the series, OV1-12 and OV1-86, in the first triple launch of the program. The satellite was lost during launch when its onboard propulsion module failed.",
+  "categories": [
+   "Articles with short description",
+   "Military satellites",
+   "Short description matches Wikidata",
+   "Spacecraft launched in 1967",
+   "Spacecraft which reentered in 1972"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "spacecraft"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 68,
+  "articleChars": 8633,
+  "articleTitle": "OV1-11",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV1-11",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Ov1-1.jpg/330px-Ov1-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-ov1-11-q113148069",
+  "collectedAt": "2026-12-09T12:08:21.611Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "species/Q137588887",
+  "qid": "Q137588887",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Chromosera loreleiae",
+  "titleZh": null,
+  "description": "species of fungus",
+  "descriptionZh": null,
+  "extract": "Chromosera loreleiae is a delicate multihued yellow-pink-lilac species of mushroom. Chromosera loreleia was newly described in 2025 as a western North American species. Western North American specimens had previously been assigned to Chromosera cyanophylla, before DNA studies found them to be genetically distinct. Chromosera lorelaiae, Chromosera cyanophylla, and Chromosera lilacifolia \"form a strongly supported clade.\" The specific name honors Lorelei L. Norvell, an American mycologist who codescribed the genus Chromosera. Norvell died in 2023. Chromosera loreleia typically associates with conifer trees.",
+  "categories": [
+   "All stub articles",
+   "Articles with 'species' microformats",
+   "Articles with short description",
+   "Fungi described in 2025",
+   "Fungi of North America",
+   "Fungus species",
+   "Fungus stubs",
+   "Hygrophoraceae",
+   "Pages using interlanguage link with the wikidata parameter",
+   "Short description matches Wikidata",
+   "Taxonbars on possible non-taxon pages"
+  ],
+  "facts": [
+   {
+    "prop": "P171",
+    "label": "taxon parent",
+    "value": "Chromosera"
+   },
+   {
+    "prop": "P225",
+    "label": "taxon name",
+    "value": "Chromosera loreleiae"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 2,
+  "articleChars": 2704,
+  "articleTitle": "Chromosera loreleiae",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chromosera_loreleiae",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Chromosera_loreleiae%2C_Alpine_County%2C_Stanislaus_National_Forest%2C_US-CA%2C_US_imported_from_iNaturalist_photo_209196630.jpg/330px-Chromosera_loreleiae%2C_Alpine_County%2C_Stanislaus_National_Forest%2C_US-CA%2C_US_imported_from_iNaturalist_photo_209196630.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "species-chromosera-loreleiae-q137588887",
+  "collectedAt": "2026-12-09T12:08:23.337Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "village/Q32802",
+  "qid": "Q32802",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Stadel (Herrieden)",
+  "titleZh": null,
+  "description": "village in Germany",
+  "descriptionZh": null,
+  "extract": "Stadel bei Herrieden is a farm village of approximately 120 residents that is administratively part of the large town of Herrieden and administratively within the city/district of Ansbach. Stadel is situated in the Middle Franconia region of Bavaria, Germany. It is 2 km west of the upper Altmühl river on the main road between the small cities of Herrieden and Aurach. Stadel is about 11 km (7 mi) southwest of the city of Ansbach, 49 km southwest of the city of Nürnberg, 93 km east of Heilbronn and 143 km northwest of Munich. It is situated immediately east of the village of Stegbruck, west of the town of Aurach, north of the village of Schönau and south of the village of Hillsbach. Stadel is the seventh largest village under the town of Herrieden.",
+  "categories": [
+   "All stub articles",
+   "Ansbach (district)",
+   "Coordinates on Wikidata",
+   "Middle Franconia geography stubs",
+   "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Germany"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Herrieden"
+   },
+   {
+    "prop": "P1082",
+    "label": "population",
+    "value": "81"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "49.2286°, 10.4439°"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 1298,
+  "articleTitle": "Stadel bei Herrieden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stadel_bei_Herrieden",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Stadel_2015-03_%282%29.JPG/330px-Stadel_2015-03_%282%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-stadel-herrieden-q32802",
+  "collectedAt": "2026-12-09T12:08:25.536Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "spacecraft/Q111854315",
+  "qid": "Q111854315",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "OV3-6",
+  "titleZh": null,
+  "description": "The Air Force satellite OV3-6 was designed to measure neutral density ion composition, and electron density, as functions of latitude and time, over an altitude range of 200 to 400 km.",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 3-6, launched 5 December 1967, was the sixth and last satellite to be launched in the OV3 series of the United States Air Force's Orbiting Vehicle program. The satellite measured electron density and neutral density ion composition, as functions of latitude and time. The satellite reentered the Earth's atmosphere on 9 March 1969.",
+  "categories": [
+   "Articles with short description",
+   "Short description is different from Wikidata",
+   "Spacecraft launched in 1967",
+   "Spacecraft which reentered in 1969"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "spacecraft"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 69,
+  "articleChars": 9035,
+  "articleTitle": "OV3-6",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV3-6",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/12/OV3-1_top_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "spacecraft-ov3-6-q111854315",
+  "collectedAt": "2026-12-09T12:08:28.345Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "village/Q184505",
+  "qid": "Q184505",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Zehista",
+  "titleZh": null,
+  "description": "village in Saxony, Germany",
+  "descriptionZh": null,
+  "extract": "Zehista is a village in the municipality of Pirna in the Sächsische Schweiz-Osterzgebirge district of Saxony, Germany. It was incorporated into Pirna in 1930. The place was mentioned for the first time in 1355. It lies in the valley of the river Seidewitz, 2.5 km southwest of Pirna town centre.",
+  "categories": [
+   "1350s establishments in the Holy Roman Empire",
+   "1355 establishments in Europe",
+   "All stub articles",
+   "Coordinates on Wikidata",
+   "Pages using gadget WikiMiniAtlas",
+   "Pirna",
+   "Populated places established in the 1350s",
+   "Sächsische Schweiz-Osterzgebirge district geography stubs"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Germany"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Pirna"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "50.9403°, 13.9264°"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 879,
+  "articleTitle": "Zehista",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zehista",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Zehista_um_1860_%2801%29.jpg/330px-Zehista_um_1860_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-zehista-q184505",
+  "collectedAt": "2026-12-09T12:08:30.411Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "spacecraft/Q110722711",
+  "qid": "Q110722711",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "OV3-5",
+  "titleZh": null,
+  "description": "US Air Force satellite",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 3-5, launched 31 January 1967, was the fifth satellite to be launched in the OV3 series of the United States Air Force's Orbiting Vehicle program.",
+  "categories": [
+   "Articles with short description",
+   "Short description matches Wikidata",
+   "Spacecraft launched in 1967"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "spacecraft"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 67,
+  "articleChars": 6769,
+  "articleTitle": "OV3-5",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV3-5",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/OV3-5.jpg/330px-OV3-5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-ov3-5-q110722711",
+  "collectedAt": "2026-12-09T12:08:34.233Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "aircraft/Q2893547",
+  "qid": "Q2893547",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Bede BD-6",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Bede BD-6 is a single-seat light aircraft first flown in the United States in 1974. Similar in design to the Bede BD-4, it is a high-wing cantilever monoplane of conventional configuration. The BD-6 is marketed as a kit homebuilt.",
+  "categories": [
+   "1970s United States civil utility aircraft",
+   "Aircraft first flown in 1974",
+   "Bede aircraft",
+   "High-wing aircraft",
+   "Homebuilt aircraft",
+   "Single-engined tractor aircraft"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "aircraft"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 30,
+  "articleChars": 3434,
+  "articleTitle": "Bede BD-6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bede_BD-6",
+  "thumbnail": null,
+  "slug": "aircraft-bede-bd-6-q2893547",
+  "collectedAt": "2026-12-09T12:08:35.863Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "journal/Q26025",
+  "qid": "Q26025",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Journal of Computational Acoustics",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "The Journal of Theoretical and Computational Acoustics is a triannual scientific journal in the field of computational acoustics, covering ocean, seismo- and aeroacoustics, as well as computational methods and supercomputing. It was established in 1993 as the Journal of Computational Acoustics and is published by World Scientific Publishing. It obtained its current name in 2018.",
+  "categories": [
+   "Academic journals established in 1993",
+   "Acoustics journals",
+   "Acoustics stubs",
+   "All articles needing additional references",
+   "All articles with unsourced statements",
+   "All stub articles",
+   "Articles needing additional references from June 2025",
+   "Articles with outdated impact factors from 2021",
+   "Articles with short description",
+   "Articles with unsourced statements from June 2025",
+   "English-language journals",
+   "Physics journal stubs"
+  ],
+  "facts": [
+   {
+    "prop": "P123",
+    "label": "publisher",
+    "value": "World Scientific"
+   },
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "English"
+   },
+   {
+    "prop": "P236",
+    "label": "ISSN",
+    "value": "0218-396X"
+   },
+   {
+    "prop": "P495",
+    "label": "country of origin",
+    "value": "Singapore"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 16,
+  "articleChars": 2023,
+  "articleTitle": "Journal of Theoretical and Computational Acoustics",
+  "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Theoretical_and_Computational_Acoustics",
+  "thumbnail": null,
+  "slug": "journal-journal-of-computational-acoustics-q26025",
+  "collectedAt": "2026-12-09T12:08:37.907Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "ship/Q5421079",
+  "qid": "Q5421079",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Experiment",
+  "titleZh": null,
+  "description": "a ship launched in 1798 at Stockton-on-Tees, England.",
+  "descriptionZh": null,
+  "extract": "Experiment was launched in 1798 at Stockton-on-Tees, England. Between late 1800 and 1802 she made a voyage to India for the British East India Company (EIC). In 1803 she transported convicts to Port Jackson. In 1805, on her way home the French captured her, but the British recaptured her. In 1808 she became a West Indiaman. Still, in 1818 or so she sailed out to India. Experiment was condemned at Batavia in 1818 and sold there in 1819 for breaking up.",
+  "categories": [
+   "1798 ships",
+   "Age of Sail merchant ships",
+   "All Wikipedia articles written in British English",
+   "Captured ships",
+   "Convict ships to New South Wales",
+   "Merchant ships of the United Kingdom",
+   "Pages using gadget WikiMiniAtlas",
+   "Ship infoboxes without an image",
+   "Ships built on the River Tees",
+   "Ships of the British East India Company",
+   "Use British English from December 2016",
+   "Use dmy dates from December 2016"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "ship"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1798-01-01"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 13,
+  "articleChars": 11359,
+  "articleTitle": "Experiment (1798 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Experiment_(1798_ship)",
+  "thumbnail": null,
+  "slug": "ship-experiment-q5421079",
+  "collectedAt": "2026-12-09T12:08:39.549Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "instrument/Q116986915",
+  "qid": "Q116986915",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Orba",
+  "titleZh": null,
+  "description": "crowdfunded electronic musical instrument",
+  "descriptionZh": null,
+  "extract": "Orba is an electronic musical instrument developed by the American music technology company Artiphon. It is a small synthesiser released in 2020 via a successful Kickstarter campaign. Orba has been used as a tool for musical education in various capacities.",
+  "categories": [
+   "Articles with short description",
+   "Digital synthesizers",
+   "Electronic musical instruments",
+   "Kickstarter projects",
+   "Music education in the United States",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "musical instrument"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 8849,
+  "articleTitle": "Orba (instrument)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Orba_(instrument)",
+  "thumbnail": null,
+  "slug": "instrument-orba-q116986915",
+  "collectedAt": "2026-12-09T12:08:41.788Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "instrument/Q124607368",
+  "qid": "Q124607368",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Surando",
+  "titleZh": null,
+  "description": "musical instrument from south Asia",
+  "descriptionZh": null,
+  "extract": "The Surando is an ancient traditional Sindhi musical instrument. It is played by musicians in Sindh, Kutch, Rajasthan, and Balochistan. The term \"Surando\" is derived from the Persian word \"Surayindah,\" meaning \"producer of tunes.\"",
+  "categories": [
+   "All articles lacking sources containing significant coverage",
+   "All articles needing additional references",
+   "All stub articles",
+   "Articles lacking sources containing significant coverage from June 2024",
+   "Articles needing additional references from June 2024",
+   "Articles with multiple maintenance issues",
+   "Articles with short description",
+   "Folk instruments of Sindh",
+   "Musical instrument stubs",
+   "Short description matches Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "musical instrument"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 7,
+  "articleChars": 2371,
+  "articleTitle": "Surando",
+  "wikipedia": "https://en.wikipedia.org/wiki/Surando",
+  "thumbnail": null,
+  "slug": "instrument-surando-q124607368",
+  "collectedAt": "2026-12-09T12:08:43.434Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "newspaper/Q5173430",
+  "qid": "Q5173430",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Corvallis Gazette-Times",
+  "titleZh": null,
+  "description": "newspaper in Corvallis, Oregon",
+  "descriptionZh": null,
+  "extract": "The Corvallis Gazette-Times is a daily newspaper for Corvallis, Oregon, United States. The newspaper, along with its sister publication, the Albany Democrat-Herald of neighboring Albany, Oregon, is owned by Lee Enterprises of Davenport, Iowa.",
+  "categories": [
+   "1863 establishments in Oregon",
+   "Articles with short description",
+   "Companies based in Corvallis, Oregon",
+   "Coordinates on Wikidata",
+   "Daily newspapers published in the United States",
+   "Lee Enterprises publications",
+   "Newspapers established in 1863",
+   "Newspapers published in Oregon",
+   "Oregon Newspaper Publishers Association",
+   "Pages using gadget WikiMiniAtlas",
+   "Short description is different from Wikidata",
+   "Use mdy dates from February 2025"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United States"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1863-01-01"
+   },
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "English"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 472,
+  "articleChars": 15425,
+  "articleTitle": "Corvallis Gazette-Times",
+  "wikipedia": "https://en.wikipedia.org/wiki/Corvallis_Gazette-Times",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/47/Corvallis_Gazette-Times_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-corvallis-gazette-times-q5173430",
+  "collectedAt": "2026-12-09T12:08:45.682Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "journal/Q26150",
+  "qid": "Q26150",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "European Physical Journal C",
+  "titleZh": "欧洲物理学杂志C辑",
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "The European Physical Journal C (EPJ C) is a biweekly peer-reviewed, scientific journal covering theoretical and experimental physics. It is part of the SCOAP3 initiative since 2014, after which articles are accessible via open access.",
+  "categories": [
+   "Academic journals established in 1998",
+   "All stub articles",
+   "Articles with outdated impact factors from 2021",
+   "Articles with short description",
+   "EDP Sciences academic journals",
+   "English-language journals",
+   "Particle physics journals",
+   "Particle physics stubs",
+   "Physics journal stubs",
+   "Physics journals",
+   "Semi-monthly journals",
+   "Semi-monthly journals (infobox)"
+  ],
+  "facts": [
+   {
+    "prop": "P123",
+    "label": "publisher",
+    "value": "SpringerOpen"
+   },
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "English"
+   },
+   {
+    "prop": "P236",
+    "label": "ISSN",
+    "value": "1434-6052"
+   },
+   {
+    "prop": "P495",
+    "label": "country of origin",
+    "value": "Germany"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 78,
+  "articleChars": 1524,
+  "articleTitle": "European Physical Journal C",
+  "wikipedia": "https://en.wikipedia.org/wiki/European_Physical_Journal_C",
+  "thumbnail": null,
+  "slug": "journal-european-physical-journal-c-q26150",
+  "collectedAt": "2026-12-09T12:08:47.344Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "village/Q25694",
+  "qid": "Q25694",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Koro-ni-O",
+  "titleZh": null,
+  "description": "village in Fiji",
+  "descriptionZh": null,
+  "extract": "Koro-ni-O is a village in Fiji, noted as the centre of the country's hydroelectric industry. The Monasavu Dam hydroelectric scheme, built between 1978 and 1983, features an 82-meter high earthen dam on the Nanuka River. A 5.4-kilometer long tunnel joins the Wailoa River Power Station to the dam, 625 meters above. At F$234 million, it was the most expensive project ever initiated by the Fijian government. The river has an accompanying lake, one of two in Fiji.",
+  "categories": [
+   "All articles needing additional references",
+   "All stub articles",
+   "Articles needing additional references from January 2026",
+   "Articles with short description",
+   "Ba Province",
+   "Fiji geography stubs",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages with Fijian IPA",
+   "Populated places in Fiji",
+   "Short description is different from Wikidata",
+   "Short description matches Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Fiji"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Ba"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "-17.7333°, 178.0167°"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 2880,
+  "articleTitle": "Koro-ni-O",
+  "wikipedia": "https://en.wikipedia.org/wiki/Koro-ni-O",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/VitiLevu2021OSM.png/330px-VitiLevu2021OSM.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-koro-ni-o-q25694",
+  "collectedAt": "2026-12-09T12:08:49.888Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "species/Q141965218",
+  "qid": "Q141965218",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Pelagella felis",
+  "titleZh": null,
+  "description": "species of mollusc",
+  "descriptionZh": null,
+  "extract": "Pelagella felis is a species of sea slug, a dorid nudibranch, a marine gastropod mollusc in the family Goniodorididae.",
+  "categories": [
+   "Articles with 'species' microformats",
+   "Articles with short description",
+   "Commons category link from Wikidata",
+   "Gastropods described in 1949",
+   "Goniodorididae",
+   "Short description is different from Wikidata",
+   "Taxa named by Kikutaro Baba",
+   "Taxonbars on possible non-taxon pages",
+   "Taxonbars with multiple manual Wikidata items"
+  ],
+  "facts": [
+   {
+    "prop": "P171",
+    "label": "taxon parent",
+    "value": "Pelagella"
+   },
+   {
+    "prop": "P225",
+    "label": "taxon name",
+    "value": "Pelagella felis"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 2373,
+  "articleTitle": "Pelagella felis",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pelagella_felis",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/24/Goniodoris_felis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "species-pelagella-felis-q141965218",
+  "collectedAt": "2026-12-09T12:08:51.520Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "species/Q116274968",
+  "qid": "Q116274968",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Norfolk Island rail",
+  "titleZh": null,
+  "description": "extinct species of bird",
+  "descriptionZh": null,
+  "extract": "The Norfolk Island rail is an extinct species of bird that lived on Norfolk Island in Australia. It was first identified by an illustration from the Album of Watercolour Drawings of Australian Natural History. It has not been officially described as a species by science.",
+  "categories": [
+   "All stub articles",
+   "Articles with 'species' microformats",
+   "Articles with short description",
+   "Automatic taxoboxes using manual parameters",
+   "Extinct birds of Norfolk Island",
+   "Gallirallus",
+   "Gruiformes stubs",
+   "Short description is different from Wikidata",
+   "Taxonbars on possible non-taxon pages",
+   "Taxonbars without primary Wikidata taxon IDs",
+   "Undescribed vertebrate species"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 2659,
+  "articleTitle": "Norfolk Island rail",
+  "wikipedia": "https://en.wikipedia.org/wiki/Norfolk_Island_rail",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Gallirallus.sp.norfolk.awda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "species-norfolk-island-rail-q116274968",
+  "collectedAt": "2026-12-09T12:08:53.172Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "newspaper/Q5173173",
+  "qid": "Q5173173",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Corsicana Daily Sun",
+  "titleZh": "科西嘉纳晨报",
+  "description": "newspaper in Corsicana, Texas",
+  "descriptionZh": null,
+  "extract": "The Corsicana Daily Sun is a morning daily newspaper published in Corsicana, Texas, covering Navarro County. It is now published two days a week. It is owned by Community Newspaper Holdings Inc.",
+  "categories": [
+   "1895 establishments in Texas",
+   "All stub articles",
+   "Articles with short description",
+   "CNHI newspapers",
+   "Daily newspapers published in Texas",
+   "Navarro County, Texas",
+   "Newspapers established in 1895",
+   "Newspapers published in Texas stubs",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United States"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1895-01-01"
+   },
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "English"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 204,
+  "articleChars": 2060,
+  "articleTitle": "Corsicana Daily Sun",
+  "wikipedia": "https://en.wikipedia.org/wiki/Corsicana_Daily_Sun",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Corsicana_September_2017_14_%28Corsicana_Daily_Sun%29.jpg/330px-Corsicana_September_2017_14_%28Corsicana_Daily_Sun%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-corsicana-daily-sun-q5173173",
+  "collectedAt": "2026-12-09T12:08:55.094Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "person/Q5210541",
+  "qid": "Q5210541",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Dale Marshall",
+  "titleZh": null,
+  "description": "Barbados lawyer and politician",
+  "descriptionZh": null,
+  "extract": "Dale Dermot Marshall SC is the Attorney General and Minister of Legal Affairs in Barbados.",
+  "categories": [
+   "1963 births",
+   "Articles with short description",
+   "Attorneys-general of Barbados",
+   "Barbadian Queen's Counsel",
+   "Barbados Labour Party politicians",
+   "Living people",
+   "Members of the Senate of Barbados",
+   "Short description matches Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P569",
+    "label": "date of birth",
+    "value": "1963-11-25"
+   },
+   {
+    "prop": "P106",
+    "label": "occupation",
+    "value": "politician"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 27,
+  "articleChars": 3792,
+  "articleTitle": "Dale Marshall (politician)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dale_Marshall_(politician)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/AG_Dale_Marshall_%28cropped%29.jpg/330px-AG_Dale_Marshall_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-dale-marshall-q5210541",
+  "collectedAt": "2026-12-09T12:08:56.862Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "compound/Q16307173",
+  "qid": "Q16307173",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "unhexseptium",
+  "titleZh": null,
+  "description": "hypothetical chemical element with the atomic number 167",
+  "descriptionZh": null,
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+   "Hypothetical chemical elements",
+   "Printworthy redirects",
+   "Redirects connected to a Wikidata item",
+   "Redirects from subtopics",
+   "Redirects with possibilities"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "hypothetical chemical element"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 65,
+  "articleChars": 212,
+  "articleTitle": "Unhexseptium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unhexseptium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-unhexseptium-q16307173",
+  "collectedAt": "2026-12-09T12:08:58.539Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "compound/Q16307178",
+  "qid": "Q16307178",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "unhexpentium",
+  "titleZh": null,
+  "description": "hypothetical chemical element with the atomic number 165",
+  "descriptionZh": null,
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+   "Hypothetical chemical elements",
+   "Printworthy redirects",
+   "Redirects connected to a Wikidata item",
+   "Redirects from subtopics",
+   "Redirects with possibilities"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "chemical element"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 59,
+  "articleChars": 212,
+  "articleTitle": "Unhexpentium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unhexpentium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-unhexpentium-q16307178",
+  "collectedAt": "2026-12-09T12:09:00.403Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "organisation/Q125870",
+  "qid": "Q125870",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Swordsmen and Sorcerers' Guild of America",
+  "titleZh": null,
+  "description": "the name of a literary group of American fantasy authors",
+  "descriptionZh": null,
+  "extract": "The Swordsmen and Sorcerers' Guild of America or SAGA was an informal group of American fantasy authors active from the 1960s through the 1980s, noted for their contributions to the \"Sword and Sorcery\" kind of heroic fantasy, itself a subgenre of fantasy. When it developed a serious purpose that was to promote the popularity and respectability of Sword and Sorcery fiction.",
+  "categories": [
+   "1960s establishments in the United States",
+   "1980s disestablishments in the United States",
+   "All articles needing additional references",
+   "All articles with unsourced statements",
+   "Articles needing additional references from April 2013",
+   "Articles with short description",
+   "Articles with unsourced statements from April 2013",
+   "Arts organizations disestablished in the 20th century",
+   "Arts organizations established in the 1960s",
+   "Defunct organizations based in the United States",
+   "Science fiction organizations",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United States"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 41,
+  "articleChars": 9152,
+  "articleTitle": "Swordsmen and Sorcerers' Guild of America",
+  "wikipedia": "https://en.wikipedia.org/wiki/Swordsmen_and_Sorcerers%27_Guild_of_America",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/24/Flashing_Swords_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-swordsmen-and-sorcerers-guild-of-america-q125870",
+  "collectedAt": "2026-12-09T12:09:02.071Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "building/Q130344",
+  "qid": "Q130344",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Casas a la malicia",
+  "titleZh": null,
+  "description": "building in Madrid, Spain",
+  "descriptionZh": null,
+  "extract": "Casas a la malicia, also called casas de difícil/incómoda partición are a form of residential architecture built in Madrid from the 16th to 18th centuries using techniques to avoid housing royal officials as legally required under the Regalía de aposento.",
+  "categories": [
+   "Architecture of Madrid",
+   "Articles with short description",
+   "History of Madrid",
+   "Short description is different from Wikidata",
+   "Wikipedia articles needing clarification from September 2022"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Spain"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Madrid"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 3485,
+  "articleTitle": "Casas a la malicia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Casas_a_la_malicia",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Casa_a_la_malicia%2C_calle_Redondilla.jpg/330px-Casa_a_la_malicia%2C_calle_Redondilla.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-casas-a-la-malicia-q130344",
+  "collectedAt": "2026-12-09T12:09:04.106Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "book/Q85807408",
+  "qid": "Q85807408",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Happy Day",
+  "titleZh": null,
+  "description": "1949 Caldecott picture book",
+  "descriptionZh": null,
+  "extract": "The Happy Day is a 1949 picture book written by Ruth Krauss and illustrated by Marc Simont. In the book woodland creatures awake to find that it is spring. The book was a recipient of a 1949 Caldecott Honor for its illustrations.",
+  "categories": [
+   "1949 children's books",
+   "All articles needing additional references",
+   "All stub articles",
+   "American picture books",
+   "Articles needing additional references from August 2024",
+   "Articles with short description",
+   "Caldecott Honor–winning works",
+   "Children's books about animals",
+   "Harper & Brothers books",
+   "Picture book stubs",
+   "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 7,
+  "articleChars": 1499,
+  "articleTitle": "The Happy Day (picture book)",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Happy_Day_(picture_book)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/39/The_Happy_Day_%28picture_book%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-happy-day-q85807408",
+  "collectedAt": "2026-12-09T12:09:06.058Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "aircraft/Q2893549",
+  "qid": "Q2893549",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Bede BD-8",
+  "titleZh": null,
+  "description": "American aerobatics aircraft",
+  "descriptionZh": null,
+  "extract": "The Bede BD-8 was an aerobatics aircraft developed in the United States in the mid-1970s. It was a low-wing, single-seat monoplane of conventional configuration, albeit very short-coupled, and of all-metal construction. The single prototype was under construction by Jim Bede when his company, Bede Aircraft, faced bankruptcy in 1977. The incomplete BD-8 was purchased by Mike Huffman, who completed its construction in 1980. It first flew on May 14, 1980.",
+  "categories": [
+   "1980s United States sport aircraft",
+   "Aircraft first flown in 1980",
+   "Bede aircraft",
+   "Homebuilt aircraft",
+   "Low-wing aircraft",
+   "Single-engined tractor aircraft"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "aircraft"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 32,
+  "articleChars": 2742,
+  "articleTitle": "Bede BD-8",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bede_BD-8",
+  "thumbnail": null,
+  "slug": "aircraft-bede-bd-8-q2893549",
+  "collectedAt": "2026-12-09T12:09:07.734Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "instrument/Q134376481",
+  "qid": "Q134376481",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Mi.Mu Gloves",
+  "titleZh": null,
+  "description": "musical instrument",
+  "descriptionZh": null,
+  "extract": "Mi.Mu Gloves are a wearable musical instrument designed to enable musicians to control sound and music through hand and finger gestures. The gloves were developed by British musician Imogen Heap and her team, aiming to create an innovative way of interacting with music technology during live performances and music composition.",
+  "categories": [
+   "All articles needing additional references",
+   "All articles with dead external links",
+   "Articles needing additional references from April 2025",
+   "Articles with dead external links from September 2025",
+   "Articles with short description",
+   "Electronic musical instruments",
+   "Musical instruments invented in the 2010s",
+   "Official website not in Wikidata",
+   "Short description matches Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "musical instrument"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 27,
+  "articleChars": 3655,
+  "articleTitle": "Mi.Mu Gloves",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mi.Mu_Gloves",
+  "thumbnail": null,
+  "slug": "instrument-mi-mu-gloves-q134376481",
+  "collectedAt": "2026-12-09T12:09:09.835Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "aircraft/Q3644112",
+  "qid": "Q3644112",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Breda A.1",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Breda A.1 was a touring aircraft developed in Italy in 1924.",
+  "categories": [
+   "1920s Italian civil trainer aircraft",
+   "1920s aircraft stubs",
+   "Aircraft first flown in 1924",
+   "All stub articles",
+   "Articles with short description",
+   "Biplanes",
+   "Breda aircraft",
+   "CS1 Russian-language sources (ru)",
+   "Short description is different from Wikidata",
+   "Single-engined tractor aircraft"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "aircraft"
+   },
+   {
+    "prop": "P176",
+    "label": "manufacturer",
+    "value": "Breda"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 37,
+  "articleChars": 4311,
+  "articleTitle": "Breda A.1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Breda_A.1",
+  "thumbnail": null,
+  "slug": "aircraft-breda-a-1-q3644112",
+  "collectedAt": "2026-12-09T12:09:11.486Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "aircraft/Q3400171",
+  "qid": "Q3400171",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Dalby Pouchel",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Pouchel is a single-seat ultralight aircraft designed by Daniel Dalby and produced by APEV. The aircraft was designed for amateur construction and first flown in 1999.",
+  "categories": [
+   "APEV aircraft",
+   "Aircraft first flown in 1999",
+   "Homebuilt aircraft",
+   "Single-engined tractor aircraft",
+   "Tandem-wing aircraft"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "aircraft"
+   },
+   {
+    "prop": "P176",
+    "label": "manufacturer",
+    "value": "APEV"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 13,
+  "articleChars": 6399,
+  "articleTitle": "Dalby Pouchel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dalby_Pouchel",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow_pouchel.jpg/330px-Snow_pouchel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-dalby-pouchel-q3400171",
+  "collectedAt": "2026-12-09T12:09:13.117Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "film/Q4815",
+  "qid": "Q4815",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Percy's Progress",
+  "titleZh": "喜迎春",
+  "description": "1974 film directed by Ralph Thomas",
+  "descriptionZh": null,
+  "extract": "Percy's Progress is a 1974 British comedy film directed by Ralph Thomas and starring Leigh Lawson, Elke Sommer, Denholm Elliott, Judy Geeson and Harry H. Corbett. It was written by Sid Colin, Harry H. Corbett and Ian La Frenais. The film is a sequel to Percy (1971).",
+  "categories": [
+   "1974 British films",
+   "1974 English-language films",
+   "1974 films",
+   "1974 sex comedy films",
+   "All Wikipedia articles written in British English",
+   "All articles lacking reliable references",
+   "Articles lacking reliable references from December 2023",
+   "Articles with short description",
+   "British comedy films",
+   "British sequel films",
+   "British sex comedy films",
+   "English-language sex comedy films"
+  ],
+  "facts": [
+   {
+    "prop": "P57",
+    "label": "director",
+    "value": "Ralph Thomas"
+   },
+   {
+    "prop": "P577",
+    "label": "date of publication",
+    "value": "1974-01-01"
+   },
+   {
+    "prop": "P161",
+    "label": "cast member",
+    "value": "Marianne Stone"
+   },
+   {
+    "prop": "P2047",
+    "label": "duration",
+    "value": "90"
+   }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 148,
+  "articleChars": 9576,
+  "articleTitle": "Percy's Progress",
+  "wikipedia": "https://en.wikipedia.org/wiki/Percy%27s_Progress",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/bc/Percy%27s_Progress_%281974%29_Film_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-percy-s-progress-q4815",
+  "collectedAt": "2026-12-09T12:09:15.025Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "aircraft/Q2893545",
+  "qid": "Q2893545",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Bede BD-2",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Bede BD-2 was an American experimental powered sailplane designed by Jim Bede to attempt an unrefuelled round-the-world flight.",
+  "categories": [
+   "1960s United States experimental aircraft",
+   "Aircraft first flown in 1967",
+   "Bede aircraft",
+   "Mid-wing aircraft",
+   "Single-engined tractor aircraft"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "aircraft"
+   },
+   {
+    "prop": "P176",
+    "label": "manufacturer",
+    "value": "Bede Aircraft"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 36,
+  "articleChars": 7315,
+  "articleTitle": "Bede BD-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bede_BD-2",
+  "thumbnail": null,
+  "slug": "aircraft-bede-bd-2-q2893545",
+  "collectedAt": "2026-12-09T12:09:16.661Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "compound/Q19599218",
+  "qid": "Q19599218",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "unhexennium",
+  "titleZh": null,
+  "description": "hypothetical chemical element with the atomic number 169",
+  "descriptionZh": null,
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+   "Hypothetical chemical elements",
+   "Printworthy redirects",
+   "Redirects connected to a Wikidata item",
+   "Redirects from subtopics",
+   "Redirects with possibilities"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "hypothetical chemical element"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 64,
+  "articleChars": 212,
+  "articleTitle": "Unhexennium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unhexennium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-unhexennium-q19599218",
+  "collectedAt": "2026-12-09T12:09:18.676Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "aircraft/Q2874279",
+  "qid": "Q2874279",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Aviastroitel AC-7M",
+  "titleZh": null,
+  "description": "Russian motorglider",
+  "descriptionZh": null,
+  "extract": "The Aviastroitel AC-7M is a Russian mid-wing, T-tailed, two-seats in side-by-side configuration motor glider that was designed by Vladimir Egorovich Fedorov and produced by Aviastroitel, now Glider Air Craft.",
+  "categories": [
+   "2000s Russian sailplanes",
+   "Aircraft first flown in 2005",
+   "Aircraft with fixed quad landing gear",
+   "All Wikipedia articles written in American English",
+   "Articles with short description",
+   "Aviastroitel aircraft",
+   "Mid-wing aircraft",
+   "Motor gliders",
+   "Short description matches Wikidata",
+   "Single-engined piston aircraft",
+   "Single-engined pusher aircraft",
+   "T-tail aircraft"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "aircraft"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 18,
+  "articleChars": 8517,
+  "articleTitle": "Aviastroitel AC-7M",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aviastroitel_AC-7M",
+  "thumbnail": null,
+  "slug": "aircraft-aviastroitel-ac-7m-q2874279",
+  "collectedAt": "2026-12-09T12:09:20.299Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "organisation/Q190835",
+  "qid": "Q190835",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Zentralverband Elektrotechnik- und Elektronikindustrie",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "ZVEI e. V., the German Electrical and Electronic Manufacturers' Association, represents the economic, technological and environmental interests of the German electrical and digital industry. With 910,400 employees across Germany and a total turnover of 242 billion euros, the electrical industry is the second largest industrial sector in Germany - behind mechanical engineering. With an additional 811,000 employees abroad, its value creation is highly globally networked (2021). In 2023, the industry spent 22.1 billion euros on research and development and nine billion euros on investments.",
+  "categories": [
+   "1918 establishments",
+   "Articles with short description",
+   "Automation organizations",
+   "Business organisations based in Germany",
+   "CS1 German-language sources (de)",
+   "Electrical engineering organizations",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Germany"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1918-01-01"
+   },
+   {
+    "prop": "P159",
+    "label": "headquarters",
+    "value": "Frankfurt"
+   },
+   {
+    "prop": "P463",
+    "label": "member of",
+    "value": "Bundesverband der Deutschen Industrie"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 6845,
+  "articleTitle": "Association of the Electrical and Digital Industry",
+  "wikipedia": "https://en.wikipedia.org/wiki/Association_of_the_Electrical_and_Digital_Industry",
+  "thumbnail": null,
+  "slug": "organisation-zentralverband-elektrotechnik-und-elektronikindustrie-q190835",
+  "collectedAt": "2026-12-09T12:09:22.239Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "newspaper/Q5175514",
+  "qid": "Q5175514",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Cottage Grove Sentinel",
+  "titleZh": null,
+  "description": "newspaper in Cottage Grove, Oregon",
+  "descriptionZh": null,
+  "extract": "The Cottage Grove Sentinel is a weekly newspaper serving the city of Cottage Grove, Oregon, United States. It was established in 1889 and is published on Wednesdays with a circulation of 2,829.",
+  "categories": [
+   "1889 establishments in Oregon",
+   "Articles with short description",
+   "Cottage Grove, Oregon",
+   "Newspapers established in 1889",
+   "Newspapers published in Oregon",
+   "Oregon Newspaper Publishers Association",
+   "Short description is different from Wikidata",
+   "Use mdy dates from February 2025",
+   "Weekly newspapers published in the United States"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United States"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1889-01-01"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 115,
+  "articleChars": 8244,
+  "articleTitle": "Cottage Grove Sentinel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cottage_Grove_Sentinel",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/ab/Cottage_Grove_Sentinel_front_page.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-cottage-grove-sentinel-q5175514",
+  "collectedAt": "2026-12-09T12:09:23.883Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "village/Q25723",
+  "qid": "Q25723",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Viseisei",
+  "titleZh": "维塞塞",
+  "description": "village in Fiji",
+  "descriptionZh": null,
+  "extract": "Viseisei is a village at Vuda Point on the west coast of Viti Levu island, in Ba Province of Fiji.",
+  "categories": [
+   "All stub articles",
+   "Articles with short description",
+   "Ba Province",
+   "Fiji geography stubs",
+   "Pages including recorded pronunciations",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using the Phonos extension",
+   "Pages with Fijian IPA",
+   "Populated places in Fiji",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Fiji"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Ba"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "-17.6832°, 177.3832°"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 21,
+  "articleChars": 2808,
+  "articleTitle": "Viseisei",
+  "wikipedia": "https://en.wikipedia.org/wiki/Viseisei",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/VitiLevu2021OSM.png/330px-VitiLevu2021OSM.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-viseisei-q25723",
+  "collectedAt": "2026-12-09T12:09:25.603Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "aircraft/Q1428738",
+  "qid": "Q1428738",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Flightstar",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Flightstar is a large family of single and two-seat, high wing, single engined kit aircraft that was produced by Flightstar Sportplanes of South Woodstock, Connecticut. In 2009 the rights, tooling and parts inventory were sold to Yuneec International of China when Flightstar Sportplanes' business was wound up.",
+  "categories": [
+   "1980s United States ultralight aircraft",
+   "Aircraft first flown in 1987",
+   "Aircraft with fixed tricycle landing gear",
+   "Articles with short description",
+   "Commons category link is on Wikidata",
+   "Electric aircraft",
+   "Flightstar aircraft",
+   "High-wing aircraft",
+   "Short description matches Wikidata",
+   "Single-engined piston aircraft",
+   "Single-engined tractor aircraft",
+   "Yuneec aircraft"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "aircraft"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 49,
+  "articleChars": 13861,
+  "articleTitle": "Flightstar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Flightstar",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/EAA_Flightstar_FS-IISL.jpg/330px-EAA_Flightstar_FS-IISL.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-flightstar-q1428738",
+  "collectedAt": "2026-12-09T12:09:27.529Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "video-game/Q88273",
+  "qid": "Q88273",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "A-Jax",
+  "titleZh": "A-JAX (遊戲)",
+  "description": "1987 video game",
+  "descriptionZh": null,
+  "extract": "A-Jax is a vertically scrolling shooter developed and published by Konami. It was released in 1987 in Japan as an arcade video game. Imagine Software ported the game to the ZX Spectrum, Amstrad CPC, and Commodore 64, publishing the game in Europe as Typhoon.",
+  "categories": [
+   "1987 video games",
+   "All articles needing additional references",
+   "All articles to be expanded",
+   "Amstrad CPC games",
+   "Arcade Archives games",
+   "Arcade video games",
+   "Articles containing Japanese-language text",
+   "Articles needing additional references from November 2020",
+   "Articles to be expanded from August 2025",
+   "Articles using Infobox video game using locally defined parameters",
+   "Articles using Wikidata infoboxes with locally defined images",
+   "Articles with short description"
+  ],
+  "facts": [
+   {
+    "prop": "P178",
+    "label": "developer",
+    "value": "Konami"
+   },
+   {
+    "prop": "P577",
+    "label": "date of publication",
+    "value": "1987-01-01"
+   },
+   {
+    "prop": "P400",
+    "label": "platform",
+    "value": "DOS"
+   },
+   {
+    "prop": "P136",
+    "label": "genre",
+    "value": "shooter game"
+   }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 16,
+  "articleChars": 5712,
+  "articleTitle": "A-Jax (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/A-Jax_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/6c/A_Jax_Flyer.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-a-jax-q88273",
+  "collectedAt": "2026-12-09T12:09:29.226Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "species/Q102346183",
+  "qid": "Q102346183",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Poison ivy",
+  "titleZh": null,
+  "description": "three species of allergenic plants in the genus Toxicodendron which is native to East Asia and North America",
+  "descriptionZh": null,
+  "extract": "Poison ivy is a type of allergenic plant in the genus Toxicodendron, which is native to East Asia and North America. Formerly considered a single species, Toxicodendron radicans, poison ivies are now generally treated as a complex of three separate species: T. radicans, T. rydbergii, and T. orientale. They are variable in appearance and habit, and despite its common name, poison ivy is not an ivy, but rather a member of the cashew and pistachio family (Anacardiaceae).",
+  "categories": [
+   "All articles lacking reliable references",
+   "All articles with unsourced statements",
+   "Articles lacking reliable references from September 2026",
+   "Articles with short description",
+   "Articles with unsourced statements from October 2023",
+   "Plant common names",
+   "Short description is different from Wikidata",
+   "Toxicodendron"
+  ],
+  "facts": [
+   {
+    "prop": "P171",
+    "label": "taxon parent",
+    "value": "Toxicodendron"
+   },
+   {
+    "prop": "P225",
+    "label": "taxon name",
+    "value": "Toxicodendron orientale"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 409,
+  "articleChars": 16835,
+  "articleTitle": "Poison ivy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Poison_ivy",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2014-10-29_13_43_39_Poison_Ivy_foliage_during_autumn_leaf_coloration_in_Ewing%2C_New_Jersey.JPG/330px-2014-10-29_13_43_39_Poison_Ivy_foliage_during_autumn_leaf_coloration_in_Ewing%2C_New_Jersey.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "species-poison-ivy-q102346183",
+  "collectedAt": "2026-12-09T12:09:31.125Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "book/Q98929448",
+  "qid": "Q98929448",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Dorothy Day: Dissenting Voice of the American Century",
+  "titleZh": null,
+  "description": "2020 biography",
+  "descriptionZh": null,
+  "extract": "Dorothy Day: Dissenting Voice of the American Century is a 2020 biography of Dorothy Day written by John Loughery and Blythe Randolph and published by Simon & Schuster.",
+  "categories": [
+   "2020 English-language non-fiction books",
+   "2020 non-fiction books",
+   "All Wikipedia articles written in American English",
+   "All stub articles",
+   "American biographies",
+   "American politician book stubs",
+   "Anarchism book stubs",
+   "Articles with short description",
+   "Biographies about anarchists",
+   "Books about Catholicism",
+   "Catholicism book stubs",
+   "Collaborative non-fiction books"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 3,
+  "articleChars": 4098,
+  "articleTitle": "Dorothy Day: Dissenting Voice of the American Century",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Day:_Dissenting_Voice_of_the_American_Century",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/4a/Dorothy_Day_-_Dissenting_Voice_of_the_American_Century.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-dorothy-day-dissenting-voice-of-the-american-century-q98929448",
+  "collectedAt": "2026-12-09T12:09:33.166Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "compound/Q91655950",
+  "qid": "Q91655950",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "unpenthexium",
+  "titleZh": "Uph",
+  "description": "hypothetical chemical element with symbol Uph and atomic number 156",
+  "descriptionZh": null,
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+   "Avoided double redirects",
+   "Hypothetical chemical elements",
+   "Printworthy redirects",
+   "Redirects connected to a Wikidata item",
+   "Redirects from subtopics",
+   "Redirects with possibilities"
+  ],
+  "facts": [
+   {
+    "prop": "P31",
+    "label": "instance of",
+    "value": "hypothetical chemical element"
+   },
+   {
+    "prop": "P279",
+    "label": "subclass of",
+    "value": "superactinide"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 58,
+  "articleChars": 207,
+  "articleTitle": "Unpenthexium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unpenthexium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-unpenthexium-q91655950",
+  "collectedAt": "2026-12-09T12:09:34.822Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "church/Q382817",
+  "qid": "Q382817",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Igreja de São Romão de Arões",
+  "titleZh": null,
+  "description": "Catholic parish church in Arões (São Romão), municipality of Fafe, Portugal",
+  "descriptionZh": null,
+  "extract": "Igreja de São Romão de Arões is a church in Portugal. It is classified as a National monuments of Portugal.",
+  "categories": [
+   "All stub articles",
+   "Articles with short description",
+   "Building and structure articles needing translation from Portuguese Wikipedia",
+   "Churches in Braga District",
+   "Commons category link is on Wikidata",
+   "Coordinates on Wikidata",
+   "National monuments in Braga District",
+   "Pages using gadget WikiMiniAtlas",
+   "Portuguese church stubs",
+   "Romanesque architecture in Portugal",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Portugal"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Arões (São Romão)"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 725,
+  "articleTitle": "Igreja de São Romão de Arões",
+  "wikipedia": "https://en.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Rom%C3%A3o_de_Ar%C3%B5es",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Igreja_de_S%C3%A3o_Rom%C3%A3o_de_Ar%C3%B5es.jpg/330px-Igreja_de_S%C3%A3o_Rom%C3%A3o_de_Ar%C3%B5es.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-igreja-de-sao-romao-de-aroes-q382817",
+  "collectedAt": "2026-12-09T12:09:37.050Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "protected-area/Q816671",
+  "qid": "Q816671",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Benambra National Park",
+  "titleZh": null,
+  "description": "National Park in New South Wales, Australia",
+  "descriptionZh": null,
+  "extract": "Benambra National Park is a protected national park that is located 30 kilometres (19 mi) northeast of Albury, 20 kilometres (12 mi) southeast of Culcairn, and 20 kilometres (12 mi) southwest of Holbrook, New South Wales, in the South West Slopes region of New South Wales, Australia. The park is almost entirely surrounded by private land, however access can be gained by contacting the NSW National Parks & Wildlife Service.",
+  "categories": [
+   "2001 establishments in Australia",
+   "All Wikipedia articles written in Australian English",
+   "Articles with short description",
+   "CS1 maint: periodical has ISBN",
+   "Coordinates on Wikidata",
+   "IUCN Category II",
+   "National parks of New South Wales",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using the Kartographer extension",
+   "Protected areas established in 2001",
+   "Short description is different from Wikidata",
+   "Use Australian English from June 2022"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Australia"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "New South Wales"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "2001-01-01"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "-35.7861°, 147.0956°"
+   },
+   {
+    "prop": "P2046",
+    "label": "area",
+    "value": "1399"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 182,
+  "articleChars": 8182,
+  "articleTitle": "Benambra National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Benambra_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Entrance_sign%2C_Benambra_National_Park.jpg/330px-Entrance_sign%2C_Benambra_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-benambra-national-park-q816671",
+  "collectedAt": "2026-12-09T12:09:38.679Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "castle/Q1012134",
+  "qid": "Q1012134",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Gödersheim",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Gödersheim Castle is a ruined, Late Gothic, water castle a few kilometres from Wollersheim, a village in the borough of Nideggen, in the county of Düren in the German state of North Rhine-Westphalia. It is located in the valley of the Neffelbach and has been protected as an historic monument since 22 October 1993. The owners of the castle ruins and surrounding land were the Rhineland Regional Association but, in 2016, an immediate neighbour, Helmut Waldmann, owner of the Gödersheim Mill, bought the ruins and adjacent buildings. He intends to demolish the buildings and build flats in the gatehouse and the ruins.",
+  "categories": [
+   "Articles containing German-language text",
+   "Articles with short description",
+   "Buildings and structures in Düren (district)",
+   "Castles in North Rhine-Westphalia",
+   "Castles in the Eifel",
+   "Commons category link from Wikidata",
+   "Coordinates on Wikidata",
+   "Heritage sites in North Rhine-Westphalia",
+   "Pages using gadget WikiMiniAtlas",
+   "Short description is different from Wikidata",
+   "Water castles",
+   "Webarchive template wayback links"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Germany"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Nideggen"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 52,
+  "articleChars": 2975,
+  "articleTitle": "Gödersheim Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/G%C3%B6dersheim_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Burg_G%C3%B6dersheim_005-.jpg/330px-Burg_G%C3%B6dersheim_005-.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-godersheim-q1012134",
+  "collectedAt": "2026-12-09T12:09:40.581Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "bridge/Q4848871",
+  "qid": "Q4848871",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Bajer Bridge",
+  "titleZh": null,
+  "description": "bridge in Croatia",
+  "descriptionZh": null,
+  "extract": "Bajer Bridge is located between the Vrata and Oštrovica interchanges of the A6 motorway in Gorski Kotar, Croatia, spanning Lake Bajer. It is 520 metres (1,710 ft) long. The bridge consists of two parallel structures: The first one was completed in 1995, and the second one in 2008. The bridge is tolled within the A6 motorway ticket system and there are no separate toll plazas associated with use of the bridge. The bridge was constructed by Viadukt.",
+  "categories": [
+   "Articles with short description",
+   "Box girder bridges in Croatia",
+   "Bridges completed in 1995",
+   "Buildings and structures in Primorje-Gorski Kotar County",
+   "CS1 Croatian-language sources (hr)",
+   "Coordinates on Wikidata",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using infobox bridge with clearance",
+   "Pages using the Kartographer extension",
+   "Short description is different from Wikidata",
+   "Toll bridges in Croatia",
+   "Transport in Primorje-Gorski Kotar County"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Croatia"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1995-01-01"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "45.3168°, 14.7108°"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 25,
+  "articleChars": 6440,
+  "articleTitle": "Bajer Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bajer_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Bajer_lake%2C_Gorsko_Kotar%2C_Croatia.JPG/330px-Bajer_lake%2C_Gorsko_Kotar%2C_Croatia.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-bajer-bridge-q4848871",
+  "collectedAt": "2026-12-09T12:09:42.213Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "castle/Q169369",
+  "qid": "Q169369",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château Pastré",
+  "titleZh": null,
+  "description": "museum in France",
+  "descriptionZh": null,
+  "extract": "The Château Pastré, formerly known as the Château de Montredon, is a 19th-century building in the Montredon suburb in the south of Marseille, France. Originally the property of the wealthy merchant Pastré family, as of 2012, it housed a local faience pottery museum, the Musée de la Faïence de Marseille. The grounds of the château are a public park, known as the Campagne Pastré.",
+  "categories": [
+   "1862 establishments in France",
+   "All articles with unsourced statements",
+   "Articles with short description",
+   "Articles with unsourced statements from October 2022",
+   "CS1 French-language sources (fr)",
+   "Châteaux in Bouches-du-Rhône",
+   "Commons category link is on Wikidata",
+   "Coordinates on Wikidata",
+   "Houses completed in 1862",
+   "Museums in Marseille",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using the Kartographer extension"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "France"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Marseille"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 93,
+  "articleChars": 16027,
+  "articleTitle": "Château Pastré",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Pastr%C3%A9",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ch%C3%A2teau_Pastr%C3%A9_%C3%A0_Marseille.JPG/330px-Ch%C3%A2teau_Pastr%C3%A9_%C3%A0_Marseille.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-pastre-q169369",
+  "collectedAt": "2026-12-09T12:09:44.236Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "castle/Q223216",
+  "qid": "Q223216",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Hunnesrück Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Hunnesrück Castle was a hilltop castle built in the 13th century. Its ruins are located in the Amtsberge hills near Dassel in the district of Northeim in south Lower Saxony in Germany.",
+  "categories": [
+   "All articles with dead external links",
+   "All stub articles",
+   "Articles containing German-language text",
+   "Articles with dead external links from May 2026",
+   "Articles with short description",
+   "Buildings and structures in Northeim (district)",
+   "Castles in Lower Saxony",
+   "Coordinates on Wikidata",
+   "Dassel",
+   "German castle stubs",
+   "Hill castles",
+   "Lower Saxony building and structure stubs"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Germany"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Dassel"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1310-01-01"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 8,
+  "articleChars": 1942,
+  "articleTitle": "Hunnesrück Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hunnesr%C3%BCck_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hunnesr%C3%BCck_Berge.jpg/330px-Hunnesr%C3%BCck_Berge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-hunnesruck-castle-q223216",
+  "collectedAt": "2026-12-09T12:09:46.557Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "building/Q10138",
+  "qid": "Q10138",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Cité Scolaire Internationale de Lyon",
+  "titleZh": null,
+  "description": "international school",
+  "descriptionZh": null,
+  "extract": "The Cité Scolaire Internationale de Lyon, also known as the Lycée International de Lyon or Lycée de Gerland, is an international school located near the confluence of the Rhône and the Saône in the city of Lyon, France. It provides education combining regular French classes with classes in the second language of the student. The international sections include English, Italian, Spanish, Polish, German, Portuguese, Chinese, Arabic and Japanese. The classes are taught from primary level all the way up to the high school diploma, the Baccalauréat, which is available with the International Option.",
+  "categories": [
+   "7th arrondissement of Lyon",
+   "All articles with unsourced statements",
+   "Articles with short description",
+   "Articles with unsourced statements from March 2025",
+   "CS1 French-language sources (fr)",
+   "Coordinates on Wikidata",
+   "International schools in France",
+   "Lycées in Auvergne-Rhône-Alpes",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using infobox mapframe without shape links in Wikidata",
+   "Pages using infobox school with a linked country",
+   "Pages using the Kartographer extension"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "France"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "7th arrondissement of Lyon"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 101,
+  "articleChars": 5008,
+  "articleTitle": "Cité Scolaire Internationale de Lyon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cit%C3%A9_Scolaire_Internationale_de_Lyon",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0c/CsidelyonFrance.png/330px-CsidelyonFrance.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-cite-scolaire-internationale-de-lyon-q10138",
+  "collectedAt": "2026-12-09T12:09:48.215Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "building/Q120076",
+  "qid": "Q120076",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Vaux Moise",
+  "titleZh": null,
+  "description": "fortified building in Jordan",
+  "descriptionZh": null,
+  "extract": "Wu'ayra Castle is a ruined Crusader castle located in Wadi Musa, Jordan, 1 kilometre (0.62 mi) north of the main entrance to Petra. It was founded by Baldwin I of Jerusalem as an outpost of the larger Montreal Castle, which stands about 34 kilometres (21 mi) north of it at Shoubak. The area is extremely rugged and difficult to access. The site rises about 1,050 metres (3,440 ft) above sea level and is surrounded by a natural valley.",
+  "categories": [
+   "Redirects connected to a Wikidata item"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Jordan"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 7,
+  "articleChars": 28,
+  "articleTitle": "Vaux Moise",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vaux_Moise",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Wu%E2%80%99era_Castle_%28Interior%29.jpg/330px-Wu%E2%80%99era_Castle_%28Interior%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-vaux-moise-q120076",
+  "collectedAt": "2026-12-09T12:09:49.854Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "building/Q280375",
+  "qid": "Q280375",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "1 Monk Street",
+  "titleZh": null,
+  "description": "building in Monmouth, Wales",
+  "descriptionZh": null,
+  "extract": "1 Monk Street, Monmouth was built as a Working Men's Free Institute. It is a Grade II Listed building in Monmouth, Wales and located next to Monmouth Baptist Church.",
+  "categories": [
+   "All Wikipedia articles written in British English",
+   "Articles with short description",
+   "Buildings and structures in Monmouth, Wales",
+   "Coordinates on Wikidata",
+   "Grade II listed buildings in Monmouthshire",
+   "History of Monmouthshire",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using infobox mapframe without shape links in Wikidata",
+   "Pages using the Kartographer extension",
+   "Short description is different from Wikidata",
+   "Use British English from April 2014",
+   "Use dmy dates from August 2024"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United Kingdom"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Monmouth"
+   },
+   {
+    "prop": "P276",
+    "label": "location",
+    "value": "Monmouth"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 99,
+  "articleChars": 5713,
+  "articleTitle": "1 Monk Street, Monmouth",
+  "wikipedia": "https://en.wikipedia.org/wiki/1_Monk_Street,_Monmouth",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/1_Monk_Street%2C_Monmouth_former_Working_Men%27s_Free_Institute.JPG/330px-1_Monk_Street%2C_Monmouth_former_Working_Men%27s_Free_Institute.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-1-monk-street-q280375",
+  "collectedAt": "2026-12-09T12:09:51.489Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "organisation/Q46322",
+  "qid": "Q46322",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Quaife",
+  "titleZh": null,
+  "description": "British manufacturer of automotive drivetrain products",
+  "descriptionZh": null,
+  "extract": "R.T. Quaife Engineering, Ltd. is a British manufacturer of automotive drivetrain products. It designs and manufactures motorsport and performance orientated gearboxes, gearkits, differentials, steering racks and axle kits, along with many other associated drivetrain products.",
+  "categories": [
+   "All articles needing additional references",
+   "All articles with topics of unclear notability",
+   "Articles needing additional references from June 2023",
+   "Articles with multiple maintenance issues",
+   "Articles with short description",
+   "Articles with topics of unclear notability from June 2023",
+   "Automotive transmission technologies",
+   "Company articles with topics of unclear notability",
+   "Short description is different from Wikidata",
+   "Use dmy dates from April 2022"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United Kingdom"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1965-01-01"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 328,
+  "articleChars": 7177,
+  "articleTitle": "Quaife",
+  "wikipedia": "https://en.wikipedia.org/wiki/Quaife",
+  "thumbnail": null,
+  "slug": "organisation-quaife-q46322",
+  "collectedAt": "2026-12-09T12:09:54.998Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "person/Q110297798",
+  "qid": "Q110297798",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Reynolds Michael Tan",
+  "titleZh": null,
+  "description": "Filipino politician",
+  "descriptionZh": "菲律賓政治人物",
+  "extract": "Reynolds Michael Tee Tan is a Filipino politician from the province of Samar. He currently serves as Member of the Philippine House of Representatives for the 2nd District of Samar since 2022. Before being elected as congressman, he served as Governor of Samar and Vice Governor.",
+  "categories": [
+   "1988 births",
+   "All Wikipedia articles written in Philippine English",
+   "Articles using won with an unnamed parameter",
+   "Articles with short description",
+   "Filipino politicians of Chinese descent",
+   "Governors of Samar (province)",
+   "Living people",
+   "Members of the House of Representatives of the Philippines from Samar (province)",
+   "Nacionalista Party politicians",
+   "Partido Demokratiko Pilipino politicians",
+   "People from Catbalogan",
+   "People from San Juan, Metro Manila"
+  ],
+  "facts": [
+   {
+    "prop": "P569",
+    "label": "date of birth",
+    "value": "1988-11-18"
+   },
+   {
+    "prop": "P19",
+    "label": "place of birth",
+    "value": "Samar"
+   },
+   {
+    "prop": "P106",
+    "label": "occupation",
+    "value": "politician"
+   },
+   {
+    "prop": "P27",
+    "label": "citizenship",
+    "value": "Philippines"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 68,
+  "articleChars": 9035,
+  "articleTitle": "Reynolds Michael Tan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reynolds_Michael_Tan",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/14/Rep._Reynolds_Michael_Tan_%2820th_Congress%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "person-reynolds-michael-tan-q110297798",
+  "collectedAt": "2026-12-09T12:09:56.671Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "mountain/Q129678",
+  "qid": "Q129678",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Mount Laram Q'awa",
+  "titleZh": null,
+  "description": "mountain in Parinacota Province, Chile",
+  "descriptionZh": null,
+  "extract": "Laram Q'awa is a mountain in Chile situated in the Parinacota Province of the Arica and Parinacota Region, about 5,439 metres (17,845 ft) high. It lies between the Taapaca volcanic complex and the Payachata mountains.",
+  "categories": [
+   "Redirects connected to a Wikidata item",
+   "Redirects from modifications"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Chile"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "-18.1167°, -69.3667°"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 62,
+  "articleTitle": "Mount Laram Q'awa, Parinacota",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mount_Laram_Q%27awa,_Parinacota",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Txu-oclc-224571178-se19-10.jpg/330px-Txu-oclc-224571178-se19-10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-mount-laram-q-awa-q129678",
+  "collectedAt": "2026-12-09T12:09:58.665Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "building/Q439161",
+  "qid": "Q439161",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Altes Brauhaus Dudeldorf",
+  "titleZh": null,
+  "description": "house in Dudeldorf, Germany",
+  "descriptionZh": null,
+  "extract": "The Old Brauhaus is a listed building of civil architecture in the Lord alley of Dudeldorf, a local church in the district of Bitburg-Prüm. In the three-storey ensemble is the one built in 1700 to a corner building with mansard roof. In the mid-18th century it was rebuilt and probably also enlarged. A biaxial construction erected on Church Street, probably in the middle of the 18th century, completes the house ensemble.",
+  "categories": [
+   "All articles needing additional references",
+   "Articles needing additional references from October 2024",
+   "Articles with short description",
+   "Buildings and structures in Bitburg-Prüm",
+   "CS1 German-language sources (de)",
+   "Coordinates on Wikidata",
+   "Houses in Germany",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using infobox mapframe without shape links in Wikidata",
+   "Pages using the Kartographer extension",
+   "Short description matches Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Germany"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Dudeldorf"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 1,
+  "articleChars": 6274,
+  "articleTitle": "Altes Brauhaus Dudeldorf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Altes_Brauhaus_Dudeldorf",
+  "thumbnail": null,
+  "slug": "building-altes-brauhaus-dudeldorf-q439161",
+  "collectedAt": "2026-12-09T12:10:00.320Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "species/Q135874091",
+  "qid": "Q135874091",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Spilotrogia fragilis",
+  "titleZh": null,
+  "description": "species of beetle",
+  "descriptionZh": null,
+  "extract": "Spilotrogia fragilis is a species of beetle, endemic to New Zealand. The placement of the species in the taxonomy is uncertain, and the genus has been placed into Lamiinae incertae sedis for now. Specimens have been found on the Moire Reserve in the north of Auckland. It has also been found in Dacrycarpus dacrydioides forest and nearby pastures. Collections have been made on both the North and South Island. The species was previously placed in Stenellipsis.",
+  "categories": [
+   "Acanthocinini",
+   "All Wikipedia articles written in New Zealand English",
+   "All stub articles",
+   "Articles with 'species' microformats",
+   "Articles with short description",
+   "Cerambycidae stubs",
+   "Endemic insects of New Zealand",
+   "Short description matches Wikidata",
+   "Taxonbars on possible non-taxon pages",
+   "Use New Zealand English from August 2025",
+   "Use dmy dates from August 2025"
+  ],
+  "facts": [
+   {
+    "prop": "P171",
+    "label": "taxon parent",
+    "value": "Spilotrogia"
+   },
+   {
+    "prop": "P225",
+    "label": "taxon name",
+    "value": "Spilotrogia fragilis"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 1,
+  "articleChars": 2412,
+  "articleTitle": "Spilotrogia fragilis",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spilotrogia_fragilis",
+  "thumbnail": null,
+  "slug": "species-spilotrogia-fragilis-q135874091",
+  "collectedAt": "2026-12-09T12:10:02.440Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "mountain/Q129571",
+  "qid": "Q129571",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Cerro San José",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Cerro San José is a mountain found on the boundary between the Mexican states of Chihuahua and Sonora. The peak is 2,700 metres (8,858 ft) above sea level. The mountain is located in Janos Municipality in Chihuahua, and Bavispe Municipality in Sonora.",
+  "categories": [
+   "All stub articles",
+   "Articles with short description",
+   "CS1 Mexican Spanish-language sources (es-mx)",
+   "Chihuahua (state) geography stubs",
+   "Coordinates on Wikidata",
+   "Landforms of Chihuahua (state)",
+   "Landforms of Sonora",
+   "Mountains of Mexico",
+   "Pages using gadget WikiMiniAtlas",
+   "Short description is different from Wikidata",
+   "Sonora geography stubs",
+   "Two-thousanders of North America"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Mexico"
+   },
+   {
+    "prop": "P2044",
+    "label": "elevation",
+    "value": "2700"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "30.5500°, -108.6500°"
+   }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 1595,
+  "articleTitle": "Cerro San José",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cerro_San_Jos%C3%A9",
+  "thumbnail": null,
+  "slug": "mountain-cerro-san-jose-q129571",
+  "collectedAt": "2026-12-09T12:10:04.368Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "organisation/Q116158",
+  "qid": "Q116158",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "India Defence League",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The India Defence League was a British pressure group founded in June 1933 dedicated to keeping India within the British Empire.",
+  "categories": [
+   "British organisations established in 1933",
+   "History of the British Empire",
+   "Indian independence movement",
+   "Political organisations based in the United Kingdom",
+   "Political organizations established in 1933"
+  ],
+  "facts": [
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1933-01-01"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 15,
+  "articleChars": 2002,
+  "articleTitle": "India Defence League",
+  "wikipedia": "https://en.wikipedia.org/wiki/India_Defence_League",
+  "thumbnail": null,
+  "slug": "organisation-india-defence-league-q116158",
+  "collectedAt": "2026-12-09T12:10:07.100Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "church/Q367191",
+  "qid": "Q367191",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Santa Maria Assunta a Cellole",
+  "titleZh": null,
+  "description": "church in the territory of San Gimignano",
+  "descriptionZh": null,
+  "extract": "\nSanta Maria Assunta in Cellole is a church and former pieve located in Pancole, in the municipality of San Gimignano, province of Siena, Tuscany, central Italy. Mentioned for the first time in 1109, it was rebuilt several times between the 12th and 13th centuries, and was consecrated in 1238.",
+  "categories": [
+   "13th-century Roman Catholic church buildings in Italy",
+   "Articles with short description",
+   "Coordinates on Wikidata",
+   "Pages using gadget WikiMiniAtlas",
+   "Roman Catholic church buildings in San Gimignano",
+   "Romanesque architecture in Tuscany",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Italy"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "San Gimignano"
+   },
+   {
+    "prop": "P149",
+    "label": "architectural style",
+    "value": "Romanesque architecture"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 2602,
+  "articleTitle": "Santa Maria Assunta in Cellole",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santa_Maria_Assunta_in_Cellole",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Pieve_di_C%C3%A8llole.jpg/330px-Pieve_di_C%C3%A8llole.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-santa-maria-assunta-a-cellole-q367191",
+  "collectedAt": "2026-12-09T12:10:09.767Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "church/Q129845",
+  "qid": "Q129845",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Sacred Heart Forane Church",
+  "titleZh": null,
+  "description": "building",
+  "descriptionZh": null,
+  "extract": "Sacred Heart Forane Church is a Syro-Malabar Catholic Church situated in Thiruvambady, Kozhikode District, Kerala, India. It is under Syro-Malabar Catholic Diocese of Thamarassery and Archdiocese of Thalassery and was established in 1944. It is a foranes in the Diocese of Thamarassery, constituting 14 parishes. It has 14 wards.",
+  "categories": [
+   "20th-century Eastern Catholic church buildings",
+   "20th-century churches in India",
+   "All Wikipedia articles written in Indian English",
+   "All articles needing additional references",
+   "All stub articles",
+   "Articles needing additional references from March 2026",
+   "Articles with short description",
+   "Churches completed in 1944",
+   "Churches in Kozhikode district",
+   "Eastern Catholic church buildings in Kerala",
+   "Eastern Catholic church stubs",
+   "Indian church stubs"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "India"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Kozhikode"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1944-09-08"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 1501,
+  "articleTitle": "Sacred Heart Forane Church, Thiruvambady",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sacred_Heart_Forane_Church,_Thiruvambady",
+  "thumbnail": null,
+  "slug": "church-sacred-heart-forane-church-q129845",
+  "collectedAt": "2026-12-09T12:10:12.143Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "church/Q94492",
+  "qid": "Q94492",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Tingsted Church",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "Tingsted Church, located on high ground in the village of Tingsted on the Danish island of Falster, dates from c. 1200. Built in the Romanesque style, it is best known for its frescos from the end of the 15th century.",
+  "categories": [
+   "Articles with Danish-language sources (da)",
+   "Articles with short description",
+   "Church frescos in Denmark",
+   "Churches in Falster",
+   "Churches in the Diocese of Lolland–Falster",
+   "Coordinates on Wikidata",
+   "Lutheran churches converted from Roman Catholicism",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using infobox mapframe without shape links in Wikidata",
+   "Pages using the Kartographer extension",
+   "Romanesque church buildings",
+   "Short description is different from Wikidata"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Denmark"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Guldborgsund Municipality"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 282,
+  "articleChars": 7027,
+  "articleTitle": "Tingsted Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tingsted_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tingsted_kirke_%28Falster%2C_Danmark_2019%29.jpg/330px-Tingsted_kirke_%28Falster%2C_Danmark_2019%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-tingsted-church-q94492",
+  "collectedAt": "2026-12-09T12:10:15.129Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "species/Q138807436",
+  "qid": "Q138807436",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Taczanowskia waska",
+  "titleZh": "瓦斯卡塔氏蛛",
+  "description": "species of spider",
+  "descriptionZh": "园蛛科塔氏蛛属蜘蛛",
+  "extract": "Taczanowskia waska is a species of spider, first formally described in 2026. Discovered in Ecuador, it is known for having growths on its exoskeleton that mimic the signs of Cordyceps infection.",
+  "categories": [
+   "Araneidae",
+   "Articles with 'species' microformats",
+   "Articles with short description",
+   "Short description matches Wikidata",
+   "Spiders described in 2026",
+   "Taxonbars on possible non-taxon pages"
+  ],
+  "facts": [
+   {
+    "prop": "P171",
+    "label": "taxon parent",
+    "value": "Taczanowskia"
+   },
+   {
+    "prop": "P225",
+    "label": "taxon name",
+    "value": "Taczanowskia waska"
+   }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 2234,
+  "articleTitle": "Taczanowskia waska",
+  "wikipedia": "https://en.wikipedia.org/wiki/Taczanowskia_waska",
+  "thumbnail": null,
+  "slug": "species-taczanowskia-waska-q138807436",
+  "collectedAt": "2026-12-09T12:10:16.737Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "newspaper/Q5182740",
+  "qid": "Q5182740",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Craven Herald & Pioneer",
+  "titleZh": null,
+  "description": "British weekly newspaper",
+  "descriptionZh": null,
+  "extract": "The Craven Herald & Pioneer is a weekly newspaper covering the Craven area of North Yorkshire as well as part of the Pendle area of Lancashire. Until 29 October 2009 it remained one of only two weekly papers in the United Kingdom that continued to have a front page consisting wholly of advertisements. On 22 October 2009 it was announced that the edition on 29 October 2009 would be the last broadsheet edition with adverts on the front cover. From 5 November 2009 the format was changed to a tabloid size, or compact as the then-editor described it, with news on page one and the adverts moved to page two.",
+  "categories": [
+   "1853 establishments in England",
+   "All Wikipedia articles written in British English",
+   "All articles containing potentially dated statements",
+   "Articles containing potentially dated statements from February 2024",
+   "Articles with short description",
+   "Craven, Yorkshire",
+   "Mass media in the Borough of Pendle",
+   "Newspapers established in 1853",
+   "Newspapers published by Newsquest",
+   "Newspapers published in Yorkshire",
+   "Short description is different from Wikidata",
+   "Use British English from September 2014"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "United Kingdom"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1853-01-01"
+   },
+   {
+    "prop": "P407",
+    "label": "language of work",
+    "value": "English"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 500,
+  "articleChars": 9164,
+  "articleTitle": "Craven Herald & Pioneer",
+  "wikipedia": "https://en.wikipedia.org/wiki/Craven_Herald_%26_Pioneer",
+  "thumbnail": null,
+  "slug": "newspaper-craven-herald-pioneer-q5182740",
+  "collectedAt": "2026-12-09T12:10:18.965Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "book/Q96395258",
+  "qid": "Q96395258",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Networked: The New Social Operating System",
+  "titleZh": null,
+  "description": "regahawlery",
+  "descriptionZh": null,
+  "extract": "Networked: The New Social Operating System is a book by Lee Rainie and Barry Wellman published in 2012.",
+  "categories": [
+   "2012 non-fiction books",
+   "All stub articles",
+   "Articles with short description",
+   "CS1 Spanish-language sources (es)",
+   "MIT Press books",
+   "Short description is different from Wikidata",
+   "Social science book stubs"
+  ],
+  "facts": [
+   {
+    "prop": "P50",
+    "label": "author",
+    "value": "Barry Wellman"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 14,
+  "articleChars": 4546,
+  "articleTitle": "Networked: The New Social Operating System",
+  "wikipedia": "https://en.wikipedia.org/wiki/Networked:_The_New_Social_Operating_System",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/99/Networked.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-networked-the-new-social-operating-system-q96395258",
+  "collectedAt": "2026-12-09T12:10:20.585Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "castle/Q435430",
+  "qid": "Q435430",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Alte Burg",
+  "titleZh": null,
+  "description": "castle in Berka vor dem Hainich",
+  "descriptionZh": null,
+  "extract": "The Alte Burg is a levelled early historical fortification in the western part of the Hainich National Park in Germany.",
+  "categories": [
+   "All articles needing additional references",
+   "Articles needing additional references from January 2025",
+   "CS1: long volume value",
+   "CS1 German-language sources (de)",
+   "Castles in Thuringia",
+   "Coordinates on Wikidata",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using the Kartographer extension",
+   "Wartburgkreis"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Germany"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Berka vor dem Hainich"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 3042,
+  "articleTitle": "Alte Burg (Berka vor dem Hainich)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alte_Burg_(Berka_vor_dem_Hainich)",
+  "thumbnail": null,
+  "slug": "castle-alte-burg-q435430",
+  "collectedAt": "2026-12-09T12:10:22.240Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "bridge/Q4875000",
+  "qid": "Q4875000",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Bayview Bridge",
+  "titleZh": null,
+  "description": "bridge in Canada",
+  "descriptionZh": null,
+  "extract": "The Bayview Bridge is a deck truss bridge over the West Don River in Toronto, Ontario, Canada. The six-lane bridge carries Bayview Avenue across the Don Valley, connecting with Lawrence Avenue East at its southern end. Opened in 1961 it replaced the now demolished high level bridge from 1929, the bridge helped spur the development of the Bridle Path, an affluent neighbourhood northeast of the bridge's span. From the eastern end of Lawrence the old low level or Watson’s Bridge built in 1895 which followed the old alignment of Bayview.",
+  "categories": [
+   "1929 establishments in Ontario",
+   "All Wikipedia articles written in Canadian English",
+   "All articles needing additional references",
+   "Articles needing additional references from May 2010",
+   "Articles with short description",
+   "Bridges in Toronto",
+   "Coordinates on Wikidata",
+   "Pages using gadget WikiMiniAtlas",
+   "Pages using infobox bridge with empty coordinates parameter",
+   "Pages using infobox mapframe without shape links in Wikidata",
+   "Pages using the Kartographer extension",
+   "Road bridges in Ontario"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Canada"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Ontario"
+   },
+   {
+    "prop": "P571",
+    "label": "inception",
+    "value": "1929-01-01"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "43.7302°, -79.3814°"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 7,
+  "articleChars": 2910,
+  "articleTitle": "Bayview Bridge (Toronto)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bayview_Bridge_(Toronto)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bayview_Bridge_from_Lawrence.jpg/330px-Bayview_Bridge_from_Lawrence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-bayview-bridge-q4875000",
+  "collectedAt": "2026-12-09T12:10:23.856Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "bridge/Q4920429",
+  "qid": "Q4920429",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Black Bridge",
+  "titleZh": null,
+  "description": "bridge in India",
+  "descriptionZh": null,
+  "extract": "\n\nThe Black Bridge is a historic bridge in Wellington, The Nilgiris District, India. At 43.5 metres long, the bridge spans across the Mynala stream, which joins the Coonoor River 2 kilometres downstream. The bridge connects Wellington Cantonment to the Ooty - Coonoor road (NH181). The bridge was constructed in 1858, but it collapsed before its completion. The bridge was constructed again in 1878 using wooden structures. It was named the Waterloo Bridge, as the beginning of the Waterloo Road, which leads up to present-day Madras Regimental Centre. The bridge has locally been known as Black Bridge ever since, as the bridge was built of Burmese teak and was coated with black tar. In 2009, after the most recent reconstruction, the bridge is named \"Manekshaw Bridge\" in honour of the Late Field Marshal SHFJ Manekshaw, who had made Coonoor his final resting place. The bridge now sports a statue of the late Field Marshal at the confluence with NH 181.",
+  "categories": [
+   "All Wikipedia articles written in Indian English",
+   "Bridges in Tamil Nadu",
+   "Buildings and structures in Nilgiris district",
+   "CS1 maint: deprecated archival service",
+   "Coordinates on Wikidata",
+   "Pages using gadget WikiMiniAtlas",
+   "Use Indian English from July 2020",
+   "Use dmy dates from July 2020"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "India"
+   },
+   {
+    "prop": "P625",
+    "label": "coordinates",
+    "value": "11.3614°, 76.7785°"
+   }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 2583,
+  "articleTitle": "Black Bridge (The Nilgiris)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Black_Bridge_(The_Nilgiris)",
+  "thumbnail": null,
+  "slug": "bridge-black-bridge-q4920429",
+  "collectedAt": "2026-12-09T12:10:25.529Z",
+  "day": "2026-12-09"
+ },
+ {
+  "id": "building/Q358157",
+  "qid": "Q358157",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Adler Apotheke",
+  "titleZh": null,
+  "description": "Pharmacy in Dortmund",
+  "descriptionZh": null,
+  "extract": "The Adler Apotheke, in Dortmund, is the oldest existing pharmacy in its original location in North Rhine-Westphalia.",
+  "categories": [
+   "1390s establishments in the Holy Roman Empire",
+   "All stub articles",
+   "Articles with short description",
+   "CS1: unfit URL",
+   "Commons category link from Wikidata",
+   "Coordinates on Wikidata",
+   "Deprecated archive template links",
+   "German museum stubs",
+   "Medical museums in Germany",
+   "Museums in Dortmund",
+   "North Rhine-Westphalia building and structure stubs",
+   "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+   {
+    "prop": "P17",
+    "label": "country",
+    "value": "Germany"
+   },
+   {
+    "prop": "P131",
+    "label": "located in",
+    "value": "Dortmund"
+   }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 1638,
+  "articleTitle": "Adler Apotheke (Dortmund)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adler_Apotheke_(Dortmund)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Dortmund-alter-markt-reinoldikirche_%28mb%29.jpg/330px-Dortmund-alter-markt-reinoldikirche_%28mb%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-adler-apotheke-q358157",
+  "collectedAt": "2026-12-09T12:10:26.905Z",
+  "day": "2026-12-09"
+ }
+]

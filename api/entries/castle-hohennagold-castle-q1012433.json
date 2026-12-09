@@ -1,0 +1,43 @@
+{
+  "id": "castle/Q1012433",
+  "qid": "Q1012433",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Hohennagold Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Hohennagold Castle is a ruined castle situated on a hill, the so-called Schlossberg, overlooking the Black Forest town of Nagold. The hill consists predominantly of porphyritic rock. The ruins represent a relatively well-preserved 12th-century castle. The keep behind the curtain walls, a tower in the north-western corner of the complex as well as the outer ward with half-round and angular towers, are still visible. Around the castle there appears to have been a moat.",
+  "categories": [
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Castles in Calw (district)",
+    "Commons link is locally defined",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruined castles in Germany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nagold"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 15,
+  "articleChars": 3539,
+  "articleTitle": "Hohennagold Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hohennagold_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nagolt.jpg/330px-Nagolt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-hohennagold-castle-q1012433",
+  "collectedAt": "2026-12-09T12:07:58.980Z",
+  "day": "2026-12-09"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "ship/Q5427104",
+  "qid": "Q5427104",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "FS-255",
+  "titleZh": null,
+  "description": "WWII Freight and Supply ship",
+  "descriptionZh": null,
+  "extract": "FS-255 was one of the U.S. Coast Guard-manned U.S. Army Freight and Supply (FS) ships of World War II.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Design 381 coastal freighters",
+    "Ships of the United States Army",
+    "Short description matches Wikidata",
+    "Use American English from September 2026",
+    "Use dmy dates from October 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 3,
+  "articleChars": 6185,
+  "articleTitle": "FS-255",
+  "wikipedia": "https://en.wikipedia.org/wiki/FS-255",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/U.S._Army_Design_381_coastal_freighter_FP-343_underway_in_1944_%28NH_74691%29.jpg/330px-U.S._Army_Design_381_coastal_freighter_FP-343_underway_in_1944_%28NH_74691%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-fs-255-q5427104",
+  "collectedAt": "2026-12-09T12:08:12.263Z",
+  "day": "2026-12-09"
+}

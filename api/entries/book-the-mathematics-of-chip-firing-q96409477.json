@@ -1,0 +1,31 @@
+{
+  "id": "book/Q96409477",
+  "qid": "Q96409477",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Mathematics of Chip-Firing",
+  "titleZh": null,
+  "description": "2018 mathematics text",
+  "descriptionZh": null,
+  "extract": "\nThe Mathematics of Chip-Firing is a textbook in mathematics on chip-firing games and abelian sandpile models. It was written by Caroline Klivans, and published in 2018 by the CRC Press.",
+  "categories": [
+    "2018 non-fiction books",
+    "Articles with short description",
+    "CRC Press books",
+    "Cellular automata",
+    "Critical phenomena",
+    "Graph theory",
+    "Mathematics textbooks",
+    "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 8,
+  "articleChars": 5151,
+  "articleTitle": "The Mathematics of Chip-Firing",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Mathematics_of_Chip-Firing",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/ae/The_Mathematics_of_Chip-Firing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-mathematics-of-chip-firing-q96409477",
+  "collectedAt": "2026-12-09T12:08:13.891Z",
+  "day": "2026-12-09"
+}

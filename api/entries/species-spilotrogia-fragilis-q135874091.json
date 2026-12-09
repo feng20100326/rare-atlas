@@ -1,0 +1,45 @@
+{
+  "id": "species/Q135874091",
+  "qid": "Q135874091",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Spilotrogia fragilis",
+  "titleZh": null,
+  "description": "species of beetle",
+  "descriptionZh": null,
+  "extract": "Spilotrogia fragilis is a species of beetle, endemic to New Zealand. The placement of the species in the taxonomy is uncertain, and the genus has been placed into Lamiinae incertae sedis for now. Specimens have been found on the Moire Reserve in the north of Auckland. It has also been found in Dacrycarpus dacrydioides forest and nearby pastures. Collections have been made on both the North and South Island. The species was previously placed in Stenellipsis.",
+  "categories": [
+    "Acanthocinini",
+    "All Wikipedia articles written in New Zealand English",
+    "All stub articles",
+    "Articles with 'species' microformats",
+    "Articles with short description",
+    "Cerambycidae stubs",
+    "Endemic insects of New Zealand",
+    "Short description matches Wikidata",
+    "Taxonbars on possible non-taxon pages",
+    "Use New Zealand English from August 2025",
+    "Use dmy dates from August 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P171",
+      "label": "taxon parent",
+      "value": "Spilotrogia"
+    },
+    {
+      "prop": "P225",
+      "label": "taxon name",
+      "value": "Spilotrogia fragilis"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 1,
+  "articleChars": 2412,
+  "articleTitle": "Spilotrogia fragilis",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spilotrogia_fragilis",
+  "thumbnail": null,
+  "slug": "species-spilotrogia-fragilis-q135874091",
+  "collectedAt": "2026-12-09T12:10:02.440Z",
+  "day": "2026-12-09"
+}

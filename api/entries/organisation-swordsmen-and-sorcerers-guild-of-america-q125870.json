@@ -1,0 +1,41 @@
+{
+  "id": "organisation/Q125870",
+  "qid": "Q125870",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Swordsmen and Sorcerers' Guild of America",
+  "titleZh": null,
+  "description": "the name of a literary group of American fantasy authors",
+  "descriptionZh": null,
+  "extract": "The Swordsmen and Sorcerers' Guild of America or SAGA was an informal group of American fantasy authors active from the 1960s through the 1980s, noted for their contributions to the \"Sword and Sorcery\" kind of heroic fantasy, itself a subgenre of fantasy. When it developed a serious purpose that was to promote the popularity and respectability of Sword and Sorcery fiction.",
+  "categories": [
+    "1960s establishments in the United States",
+    "1980s disestablishments in the United States",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from April 2013",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2013",
+    "Arts organizations disestablished in the 20th century",
+    "Arts organizations established in the 1960s",
+    "Defunct organizations based in the United States",
+    "Science fiction organizations",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 41,
+  "articleChars": 9152,
+  "articleTitle": "Swordsmen and Sorcerers' Guild of America",
+  "wikipedia": "https://en.wikipedia.org/wiki/Swordsmen_and_Sorcerers%27_Guild_of_America",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/24/Flashing_Swords_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-swordsmen-and-sorcerers-guild-of-america-q125870",
+  "collectedAt": "2026-12-09T12:09:02.071Z",
+  "day": "2026-12-09"
+}

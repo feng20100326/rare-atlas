@@ -1,0 +1,45 @@
+{
+  "id": "species/Q137588887",
+  "qid": "Q137588887",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Chromosera loreleiae",
+  "titleZh": null,
+  "description": "species of fungus",
+  "descriptionZh": null,
+  "extract": "Chromosera loreleiae is a delicate multihued yellow-pink-lilac species of mushroom. Chromosera loreleia was newly described in 2025 as a western North American species. Western North American specimens had previously been assigned to Chromosera cyanophylla, before DNA studies found them to be genetically distinct. Chromosera lorelaiae, Chromosera cyanophylla, and Chromosera lilacifolia \"form a strongly supported clade.\" The specific name honors Lorelei L. Norvell, an American mycologist who codescribed the genus Chromosera. Norvell died in 2023. Chromosera loreleia typically associates with conifer trees.",
+  "categories": [
+    "All stub articles",
+    "Articles with 'species' microformats",
+    "Articles with short description",
+    "Fungi described in 2025",
+    "Fungi of North America",
+    "Fungus species",
+    "Fungus stubs",
+    "Hygrophoraceae",
+    "Pages using interlanguage link with the wikidata parameter",
+    "Short description matches Wikidata",
+    "Taxonbars on possible non-taxon pages"
+  ],
+  "facts": [
+    {
+      "prop": "P171",
+      "label": "taxon parent",
+      "value": "Chromosera"
+    },
+    {
+      "prop": "P225",
+      "label": "taxon name",
+      "value": "Chromosera loreleiae"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 2,
+  "articleChars": 2704,
+  "articleTitle": "Chromosera loreleiae",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chromosera_loreleiae",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Chromosera_loreleiae%2C_Alpine_County%2C_Stanislaus_National_Forest%2C_US-CA%2C_US_imported_from_iNaturalist_photo_209196630.jpg/330px-Chromosera_loreleiae%2C_Alpine_County%2C_Stanislaus_National_Forest%2C_US-CA%2C_US_imported_from_iNaturalist_photo_209196630.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "species-chromosera-loreleiae-q137588887",
+  "collectedAt": "2026-12-09T12:08:23.337Z",
+  "day": "2026-12-09"
+}

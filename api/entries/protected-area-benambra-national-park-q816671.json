@@ -1,0 +1,61 @@
+{
+  "id": "protected-area/Q816671",
+  "qid": "Q816671",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Benambra National Park",
+  "titleZh": null,
+  "description": "National Park in New South Wales, Australia",
+  "descriptionZh": null,
+  "extract": "Benambra National Park is a protected national park that is located 30 kilometres (19 mi) northeast of Albury, 20 kilometres (12 mi) southeast of Culcairn, and 20 kilometres (12 mi) southwest of Holbrook, New South Wales, in the South West Slopes region of New South Wales, Australia. The park is almost entirely surrounded by private land, however access can be gained by contacting the NSW National Parks & Wildlife Service.",
+  "categories": [
+    "2001 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "CS1 maint: periodical has ISBN",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of New South Wales",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 2001",
+    "Short description is different from Wikidata",
+    "Use Australian English from June 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New South Wales"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2001-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-35.7861°, 147.0956°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "1399"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 182,
+  "articleChars": 8182,
+  "articleTitle": "Benambra National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Benambra_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Entrance_sign%2C_Benambra_National_Park.jpg/330px-Entrance_sign%2C_Benambra_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-benambra-national-park-q816671",
+  "collectedAt": "2026-12-09T12:09:38.679Z",
+  "day": "2026-12-09"
+}

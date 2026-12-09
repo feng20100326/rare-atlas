@@ -1,0 +1,34 @@
+{
+  "id": "organisation/Q116158",
+  "qid": "Q116158",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "India Defence League",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The India Defence League was a British pressure group founded in June 1933 dedicated to keeping India within the British Empire.",
+  "categories": [
+    "British organisations established in 1933",
+    "History of the British Empire",
+    "Indian independence movement",
+    "Political organisations based in the United Kingdom",
+    "Political organizations established in 1933"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1933-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 15,
+  "articleChars": 2002,
+  "articleTitle": "India Defence League",
+  "wikipedia": "https://en.wikipedia.org/wiki/India_Defence_League",
+  "thumbnail": null,
+  "slug": "organisation-india-defence-league-q116158",
+  "collectedAt": "2026-12-09T12:10:07.100Z",
+  "day": "2026-12-09"
+}

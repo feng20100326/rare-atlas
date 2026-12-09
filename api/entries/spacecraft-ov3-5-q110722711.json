@@ -1,0 +1,32 @@
+{
+  "id": "spacecraft/Q110722711",
+  "qid": "Q110722711",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "OV3-5",
+  "titleZh": null,
+  "description": "US Air Force satellite",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 3-5, launched 31 January 1967, was the fifth satellite to be launched in the OV3 series of the United States Air Force's Orbiting Vehicle program.",
+  "categories": [
+    "Articles with short description",
+    "Short description matches Wikidata",
+    "Spacecraft launched in 1967"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 67,
+  "articleChars": 6769,
+  "articleTitle": "OV3-5",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV3-5",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/OV3-5.jpg/330px-OV3-5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-ov3-5-q110722711",
+  "collectedAt": "2026-12-09T12:08:34.233Z",
+  "day": "2026-12-09"
+}

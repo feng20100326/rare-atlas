@@ -1,0 +1,51 @@
+{
+  "id": "castle/Q223216",
+  "qid": "Q223216",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Hunnesrück Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Hunnesrück Castle was a hilltop castle built in the 13th century. Its ruins are located in the Amtsberge hills near Dassel in the district of Northeim in south Lower Saxony in Germany.",
+  "categories": [
+    "All articles with dead external links",
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles with dead external links from May 2026",
+    "Articles with short description",
+    "Buildings and structures in Northeim (district)",
+    "Castles in Lower Saxony",
+    "Coordinates on Wikidata",
+    "Dassel",
+    "German castle stubs",
+    "Hill castles",
+    "Lower Saxony building and structure stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dassel"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1310-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 8,
+  "articleChars": 1942,
+  "articleTitle": "Hunnesrück Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hunnesr%C3%BCck_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hunnesr%C3%BCck_Berge.jpg/330px-Hunnesr%C3%BCck_Berge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-hunnesruck-castle-q223216",
+  "collectedAt": "2026-12-09T12:09:46.557Z",
+  "day": "2026-12-09"
+}

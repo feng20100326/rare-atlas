@@ -1,0 +1,46 @@
+{
+  "id": "church/Q94492",
+  "qid": "Q94492",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Tingsted Church",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "Tingsted Church, located on high ground in the village of Tingsted on the Danish island of Falster, dates from c. 1200. Built in the Romanesque style, it is best known for its frescos from the end of the 15th century.",
+  "categories": [
+    "Articles with Danish-language sources (da)",
+    "Articles with short description",
+    "Church frescos in Denmark",
+    "Churches in Falster",
+    "Churches in the Diocese of Lolland–Falster",
+    "Coordinates on Wikidata",
+    "Lutheran churches converted from Roman Catholicism",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Romanesque church buildings",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Denmark"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Guldborgsund Municipality"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 282,
+  "articleChars": 7027,
+  "articleTitle": "Tingsted Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tingsted_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tingsted_kirke_%28Falster%2C_Danmark_2019%29.jpg/330px-Tingsted_kirke_%28Falster%2C_Danmark_2019%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-tingsted-church-q94492",
+  "collectedAt": "2026-12-09T12:10:15.129Z",
+  "day": "2026-12-09"
+}

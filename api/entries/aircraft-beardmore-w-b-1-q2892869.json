@@ -1,0 +1,42 @@
+{
+  "id": "aircraft/Q2892869",
+  "qid": "Q2892869",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Beardmore W.B.1",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Beardmore W.B.1 was a British single-engine bomber biplane of World War I developed by Beardmore.",
+  "categories": [
+    "1910s British bomber aircraft",
+    "Aircraft first flown in 1917",
+    "All Wikipedia articles written in British English",
+    "Beardmore aircraft",
+    "Biplanes",
+    "Single-engined tractor aircraft",
+    "Use British English from March 2017",
+    "Use dmy dates from March 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "William Beardmore and Company"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 29,
+  "articleChars": 5260,
+  "articleTitle": "Beardmore W.B.1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beardmore_W.B.1",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Beardmore_WB1.jpg/330px-Beardmore_WB1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-beardmore-w-b-1-q2892869",
+  "collectedAt": "2026-12-09T12:08:07.318Z",
+  "day": "2026-12-09"
+}

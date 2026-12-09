@@ -1,0 +1,47 @@
+{
+  "id": "village/Q184505",
+  "qid": "Q184505",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Zehista",
+  "titleZh": null,
+  "description": "village in Saxony, Germany",
+  "descriptionZh": null,
+  "extract": "Zehista is a village in the municipality of Pirna in the Sächsische Schweiz-Osterzgebirge district of Saxony, Germany. It was incorporated into Pirna in 1930. The place was mentioned for the first time in 1355. It lies in the valley of the river Seidewitz, 2.5 km southwest of Pirna town centre.",
+  "categories": [
+    "1350s establishments in the Holy Roman Empire",
+    "1355 establishments in Europe",
+    "All stub articles",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pirna",
+    "Populated places established in the 1350s",
+    "Sächsische Schweiz-Osterzgebirge district geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pirna"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "50.9403°, 13.9264°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 879,
+  "articleTitle": "Zehista",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zehista",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Zehista_um_1860_%2801%29.jpg/330px-Zehista_um_1860_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-zehista-q184505",
+  "collectedAt": "2026-12-09T12:08:30.411Z",
+  "day": "2026-12-09"
+}

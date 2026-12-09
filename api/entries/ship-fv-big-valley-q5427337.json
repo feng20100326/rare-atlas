@@ -1,0 +1,41 @@
+{
+  "id": "ship/Q5427337",
+  "qid": "Q5427337",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "FV Big Valley",
+  "titleZh": null,
+  "description": "shipwrecked American boat",
+  "descriptionZh": null,
+  "extract": "F/V Big Valley was a 92-foot (28 m) crab fishing vessel. The vessel capsized and sank on January 15, 2005, in the Bering Sea in an area 70 miles (110 km) west of Saint Paul Island, Alaska. Only one member of the crew survived of the six people on board.",
+  "categories": [
+    "2005 in Alaska",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Coordinates on Wikidata",
+    "Deadliest Catch",
+    "Fishing ships of the United States",
+    "IMO numbers",
+    "Maritime incidents in 2005",
+    "Pages using gadget WikiMiniAtlas",
+    "Ships built in Mobile, Alabama",
+    "Shipwrecks of the Alaska coast",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 38,
+  "articleChars": 4807,
+  "articleTitle": "FV Big Valley",
+  "wikipedia": "https://en.wikipedia.org/wiki/FV_Big_Valley",
+  "thumbnail": null,
+  "slug": "ship-fv-big-valley-q5427337",
+  "collectedAt": "2026-12-09T12:07:50.577Z",
+  "day": "2026-12-09"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "church/Q382817",
+  "qid": "Q382817",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Igreja de São Romão de Arões",
+  "titleZh": null,
+  "description": "Catholic parish church in Arões (São Romão), municipality of Fafe, Portugal",
+  "descriptionZh": null,
+  "extract": "Igreja de São Romão de Arões is a church in Portugal. It is classified as a National monuments of Portugal.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Building and structure articles needing translation from Portuguese Wikipedia",
+    "Churches in Braga District",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "National monuments in Braga District",
+    "Pages using gadget WikiMiniAtlas",
+    "Portuguese church stubs",
+    "Romanesque architecture in Portugal",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Arões (São Romão)"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 725,
+  "articleTitle": "Igreja de São Romão de Arões",
+  "wikipedia": "https://en.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Rom%C3%A3o_de_Ar%C3%B5es",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Igreja_de_S%C3%A3o_Rom%C3%A3o_de_Ar%C3%B5es.jpg/330px-Igreja_de_S%C3%A3o_Rom%C3%A3o_de_Ar%C3%B5es.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-igreja-de-sao-romao-de-aroes-q382817",
+  "collectedAt": "2026-12-09T12:09:37.050Z",
+  "day": "2026-12-09"
+}

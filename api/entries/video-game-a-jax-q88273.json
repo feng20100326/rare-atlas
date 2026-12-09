@@ -1,0 +1,56 @@
+{
+  "id": "video-game/Q88273",
+  "qid": "Q88273",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "A-Jax",
+  "titleZh": "A-JAX (遊戲)",
+  "description": "1987 video game",
+  "descriptionZh": null,
+  "extract": "A-Jax is a vertically scrolling shooter developed and published by Konami. It was released in 1987 in Japan as an arcade video game. Imagine Software ported the game to the ZX Spectrum, Amstrad CPC, and Commodore 64, publishing the game in Europe as Typhoon.",
+  "categories": [
+    "1987 video games",
+    "All articles needing additional references",
+    "All articles to be expanded",
+    "Amstrad CPC games",
+    "Arcade Archives games",
+    "Arcade video games",
+    "Articles containing Japanese-language text",
+    "Articles needing additional references from November 2020",
+    "Articles to be expanded from August 2025",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Konami"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1987-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "DOS"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "shooter game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 16,
+  "articleChars": 5712,
+  "articleTitle": "A-Jax (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/A-Jax_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/6c/A_Jax_Flyer.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-a-jax-q88273",
+  "collectedAt": "2026-12-09T12:09:29.226Z",
+  "day": "2026-12-09"
+}

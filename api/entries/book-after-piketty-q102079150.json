@@ -1,0 +1,36 @@
+{
+  "id": "book/Q102079150",
+  "qid": "Q102079150",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "After Piketty",
+  "titleZh": null,
+  "description": "2017 economics essay collection edited by Boushey, DeLong, and Steinbaum",
+  "descriptionZh": null,
+  "extract": "After Piketty: The Agenda for Economics and Inequality is a 2017 collection of essays edited by the economists Heather Boushey, J. Bradford DeLong, and Marshall Steinbaum. The essays center on how to integrate inequality into economic thinking. Common themes are Thomas Piketty’s influence on academia and policy, the need for better wealth data, inequality in the United States, and the reasons for the process of wealth accumulation and rising inequality discussed by Piketty in his book Capital in the Twenty-First Century (2013). In the final entry, Piketty himself responds to the essays.",
+  "categories": [
+    "2017 in economic history",
+    "2017 non-fiction books",
+    "Articles with short description",
+    "Books about wealth distribution",
+    "French-language non-fiction books",
+    "Harvard University Press books",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 6670,
+  "articleTitle": "After Piketty",
+  "wikipedia": "https://en.wikipedia.org/wiki/After_Piketty",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/1d/After_Piketty.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-after-piketty-q102079150",
+  "collectedAt": "2026-12-09T12:07:48.938Z",
+  "day": "2026-12-09"
+}

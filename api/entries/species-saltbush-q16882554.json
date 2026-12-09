@@ -1,0 +1,38 @@
+{
+  "id": "species/Q16882554",
+  "qid": "Q16882554",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Saltbush",
+  "titleZh": null,
+  "description": "vernacular plant name that most often refers to Atriplex, a genus of about 250 plants distributed worldwide",
+  "descriptionZh": null,
+  "extract": "Saltbush is a vernacular plant name that most often refers to Atriplex, a genus of about 250 plants distributed worldwide from subtropical to subarctic regions. Atriplex species are native to Australia, North and South America, and Eurasia. Many Atriplex species are halophytes and are adapted to dry environments with salty soils.",
+  "categories": [
+    "All set index articles",
+    "Articles with short description",
+    "Set index articles on plant common names",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P171",
+      "label": "taxon parent",
+      "value": "Atriplex"
+    },
+    {
+      "prop": "P225",
+      "label": "taxon name",
+      "value": "Saltbush"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 123,
+  "articleChars": 1319,
+  "articleTitle": "Saltbush",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saltbush",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Atriplex_canescens_habit.jpg/330px-Atriplex_canescens_habit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "species-saltbush-q16882554",
+  "collectedAt": "2026-12-09T12:08:15.555Z",
+  "day": "2026-12-09"
+}

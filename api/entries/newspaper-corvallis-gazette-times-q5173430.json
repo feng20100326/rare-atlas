@@ -1,0 +1,51 @@
+{
+  "id": "newspaper/Q5173430",
+  "qid": "Q5173430",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Corvallis Gazette-Times",
+  "titleZh": null,
+  "description": "newspaper in Corvallis, Oregon",
+  "descriptionZh": null,
+  "extract": "The Corvallis Gazette-Times is a daily newspaper for Corvallis, Oregon, United States. The newspaper, along with its sister publication, the Albany Democrat-Herald of neighboring Albany, Oregon, is owned by Lee Enterprises of Davenport, Iowa.",
+  "categories": [
+    "1863 establishments in Oregon",
+    "Articles with short description",
+    "Companies based in Corvallis, Oregon",
+    "Coordinates on Wikidata",
+    "Daily newspapers published in the United States",
+    "Lee Enterprises publications",
+    "Newspapers established in 1863",
+    "Newspapers published in Oregon",
+    "Oregon Newspaper Publishers Association",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Use mdy dates from February 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1863-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 472,
+  "articleChars": 15425,
+  "articleTitle": "Corvallis Gazette-Times",
+  "wikipedia": "https://en.wikipedia.org/wiki/Corvallis_Gazette-Times",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/47/Corvallis_Gazette-Times_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-corvallis-gazette-times-q5173430",
+  "collectedAt": "2026-12-09T12:08:45.682Z",
+  "day": "2026-12-09"
+}

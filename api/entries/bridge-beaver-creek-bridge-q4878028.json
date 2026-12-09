@@ -1,0 +1,51 @@
+{
+  "id": "bridge/Q4878028",
+  "qid": "Q4878028",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Beaver Creek Bridge",
+  "titleZh": null,
+  "description": "structure in Electra (vicinity), Wichita County, Texas",
+  "descriptionZh": null,
+  "extract": "Beaver Creek Bridge, also known as FM 2326 Bridge at Beaver Creek or WC2215-02-002, is a historic bridge built during 1925-1926 near Electra in Wichita County, Texas. It brings Farm-to-Market Road over Beaver Creek, connecting the Beaver Creek community with the Rock Crossing oilfield area in Wilbarger County.",
+  "categories": [
+    "1926 establishments in Texas",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1926",
+    "Buildings and structures in Wichita County, Texas",
+    "Coordinates on Wikidata",
+    "National Register of Historic Places in Wichita County, Texas",
+    "North Texas Registered Historic Place stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Wichita County"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "33.9058°, -98.9047°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 16,
+  "articleChars": 3037,
+  "articleTitle": "Beaver Creek Bridge (Electra, Texas)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beaver_Creek_Bridge_(Electra,_Texas)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Beaver_Creek_Bridge.JPG/330px-Beaver_Creek_Bridge.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-beaver-creek-bridge-q4878028",
+  "collectedAt": "2026-12-09T12:07:31.583Z",
+  "day": "2026-12-09"
+}

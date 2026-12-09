@@ -1,0 +1,33 @@
+{
+  "id": "spacecraft/Q111854315",
+  "qid": "Q111854315",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "OV3-6",
+  "titleZh": null,
+  "description": "The Air Force satellite OV3-6 was designed to measure neutral density ion composition, and electron density, as functions of latitude and time, over an altitude range of 200 to 400 km.",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 3-6, launched 5 December 1967, was the sixth and last satellite to be launched in the OV3 series of the United States Air Force's Orbiting Vehicle program. The satellite measured electron density and neutral density ion composition, as functions of latitude and time. The satellite reentered the Earth's atmosphere on 9 March 1969.",
+  "categories": [
+    "Articles with short description",
+    "Short description is different from Wikidata",
+    "Spacecraft launched in 1967",
+    "Spacecraft which reentered in 1969"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 69,
+  "articleChars": 9035,
+  "articleTitle": "OV3-6",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV3-6",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/12/OV3-1_top_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "spacecraft-ov3-6-q111854315",
+  "collectedAt": "2026-12-09T12:08:28.345Z",
+  "day": "2026-12-09"
+}

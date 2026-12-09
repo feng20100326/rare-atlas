@@ -1,0 +1,42 @@
+{
+  "id": "bridge/Q4920429",
+  "qid": "Q4920429",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Black Bridge",
+  "titleZh": null,
+  "description": "bridge in India",
+  "descriptionZh": null,
+  "extract": "\n\nThe Black Bridge is a historic bridge in Wellington, The Nilgiris District, India. At 43.5 metres long, the bridge spans across the Mynala stream, which joins the Coonoor River 2 kilometres downstream. The bridge connects Wellington Cantonment to the Ooty - Coonoor road (NH181). The bridge was constructed in 1858, but it collapsed before its completion. The bridge was constructed again in 1878 using wooden structures. It was named the Waterloo Bridge, as the beginning of the Waterloo Road, which leads up to present-day Madras Regimental Centre. The bridge has locally been known as Black Bridge ever since, as the bridge was built of Burmese teak and was coated with black tar. In 2009, after the most recent reconstruction, the bridge is named \"Manekshaw Bridge\" in honour of the Late Field Marshal SHFJ Manekshaw, who had made Coonoor his final resting place. The bridge now sports a statue of the late Field Marshal at the confluence with NH 181.",
+  "categories": [
+    "All Wikipedia articles written in Indian English",
+    "Bridges in Tamil Nadu",
+    "Buildings and structures in Nilgiris district",
+    "CS1 maint: deprecated archival service",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Use Indian English from July 2020",
+    "Use dmy dates from July 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "India"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "11.3614°, 76.7785°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 2583,
+  "articleTitle": "Black Bridge (The Nilgiris)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Black_Bridge_(The_Nilgiris)",
+  "thumbnail": null,
+  "slug": "bridge-black-bridge-q4920429",
+  "collectedAt": "2026-12-09T12:10:25.529Z",
+  "day": "2026-12-09"
+}

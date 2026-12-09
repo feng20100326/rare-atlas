@@ -1,0 +1,46 @@
+{
+  "id": "newspaper/Q5181783",
+  "qid": "Q5181783",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Crain's Chicago Business",
+  "titleZh": null,
+  "description": "weekly business newspaper based in Chicago, Illinois",
+  "descriptionZh": null,
+  "extract": "Crain's Chicago Business is a weekly business newspaper in Chicago, IL. It is owned by Detroit-based Crain Communications.",
+  "categories": [
+    "1978 establishments in Illinois",
+    "All articles lacking reliable references",
+    "All articles needing additional references",
+    "All articles with a promotional tone",
+    "All articles with style issues",
+    "All articles with unsourced statements",
+    "Articles lacking reliable references from January 2015",
+    "Articles needing additional references from January 2015",
+    "Articles with a promotional tone from January 2015",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Articles with unsourced statements from January 2015"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 500,
+  "articleChars": 25907,
+  "articleTitle": "Crain's Chicago Business",
+  "wikipedia": "https://en.wikipedia.org/wiki/Crain%27s_Chicago_Business",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/88/Crain%27s_Chicago_Business_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-crain-s-chicago-business-q5181783",
+  "collectedAt": "2026-12-09T12:08:03.404Z",
+  "day": "2026-12-09"
+}

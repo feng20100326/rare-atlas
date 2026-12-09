@@ -1,0 +1,43 @@
+{
+  "id": "castle/Q435430",
+  "qid": "Q435430",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Alte Burg",
+  "titleZh": null,
+  "description": "castle in Berka vor dem Hainich",
+  "descriptionZh": null,
+  "extract": "The Alte Burg is a levelled early historical fortification in the western part of the Hainich National Park in Germany.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from January 2025",
+    "CS1: long volume value",
+    "CS1 German-language sources (de)",
+    "Castles in Thuringia",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Wartburgkreis"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Berka vor dem Hainich"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 3042,
+  "articleTitle": "Alte Burg (Berka vor dem Hainich)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alte_Burg_(Berka_vor_dem_Hainich)",
+  "thumbnail": null,
+  "slug": "castle-alte-burg-q435430",
+  "collectedAt": "2026-12-09T12:10:22.240Z",
+  "day": "2026-12-09"
+}

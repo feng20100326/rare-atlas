@@ -1,0 +1,56 @@
+{
+  "id": "bridge/Q4875000",
+  "qid": "Q4875000",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Bayview Bridge",
+  "titleZh": null,
+  "description": "bridge in Canada",
+  "descriptionZh": null,
+  "extract": "The Bayview Bridge is a deck truss bridge over the West Don River in Toronto, Ontario, Canada. The six-lane bridge carries Bayview Avenue across the Don Valley, connecting with Lawrence Avenue East at its southern end. Opened in 1961 it replaced the now demolished high level bridge from 1929, the bridge helped spur the development of the Bridle Path, an affluent neighbourhood northeast of the bridge's span. From the eastern end of Lawrence the old low level or Watson’s Bridge built in 1895 which followed the old alignment of Bayview.",
+  "categories": [
+    "1929 establishments in Ontario",
+    "All Wikipedia articles written in Canadian English",
+    "All articles needing additional references",
+    "Articles needing additional references from May 2010",
+    "Articles with short description",
+    "Bridges in Toronto",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Road bridges in Ontario"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ontario"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1929-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.7302°, -79.3814°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 7,
+  "articleChars": 2910,
+  "articleTitle": "Bayview Bridge (Toronto)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bayview_Bridge_(Toronto)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bayview_Bridge_from_Lawrence.jpg/330px-Bayview_Bridge_from_Lawrence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-bayview-bridge-q4875000",
+  "collectedAt": "2026-12-09T12:10:23.856Z",
+  "day": "2026-12-09"
+}

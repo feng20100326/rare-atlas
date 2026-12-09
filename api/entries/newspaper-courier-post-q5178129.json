@@ -1,0 +1,51 @@
+{
+  "id": "newspaper/Q5178129",
+  "qid": "Q5178129",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Courier-Post",
+  "titleZh": "樱桃山信使邮报",
+  "description": "newspaper published in Cherry Hill, New Jersey",
+  "descriptionZh": null,
+  "extract": "The Courier-Post is a morning daily newspaper that serves South Jersey in the Philadelphia metropolitan area. It is based in Cherry Hill, New Jersey, and serves most of Burlington, Camden, and Gloucester counties. The paper has 30,313 daily paid subscribers and 41,078 on Sunday.",
+  "categories": [
+    "1875 establishments in New Jersey",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Camden County, New Jersey",
+    "Cherry Hill, New Jersey",
+    "Coordinates on Wikidata",
+    "New Jersey stubs",
+    "Newspapers established in 1875",
+    "Newspapers published in New Jersey",
+    "Newspapers published in the Northeastern United States stubs",
+    "Official website different in Wikidata and Wikipedia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1875-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 500,
+  "articleChars": 4440,
+  "articleTitle": "Courier-Post",
+  "wikipedia": "https://en.wikipedia.org/wiki/Courier-Post",
+  "thumbnail": null,
+  "slug": "newspaper-courier-post-q5178129",
+  "collectedAt": "2026-12-09T12:07:28.295Z",
+  "day": "2026-12-09"
+}

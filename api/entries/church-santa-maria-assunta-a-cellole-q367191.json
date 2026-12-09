@@ -1,0 +1,46 @@
+{
+  "id": "church/Q367191",
+  "qid": "Q367191",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Santa Maria Assunta a Cellole",
+  "titleZh": null,
+  "description": "church in the territory of San Gimignano",
+  "descriptionZh": null,
+  "extract": "\nSanta Maria Assunta in Cellole is a church and former pieve located in Pancole, in the municipality of San Gimignano, province of Siena, Tuscany, central Italy. Mentioned for the first time in 1109, it was rebuilt several times between the 12th and 13th centuries, and was consecrated in 1238.",
+  "categories": [
+    "13th-century Roman Catholic church buildings in Italy",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Roman Catholic church buildings in San Gimignano",
+    "Romanesque architecture in Tuscany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "San Gimignano"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 2602,
+  "articleTitle": "Santa Maria Assunta in Cellole",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santa_Maria_Assunta_in_Cellole",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Pieve_di_C%C3%A8llole.jpg/330px-Pieve_di_C%C3%A8llole.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-santa-maria-assunta-a-cellole-q367191",
+  "collectedAt": "2026-12-09T12:10:09.767Z",
+  "day": "2026-12-09"
+}

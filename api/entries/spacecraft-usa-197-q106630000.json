@@ -1,0 +1,37 @@
+{
+  "id": "spacecraft/Q106630000",
+  "qid": "Q106630000",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "USA-197",
+  "titleZh": null,
+  "description": "32287",
+  "descriptionZh": null,
+  "extract": "USA-197, also known as DSP-23, is a missile detection satellite and part of the Defense Support Program that was launched in 2007.",
+  "categories": [
+    "All stub articles",
+    "American spacecraft stubs",
+    "Articles with short description",
+    "Early warning satellites",
+    "Short description is different from Wikidata",
+    "Spacecraft launched by Delta IV rockets",
+    "Spacecraft launched in 2007",
+    "USA satellites"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 76,
+  "articleChars": 1432,
+  "articleTitle": "USA-197",
+  "wikipedia": "https://en.wikipedia.org/wiki/USA-197",
+  "thumbnail": null,
+  "slug": "spacecraft-usa-197-q106630000",
+  "collectedAt": "2026-12-09T12:07:57.106Z",
+  "day": "2026-12-09"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "instrument/Q17009544",
+  "qid": "Q17009544",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "cue",
+  "titleZh": null,
+  "description": "Act of determining starting point for audio",
+  "descriptionZh": null,
+  "extract": "To cue audio is to determine the desired initial playback point in a piece of recorded music. It is a technique often used in radio broadcasting and DJing. One dictionary definition is to \"Set a piece of audio or video equipment in readiness to play .\"",
+  "categories": [
+    "Articles with short description",
+    "Audio mixing",
+    "DJing",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "music performance technique"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 41,
+  "articleChars": 2710,
+  "articleTitle": "Cue (audio)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cue_(audio)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/DJ_SPANGDAHLEM_AIR_BASE.jpg/330px-DJ_SPANGDAHLEM_AIR_BASE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-cue-q17009544",
+  "collectedAt": "2026-12-09T12:07:40.926Z",
+  "day": "2026-12-09"
+}

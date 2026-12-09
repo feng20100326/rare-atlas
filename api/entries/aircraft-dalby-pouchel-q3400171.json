@@ -1,0 +1,39 @@
+{
+  "id": "aircraft/Q3400171",
+  "qid": "Q3400171",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Dalby Pouchel",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Pouchel is a single-seat ultralight aircraft designed by Daniel Dalby and produced by APEV. The aircraft was designed for amateur construction and first flown in 1999.",
+  "categories": [
+    "APEV aircraft",
+    "Aircraft first flown in 1999",
+    "Homebuilt aircraft",
+    "Single-engined tractor aircraft",
+    "Tandem-wing aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "APEV"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 13,
+  "articleChars": 6399,
+  "articleTitle": "Dalby Pouchel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dalby_Pouchel",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow_pouchel.jpg/330px-Snow_pouchel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-dalby-pouchel-q3400171",
+  "collectedAt": "2026-12-09T12:09:13.117Z",
+  "day": "2026-12-09"
+}

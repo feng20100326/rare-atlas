@@ -1,0 +1,49 @@
+{
+  "id": "organisation/Q49899",
+  "qid": "Q49899",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Robogals",
+  "titleZh": null,
+  "description": "Australian non-profit",
+  "descriptionZh": null,
+  "extract": "Robogals is an international student-run organisation that aims to inspire, engage and empower young women to consider studying engineering and related fields. Its primary activity is interactive, engineering based workshops for girls aged between 8-18. Robogals has chapters at 25 universities across the world including Australia, Canada, the United Kingdom, the United States, Japan, Kenya, South Africa, New Zealand, Indonesia and the Philippines. These chapters fall into three regions - Robogals Asia Pacific, Robogals EMEA, and Robogals North America.",
+  "categories": [
+    "Articles with short description",
+    "Coordinates not on Wikidata",
+    "Organisations based in Melbourne",
+    "Organizations established in 2008",
+    "Pages using gadget WikiMiniAtlas",
+    "Robotics organizations",
+    "Short description is different from Wikidata",
+    "Student organisations in Australia",
+    "Use dmy dates from November 2019",
+    "Women in technology"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2008-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Parkville"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 23,
+  "articleChars": 16085,
+  "articleTitle": "Robogals",
+  "wikipedia": "https://en.wikipedia.org/wiki/Robogals",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Robogals_Logo.svg/330px-Robogals_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-robogals-q49899",
+  "collectedAt": "2026-12-09T12:07:15.758Z",
+  "day": "2026-12-09"
+}

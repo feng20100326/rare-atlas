@@ -1,0 +1,49 @@
+{
+  "id": "village/Q25723",
+  "qid": "Q25723",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Viseisei",
+  "titleZh": "维塞塞",
+  "description": "village in Fiji",
+  "descriptionZh": null,
+  "extract": "Viseisei is a village at Vuda Point on the west coast of Viti Levu island, in Ba Province of Fiji.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Ba Province",
+    "Fiji geography stubs",
+    "Pages including recorded pronunciations",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Phonos extension",
+    "Pages with Fijian IPA",
+    "Populated places in Fiji",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Fiji"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ba"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-17.6832°, 177.3832°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 21,
+  "articleChars": 2808,
+  "articleTitle": "Viseisei",
+  "wikipedia": "https://en.wikipedia.org/wiki/Viseisei",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/VitiLevu2021OSM.png/330px-VitiLevu2021OSM.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-viseisei-q25723",
+  "collectedAt": "2026-12-09T12:09:25.603Z",
+  "day": "2026-12-09"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "person/Q110297798",
+  "qid": "Q110297798",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Reynolds Michael Tan",
+  "titleZh": null,
+  "description": "Filipino politician",
+  "descriptionZh": "菲律賓政治人物",
+  "extract": "Reynolds Michael Tee Tan is a Filipino politician from the province of Samar. He currently serves as Member of the Philippine House of Representatives for the 2nd District of Samar since 2022. Before being elected as congressman, he served as Governor of Samar and Vice Governor.",
+  "categories": [
+    "1988 births",
+    "All Wikipedia articles written in Philippine English",
+    "Articles using won with an unnamed parameter",
+    "Articles with short description",
+    "Filipino politicians of Chinese descent",
+    "Governors of Samar (province)",
+    "Living people",
+    "Members of the House of Representatives of the Philippines from Samar (province)",
+    "Nacionalista Party politicians",
+    "Partido Demokratiko Pilipino politicians",
+    "People from Catbalogan",
+    "People from San Juan, Metro Manila"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1988-11-18"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Samar"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Philippines"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 68,
+  "articleChars": 9035,
+  "articleTitle": "Reynolds Michael Tan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reynolds_Michael_Tan",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/14/Rep._Reynolds_Michael_Tan_%2820th_Congress%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "person-reynolds-michael-tan-q110297798",
+  "collectedAt": "2026-12-09T12:09:56.671Z",
+  "day": "2026-12-09"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "species/Q102346183",
+  "qid": "Q102346183",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Poison ivy",
+  "titleZh": null,
+  "description": "three species of allergenic plants in the genus Toxicodendron which is native to East Asia and North America",
+  "descriptionZh": null,
+  "extract": "Poison ivy is a type of allergenic plant in the genus Toxicodendron, which is native to East Asia and North America. Formerly considered a single species, Toxicodendron radicans, poison ivies are now generally treated as a complex of three separate species: T. radicans, T. rydbergii, and T. orientale. They are variable in appearance and habit, and despite its common name, poison ivy is not an ivy, but rather a member of the cashew and pistachio family (Anacardiaceae).",
+  "categories": [
+    "All articles lacking reliable references",
+    "All articles with unsourced statements",
+    "Articles lacking reliable references from September 2026",
+    "Articles with short description",
+    "Articles with unsourced statements from October 2023",
+    "Plant common names",
+    "Short description is different from Wikidata",
+    "Toxicodendron"
+  ],
+  "facts": [
+    {
+      "prop": "P171",
+      "label": "taxon parent",
+      "value": "Toxicodendron"
+    },
+    {
+      "prop": "P225",
+      "label": "taxon name",
+      "value": "Toxicodendron orientale"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 409,
+  "articleChars": 16835,
+  "articleTitle": "Poison ivy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Poison_ivy",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2014-10-29_13_43_39_Poison_Ivy_foliage_during_autumn_leaf_coloration_in_Ewing%2C_New_Jersey.JPG/330px-2014-10-29_13_43_39_Poison_Ivy_foliage_during_autumn_leaf_coloration_in_Ewing%2C_New_Jersey.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "species-poison-ivy-q102346183",
+  "collectedAt": "2026-12-09T12:09:31.125Z",
+  "day": "2026-12-09"
+}

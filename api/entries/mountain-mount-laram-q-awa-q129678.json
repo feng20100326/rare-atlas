@@ -1,0 +1,36 @@
+{
+  "id": "mountain/Q129678",
+  "qid": "Q129678",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Mount Laram Q'awa",
+  "titleZh": null,
+  "description": "mountain in Parinacota Province, Chile",
+  "descriptionZh": null,
+  "extract": "Laram Q'awa is a mountain in Chile situated in the Parinacota Province of the Arica and Parinacota Region, about 5,439 metres (17,845 ft) high. It lies between the Taapaca volcanic complex and the Payachata mountains.",
+  "categories": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from modifications"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Chile"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-18.1167°, -69.3667°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 62,
+  "articleTitle": "Mount Laram Q'awa, Parinacota",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mount_Laram_Q%27awa,_Parinacota",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Txu-oclc-224571178-se19-10.jpg/330px-Txu-oclc-224571178-se19-10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-mount-laram-q-awa-q129678",
+  "collectedAt": "2026-12-09T12:09:58.665Z",
+  "day": "2026-12-09"
+}

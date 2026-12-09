@@ -1,0 +1,35 @@
+{
+  "id": "aircraft/Q2893549",
+  "qid": "Q2893549",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Bede BD-8",
+  "titleZh": null,
+  "description": "American aerobatics aircraft",
+  "descriptionZh": null,
+  "extract": "The Bede BD-8 was an aerobatics aircraft developed in the United States in the mid-1970s. It was a low-wing, single-seat monoplane of conventional configuration, albeit very short-coupled, and of all-metal construction. The single prototype was under construction by Jim Bede when his company, Bede Aircraft, faced bankruptcy in 1977. The incomplete BD-8 was purchased by Mike Huffman, who completed its construction in 1980. It first flew on May 14, 1980.",
+  "categories": [
+    "1980s United States sport aircraft",
+    "Aircraft first flown in 1980",
+    "Bede aircraft",
+    "Homebuilt aircraft",
+    "Low-wing aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 32,
+  "articleChars": 2742,
+  "articleTitle": "Bede BD-8",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bede_BD-8",
+  "thumbnail": null,
+  "slug": "aircraft-bede-bd-8-q2893549",
+  "collectedAt": "2026-12-09T12:09:07.734Z",
+  "day": "2026-12-09"
+}

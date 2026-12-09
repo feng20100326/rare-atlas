@@ -1,0 +1,36 @@
+{
+  "id": "book/Q96395258",
+  "qid": "Q96395258",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Networked: The New Social Operating System",
+  "titleZh": null,
+  "description": "regahawlery",
+  "descriptionZh": null,
+  "extract": "Networked: The New Social Operating System is a book by Lee Rainie and Barry Wellman published in 2012.",
+  "categories": [
+    "2012 non-fiction books",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Spanish-language sources (es)",
+    "MIT Press books",
+    "Short description is different from Wikidata",
+    "Social science book stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Barry Wellman"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 14,
+  "articleChars": 4546,
+  "articleTitle": "Networked: The New Social Operating System",
+  "wikipedia": "https://en.wikipedia.org/wiki/Networked:_The_New_Social_Operating_System",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/99/Networked.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-networked-the-new-social-operating-system-q96395258",
+  "collectedAt": "2026-12-09T12:10:20.585Z",
+  "day": "2026-12-09"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "person/Q5210541",
+  "qid": "Q5210541",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Dale Marshall",
+  "titleZh": null,
+  "description": "Barbados lawyer and politician",
+  "descriptionZh": null,
+  "extract": "Dale Dermot Marshall SC is the Attorney General and Minister of Legal Affairs in Barbados.",
+  "categories": [
+    "1963 births",
+    "Articles with short description",
+    "Attorneys-general of Barbados",
+    "Barbadian Queen's Counsel",
+    "Barbados Labour Party politicians",
+    "Living people",
+    "Members of the Senate of Barbados",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1963-11-25"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 27,
+  "articleChars": 3792,
+  "articleTitle": "Dale Marshall (politician)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dale_Marshall_(politician)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/AG_Dale_Marshall_%28cropped%29.jpg/330px-AG_Dale_Marshall_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-dale-marshall-q5210541",
+  "collectedAt": "2026-12-09T12:08:56.862Z",
+  "day": "2026-12-09"
+}

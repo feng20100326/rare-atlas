@@ -1,0 +1,44 @@
+{
+  "id": "castle/Q435459",
+  "qid": "Q435459",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Alte Burg (Lommersdorf)",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Alte Burg near Lommersdorf in the municipality of Blankenheim in the county of Euskirchen in the German state of North Rhine-Westphalia is a levelled mediaeval castle site.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Euskirchen (district)",
+    "CS1 German-language sources (de)",
+    "Castles in North Rhine-Westphalia",
+    "Castles in the Eifel",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Blankenheim"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 3110,
+  "articleTitle": "Alte Burg (Lommersdorf)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alte_Burg_(Lommersdorf)",
+  "thumbnail": null,
+  "slug": "castle-alte-burg-lommersdorf-q435459",
+  "collectedAt": "2026-12-09T12:07:53.221Z",
+  "day": "2026-12-09"
+}
