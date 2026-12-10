@@ -38,5 +38,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2014-10-29_13_43_39_Poison_Ivy_foliage_during_autumn_leaf_coloration_in_Ewing%2C_New_Jersey.JPG/330px-2014-10-29_13_43_39_Poison_Ivy_foliage_during_autumn_leaf_coloration_in_Ewing%2C_New_Jersey.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "species-poison-ivy-q102346183",
   "collectedAt": "2026-12-09T12:09:31.125Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/species-poison-ivy-q102346183.html",
+  "cite": "Rare Atlas. \"Poison ivy.\" Entry Q102346183, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/species-poison-ivy-q102346183.html. Sources: Wikidata Q102346183; Wikipedia, \"Poison ivy\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q102346183",
+      "url": "https://www.wikidata.org/wiki/Q102346183",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Poison ivy",
+      "url": "https://en.wikipedia.org/wiki/Poison_ivy",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

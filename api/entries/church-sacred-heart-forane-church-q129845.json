@@ -47,5 +47,23 @@
   "thumbnail": null,
   "slug": "church-sacred-heart-forane-church-q129845",
   "collectedAt": "2026-12-09T12:10:12.143Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-sacred-heart-forane-church-q129845.html",
+  "cite": "Rare Atlas. \"Sacred Heart Forane Church.\" Entry Q129845, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/church-sacred-heart-forane-church-q129845.html. Sources: Wikidata Q129845; Wikipedia, \"Sacred Heart Forane Church, Thiruvambady\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q129845",
+      "url": "https://www.wikidata.org/wiki/Q129845",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sacred Heart Forane Church, Thiruvambady",
+      "url": "https://en.wikipedia.org/wiki/Sacred_Heart_Forane_Church,_Thiruvambady",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

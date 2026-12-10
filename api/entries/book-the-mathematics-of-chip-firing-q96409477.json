@@ -27,5 +27,23 @@
   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/ae/The_Mathematics_of_Chip-Firing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "slug": "book-the-mathematics-of-chip-firing-q96409477",
   "collectedAt": "2026-12-09T12:08:13.891Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-mathematics-of-chip-firing-q96409477.html",
+  "cite": "Rare Atlas. \"The Mathematics of Chip-Firing.\" Entry Q96409477, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/book-the-mathematics-of-chip-firing-q96409477.html. Sources: Wikidata Q96409477; Wikipedia, \"The Mathematics of Chip-Firing\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q96409477",
+      "url": "https://www.wikidata.org/wiki/Q96409477",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Mathematics of Chip-Firing",
+      "url": "https://en.wikipedia.org/wiki/The_Mathematics_of_Chip-Firing",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

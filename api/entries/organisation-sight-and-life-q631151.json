@@ -42,5 +42,23 @@
   "thumbnail": null,
   "slug": "organisation-sight-and-life-q631151",
   "collectedAt": "2026-12-09T20:10:56.744Z",
-  "day": "2026-12-10"
+  "day": "2026-12-10",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-sight-and-life-q631151.html",
+  "cite": "Rare Atlas. \"Sight and Life.\" Entry Q631151, published 2026-12-10. https://feng20100326.github.io/rare-atlas/entries/organisation-sight-and-life-q631151.html. Sources: Wikidata Q631151; Wikipedia, \"Sight and Life\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q631151",
+      "url": "https://www.wikidata.org/wiki/Q631151",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sight and Life",
+      "url": "https://en.wikipedia.org/wiki/Sight_and_Life",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

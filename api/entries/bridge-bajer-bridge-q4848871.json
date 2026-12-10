@@ -47,5 +47,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Bajer_lake%2C_Gorsko_Kotar%2C_Croatia.JPG/330px-Bajer_lake%2C_Gorsko_Kotar%2C_Croatia.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "bridge-bajer-bridge-q4848871",
   "collectedAt": "2026-12-09T12:09:42.213Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-bajer-bridge-q4848871.html",
+  "cite": "Rare Atlas. \"Bajer Bridge.\" Entry Q4848871, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/bridge-bajer-bridge-q4848871.html. Sources: Wikidata Q4848871; Wikipedia, \"Bajer Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4848871",
+      "url": "https://www.wikidata.org/wiki/Q4848871",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bajer Bridge",
+      "url": "https://en.wikipedia.org/wiki/Bajer_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

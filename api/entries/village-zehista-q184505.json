@@ -43,5 +43,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Zehista_um_1860_%2801%29.jpg/330px-Zehista_um_1860_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "village-zehista-q184505",
   "collectedAt": "2026-12-09T12:08:30.411Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-zehista-q184505.html",
+  "cite": "Rare Atlas. \"Zehista.\" Entry Q184505, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/village-zehista-q184505.html. Sources: Wikidata Q184505; Wikipedia, \"Zehista\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q184505",
+      "url": "https://www.wikidata.org/wiki/Q184505",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zehista",
+      "url": "https://en.wikipedia.org/wiki/Zehista",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

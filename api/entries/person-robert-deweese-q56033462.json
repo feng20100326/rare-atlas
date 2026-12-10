@@ -57,5 +57,23 @@
   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fb/Photo_of_Bob_DeWeese_%28artist%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "slug": "person-robert-deweese-q56033462",
   "collectedAt": "2026-12-09T12:07:29.943Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-robert-deweese-q56033462.html",
+  "cite": "Rare Atlas. \"Robert DeWeese.\" Entry Q56033462, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/person-robert-deweese-q56033462.html. Sources: Wikidata Q56033462; Wikipedia, \"Bob DeWeese (artist)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q56033462",
+      "url": "https://www.wikidata.org/wiki/Q56033462",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bob DeWeese (artist)",
+      "url": "https://en.wikipedia.org/wiki/Bob_DeWeese_(artist)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

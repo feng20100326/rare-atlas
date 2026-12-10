@@ -42,5 +42,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Saurb%C3%A6jarkirkja-Church-Iceland-3.jpg/330px-Saurb%C3%A6jarkirkja-Church-Iceland-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "church-saurb-jarkirkja-q925627",
   "collectedAt": "2026-12-09T20:11:51.360Z",
-  "day": "2026-12-10"
+  "day": "2026-12-10",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-saurb-jarkirkja-q925627.html",
+  "cite": "Rare Atlas. \"Saurbæjarkirkja.\" Entry Q925627, published 2026-12-10. https://feng20100326.github.io/rare-atlas/entries/church-saurb-jarkirkja-q925627.html. Sources: Wikidata Q925627; Wikipedia, \"Saurbæjarkirkja\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q925627",
+      "url": "https://www.wikidata.org/wiki/Q925627",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Saurbæjarkirkja",
+      "url": "https://en.wikipedia.org/wiki/Saurb%C3%A6jarkirkja",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

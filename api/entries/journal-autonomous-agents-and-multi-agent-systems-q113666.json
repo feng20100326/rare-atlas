@@ -50,5 +50,23 @@
   "thumbnail": null,
   "slug": "journal-autonomous-agents-and-multi-agent-systems-q113666",
   "collectedAt": "2026-12-09T20:10:55.484Z",
-  "day": "2026-12-10"
+  "day": "2026-12-10",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-autonomous-agents-and-multi-agent-systems-q113666.html",
+  "cite": "Rare Atlas. \"Autonomous Agents and Multi-Agent Systems.\" Entry Q113666, published 2026-12-10. https://feng20100326.github.io/rare-atlas/entries/journal-autonomous-agents-and-multi-agent-systems-q113666.html. Sources: Wikidata Q113666; Wikipedia, \"Autonomous Agents and Multi-Agent Systems\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q113666",
+      "url": "https://www.wikidata.org/wiki/Q113666",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Autonomous Agents and Multi-Agent Systems",
+      "url": "https://en.wikipedia.org/wiki/Autonomous_Agents_and_Multi-Agent_Systems",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

@@ -37,5 +37,23 @@
   "thumbnail": null,
   "slug": "spacecraft-drums-q108830652",
   "collectedAt": "2026-12-09T12:07:55.116Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-drums-q108830652.html",
+  "cite": "Rare Atlas. \"DRUMS.\" Entry Q108830652, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/spacecraft-drums-q108830652.html. Sources: Wikidata Q108830652; Wikipedia, \"DRUMS\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108830652",
+      "url": "https://www.wikidata.org/wiki/Q108830652",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "DRUMS",
+      "url": "https://en.wikipedia.org/wiki/DRUMS",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

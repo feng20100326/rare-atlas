@@ -52,5 +52,23 @@
   "thumbnail": null,
   "slug": "person-iso-szajewicz-q6085233",
   "collectedAt": "2026-12-09T12:08:05.686Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-iso-szajewicz-q6085233.html",
+  "cite": "Rare Atlas. \"Iso Szajewicz.\" Entry Q6085233, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/person-iso-szajewicz-q6085233.html. Sources: Wikidata Q6085233; Wikipedia, \"Iso Szajewicz\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6085233",
+      "url": "https://www.wikidata.org/wiki/Q6085233",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Iso Szajewicz",
+      "url": "https://en.wikipedia.org/wiki/Iso_Szajewicz",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

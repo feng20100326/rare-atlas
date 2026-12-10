@@ -37,5 +37,23 @@
   "thumbnail": null,
   "slug": "ship-fv-northern-belle-q5427342",
   "collectedAt": "2026-12-09T12:08:19.218Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-fv-northern-belle-q5427342.html",
+  "cite": "Rare Atlas. \"FV Northern Belle.\" Entry Q5427342, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/ship-fv-northern-belle-q5427342.html. Sources: Wikidata Q5427342; Wikipedia, \"FV Northern Belle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5427342",
+      "url": "https://www.wikidata.org/wiki/Q5427342",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "FV Northern Belle",
+      "url": "https://en.wikipedia.org/wiki/FV_Northern_Belle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

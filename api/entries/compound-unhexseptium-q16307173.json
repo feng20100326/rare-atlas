@@ -30,5 +30,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "compound-unhexseptium-q16307173",
   "collectedAt": "2026-12-09T12:08:58.539Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/compound-unhexseptium-q16307173.html",
+  "cite": "Rare Atlas. \"unhexseptium.\" Entry Q16307173, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/compound-unhexseptium-q16307173.html. Sources: Wikidata Q16307173; Wikipedia, \"Unhexseptium\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q16307173",
+      "url": "https://www.wikidata.org/wiki/Q16307173",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Unhexseptium",
+      "url": "https://en.wikipedia.org/wiki/Unhexseptium",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

@@ -42,5 +42,23 @@
   "thumbnail": null,
   "slug": "ship-experiment-q5421079",
   "collectedAt": "2026-12-09T12:08:39.549Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-experiment-q5421079.html",
+  "cite": "Rare Atlas. \"Experiment.\" Entry Q5421079, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/ship-experiment-q5421079.html. Sources: Wikidata Q5421079; Wikipedia, \"Experiment (1798 ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5421079",
+      "url": "https://www.wikidata.org/wiki/Q5421079",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Experiment (1798 ship)",
+      "url": "https://en.wikipedia.org/wiki/Experiment_(1798_ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

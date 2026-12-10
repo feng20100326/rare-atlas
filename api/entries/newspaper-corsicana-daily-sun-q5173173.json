@@ -44,5 +44,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Corsicana_September_2017_14_%28Corsicana_Daily_Sun%29.jpg/330px-Corsicana_September_2017_14_%28Corsicana_Daily_Sun%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "newspaper-corsicana-daily-sun-q5173173",
   "collectedAt": "2026-12-09T12:08:55.094Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-corsicana-daily-sun-q5173173.html",
+  "cite": "Rare Atlas. \"Corsicana Daily Sun.\" Entry Q5173173, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/newspaper-corsicana-daily-sun-q5173173.html. Sources: Wikidata Q5173173; Wikipedia, \"Corsicana Daily Sun\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5173173",
+      "url": "https://www.wikidata.org/wiki/Q5173173",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Corsicana Daily Sun",
+      "url": "https://en.wikipedia.org/wiki/Corsicana_Daily_Sun",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

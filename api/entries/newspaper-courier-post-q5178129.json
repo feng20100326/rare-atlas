@@ -47,5 +47,23 @@
   "thumbnail": null,
   "slug": "newspaper-courier-post-q5178129",
   "collectedAt": "2026-12-09T12:07:28.295Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-courier-post-q5178129.html",
+  "cite": "Rare Atlas. \"Courier-Post.\" Entry Q5178129, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/newspaper-courier-post-q5178129.html. Sources: Wikidata Q5178129; Wikipedia, \"Courier-Post\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5178129",
+      "url": "https://www.wikidata.org/wiki/Q5178129",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Courier-Post",
+      "url": "https://en.wikipedia.org/wiki/Courier-Post",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

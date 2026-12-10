@@ -47,5 +47,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/The_Selke_Valley_from_the_Selkesicht.JPG/330px-The_Selke_Valley_from_the_Selkesicht.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "castle-ackeburg-q341505",
   "collectedAt": "2026-12-09T20:11:41.395Z",
-  "day": "2026-12-10"
+  "day": "2026-12-10",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-ackeburg-q341505.html",
+  "cite": "Rare Atlas. \"Ackeburg.\" Entry Q341505, published 2026-12-10. https://feng20100326.github.io/rare-atlas/entries/castle-ackeburg-q341505.html. Sources: Wikidata Q341505; Wikipedia, \"Ackeburg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q341505",
+      "url": "https://www.wikidata.org/wiki/Q341505",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ackeburg",
+      "url": "https://en.wikipedia.org/wiki/Ackeburg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

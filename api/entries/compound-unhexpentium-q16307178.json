@@ -30,5 +30,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "compound-unhexpentium-q16307178",
   "collectedAt": "2026-12-09T12:09:00.403Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/compound-unhexpentium-q16307178.html",
+  "cite": "Rare Atlas. \"unhexpentium.\" Entry Q16307178, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/compound-unhexpentium-q16307178.html. Sources: Wikidata Q16307178; Wikipedia, \"Unhexpentium\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q16307178",
+      "url": "https://www.wikidata.org/wiki/Q16307178",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Unhexpentium",
+      "url": "https://en.wikipedia.org/wiki/Unhexpentium",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

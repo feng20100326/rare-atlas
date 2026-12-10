@@ -31,5 +31,23 @@
   "thumbnail": null,
   "slug": "instrument-amyrga-q76761529",
   "collectedAt": "2026-12-09T20:11:52.258Z",
-  "day": "2026-12-10"
+  "day": "2026-12-10",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-amyrga-q76761529.html",
+  "cite": "Rare Atlas. \"Amyrga.\" Entry Q76761529, published 2026-12-10. https://feng20100326.github.io/rare-atlas/entries/instrument-amyrga-q76761529.html. Sources: Wikidata Q76761529; Wikipedia, \"Amyrga\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q76761529",
+      "url": "https://www.wikidata.org/wiki/Q76761529",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Amyrga",
+      "url": "https://en.wikipedia.org/wiki/Amyrga",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

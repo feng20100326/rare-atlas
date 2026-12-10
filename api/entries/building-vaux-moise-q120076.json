@@ -26,5 +26,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Wu%E2%80%99era_Castle_%28Interior%29.jpg/330px-Wu%E2%80%99era_Castle_%28Interior%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "building-vaux-moise-q120076",
   "collectedAt": "2026-12-09T12:09:49.854Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-vaux-moise-q120076.html",
+  "cite": "Rare Atlas. \"Vaux Moise.\" Entry Q120076, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/building-vaux-moise-q120076.html. Sources: Wikidata Q120076; Wikipedia, \"Vaux Moise\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q120076",
+      "url": "https://www.wikidata.org/wiki/Q120076",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Vaux Moise",
+      "url": "https://en.wikipedia.org/wiki/Vaux_Moise",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

@@ -47,5 +47,23 @@
   "thumbnail": null,
   "slug": "newspaper-craven-herald-pioneer-q5182740",
   "collectedAt": "2026-12-09T12:10:18.965Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-craven-herald-pioneer-q5182740.html",
+  "cite": "Rare Atlas. \"Craven Herald & Pioneer.\" Entry Q5182740, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/newspaper-craven-herald-pioneer-q5182740.html. Sources: Wikidata Q5182740; Wikipedia, \"Craven Herald & Pioneer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5182740",
+      "url": "https://www.wikidata.org/wiki/Q5182740",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Craven Herald & Pioneer",
+      "url": "https://en.wikipedia.org/wiki/Craven_Herald_%26_Pioneer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

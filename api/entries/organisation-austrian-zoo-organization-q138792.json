@@ -37,5 +37,23 @@
   "thumbnail": null,
   "slug": "organisation-austrian-zoo-organization-q138792",
   "collectedAt": "2026-12-09T20:11:23.776Z",
-  "day": "2026-12-10"
+  "day": "2026-12-10",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-austrian-zoo-organization-q138792.html",
+  "cite": "Rare Atlas. \"Austrian Zoo Organization.\" Entry Q138792, published 2026-12-10. https://feng20100326.github.io/rare-atlas/entries/organisation-austrian-zoo-organization-q138792.html. Sources: Wikidata Q138792; Wikipedia, \"Austrian Zoo Organization\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q138792",
+      "url": "https://www.wikidata.org/wiki/Q138792",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Austrian Zoo Organization",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Zoo_Organization",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

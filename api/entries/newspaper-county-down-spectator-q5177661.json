@@ -41,5 +41,23 @@
   "thumbnail": null,
   "slug": "newspaper-county-down-spectator-q5177661",
   "collectedAt": "2026-12-09T12:07:17.469Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-county-down-spectator-q5177661.html",
+  "cite": "Rare Atlas. \"County Down Spectator.\" Entry Q5177661, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/newspaper-county-down-spectator-q5177661.html. Sources: Wikidata Q5177661; Wikipedia, \"County Down Spectator\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5177661",
+      "url": "https://www.wikidata.org/wiki/Q5177661",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "County Down Spectator",
+      "url": "https://en.wikipedia.org/wiki/County_Down_Spectator",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

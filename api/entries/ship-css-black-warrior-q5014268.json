@@ -37,5 +37,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Schooner.png/330px-Schooner.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "ship-css-black-warrior-q5014268",
   "collectedAt": "2026-12-09T20:10:54.553Z",
-  "day": "2026-12-10"
+  "day": "2026-12-10",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-css-black-warrior-q5014268.html",
+  "cite": "Rare Atlas. \"CSS Black Warrior.\" Entry Q5014268, published 2026-12-10. https://feng20100326.github.io/rare-atlas/entries/ship-css-black-warrior-q5014268.html. Sources: Wikidata Q5014268; Wikipedia, \"CSS Black Warrior\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5014268",
+      "url": "https://www.wikidata.org/wiki/Q5014268",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CSS Black Warrior",
+      "url": "https://en.wikipedia.org/wiki/CSS_Black_Warrior",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

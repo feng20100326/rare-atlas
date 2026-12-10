@@ -47,5 +47,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Guitar_%28kutigi%29.jpg/330px-Guitar_%28kutigi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "instrument-kontigi-q134648625",
   "collectedAt": "2026-12-09T12:07:24.762Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-kontigi-q134648625.html",
+  "cite": "Rare Atlas. \"kontigi.\" Entry Q134648625, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/instrument-kontigi-q134648625.html. Sources: Wikidata Q134648625; Wikipedia, \"Kontigi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q134648625",
+      "url": "https://www.wikidata.org/wiki/Q134648625",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kontigi",
+      "url": "https://en.wikipedia.org/wiki/Kontigi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

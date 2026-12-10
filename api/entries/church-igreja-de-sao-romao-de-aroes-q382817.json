@@ -41,5 +41,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Igreja_de_S%C3%A3o_Rom%C3%A3o_de_Ar%C3%B5es.jpg/330px-Igreja_de_S%C3%A3o_Rom%C3%A3o_de_Ar%C3%B5es.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "church-igreja-de-sao-romao-de-aroes-q382817",
   "collectedAt": "2026-12-09T12:09:37.050Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-igreja-de-sao-romao-de-aroes-q382817.html",
+  "cite": "Rare Atlas. \"Igreja de São Romão de Arões.\" Entry Q382817, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/church-igreja-de-sao-romao-de-aroes-q382817.html. Sources: Wikidata Q382817; Wikipedia, \"Igreja de São Romão de Arões\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q382817",
+      "url": "https://www.wikidata.org/wiki/Q382817",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Igreja de São Romão de Arões",
+      "url": "https://en.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Rom%C3%A3o_de_Ar%C3%B5es",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

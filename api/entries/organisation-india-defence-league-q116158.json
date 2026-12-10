@@ -30,5 +30,23 @@
   "thumbnail": null,
   "slug": "organisation-india-defence-league-q116158",
   "collectedAt": "2026-12-09T12:10:07.100Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-india-defence-league-q116158.html",
+  "cite": "Rare Atlas. \"India Defence League.\" Entry Q116158, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/organisation-india-defence-league-q116158.html. Sources: Wikidata Q116158; Wikipedia, \"India Defence League\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q116158",
+      "url": "https://www.wikidata.org/wiki/Q116158",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "India Defence League",
+      "url": "https://en.wikipedia.org/wiki/India_Defence_League",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

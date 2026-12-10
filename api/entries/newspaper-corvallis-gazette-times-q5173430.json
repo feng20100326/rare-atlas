@@ -47,5 +47,23 @@
   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/47/Corvallis_Gazette-Times_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "slug": "newspaper-corvallis-gazette-times-q5173430",
   "collectedAt": "2026-12-09T12:08:45.682Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-corvallis-gazette-times-q5173430.html",
+  "cite": "Rare Atlas. \"Corvallis Gazette-Times.\" Entry Q5173430, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/newspaper-corvallis-gazette-times-q5173430.html. Sources: Wikidata Q5173430; Wikipedia, \"Corvallis Gazette-Times\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5173430",
+      "url": "https://www.wikidata.org/wiki/Q5173430",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Corvallis Gazette-Times",
+      "url": "https://en.wikipedia.org/wiki/Corvallis_Gazette-Times",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

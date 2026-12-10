@@ -40,5 +40,23 @@
   "thumbnail": null,
   "slug": "aircraft-breda-a-1-q3644112",
   "collectedAt": "2026-12-09T12:09:11.486Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-breda-a-1-q3644112.html",
+  "cite": "Rare Atlas. \"Breda A.1.\" Entry Q3644112, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/aircraft-breda-a-1-q3644112.html. Sources: Wikidata Q3644112; Wikipedia, \"Breda A.1\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3644112",
+      "url": "https://www.wikidata.org/wiki/Q3644112",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Breda A.1",
+      "url": "https://en.wikipedia.org/wiki/Breda_A.1",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

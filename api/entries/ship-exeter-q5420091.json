@@ -40,5 +40,23 @@
   "thumbnail": null,
   "slug": "ship-exeter-q5420091",
   "collectedAt": "2026-12-09T12:08:10.625Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-exeter-q5420091.html",
+  "cite": "Rare Atlas. \"Exeter.\" Entry Q5420091, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/ship-exeter-q5420091.html. Sources: Wikidata Q5420091; Wikipedia, \"Exeter (1792 ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5420091",
+      "url": "https://www.wikidata.org/wiki/Q5420091",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Exeter (1792 ship)",
+      "url": "https://en.wikipedia.org/wiki/Exeter_(1792_ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

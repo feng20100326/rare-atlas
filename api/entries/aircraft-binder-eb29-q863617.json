@@ -37,5 +37,23 @@
   "thumbnail": null,
   "slug": "aircraft-binder-eb29-q863617",
   "collectedAt": "2026-12-09T20:12:24.419Z",
-  "day": "2026-12-10"
+  "day": "2026-12-10",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-binder-eb29-q863617.html",
+  "cite": "Rare Atlas. \"Binder EB29.\" Entry Q863617, published 2026-12-10. https://feng20100326.github.io/rare-atlas/entries/aircraft-binder-eb29-q863617.html. Sources: Wikidata Q863617; Wikipedia, \"Binder EB29\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q863617",
+      "url": "https://www.wikidata.org/wiki/Q863617",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Binder EB29",
+      "url": "https://en.wikipedia.org/wiki/Binder_EB29",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

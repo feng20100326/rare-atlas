@@ -41,5 +41,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Chromosera_loreleiae%2C_Alpine_County%2C_Stanislaus_National_Forest%2C_US-CA%2C_US_imported_from_iNaturalist_photo_209196630.jpg/330px-Chromosera_loreleiae%2C_Alpine_County%2C_Stanislaus_National_Forest%2C_US-CA%2C_US_imported_from_iNaturalist_photo_209196630.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "species-chromosera-loreleiae-q137588887",
   "collectedAt": "2026-12-09T12:08:23.337Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/species-chromosera-loreleiae-q137588887.html",
+  "cite": "Rare Atlas. \"Chromosera loreleiae.\" Entry Q137588887, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/species-chromosera-loreleiae-q137588887.html. Sources: Wikidata Q137588887; Wikipedia, \"Chromosera loreleiae\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q137588887",
+      "url": "https://www.wikidata.org/wiki/Q137588887",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Chromosera loreleiae",
+      "url": "https://en.wikipedia.org/wiki/Chromosera_loreleiae",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

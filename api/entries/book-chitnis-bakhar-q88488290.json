@@ -36,5 +36,23 @@
   "thumbnail": null,
   "slug": "book-chitnis-bakhar-q88488290",
   "collectedAt": "2026-12-09T12:07:33.535Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-chitnis-bakhar-q88488290.html",
+  "cite": "Rare Atlas. \"Chitnis Bakhar.\" Entry Q88488290, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/book-chitnis-bakhar-q88488290.html. Sources: Wikidata Q88488290; Wikipedia, \"Chitnis Bakhar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q88488290",
+      "url": "https://www.wikidata.org/wiki/Q88488290",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Chitnis Bakhar",
+      "url": "https://en.wikipedia.org/wiki/Chitnis_Bakhar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

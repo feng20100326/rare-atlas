@@ -30,5 +30,23 @@
   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/39/The_Happy_Day_%28picture_book%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "slug": "book-the-happy-day-q85807408",
   "collectedAt": "2026-12-09T12:09:06.058Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-happy-day-q85807408.html",
+  "cite": "Rare Atlas. \"The Happy Day.\" Entry Q85807408, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/book-the-happy-day-q85807408.html. Sources: Wikidata Q85807408; Wikipedia, \"The Happy Day (picture book)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q85807408",
+      "url": "https://www.wikidata.org/wiki/Q85807408",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Happy Day (picture book)",
+      "url": "https://en.wikipedia.org/wiki/The_Happy_Day_(picture_book)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

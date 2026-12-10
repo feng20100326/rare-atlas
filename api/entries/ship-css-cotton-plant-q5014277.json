@@ -34,5 +34,23 @@
   "thumbnail": null,
   "slug": "ship-css-cotton-plant-q5014277",
   "collectedAt": "2026-12-09T20:11:03.893Z",
-  "day": "2026-12-10"
+  "day": "2026-12-10",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-css-cotton-plant-q5014277.html",
+  "cite": "Rare Atlas. \"CSS Cotton Plant.\" Entry Q5014277, published 2026-12-10. https://feng20100326.github.io/rare-atlas/entries/ship-css-cotton-plant-q5014277.html. Sources: Wikidata Q5014277; Wikipedia, \"CSS Cotton Plant\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5014277",
+      "url": "https://www.wikidata.org/wiki/Q5014277",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CSS Cotton Plant",
+      "url": "https://en.wikipedia.org/wiki/CSS_Cotton_Plant",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

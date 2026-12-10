@@ -39,5 +39,23 @@
   "thumbnail": null,
   "slug": "newspaper-counsel-q5176610",
   "collectedAt": "2026-12-09T12:08:01.485Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-counsel-q5176610.html",
+  "cite": "Rare Atlas. \"Counsel.\" Entry Q5176610, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/newspaper-counsel-q5176610.html. Sources: Wikidata Q5176610; Wikipedia, \"Counsel (journal)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5176610",
+      "url": "https://www.wikidata.org/wiki/Q5176610",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Counsel (journal)",
+      "url": "https://en.wikipedia.org/wiki/Counsel_(journal)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

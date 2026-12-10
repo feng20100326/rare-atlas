@@ -36,5 +36,23 @@
   "thumbnail": null,
   "slug": "species-taczanowskia-waska-q138807436",
   "collectedAt": "2026-12-09T12:10:16.737Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/species-taczanowskia-waska-q138807436.html",
+  "cite": "Rare Atlas. \"Taczanowskia waska.\" Entry Q138807436, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/species-taczanowskia-waska-q138807436.html. Sources: Wikidata Q138807436; Wikipedia, \"Taczanowskia waska\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q138807436",
+      "url": "https://www.wikidata.org/wiki/Q138807436",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Taczanowskia waska",
+      "url": "https://en.wikipedia.org/wiki/Taczanowskia_waska",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

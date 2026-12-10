@@ -35,5 +35,23 @@
   "thumbnail": null,
   "slug": "instrument-surando-q124607368",
   "collectedAt": "2026-12-09T12:08:43.434Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-surando-q124607368.html",
+  "cite": "Rare Atlas. \"Surando.\" Entry Q124607368, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/instrument-surando-q124607368.html. Sources: Wikidata Q124607368; Wikipedia, \"Surando\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q124607368",
+      "url": "https://www.wikidata.org/wiki/Q124607368",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Surando",
+      "url": "https://en.wikipedia.org/wiki/Surando",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

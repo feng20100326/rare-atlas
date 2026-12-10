@@ -39,5 +39,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nagolt.jpg/330px-Nagolt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "castle-hohennagold-castle-q1012433",
   "collectedAt": "2026-12-09T12:07:58.980Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-hohennagold-castle-q1012433.html",
+  "cite": "Rare Atlas. \"Hohennagold Castle.\" Entry Q1012433, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/castle-hohennagold-castle-q1012433.html. Sources: Wikidata Q1012433; Wikipedia, \"Hohennagold Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012433",
+      "url": "https://www.wikidata.org/wiki/Q1012433",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hohennagold Castle",
+      "url": "https://en.wikipedia.org/wiki/Hohennagold_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

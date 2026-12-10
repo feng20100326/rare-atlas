@@ -41,5 +41,23 @@
   "thumbnail": null,
   "slug": "species-spilotrogia-fragilis-q135874091",
   "collectedAt": "2026-12-09T12:10:02.440Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/species-spilotrogia-fragilis-q135874091.html",
+  "cite": "Rare Atlas. \"Spilotrogia fragilis.\" Entry Q135874091, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/species-spilotrogia-fragilis-q135874091.html. Sources: Wikidata Q135874091; Wikipedia, \"Spilotrogia fragilis\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q135874091",
+      "url": "https://www.wikidata.org/wiki/Q135874091",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Spilotrogia fragilis",
+      "url": "https://en.wikipedia.org/wiki/Spilotrogia_fragilis",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

@@ -42,5 +42,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Burg_G%C3%B6dersheim_005-.jpg/330px-Burg_G%C3%B6dersheim_005-.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "castle-burg-godersheim-q1012134",
   "collectedAt": "2026-12-09T12:09:40.581Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-godersheim-q1012134.html",
+  "cite": "Rare Atlas. \"Burg Gödersheim.\" Entry Q1012134, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/castle-burg-godersheim-q1012134.html. Sources: Wikidata Q1012134; Wikipedia, \"Gödersheim Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012134",
+      "url": "https://www.wikidata.org/wiki/Q1012134",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gödersheim Castle",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6dersheim_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

@@ -32,5 +32,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/U.S._Army_Design_381_coastal_freighter_FP-343_underway_in_1944_%28NH_74691%29.jpg/330px-U.S._Army_Design_381_coastal_freighter_FP-343_underway_in_1944_%28NH_74691%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "ship-fs-255-q5427104",
   "collectedAt": "2026-12-09T12:08:12.263Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-fs-255-q5427104.html",
+  "cite": "Rare Atlas. \"FS-255.\" Entry Q5427104, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/ship-fs-255-q5427104.html. Sources: Wikidata Q5427104; Wikipedia, \"FS-255\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5427104",
+      "url": "https://www.wikidata.org/wiki/Q5427104",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "FS-255",
+      "url": "https://en.wikipedia.org/wiki/FS-255",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

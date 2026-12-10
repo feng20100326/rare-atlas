@@ -31,5 +31,23 @@
   "thumbnail": null,
   "slug": "aircraft-bede-bd-8-q2893549",
   "collectedAt": "2026-12-09T12:09:07.734Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-bede-bd-8-q2893549.html",
+  "cite": "Rare Atlas. \"Bede BD-8.\" Entry Q2893549, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/aircraft-bede-bd-8-q2893549.html. Sources: Wikidata Q2893549; Wikipedia, \"Bede BD-8\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2893549",
+      "url": "https://www.wikidata.org/wiki/Q2893549",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bede BD-8",
+      "url": "https://en.wikipedia.org/wiki/Bede_BD-8",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

@@ -46,5 +46,23 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/VitiLevu2021OSM.png/330px-VitiLevu2021OSM.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "slug": "village-koro-ni-o-q25694",
   "collectedAt": "2026-12-09T12:08:49.888Z",
-  "day": "2026-12-09"
+  "day": "2026-12-09",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-koro-ni-o-q25694.html",
+  "cite": "Rare Atlas. \"Koro-ni-O.\" Entry Q25694, published 2026-12-09. https://feng20100326.github.io/rare-atlas/entries/village-koro-ni-o-q25694.html. Sources: Wikidata Q25694; Wikipedia, \"Koro-ni-O\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25694",
+      "url": "https://www.wikidata.org/wiki/Q25694",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Koro-ni-O",
+      "url": "https://en.wikipedia.org/wiki/Koro-ni-O",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }
