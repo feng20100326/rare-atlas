@@ -1,0 +1,38 @@
+{
+  "name": "feng20100326/rare-atlas",
+  "description": "Search and cite Rare Atlas: obscure but verifiable facts drawn from Wikidata and Wikipedia, 100 new entries every day, each with its QID, its sources and a ready-made citation string.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "feng20100326",
+  "homepage": "https://feng20100326.github.io/rare-atlas/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/feng20100326/rare-atlas"
+  },
+  "tools": [
+    {
+      "name": "search_entries",
+      "description": "Search the corpus of obscure but verifiable facts. Returns matching entries with QID, URL and a ready-made citation string."
+    },
+    {
+      "name": "get_entry",
+      "description": "Fetch one entry in full by its Wikidata QID: description, abstract, fact table, sources and the citation string."
+    },
+    {
+      "name": "cite_entry",
+      "description": "Return the citation string of an entry, ready to quote."
+    },
+    {
+      "name": "list_types",
+      "description": "List every kind of entry in the corpus with the number of entries of each kind."
+    },
+    {
+      "name": "latest_batch",
+      "description": "Return the newest daily batch of entries."
+    },
+    {
+      "name": "site_stats",
+      "description": "Corpus size, the latest published day and the machine-readable endpoints of the site."
+    }
+  ]
+}

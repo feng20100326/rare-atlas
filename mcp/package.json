@@ -1,0 +1,43 @@
+{
+  "name": "rare-atlas-mcp",
+  "version": "1.0.0",
+  "description": "Search and cite Rare Atlas: obscure but verifiable facts from Wikidata and Wikipedia, one entry per day, each with its QID, its sources and a ready-made citation string.",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "rare-atlas-mcp": "server.mjs"
+  },
+  "files": [
+    "server.mjs",
+    "README.md",
+    "server.json"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "knowledge-base",
+    "citation",
+    "provenance",
+    "llm",
+    "rag",
+    "agent",
+    "wikidata",
+    "wikipedia",
+    "llms-txt"
+  ],
+  "homepage": "https://feng20100326.github.io/rare-atlas/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/feng20100326/rare-atlas.git",
+    "directory": "mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/feng20100326/rare-atlas/issues"
+  },
+  "author": "feng20100326",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

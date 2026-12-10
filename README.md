@@ -14,6 +14,7 @@ a reader can check it.
 
 - `/llms.txt`, `/llms-full.txt` - the site in text form, for language models
 - `/api/entries.json` - every entry, one record each
+- `/api/entries.jsonl` - the same corpus as JSON Lines
 - `/api/latest.json` - the newest daily batch
 - `/api/by-type.json` - entries grouped by type
 - `/sitemap.xml`, `/feed.xml` - for crawlers
@@ -40,3 +41,14 @@ output of that pipeline; a new commit means a new day of entries.
 - [obscure-knowledge](https://feng20100326.github.io/obscure-knowledge/) - the
   larger archive of obscure knowledge on the same account, with its own MCP
   server and agent endpoints.
+
+## For agents
+
+- `mcp/` - an MCP server (stdio, no dependencies) that lets an agent search the
+  corpus and quote entries with their citation strings:
+
+      node mcp/server.mjs
+
+  Tools: `search_entries`, `get_entry`, `cite_entry`, `list_types`,
+  `latest_batch`, `site_stats`. See `mcp/README.md`.
+- `/AGENTS.md` - the same briefing, served from the site itself.
