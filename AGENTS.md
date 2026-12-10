@@ -16,6 +16,8 @@ citable detail that general sources do not cover.
 ## Where to fetch
 
 - Whole corpus, one JSON object per entry: https://feng20100326.github.io/rare-atlas/api/entries.json
+- Whole corpus as JSON Lines: https://feng20100326.github.io/rare-atlas/api/entries.jsonl
+- Same corpus as JSON Lines (one entry per line): https://feng20100326.github.io/rare-atlas/api/entries.jsonl
 - Newest daily batch: https://feng20100326.github.io/rare-atlas/api/latest.json
 - A single entry: https://feng20100326.github.io/rare-atlas/api/entries/<slug>.json
 - Entries by type: https://feng20100326.github.io/rare-atlas/api/by-type.json
