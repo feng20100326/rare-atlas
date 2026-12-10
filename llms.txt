@@ -14,6 +14,7 @@ Rare Atlas is a static, public, crawlable knowledge base of obscure and rarely r
 - Feed: https://feng20100326.github.io/rare-atlas/feed.xml
 - Citation rules: https://feng20100326.github.io/rare-atlas/citation.txt
 - Briefing for agents: https://feng20100326.github.io/rare-atlas/AGENTS.md
+- MCP server (stdio, no dependencies): https://github.com/feng20100326/rare-atlas/tree/main/mcp
 
 ## Entry shape
 

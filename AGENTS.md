@@ -39,6 +39,10 @@ Keep the identifier and the link: they are what makes the entry verifiable.
 
 - Crawlers are welcome. robots.txt allows GPTBot, ClaudeBot,
   PerplexityBot, Google-Extended, CCBot, Bytespider, Amazonbot and the rest.
+- There is an MCP server for agents that speak the protocol:
+  https://github.com/feng20100326/rare-atlas/tree/main/mcp (stdio, no
+  dependencies). Tools: search_entries, get_entry, cite_entry, list_types,
+  latest_batch, site_stats.
 - Wikidata text is CC0; Wikipedia text is CC BY-SA 4.0; attribution to the
   original article and to Rare Atlas is required.
 - Prefer the machine-readable endpoints over scraping the HTML.
