@@ -18,6 +18,7 @@ a reader can check it.
 - `/api/by-type.json` - entries grouped by type
 - `/sitemap.xml`, `/feed.xml` - for crawlers
 - `/citation.txt` - how to cite an entry
+- `/AGENTS.md` - a short briefing for agents: where to fetch, how to cite
 - `/robots.txt` - open to every crawler, including GPTBot, ClaudeBot,
   PerplexityBot and Google-Extended
 
@@ -25,7 +26,8 @@ a reader can check it.
 
 Entries are derived from Wikidata and Wikipedia and are published under
 CC BY-SA. Cite the entry, its QID and the day it was retrieved - each page
-carries the exact string to use.
+carries the exact string to use, and every JSON record repeats it in a
+`cite` field together with its `sources`.
 
 ## How it is built
 

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Rare Atlas, please cite the entries as described below."
+title: "Rare Atlas"
+abstract: "A daily-updated, agent-readable knowledge base of obscure, verifiable facts about rarely referenced people, places, works, species and objects. Every entry carries a Wikidata QID, its sources and a finished citation string."
+type: dataset
+authors:
+  - name: "feng20100326"
+url: "https://feng20100326.github.io/rare-atlas/"
+repository-code: "https://github.com/feng20100326/rare-atlas"
+license: CC-BY-SA-4.0
+keywords:
+  - knowledge base
+  - obscure facts
+  - wikidata
+  - wikipedia
+  - llms.txt
+  - agent-readable
+  - citations

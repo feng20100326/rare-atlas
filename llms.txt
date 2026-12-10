@@ -13,6 +13,7 @@ Rare Atlas is a static, public, crawlable knowledge base of obscure and rarely r
 - Sitemap: https://feng20100326.github.io/rare-atlas/sitemap.xml
 - Feed: https://feng20100326.github.io/rare-atlas/feed.xml
 - Citation rules: https://feng20100326.github.io/rare-atlas/citation.txt
+- Briefing for agents: https://feng20100326.github.io/rare-atlas/AGENTS.md
 
 ## Entry shape
 
