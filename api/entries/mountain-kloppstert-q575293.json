@@ -1,0 +1,76 @@
+{
+  "id": "mountain/Q575293",
+  "qid": "Q575293",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Kloppstert",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "The Kloppstert is a hill, roughly 553 metres (1,814 ft) high, in the southwestern Harz in Lower Saxony, Germany. In the topographical map printed in 1978 it can only be made out with difficulty that the third letter is an o and the penultimate one an r. However, a contour line runs over the letter r so that it looks like a p. In the digitalised 1:25,000 topographic map, the hill is wrongly named as the Klappstept.",
+  "categories": [
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Coordinates on Wikidata",
+    "Hills of Lower Saxony",
+    "Hills of the Harz",
+    "Osterode (district)",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Harz (Landkreis Göttingen)"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "555"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.6856°, 10.4169°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Harz"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 5,
+  "articleChars": 2964,
+  "articleTitle": "Kloppstert",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kloppstert",
+  "thumbnail": null,
+  "slug": "mountain-kloppstert-q575293",
+  "collectedAt": "2026-12-11T08:04:11.876Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-kloppstert-q575293.html",
+  "cite": "Rare Atlas. \"Kloppstert.\" Entry Q575293, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/mountain-kloppstert-q575293.html. Sources: Wikidata Q575293; Wikipedia, \"Kloppstert\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q575293",
+      "url": "https://www.wikidata.org/wiki/Q575293",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kloppstert",
+      "url": "https://en.wikipedia.org/wiki/Kloppstert",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

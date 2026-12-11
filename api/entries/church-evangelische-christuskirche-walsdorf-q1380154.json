@@ -1,0 +1,69 @@
+{
+  "id": "church/Q1380154",
+  "qid": "Q1380154",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Evangelische Christuskirche Walsdorf",
+  "titleZh": null,
+  "description": "church building in Walsdorf, Germany",
+  "descriptionZh": null,
+  "extract": "The Christuskirche in Walsdorf, now part of Idstein, Hesse, Germany, is a Protestant church built in 1652 to 1663. It restored the structure of an older church which burnt down in 1644 during the Thirty Years' War. It features mainly Gothic architecture with some Romanesque elements, and its interior was fashioned in Baroque style, with a balcony and a ceiling painting. Stained glass windows were added in the 19th century. The church received its name in 1993, 600 years after the mentioning of a chapel. It is a listed building.",
+  "categories": [
+    "Articles with short description",
+    "Baroque architecture in Hesse",
+    "Baroque church buildings in Germany",
+    "Buildings and structures in Rheingau-Taunus-Kreis",
+    "Churches completed in 1663",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Gothic architecture in Germany",
+    "Infobox religious building with unknown affiliation",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protestant churches in Hesse"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Walsdorf"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 20,
+  "articleChars": 4726,
+  "articleTitle": "Christuskirche, Walsdorf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Christuskirche,_Walsdorf",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kirche_Walsdorf.JPG/330px-Kirche_Walsdorf.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-evangelische-christuskirche-walsdorf-q1380154",
+  "collectedAt": "2026-12-11T08:02:34.834Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-evangelische-christuskirche-walsdorf-q1380154.html",
+  "cite": "Rare Atlas. \"Evangelische Christuskirche Walsdorf.\" Entry Q1380154, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/church-evangelische-christuskirche-walsdorf-q1380154.html. Sources: Wikidata Q1380154; Wikipedia, \"Christuskirche, Walsdorf\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1380154",
+      "url": "https://www.wikidata.org/wiki/Q1380154",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Christuskirche, Walsdorf",
+      "url": "https://en.wikipedia.org/wiki/Christuskirche,_Walsdorf",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

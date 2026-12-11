@@ -1,0 +1,64 @@
+{
+  "id": "church/Q1380277",
+  "qid": "Q1380277",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Protestant Church, Borgholzhausen",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "The Protestant Church in Borgholzhausen, North Rhine-Westphalia, Germany, is the church of the Lutheran parish there, which belongs to the Halle district of the Evangelische Kirche von Westfalen. The building dates back to the 14th century. It features a unique carved stone altarpiece from 1501.",
+  "categories": [
+    "14th-century churches in Germany",
+    "Articles with short description",
+    "Borgholzhausen",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Gothic architecture in Germany",
+    "Lutheran churches in Germany",
+    "Official website not in Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protestant churches converted from Roman Catholicism",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Borgholzhausen"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 21,
+  "articleChars": 5663,
+  "articleTitle": "Protestant Church, Borgholzhausen",
+  "wikipedia": "https://en.wikipedia.org/wiki/Protestant_Church,_Borgholzhausen",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ev._Kirche%2C_Borgholzhausen%2C_tower.jpg/330px-Ev._Kirche%2C_Borgholzhausen%2C_tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-protestant-church-borgholzhausen-q1380277",
+  "collectedAt": "2026-12-11T08:03:39.490Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-protestant-church-borgholzhausen-q1380277.html",
+  "cite": "Rare Atlas. \"Protestant Church, Borgholzhausen.\" Entry Q1380277, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/church-protestant-church-borgholzhausen-q1380277.html. Sources: Wikidata Q1380277; Wikipedia, \"Protestant Church, Borgholzhausen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1380277",
+      "url": "https://www.wikidata.org/wiki/Q1380277",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Protestant Church, Borgholzhausen",
+      "url": "https://en.wikipedia.org/wiki/Protestant_Church,_Borgholzhausen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

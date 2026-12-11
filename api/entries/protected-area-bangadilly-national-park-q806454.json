@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q806454",
+  "qid": "Q806454",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Bangadilly National Park",
+  "titleZh": null,
+  "description": "National Park in New South Wales, Australia",
+  "descriptionZh": null,
+  "extract": "Bangadilly National Park is a national park located around 20 km west of Bowral in the Southern Highlands of New South Wales. Established in 2001, it is made up of three separate, similarly sized areas of land totalling 2,141 hectares in area. It consists of sandstone plateaus and gorges bordering the Wingecarribee River.",
+  "categories": [
+    "2001 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category Ia",
+    "National parks of New South Wales",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 2001",
+    "Short description is different from Wikidata",
+    "Use Australian English from August 2019",
+    "Use dmy dates from November 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New South Wales"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2001-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-34.4642°, 150.1770°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "21.35"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 250,
+  "articleChars": 4972,
+  "articleTitle": "Bangadilly National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bangadilly_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-bangadilly-national-park-q806454",
+  "collectedAt": "2026-12-11T08:02:47.488Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-bangadilly-national-park-q806454.html",
+  "cite": "Rare Atlas. \"Bangadilly National Park.\" Entry Q806454, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/protected-area-bangadilly-national-park-q806454.html. Sources: Wikidata Q806454; Wikipedia, \"Bangadilly National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q806454",
+      "url": "https://www.wikidata.org/wiki/Q806454",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bangadilly National Park",
+      "url": "https://en.wikipedia.org/wiki/Bangadilly_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

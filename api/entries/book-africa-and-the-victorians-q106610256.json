@@ -1,0 +1,48 @@
+{
+  "id": "book/Q106610256",
+  "qid": "Q106610256",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Africa and the Victorians",
+  "titleZh": null,
+  "description": "1961 book",
+  "descriptionZh": null,
+  "extract": "Africa and the Victorians: The Official Mind of Imperialism is a 1961 book by Ronald Robinson and John Andrew Gallagher, with contributions from Robinson's wife, Alice Denny. The book argues that British involvement in the Scramble for Africa occurred largely to secure its empire, specifically routes to India and was a strategic decision. It was well received upon publication and is considered an influential work.",
+  "categories": [
+    "1961 non-fiction books",
+    "Articles with short description",
+    "CS1 maint: publisher location",
+    "History books about Africa",
+    "History books about the British Empire",
+    "Macmillan Publishers books",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 10,
+  "articleChars": 8373,
+  "articleTitle": "Africa and the Victorians",
+  "wikipedia": "https://en.wikipedia.org/wiki/Africa_and_the_Victorians",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/6b/Africa_and_the_Victorians.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-africa-and-the-victorians-q106610256",
+  "collectedAt": "2026-12-11T08:02:25.399Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-africa-and-the-victorians-q106610256.html",
+  "cite": "Rare Atlas. \"Africa and the Victorians.\" Entry Q106610256, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/book-africa-and-the-victorians-q106610256.html. Sources: Wikidata Q106610256; Wikipedia, \"Africa and the Victorians\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q106610256",
+      "url": "https://www.wikidata.org/wiki/Q106610256",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Africa and the Victorians",
+      "url": "https://en.wikipedia.org/wiki/Africa_and_the_Victorians",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

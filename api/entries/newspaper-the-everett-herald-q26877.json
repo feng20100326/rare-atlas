@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q26877",
+  "qid": "Q26877",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "The Everett Herald",
+  "titleZh": null,
+  "description": "newspaper based in Everett, Washington",
+  "descriptionZh": null,
+  "extract": "The Everett Herald is a daily newspaper based in Everett, Washington, United States. It is owned by Sound Publishing, Inc. The paper serves residents of Snohomish County in the Seattle metropolitan area.",
+  "categories": [
+    "1901 establishments in Washington (state)",
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "Articles with dead external links from February 2026",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2024",
+    "Black Press newspapers",
+    "CS1: unfit URL",
+    "Daily newspapers published in the United States",
+    "Mass media in Everett, Washington",
+    "Newspapers established in 1901",
+    "Newspapers published in Washington (state)"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1901-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 500,
+  "articleChars": 32325,
+  "articleTitle": "The Everett Herald",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Everett_Herald",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/57/Everett_Daily_Herald_front_page.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-the-everett-herald-q26877",
+  "collectedAt": "2026-12-11T08:02:45.351Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-the-everett-herald-q26877.html",
+  "cite": "Rare Atlas. \"The Everett Herald.\" Entry Q26877, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/newspaper-the-everett-herald-q26877.html. Sources: Wikidata Q26877; Wikipedia, \"The Everett Herald\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q26877",
+      "url": "https://www.wikidata.org/wiki/Q26877",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Everett Herald",
+      "url": "https://en.wikipedia.org/wiki/The_Everett_Herald",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

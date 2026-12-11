@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q755713",
+  "qid": "Q755713",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Athos",
+  "titleZh": "阿多斯号",
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "SS Athos was a French cargo-passenger ship of the Messageries Maritimes, launched in 1914, that was sunk in the Mediterranean by the German submarine SM U-65 during World War I.",
+  "categories": [
+    "1914 ships",
+    "Coordinates on Wikidata",
+    "Maritime incidents in 1917",
+    "Pages using gadget WikiMiniAtlas",
+    "Ship infoboxes without an image",
+    "Ships built in Dunkirk",
+    "Ships sunk by German submarines in World War I",
+    "Webarchive template wayback links",
+    "World War I passenger ships of France",
+    "World War I shipwrecks in the Mediterranean Sea"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Ateliers et Chantiers de France"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 71,
+  "articleChars": 4397,
+  "articleTitle": "SS Athos",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Athos",
+  "thumbnail": null,
+  "slug": "ship-ss-athos-q755713",
+  "collectedAt": "2026-12-11T08:03:03.834Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-athos-q755713.html",
+  "cite": "Rare Atlas. \"SS Athos.\" Entry Q755713, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/ship-ss-athos-q755713.html. Sources: Wikidata Q755713; Wikipedia, \"SS Athos\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q755713",
+      "url": "https://www.wikidata.org/wiki/Q755713",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Athos",
+      "url": "https://en.wikipedia.org/wiki/SS_Athos",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

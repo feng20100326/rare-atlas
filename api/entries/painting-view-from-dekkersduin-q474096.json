@@ -1,0 +1,78 @@
+{
+  "id": "painting/Q474096",
+  "qid": "Q474096",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "View from Dekkersduin",
+  "titleZh": null,
+  "description": "painting by Johan Hendrik Weissenbruch",
+  "descriptionZh": null,
+  "extract": "Dekkersduin is a painting by the Dutch landscape painter Jan Hendrik Weissenbruch that he made in 1849. The painting offers a panorama view from the old hill in The Hague called Dekkersduin, for which it is named. The painting offers a now-historical view westwards towards Scheveningen along what would become the \"Afvoerkanaal\", a canal to refresh the water in the city canals with water from the dunes. The dune Dekkersduin was a favored place used by Weissenbruch and other painters of the Hague School because they liked the light effects on the plains. Today the entire area displayed in the painting has been built up and the hill itself has been leveled to make room for homes, offices, and parks and only the turn in the canal offers a clue to the original position of the painter.",
+  "categories": [
+    "1840s painting stubs",
+    "1849 paintings",
+    "All articles with topics of unclear notability",
+    "All stub articles",
+    "Articles with short description",
+    "Articles with topics of unclear notability from February 2016",
+    "CS1 Dutch-language sources (nl)",
+    "History of The Hague",
+    "Landscape paintings",
+    "Short description is different from Wikidata",
+    "Teylers Museum"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Johan Hendrik Weissenbruch"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1849-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Dekkersduin"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Eerste Schilderijenzaal"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "KS 083"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 8,
+  "articleChars": 1798,
+  "articleTitle": "Dekkersduin (painting)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dekkersduin_(painting)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/View_from_Dekkersduin.jpg/330px-View_from_Dekkersduin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-view-from-dekkersduin-q474096",
+  "collectedAt": "2026-12-11T08:02:40.821Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-view-from-dekkersduin-q474096.html",
+  "cite": "Rare Atlas. \"View from Dekkersduin.\" Entry Q474096, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/painting-view-from-dekkersduin-q474096.html. Sources: Wikidata Q474096; Wikipedia, \"Dekkersduin (painting)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q474096",
+      "url": "https://www.wikidata.org/wiki/Q474096",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dekkersduin (painting)",
+      "url": "https://en.wikipedia.org/wiki/Dekkersduin_(painting)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

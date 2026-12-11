@@ -1,0 +1,60 @@
+{
+  "id": "castle/Q647668",
+  "qid": "Q647668",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château Lagrézette",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Château Lagrézette is an ancient fortified house near the river Lot in Caillac in the Lot department in south-western France.",
+  "categories": [
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Châteaux in Lot (department)",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Lot (department)",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Caillac"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 11,
+  "articleChars": 3862,
+  "articleTitle": "Château Lagrézette",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lagr%C3%A9zette",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Chateau_Lagrezette_46140_CAILLAC_Vignoble_du_Cahors_%28Lot%29_1.jpg/330px-Chateau_Lagrezette_46140_CAILLAC_Vignoble_du_Cahors_%28Lot%29_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-lagrezette-q647668",
+  "collectedAt": "2026-12-11T08:03:33.966Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-lagrezette-q647668.html",
+  "cite": "Rare Atlas. \"Château Lagrézette.\" Entry Q647668, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-lagrezette-q647668.html. Sources: Wikidata Q647668; Wikipedia, \"Château Lagrézette\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q647668",
+      "url": "https://www.wikidata.org/wiki/Q647668",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château Lagrézette",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lagr%C3%A9zette",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

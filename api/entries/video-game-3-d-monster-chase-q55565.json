@@ -1,0 +1,69 @@
+{
+  "id": "video-game/Q55565",
+  "qid": "Q55565",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "3-D Monster Chase",
+  "titleZh": null,
+  "description": "1984 video game",
+  "descriptionZh": null,
+  "extract": "3-D Monster Chase is a first-person maze game written by Dave Noonan and released by Romik in 1984 for the Amstrad CPC and ZX Spectrum. A version for Camputers Lynx titled 3-D Monster Craze was developed by Camsoft.",
+  "categories": [
+    "1984 video games",
+    "All articles needing additional references",
+    "Amstrad CPC games",
+    "Articles needing additional references from October 2017",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Camputers Lynx games",
+    "First-person maze games",
+    "First-person video games",
+    "Short description matches Wikidata",
+    "Single-player video games"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1984-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "maze video game"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 7,
+  "articleChars": 5021,
+  "articleTitle": "3-D Monster Chase",
+  "wikipedia": "https://en.wikipedia.org/wiki/3-D_Monster_Chase",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/61/3Dmonster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-3-d-monster-chase-q55565",
+  "collectedAt": "2026-12-11T08:02:03.419Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-3-d-monster-chase-q55565.html",
+  "cite": "Rare Atlas. \"3-D Monster Chase.\" Entry Q55565, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/video-game-3-d-monster-chase-q55565.html. Sources: Wikidata Q55565; Wikipedia, \"3-D Monster Chase\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55565",
+      "url": "https://www.wikidata.org/wiki/Q55565",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "3-D Monster Chase",
+      "url": "https://en.wikipedia.org/wiki/3-D_Monster_Chase",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

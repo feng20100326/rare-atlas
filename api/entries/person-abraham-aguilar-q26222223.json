@@ -1,0 +1,57 @@
+{
+  "id": "person/Q26222223",
+  "qid": "Q26222223",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Abraham Aguilar",
+  "titleZh": "亚伯拉罕·阿吉拉尔",
+  "description": "British slave trader",
+  "descriptionZh": null,
+  "extract": "\nAbraham Aguilar was a British slave trader of Portuguese descent.",
+  "categories": [
+    "1794 deaths",
+    "18th-century British Sephardi Jews",
+    "18th-century British slave traders",
+    "18th-century English Jews",
+    "18th-century English businesspeople",
+    "Articles with short description",
+    "English people of Portuguese-Jewish descent",
+    "People from Wimbledon, London",
+    "Short description matches Wikidata",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "slave trader"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 3097,
+  "articleTitle": "Abraham Aguilar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Abraham_Aguilar",
+  "thumbnail": null,
+  "slug": "person-abraham-aguilar-q26222223",
+  "collectedAt": "2026-12-11T08:02:29.498Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-abraham-aguilar-q26222223.html",
+  "cite": "Rare Atlas. \"Abraham Aguilar.\" Entry Q26222223, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/person-abraham-aguilar-q26222223.html. Sources: Wikidata Q26222223; Wikipedia, \"Abraham Aguilar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q26222223",
+      "url": "https://www.wikidata.org/wiki/Q26222223",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Abraham Aguilar",
+      "url": "https://en.wikipedia.org/wiki/Abraham_Aguilar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

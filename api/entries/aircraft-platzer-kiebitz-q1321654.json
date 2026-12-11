@@ -1,0 +1,58 @@
+{
+  "id": "aircraft/Q1321654",
+  "qid": "Q1321654",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Platzer Kiebitz",
+  "titleZh": null,
+  "description": "German homebuilt aircraft",
+  "descriptionZh": null,
+  "extract": "The Platzer Kiebitz is a German amateur-built aircraft designed by Michael Platzer and made available in the form of plans for amateur construction.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles containing explicitly cited English-language text",
+    "Articles with short description",
+    "Biplanes",
+    "Commons category link from Wikidata",
+    "German sport aircraft",
+    "Homebuilt aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft",
+    "Use British English from January 2022",
+    "Use dmy dates from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 11,
+  "articleChars": 5821,
+  "articleTitle": "Platzer Kiebitz",
+  "wikipedia": "https://en.wikipedia.org/wiki/Platzer_Kiebitz",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Platzer_Kiebitz_D-MTEE.jpg/330px-Platzer_Kiebitz_D-MTEE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-platzer-kiebitz-q1321654",
+  "collectedAt": "2026-12-11T08:02:52.640Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-platzer-kiebitz-q1321654.html",
+  "cite": "Rare Atlas. \"Platzer Kiebitz.\" Entry Q1321654, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/aircraft-platzer-kiebitz-q1321654.html. Sources: Wikidata Q1321654; Wikipedia, \"Platzer Kiebitz\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1321654",
+      "url": "https://www.wikidata.org/wiki/Q1321654",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Platzer Kiebitz",
+      "url": "https://en.wikipedia.org/wiki/Platzer_Kiebitz",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

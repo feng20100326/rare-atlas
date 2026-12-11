@@ -1,0 +1,74 @@
+{
+  "id": "person/Q4699583",
+  "qid": "Q4699583",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Ajax",
+  "titleZh": null,
+  "description": "Australian DJ (1971–2013)",
+  "descriptionZh": null,
+  "extract": "Adrian Thomas, better known as DJ Ajax, was an Australian Electronic Dance Music DJ known for playing a wide range of styles, including electro, techno and electroclash.",
+  "categories": [
+    "1971 births",
+    "2013 deaths",
+    "20th-century Australian musicians",
+    "21st-century Australian musicians",
+    "All Wikipedia articles written in Australian English",
+    "Articles with hCards",
+    "Articles with short description",
+    "Australian electronic dance music DJs",
+    "Australian house musicians",
+    "Pedestrian road incident deaths",
+    "Road incident deaths in Victoria (state)",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1971-08-05"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "disc jockey"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Australia"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "Parkville"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 22,
+  "articleChars": 4622,
+  "articleTitle": "DJ Ajax",
+  "wikipedia": "https://en.wikipedia.org/wiki/DJ_Ajax",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ajax_DJ.jpg/330px-Ajax_DJ.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-ajax-q4699583",
+  "collectedAt": "2026-12-11T08:02:04.172Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-ajax-q4699583.html",
+  "cite": "Rare Atlas. \"Ajax.\" Entry Q4699583, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/person-ajax-q4699583.html. Sources: Wikidata Q4699583; Wikipedia, \"DJ Ajax\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4699583",
+      "url": "https://www.wikidata.org/wiki/Q4699583",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "DJ Ajax",
+      "url": "https://en.wikipedia.org/wiki/DJ_Ajax",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

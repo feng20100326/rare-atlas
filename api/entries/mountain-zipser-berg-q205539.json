@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q205539",
+  "qid": "Q205539",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Zipser Berg",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "The Zipser Berg is a hill in the Franconian Jura in the German state of Bavaria.",
+  "categories": [
+    "All articles lacking sources",
+    "All orphaned articles",
+    "All stub articles",
+    "Articles lacking sources from March 2026",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Bavaria geography stubs",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Hills of Bavaria",
+    "Mountains and hills of the Franconian Jura",
+    "Orphaned articles from October 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pegnitz"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "552"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "49.7642°, 11.5794°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 3,
+  "articleChars": 798,
+  "articleTitle": "Zipser Berg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zipser_Berg",
+  "thumbnail": null,
+  "slug": "mountain-zipser-berg-q205539",
+  "collectedAt": "2026-12-11T08:04:04.789Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-zipser-berg-q205539.html",
+  "cite": "Rare Atlas. \"Zipser Berg.\" Entry Q205539, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/mountain-zipser-berg-q205539.html. Sources: Wikidata Q205539; Wikipedia, \"Zipser Berg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q205539",
+      "url": "https://www.wikidata.org/wiki/Q205539",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zipser Berg",
+      "url": "https://en.wikipedia.org/wiki/Zipser_Berg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

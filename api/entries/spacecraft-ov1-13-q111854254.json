@@ -1,0 +1,51 @@
+{
+  "id": "spacecraft/Q111854254",
+  "qid": "Q111854254",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "OV1-13",
+  "titleZh": null,
+  "description": "The OV1-13 spacecraft was placed into a polar orbit to study energetic particle phenomena along its orbit.",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 1–13 was a satellite launched on 6 April 1968 to measure the level of radiation in orbit at altitudes as high as 8,000 km (5,000 mi). Part of the OV1 series of USAF satellites, using standardized designs and sent to orbit on decommissioned Atlas ICBMs to reduce development and launching costs, OV1-13 was launched side-by-side with OV1-14. The launch marked the first usage of the Atlas F in the OV program. Operating for more than a year and a half, OV1-13 mapped the grosser characteristics of the Van Allen radiation belts and contributed to the understanding of how particles flow and cause increased intensities during solar storms. As of 12 May 2023, OV1-13 is still in orbit.",
+  "categories": [
+    "Articles with short description",
+    "Military satellites",
+    "Short description is different from Wikidata",
+    "Spacecraft launched in 1968"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 71,
+  "articleChars": 11126,
+  "articleTitle": "OV1-13",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV1-13",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/92/OV1-13_and_OV1-14_payload.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "spacecraft-ov1-13-q111854254",
+  "collectedAt": "2026-12-11T08:02:38.223Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-ov1-13-q111854254.html",
+  "cite": "Rare Atlas. \"OV1-13.\" Entry Q111854254, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/spacecraft-ov1-13-q111854254.html. Sources: Wikidata Q111854254; Wikipedia, \"OV1-13\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q111854254",
+      "url": "https://www.wikidata.org/wiki/Q111854254",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "OV1-13",
+      "url": "https://en.wikipedia.org/wiki/OV1-13",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "person/Q5478575",
+  "qid": "Q5478575",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Frances Cluett",
+  "titleZh": null,
+  "description": "Canadian nurse",
+  "descriptionZh": null,
+  "extract": "Frances Cluett was an army nurse and educator from Newfoundland, noted for her service during World War I, and especially for her many letters back home beginning in 1916 that conveyed the eye-opening experiences of a young woman leaving home for the first time and explaining in vivid detail the horrors of war.",
+  "categories": [
+    "1883 births",
+    "1969 deaths",
+    "20th-century Canadian nurses",
+    "Articles with hCards",
+    "CS1 maint: multiple names: authors list",
+    "CS1 maint: numeric names: authors list",
+    "Canadian women in World War I",
+    "Newfoundland people of World War I",
+    "Pages using embedded infobox templates with the title parameter",
+    "People from Newfoundland (island)",
+    "Voluntary Aid Detachment nurses"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1883-06-25"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Belleoram"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "nurse"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Canada"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 13,
+  "articleChars": 3451,
+  "articleTitle": "Frances Cluett",
+  "wikipedia": "https://en.wikipedia.org/wiki/Frances_Cluett",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Frances_Cluett.jpg/330px-Frances_Cluett.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-frances-cluett-q5478575",
+  "collectedAt": "2026-12-11T08:02:17.225Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-frances-cluett-q5478575.html",
+  "cite": "Rare Atlas. \"Frances Cluett.\" Entry Q5478575, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/person-frances-cluett-q5478575.html. Sources: Wikidata Q5478575; Wikipedia, \"Frances Cluett\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5478575",
+      "url": "https://www.wikidata.org/wiki/Q5478575",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Frances Cluett",
+      "url": "https://en.wikipedia.org/wiki/Frances_Cluett",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

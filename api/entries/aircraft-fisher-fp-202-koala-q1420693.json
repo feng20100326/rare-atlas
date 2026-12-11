@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q1420693",
+  "qid": "Q1420693",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Fisher FP-202 Koala",
+  "titleZh": null,
+  "description": "ultralight aircraft design",
+  "descriptionZh": null,
+  "extract": "The Fisher FP-202 Koala is a Canadian single-seat high wing, conventional landing gear, single engined light kit aircraft designed for construction by amateur builders. The aircraft was inspired by the design of the Piper J-3 Cub and outwardly resembles that design.",
+  "categories": [
+    "1980s United States ultralight aircraft",
+    "Aircraft first flown in 1981",
+    "Aircraft with fixed conventional landing gear",
+    "All Wikipedia articles written in Canadian English",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Fisher aircraft",
+    "High-wing aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined piston aircraft",
+    "Single-engined tractor aircraft",
+    "Use Canadian English from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 87,
+  "articleChars": 8487,
+  "articleTitle": "Fisher FP-202 Koala",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fisher_FP-202_Koala",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Fisher_FP-202_Koala_D-MKOA.jpg/330px-Fisher_FP-202_Koala_D-MKOA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-fisher-fp-202-koala-q1420693",
+  "collectedAt": "2026-12-11T08:03:47.094Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-fisher-fp-202-koala-q1420693.html",
+  "cite": "Rare Atlas. \"Fisher FP-202 Koala.\" Entry Q1420693, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/aircraft-fisher-fp-202-koala-q1420693.html. Sources: Wikidata Q1420693; Wikipedia, \"Fisher FP-202 Koala\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1420693",
+      "url": "https://www.wikidata.org/wiki/Q1420693",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Fisher FP-202 Koala",
+      "url": "https://en.wikipedia.org/wiki/Fisher_FP-202_Koala",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

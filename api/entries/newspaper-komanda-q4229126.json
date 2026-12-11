@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q4229126",
+  "qid": "Q4229126",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Komanda",
+  "titleZh": null,
+  "description": "Ukrainian sport newspaper",
+  "descriptionZh": null,
+  "extract": "Komanda was a sport newspaper published daily in Kyiv, Ukraine.",
+  "categories": [
+    "1995 establishments in Ukraine",
+    "2016 disestablishments in Ukraine",
+    "All stub articles",
+    "Articles containing Russian-language text",
+    "Articles with Russian-language sources (ru)",
+    "Articles with short description",
+    "CS1 Russian-language sources (ru)",
+    "Daily newspapers published in Ukraine",
+    "Defunct daily newspapers",
+    "Defunct newspapers published in Ukraine",
+    "Mass media in Kyiv",
+    "Mass media in Ukraine stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Ukraine"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1995-03-11"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Ukrainian"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 89,
+  "articleChars": 3770,
+  "articleTitle": "Komanda (newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Komanda_(newspaper)",
+  "thumbnail": null,
+  "slug": "newspaper-komanda-q4229126",
+  "collectedAt": "2026-12-11T08:02:19.518Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-komanda-q4229126.html",
+  "cite": "Rare Atlas. \"Komanda.\" Entry Q4229126, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/newspaper-komanda-q4229126.html. Sources: Wikidata Q4229126; Wikipedia, \"Komanda (newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4229126",
+      "url": "https://www.wikidata.org/wiki/Q4229126",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Komanda (newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Komanda_(newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

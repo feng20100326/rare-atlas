@@ -1,0 +1,55 @@
+{
+  "id": "instrument/Q133252194",
+  "qid": "Q133252194",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Oseke",
+  "titleZh": null,
+  "description": "Ugandan detached flute traditional wind instrument originating from the Alur tribe",
+  "descriptionZh": null,
+  "extract": "Oseke is a detached flute traditional wind instrument originating from the Alur tribe of the West Nile region of Uganda. This unique instrument is known for its distinctive playing technique, which closely resembles that of the agwara, a side-blown horn. The Oseke detached flute is not only used for musical performances but also serves a practical purpose in coaxing wild animals.",
+  "categories": [
+    "Aerophones",
+    "CS1 errors: missing periodical",
+    "Ugandan musical instruments"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Uganda"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 1,
+  "articleChars": 3673,
+  "articleTitle": "Oseke",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oseke",
+  "thumbnail": null,
+  "slug": "instrument-oseke-q133252194",
+  "collectedAt": "2026-12-11T08:02:06.350Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-oseke-q133252194.html",
+  "cite": "Rare Atlas. \"Oseke.\" Entry Q133252194, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/instrument-oseke-q133252194.html. Sources: Wikidata Q133252194; Wikipedia, \"Oseke\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q133252194",
+      "url": "https://www.wikidata.org/wiki/Q133252194",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Oseke",
+      "url": "https://en.wikipedia.org/wiki/Oseke",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

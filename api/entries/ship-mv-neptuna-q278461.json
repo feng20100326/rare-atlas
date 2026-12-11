@@ -1,0 +1,63 @@
+{
+  "id": "ship/Q278461",
+  "qid": "Q278461",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MV Neptuna",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "MV Neptuna was a 5,952 ton cargo motor vessel. She was launched as MV Rio Panuco in 1924, renamed MV Neptun in 1931 and finally became MV Neptuna in 1935. She was sunk during the Japanese air raid on Darwin on 19 February 1942, during World War II.",
+  "categories": [
+    "1924 ships",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Maritime incidents in February 1942",
+    "Merchant ships sunk by aircraft",
+    "Pages using gadget WikiMiniAtlas",
+    "Ships of Norddeutscher Lloyd",
+    "Ships sunk in the Bombing of Darwin",
+    "Short description matches Wikidata",
+    "Use dmy dates from July 2014",
+    "World War II merchant ships of Australia"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Friedrich Krupp Germaniawerft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 174,
+  "articleChars": 7760,
+  "articleTitle": "MV Neptuna",
+  "wikipedia": "https://en.wikipedia.org/wiki/MV_Neptuna",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Darwin_Harbour_%28AWM_027334%29.jpg/330px-Darwin_Harbour_%28AWM_027334%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-mv-neptuna-q278461",
+  "collectedAt": "2026-12-11T08:02:53.744Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mv-neptuna-q278461.html",
+  "cite": "Rare Atlas. \"MV Neptuna.\" Entry Q278461, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/ship-mv-neptuna-q278461.html. Sources: Wikidata Q278461; Wikipedia, \"MV Neptuna\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q278461",
+      "url": "https://www.wikidata.org/wiki/Q278461",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MV Neptuna",
+      "url": "https://en.wikipedia.org/wiki/MV_Neptuna",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

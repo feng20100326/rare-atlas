@@ -1,0 +1,64 @@
+{
+  "id": "video-game/Q55237",
+  "qid": "Q55237",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Star Wars: Republic Commando: Order 66",
+  "titleZh": null,
+  "description": "2005 video game",
+  "descriptionZh": null,
+  "extract": "Star Wars: Republic Commando is a 2005 tactical first-person shooter video game developed and published by LucasArts for the Xbox and Microsoft Windows. Set in the Star Wars Legends expanded universe, the game revolves around Delta Squad, a special ops unit within the Galactic Republic's clone army consisting of four genetically enhanced clone troopers, referred to as \"Clone Commandos.\" Throughout the single-player campaign, players assume the role of the squad's leader, RC-1138 (\"Boss\"), and complete missions during the Clone Wars. Players can also indirectly control the actions of their squadmates RC-1262 (\"Scorch\"), RC-1140 (\"Fixer\"), and RC-1207 (\"Sev\") by issuing different commands, which allow for certain situations to be approached in multiple ways.",
+  "categories": [
+    "Redirects connected to a Wikidata item",
+    "Redirects to sections"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Magellan Interactive"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2005-08-30"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "mobile phone"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "strategy video game"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 67,
+  "articleTitle": "Star Wars: Republic Commando: Order 66",
+  "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars:_Republic_Commando:_Order_66",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/4d/Star_Wars_-_Republic_Commando_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-star-wars-republic-commando-order-66-q55237",
+  "collectedAt": "2026-12-11T08:02:58.887Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-republic-commando-order-66-q55237.html",
+  "cite": "Rare Atlas. \"Star Wars: Republic Commando: Order 66.\" Entry Q55237, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-republic-commando-order-66-q55237.html. Sources: Wikidata Q55237; Wikipedia, \"Star Wars: Republic Commando: Order 66\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55237",
+      "url": "https://www.wikidata.org/wiki/Q55237",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Star Wars: Republic Commando: Order 66",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars:_Republic_Commando:_Order_66",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q28715",
+  "qid": "Q28715",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Agencia para el Desarrollo de la Sociedad de la Información",
+  "titleZh": null,
+  "description": "Bolivian government agency",
+  "descriptionZh": null,
+  "extract": "The Agency for the Development of the Information Society (ADSIB) is a Bolivian government agency that works with the promotion of ICT policies, in areas such as e-health, e-learning, e-commerce and e-government. Also, ADSIB is the manager of the country code top-level domain “.bo” (ccTLD.bo).",
+  "categories": [
+    "All articles lacking sources",
+    "All articles with topics of unclear notability",
+    "All stub articles",
+    "Articles lacking sources from November 2014",
+    "Articles with short description",
+    "Articles with topics of unclear notability from August 2025",
+    "Bolivia politics stubs",
+    "Domain name stubs",
+    "Government of Bolivia",
+    "National research and education networks",
+    "Short description matches Wikidata",
+    "South American government stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Bolivia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2002-03-19"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 750,
+  "articleTitle": "Agency for the Development of the Information Society",
+  "wikipedia": "https://en.wikipedia.org/wiki/Agency_for_the_Development_of_the_Information_Society",
+  "thumbnail": null,
+  "slug": "organisation-agencia-para-el-desarrollo-de-la-sociedad-de-la-informacion-q28715",
+  "collectedAt": "2026-12-11T08:03:58.788Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-agencia-para-el-desarrollo-de-la-sociedad-de-la-informacion-q28715.html",
+  "cite": "Rare Atlas. \"Agencia para el Desarrollo de la Sociedad de la Información.\" Entry Q28715, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/organisation-agencia-para-el-desarrollo-de-la-sociedad-de-la-informacion-q28715.html. Sources: Wikidata Q28715; Wikipedia, \"Agency for the Development of the Information Society\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q28715",
+      "url": "https://www.wikidata.org/wiki/Q28715",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Agency for the Development of the Information Society",
+      "url": "https://en.wikipedia.org/wiki/Agency_for_the_Development_of_the_Information_Society",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

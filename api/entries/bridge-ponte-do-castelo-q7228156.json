@@ -1,0 +1,67 @@
+{
+  "id": "bridge/Q7228156",
+  "qid": "Q7228156",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte do Castelo",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "Ponte do Castelo is a bridge in Portugal. It is located in Aveiro District.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bridges in Aveiro District",
+    "CS1 European Portuguese-language sources (pt-pt)",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Portuguese bridge (structure) stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Roge"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.8517°, -8.3527°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 6,
+  "articleChars": 1613,
+  "articleTitle": "Ponte do Castelo do Mau Vizinho",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_do_Castelo_do_Mau_Vizinho",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Ponte_do_Castelo_01.jpg/330px-Ponte_do_Castelo_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-do-castelo-q7228156",
+  "collectedAt": "2026-12-11T08:02:42.703Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-do-castelo-q7228156.html",
+  "cite": "Rare Atlas. \"Ponte do Castelo.\" Entry Q7228156, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-do-castelo-q7228156.html. Sources: Wikidata Q7228156; Wikipedia, \"Ponte do Castelo do Mau Vizinho\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228156",
+      "url": "https://www.wikidata.org/wiki/Q7228156",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte do Castelo do Mau Vizinho",
+      "url": "https://en.wikipedia.org/wiki/Ponte_do_Castelo_do_Mau_Vizinho",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

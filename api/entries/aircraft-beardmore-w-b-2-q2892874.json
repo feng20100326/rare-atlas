@@ -1,0 +1,60 @@
+{
+  "id": "aircraft/Q2892874",
+  "qid": "Q2892874",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Beardmore W.B.2",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Beardmore W.B.II was a British biplane fighter prototype of the 1910s.",
+  "categories": [
+    "1910s British fighter aircraft",
+    "Aircraft first flown in 1917",
+    "All Wikipedia articles written in British English",
+    "Beardmore aircraft",
+    "Biplanes",
+    "Single-engined tractor aircraft",
+    "Use British English from March 2017",
+    "Use dmy dates from March 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "William Beardmore and Company"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 22,
+  "articleChars": 6453,
+  "articleTitle": "Beardmore W.B.II",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beardmore_W.B.II",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/British_Aircraft_of_the_First_World_War_1914-1918_-_IWM_Q_69889.jpg/330px-British_Aircraft_of_the_First_World_War_1914-1918_-_IWM_Q_69889.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-beardmore-w-b-2-q2892874",
+  "collectedAt": "2026-12-11T08:02:54.508Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-beardmore-w-b-2-q2892874.html",
+  "cite": "Rare Atlas. \"Beardmore W.B.2.\" Entry Q2892874, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/aircraft-beardmore-w-b-2-q2892874.html. Sources: Wikidata Q2892874; Wikipedia, \"Beardmore W.B.II\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2892874",
+      "url": "https://www.wikidata.org/wiki/Q2892874",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Beardmore W.B.II",
+      "url": "https://en.wikipedia.org/wiki/Beardmore_W.B.II",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

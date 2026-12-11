@@ -1,0 +1,61 @@
+{
+  "id": "castle/Q206199",
+  "qid": "Q206199",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Metz Citadel",
+  "titleZh": null,
+  "description": "16th-century fort at Metz, France",
+  "descriptionZh": null,
+  "extract": "Metz Citadel was a 16th-century artillery fortification built in Metz after the city came under French control in 1552. Constructed from 1556 - 1564, it was designed both to defend the city and to secure French authority over it.",
+  "categories": [
+    "Articles with French-language sources (fr)",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Fortifications of Metz",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata",
+    "Vauban fortifications in France",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Metz"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 5964,
+  "articleTitle": "Metz Citadel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Metz_Citadel",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Portrait_de_la_ville_et_cit%C3%A9_de_Metz.JPG/330px-Portrait_de_la_ville_et_cit%C3%A9_de_Metz.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-metz-citadel-q206199",
+  "collectedAt": "2026-12-11T08:03:27.817Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-metz-citadel-q206199.html",
+  "cite": "Rare Atlas. \"Metz Citadel.\" Entry Q206199, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/castle-metz-citadel-q206199.html. Sources: Wikidata Q206199; Wikipedia, \"Metz Citadel\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q206199",
+      "url": "https://www.wikidata.org/wiki/Q206199",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Metz Citadel",
+      "url": "https://en.wikipedia.org/wiki/Metz_Citadel",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

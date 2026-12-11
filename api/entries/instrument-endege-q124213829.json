@@ -1,0 +1,57 @@
+{
+  "id": "instrument/Q124213829",
+  "qid": "Q124213829",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Endege",
+  "titleZh": null,
+  "description": "ankle bells worn by dancers in Uganda",
+  "descriptionZh": null,
+  "extract": "Endege, also known as ankle bells, are traditional idiophone percussion instruments widely used in various parts of Uganda. Idiophones are a category of musical instruments that produce sound primarily through the vibration of the instrument itself, without the need for strings, membranes, or external resonators.",
+  "categories": [
+    "Articles with short description",
+    "CS1 Polish-language sources (pl)",
+    "Idiophones",
+    "Short description is different from Wikidata",
+    "Ugandan musical instruments"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Uganda"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 6,
+  "articleChars": 5356,
+  "articleTitle": "Endege",
+  "wikipedia": "https://en.wikipedia.org/wiki/Endege",
+  "thumbnail": null,
+  "slug": "instrument-endege-q124213829",
+  "collectedAt": "2026-12-11T08:03:12.865Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-endege-q124213829.html",
+  "cite": "Rare Atlas. \"Endege.\" Entry Q124213829, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/instrument-endege-q124213829.html. Sources: Wikidata Q124213829; Wikipedia, \"Endege\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q124213829",
+      "url": "https://www.wikidata.org/wiki/Q124213829",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Endege",
+      "url": "https://en.wikipedia.org/wiki/Endege",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q55587",
+  "qid": "Q55587",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "3D Tunnel",
+  "titleZh": null,
+  "description": "1983 video game",
+  "descriptionZh": null,
+  "extract": "3D Tunnel is a shoot 'em up video game written by Malcolm Evans for the ZX Spectrum It was published by New Generation Software in 1983.",
+  "categories": [
+    "1983 video games",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from October 2017",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Europe-exclusive video games",
+    "New Generation Software games",
+    "Shoot 'em up stubs",
+    "Shoot 'em ups",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Malcolm Evans"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1983-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "shoot 'em up"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 17,
+  "articleChars": 2625,
+  "articleTitle": "3D Tunnel",
+  "wikipedia": "https://en.wikipedia.org/wiki/3D_Tunnel",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c8/Tunnel3D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-3d-tunnel-q55587",
+  "collectedAt": "2026-12-11T08:02:46.417Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-3d-tunnel-q55587.html",
+  "cite": "Rare Atlas. \"3D Tunnel.\" Entry Q55587, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/video-game-3d-tunnel-q55587.html. Sources: Wikidata Q55587; Wikipedia, \"3D Tunnel\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55587",
+      "url": "https://www.wikidata.org/wiki/Q55587",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "3D Tunnel",
+      "url": "https://en.wikipedia.org/wiki/3D_Tunnel",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

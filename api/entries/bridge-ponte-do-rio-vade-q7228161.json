@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7228161",
+  "qid": "Q7228161",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte do Rio Vade",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "Ponte do Rio Vade is a bridge in Portugal. It is located in Viana do Castelo District.\nIt's classified as Properties of Public Interest in Portugal",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from May 2026",
+    "Articles with short description",
+    "Bridges in Viana do Castelo District",
+    "CS1 Portuguese-language sources (pt)",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Ponte da Barca",
+    "Portuguese bridge (structure) stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.8033°, -8.4214°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 7,
+  "articleChars": 2256,
+  "articleTitle": "Ponte do Rio Vade",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_do_Rio_Vade",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ponteromanariovade.jpg/330px-Ponteromanariovade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-do-rio-vade-q7228161",
+  "collectedAt": "2026-12-11T08:02:51.099Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-do-rio-vade-q7228161.html",
+  "cite": "Rare Atlas. \"Ponte do Rio Vade.\" Entry Q7228161, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-do-rio-vade-q7228161.html. Sources: Wikidata Q7228161; Wikipedia, \"Ponte do Rio Vade\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228161",
+      "url": "https://www.wikidata.org/wiki/Q7228161",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte do Rio Vade",
+      "url": "https://en.wikipedia.org/wiki/Ponte_do_Rio_Vade",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

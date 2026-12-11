@@ -1,0 +1,53 @@
+{
+  "id": "book/Q105703776",
+  "qid": "Q105703776",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Reinventing Anarchy",
+  "titleZh": null,
+  "description": "1979 anthology",
+  "descriptionZh": null,
+  "extract": "Reinventing Anarchy: What Are Anarchists Thinking These Days? is a 1979 anthology of essays about anarchism edited by Howard Ehrlich, Carol Ehrlich, David de Leon, and Glenda Morris.",
+  "categories": [
+    "1979 English-language non-fiction books",
+    "1979 anthologies",
+    "1979 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Anarchism book stubs",
+    "Articles with short description",
+    "Books about anarchism",
+    "Essay anthologies",
+    "Routledge books",
+    "Short description is different from Wikidata",
+    "Use American English from February 2021"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 7,
+  "articleChars": 4136,
+  "articleTitle": "Reinventing Anarchy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reinventing_Anarchy",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7f/Reinventing_Anarchy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-reinventing-anarchy-q105703776",
+  "collectedAt": "2026-12-11T08:02:01.295Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-reinventing-anarchy-q105703776.html",
+  "cite": "Rare Atlas. \"Reinventing Anarchy.\" Entry Q105703776, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/book-reinventing-anarchy-q105703776.html. Sources: Wikidata Q105703776; Wikipedia, \"Reinventing Anarchy\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q105703776",
+      "url": "https://www.wikidata.org/wiki/Q105703776",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Reinventing Anarchy",
+      "url": "https://en.wikipedia.org/wiki/Reinventing_Anarchy",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

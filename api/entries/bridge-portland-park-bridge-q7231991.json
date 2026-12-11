@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7231991",
+  "qid": "Q7231991",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Portland Park Bridge",
+  "titleZh": "波特兰公园桥",
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Portland Park Bridge, also known as South Branch Goose River Bridge, near Portland, North Dakota is a Pratt through truss structure that was built in 1919 over the south branch of the Goose River. It was listed on the National Register of Historic Places. It was removed from the National Register in 2004.",
+  "categories": [
+    "1919 establishments in North Dakota",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1919",
+    "Bridges over the Goose River (North Dakota)",
+    "Former National Register of Historic Places in North Dakota",
+    "Girder bridges in the United States",
+    "Midwestern United States bridge (structure) stubs",
+    "National Register of Historic Places in Traill County, North Dakota",
+    "North Dakota Registered Historic Places stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "North Dakota"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1919-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 32,
+  "articleChars": 2201,
+  "articleTitle": "Portland Park Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Portland_Park_Bridge",
+  "thumbnail": null,
+  "slug": "bridge-portland-park-bridge-q7231991",
+  "collectedAt": "2026-12-11T08:03:35.662Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-portland-park-bridge-q7231991.html",
+  "cite": "Rare Atlas. \"Portland Park Bridge.\" Entry Q7231991, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/bridge-portland-park-bridge-q7231991.html. Sources: Wikidata Q7231991; Wikipedia, \"Portland Park Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7231991",
+      "url": "https://www.wikidata.org/wiki/Q7231991",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Portland Park Bridge",
+      "url": "https://en.wikipedia.org/wiki/Portland_Park_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

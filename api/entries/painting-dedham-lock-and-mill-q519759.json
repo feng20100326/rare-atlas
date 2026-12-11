@@ -1,0 +1,84 @@
+{
+  "id": "painting/Q519759",
+  "qid": "Q519759",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Dedham Lock and Mill",
+  "titleZh": null,
+  "description": "painting by John Constable",
+  "descriptionZh": null,
+  "extract": "Dedham Lock and Mill is an c.1820 landscape painting by the English artist John Constable. It shows a view of the River Stour at Dedham in Essex close to the border of his native Suffolk, an area now known as \"Constable Country\". Constable's father owned the mill as well as nearby Flatford Mill, which he painted on numerous occasions. St Mary's Church is seen in the distance.",
+  "categories": [
+    "1820 paintings",
+    "1820s painting stubs",
+    "All stub articles",
+    "Articles with short description",
+    "Essex in art",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by John Constable",
+    "Paintings in the Victoria and Albert Museum",
+    "Paintings of ships",
+    "Rivers in art",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "John Constable"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1820-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "canal"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Room 87"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Romanticism"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "FA.34[O]"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 87,
+  "articleChars": 2520,
+  "articleTitle": "Dedham Lock and Mill",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dedham_Lock_and_Mill",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/John_Constable_-_Dedham_Lock_and_Mill.jpg/330px-John_Constable_-_Dedham_Lock_and_Mill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-dedham-lock-and-mill-q519759",
+  "collectedAt": "2026-12-11T08:02:56.424Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-dedham-lock-and-mill-q519759.html",
+  "cite": "Rare Atlas. \"Dedham Lock and Mill.\" Entry Q519759, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/painting-dedham-lock-and-mill-q519759.html. Sources: Wikidata Q519759; Wikipedia, \"Dedham Lock and Mill\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q519759",
+      "url": "https://www.wikidata.org/wiki/Q519759",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dedham Lock and Mill",
+      "url": "https://en.wikipedia.org/wiki/Dedham_Lock_and_Mill",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

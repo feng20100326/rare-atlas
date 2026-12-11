@@ -1,0 +1,51 @@
+{
+  "id": "book/Q105319956",
+  "qid": "Q105319956",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Playing with Fire: Queer Politics, Queer Theories",
+  "titleZh": null,
+  "description": "collection of essays on queer politics",
+  "descriptionZh": null,
+  "extract": "Playing with Fire: Queer Politics, Queer Theories is a collection of essays on queer theory and political theory from a queer perspective. It was edited by Shane Phelan and published by Routledge on January 14, 1997, making it one of the first scholarly collections by American political theorists to address the topic of queer politics.",
+  "categories": [
+    "1990s LGBTQ literature",
+    "1997 books",
+    "All articles needing additional references",
+    "Articles needing additional references from January 2021",
+    "Articles with short description",
+    "Books by Judith Butler",
+    "CS1 errors: periodical ignored",
+    "CS1 maint: others",
+    "Queer theory",
+    "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 6719,
+  "articleTitle": "Playing with Fire: Queer Politics, Queer Theories",
+  "wikipedia": "https://en.wikipedia.org/wiki/Playing_with_Fire:_Queer_Politics,_Queer_Theories",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e1/Playing_with_Fire_Queer_Politics_Queer_Theories.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-playing-with-fire-queer-politics-queer-theories-q105319956",
+  "collectedAt": "2026-12-11T08:02:24.689Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-playing-with-fire-queer-politics-queer-theories-q105319956.html",
+  "cite": "Rare Atlas. \"Playing with Fire: Queer Politics, Queer Theories.\" Entry Q105319956, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/book-playing-with-fire-queer-politics-queer-theories-q105319956.html. Sources: Wikidata Q105319956; Wikipedia, \"Playing with Fire: Queer Politics, Queer Theories\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q105319956",
+      "url": "https://www.wikidata.org/wiki/Q105319956",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Playing with Fire: Queer Politics, Queer Theories",
+      "url": "https://en.wikipedia.org/wiki/Playing_with_Fire:_Queer_Politics,_Queer_Theories",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

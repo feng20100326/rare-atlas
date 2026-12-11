@@ -1,0 +1,70 @@
+{
+  "id": "journal/Q59757",
+  "qid": "Q59757",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Microscopy Research and Technique",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": "英语期刊",
+  "extract": "Microscopy Research and Technique is a peer-reviewed scientific journal covering all areas of advanced microscopy in the biological, clinical, chemical, and materials science fields. The journal's title changed from Journal of Electron Microscopy Technique in 1992.",
+  "categories": [
+    "Academic journals established in 1984",
+    "Articles with short description",
+    "English-language journals",
+    "Microscopy journals",
+    "Monthly journals",
+    "Monthly journals (infobox)",
+    "Short description is different from Wikidata",
+    "Wiley-Blackwell academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Wiley-Blackwell"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1097-0029"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 31,
+  "articleChars": 1611,
+  "articleTitle": "Microscopy Research and Technique",
+  "wikipedia": "https://en.wikipedia.org/wiki/Microscopy_Research_and_Technique",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/59/MicroscResTechCover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-microscopy-research-and-technique-q59757",
+  "collectedAt": "2026-12-11T08:03:38.379Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-microscopy-research-and-technique-q59757.html",
+  "cite": "Rare Atlas. \"Microscopy Research and Technique.\" Entry Q59757, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/journal-microscopy-research-and-technique-q59757.html. Sources: Wikidata Q59757; Wikipedia, \"Microscopy Research and Technique\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q59757",
+      "url": "https://www.wikidata.org/wiki/Q59757",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Microscopy Research and Technique",
+      "url": "https://en.wikipedia.org/wiki/Microscopy_Research_and_Technique",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

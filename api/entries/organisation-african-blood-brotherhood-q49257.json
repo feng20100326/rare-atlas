@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q49257",
+  "qid": "Q49257",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "African Blood Brotherhood",
+  "titleZh": null,
+  "description": "radical black liberation organization founded in New York City",
+  "descriptionZh": null,
+  "extract": "The African Blood Brotherhood for African Liberation and Redemption (ABB) was a U.S. black liberation organization established in 1919 in New York City by journalist Cyril Briggs. The group was established as a propaganda organization built on the model of the secret society. The group's socialist orientation caught the attention of the fledgling American communist movement and the ABB soon evolved into a propaganda arm of the Communist Party of America. The group was terminated in the early 1920s.",
+  "categories": [
+    "1919 establishments in New York City",
+    "African-American fraternal orders",
+    "African-American history in Omaha, Nebraska",
+    "African-American leftism",
+    "African Americans' rights organizations",
+    "All Wikipedia articles written in American English",
+    "All articles needing examples",
+    "All articles with unsourced statements",
+    "Articles needing examples from July 2023",
+    "Articles with short description",
+    "Articles with unsourced statements from July 2023",
+    "Articles with unsourced statements from May 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1919-01-01"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Cyril Briggs"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 57,
+  "articleChars": 18956,
+  "articleTitle": "African Blood Brotherhood",
+  "wikipedia": "https://en.wikipedia.org/wiki/African_Blood_Brotherhood",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/ABB_Rock_of_Gibraltar.svg/330px-ABB_Rock_of_Gibraltar.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-african-blood-brotherhood-q49257",
+  "collectedAt": "2026-12-11T08:04:06.680Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-african-blood-brotherhood-q49257.html",
+  "cite": "Rare Atlas. \"African Blood Brotherhood.\" Entry Q49257, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/organisation-african-blood-brotherhood-q49257.html. Sources: Wikidata Q49257; Wikipedia, \"African Blood Brotherhood\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q49257",
+      "url": "https://www.wikidata.org/wiki/Q49257",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "African Blood Brotherhood",
+      "url": "https://en.wikipedia.org/wiki/African_Blood_Brotherhood",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q15261005",
+  "qid": "Q15261005",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "EduSAT",
+  "titleZh": null,
+  "description": "Italian microsatellite",
+  "descriptionZh": null,
+  "extract": "EduSAT is an Italian microsatellite which was launched in August 2011. The satellite was built and is operated by the Sapienza University of Rome in conjunction with the Italian Space Agency ASI, and is primarily used for educational outreach and technology demonstration.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles with short description",
+    "European spacecraft stubs",
+    "Italy stubs",
+    "Sapienza University of Rome",
+    "Satellites of Italy",
+    "Short description matches Wikidata",
+    "Spacecraft launched by Dnepr rockets",
+    "Spacecraft launched in 2011",
+    "Student satellites",
+    "Use British English from January 2014"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 108,
+  "articleChars": 4842,
+  "articleTitle": "EduSAT",
+  "wikipedia": "https://en.wikipedia.org/wiki/EduSAT",
+  "thumbnail": null,
+  "slug": "spacecraft-edusat-q15261005",
+  "collectedAt": "2026-12-11T08:02:22.497Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-edusat-q15261005.html",
+  "cite": "Rare Atlas. \"EduSAT.\" Entry Q15261005, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/spacecraft-edusat-q15261005.html. Sources: Wikidata Q15261005; Wikipedia, \"EduSAT\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q15261005",
+      "url": "https://www.wikidata.org/wiki/Q15261005",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "EduSAT",
+      "url": "https://en.wikipedia.org/wiki/EduSAT",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

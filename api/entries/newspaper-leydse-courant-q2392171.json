@@ -1,0 +1,53 @@
+{
+  "id": "newspaper/Q2392171",
+  "qid": "Q2392171",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Leydse Courant",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "The Leydse Courant was a Dutch newspaper published from 1688 through 1992, initially only in Leiden and the region and eventually it covered the entire province of South Holland. This catholic publication was one of the earlier newspapers in the Netherlands.",
+  "categories": [
+    "1688 establishments in Europe",
+    "1992 disestablishments in Europe",
+    "All articles needing additional references",
+    "Articles needing additional references from December 2025",
+    "Articles with short description",
+    "CS1 errors: generic title",
+    "Daily newspapers published in the Netherlands",
+    "Defunct Catholic newspapers",
+    "Defunct daily newspapers",
+    "Defunct newspapers published in the Netherlands",
+    "History of Leiden",
+    "Mass media in Leiden"
+  ],
+  "facts": [],
+  "sitelinks": 3,
+  "inboundLinks": 33,
+  "articleChars": 3351,
+  "articleTitle": "Leydse Courant",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leydse_Courant",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/LeydseCourant17950121.jpg/330px-LeydseCourant17950121.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-leydse-courant-q2392171",
+  "collectedAt": "2026-12-11T08:02:48.250Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-leydse-courant-q2392171.html",
+  "cite": "Rare Atlas. \"Leydse Courant.\" Entry Q2392171, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/newspaper-leydse-courant-q2392171.html. Sources: Wikidata Q2392171; Wikipedia, \"Leydse Courant\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2392171",
+      "url": "https://www.wikidata.org/wiki/Q2392171",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Leydse Courant",
+      "url": "https://en.wikipedia.org/wiki/Leydse_Courant",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

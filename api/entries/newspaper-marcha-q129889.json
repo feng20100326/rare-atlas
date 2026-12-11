@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q129889",
+  "qid": "Q129889",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Marcha",
+  "titleZh": null,
+  "description": "Uruguayan weekly newspaper",
+  "descriptionZh": null,
+  "extract": "Marcha was an influential Uruguayan weekly newspaper.",
+  "categories": [
+    "1939 establishments in Uruguay",
+    "1974 disestablishments in Uruguay",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Spanish-language sources (es)",
+    "Defunct newspapers published in Uruguay",
+    "Defunct weekly newspapers",
+    "Mass media in Montevideo",
+    "Mass media in Uruguay stubs",
+    "Newspapers disestablished in 1974",
+    "Newspapers established in 1939",
+    "Newspapers published in South America stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1939-06-23"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Spanish"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 39,
+  "articleChars": 4514,
+  "articleTitle": "Marcha (newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marcha_(newspaper)",
+  "thumbnail": null,
+  "slug": "newspaper-marcha-q129889",
+  "collectedAt": "2026-12-11T08:03:13.962Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-marcha-q129889.html",
+  "cite": "Rare Atlas. \"Marcha.\" Entry Q129889, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/newspaper-marcha-q129889.html. Sources: Wikidata Q129889; Wikipedia, \"Marcha (newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q129889",
+      "url": "https://www.wikidata.org/wiki/Q129889",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Marcha (newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Marcha_(newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

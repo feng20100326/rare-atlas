@@ -1,0 +1,61 @@
+{
+  "id": "castle/Q338711",
+  "qid": "Q338711",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château de Luc",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Château de Luc is a ruined castle in the town of Luc in the Lozère département, in the Occitanie région of France. It was built in the 12th century on a previous Celtic site.",
+  "categories": [
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Castles in Lozère",
+    "Châteaux in Lozère",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Lozère",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruined castles in Occitania (administrative region)",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Luc"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 10,
+  "articleChars": 3616,
+  "articleTitle": "Château de Luc",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Luc",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/FR-48-Luc08.JPG/330px-FR-48-Luc08.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-de-luc-q338711",
+  "collectedAt": "2026-12-11T08:03:59.987Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-luc-q338711.html",
+  "cite": "Rare Atlas. \"Château de Luc.\" Entry Q338711, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-luc-q338711.html. Sources: Wikidata Q338711; Wikipedia, \"Château de Luc\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q338711",
+      "url": "https://www.wikidata.org/wiki/Q338711",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château de Luc",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Luc",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

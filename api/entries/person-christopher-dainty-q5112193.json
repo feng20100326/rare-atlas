@@ -1,0 +1,69 @@
+{
+  "id": "person/Q5112193",
+  "qid": "Q5112193",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Christopher Dainty",
+  "titleZh": null,
+  "description": "Lecturer in Physics at Queen Elizabeth College of the University of London",
+  "descriptionZh": null,
+  "extract": "\n\nJohn Christopher Dainty is a professor who researches optical imaging, scattering and propagation. In these areas he has published books: Scattering in Volumes and Surfaces, Laser Speckle and Related Phenomena and Image Science (1974) which he co-authored with Rodney Shaw. He has co-authored around 170 peer-reviewed papers and some 300 conference presentations.",
+  "categories": [
+    "Academics of Imperial College London",
+    "Academics of Queen Elizabeth College",
+    "Academics of the University of Galway",
+    "All Wikipedia articles written in British English",
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "Articles with dead external links from July 2019",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Articles with unsourced statements from September 2021",
+    "Fellows of Optica (society)",
+    "Living people"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1947-01-22"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "writer"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 5073,
+  "articleTitle": "Christopher Dainty",
+  "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Dainty",
+  "thumbnail": null,
+  "slug": "person-christopher-dainty-q5112193",
+  "collectedAt": "2026-12-11T08:02:30.229Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-christopher-dainty-q5112193.html",
+  "cite": "Rare Atlas. \"Christopher Dainty.\" Entry Q5112193, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/person-christopher-dainty-q5112193.html. Sources: Wikidata Q5112193; Wikipedia, \"Christopher Dainty\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5112193",
+      "url": "https://www.wikidata.org/wiki/Q5112193",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Christopher Dainty",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Dainty",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

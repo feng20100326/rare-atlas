@@ -1,0 +1,58 @@
+{
+  "id": "spacecraft/Q85765162",
+  "qid": "Q85765162",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "HERACLES",
+  "titleZh": null,
+  "description": "planned robotic lunar landing system by ESA, JAXA and CSA",
+  "descriptionZh": null,
+  "extract": "HERACLES was a proposed robotic transport system to and from the Moon by Europe (ESA), Japan (JAXA), and Canada (CSA) that would feature a lander called the European Large Logistic Lander, a Lunar Ascent Element, and a rover. The lander could be configured for different operations such as up to 1.5 tons of cargo delivery, sample-returns, or prospecting resources found on the Moon. The system was planned to support the Artemis program and perform lunar exploration using the Lunar Gateway space station as a staging point. As of 2023, the HERACLES project has been superseded by the Argonaut project, and is no longer active.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Artemis program",
+    "Articles with short description",
+    "Canadian space probes",
+    "European Space Agency space probes",
+    "Japanese space probes",
+    "Projects established in 2019",
+    "Proposed lunar rovers",
+    "Short description is different from Wikidata",
+    "Use British English from December 2019",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 500,
+  "articleChars": 12773,
+  "articleTitle": "HERACLES (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/HERACLES_(spacecraft)",
+  "thumbnail": null,
+  "slug": "spacecraft-heracles-q85765162",
+  "collectedAt": "2026-12-11T08:02:32.621Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-heracles-q85765162.html",
+  "cite": "Rare Atlas. \"HERACLES.\" Entry Q85765162, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/spacecraft-heracles-q85765162.html. Sources: Wikidata Q85765162; Wikipedia, \"HERACLES (spacecraft)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q85765162",
+      "url": "https://www.wikidata.org/wiki/Q85765162",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HERACLES (spacecraft)",
+      "url": "https://en.wikipedia.org/wiki/HERACLES_(spacecraft)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

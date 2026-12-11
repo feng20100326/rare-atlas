@@ -1,0 +1,71 @@
+{
+  "id": "village/Q42239",
+  "qid": "Q42239",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Dzhepel",
+  "titleZh": null,
+  "description": "village in Dagestan, Russia",
+  "descriptionZh": null,
+  "extract": "Dzhepel is a rural locality in Kirkinsky Selsoviet, Magaramkentsky District, Republic of Dagestan, Russia. The population was 1,013 as of 2010. There are 14 streets.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Lezgian-language text",
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "Dagestan geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Rural localities in Magaramkentsky District",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kirkinsky selsoviet"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "210"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.5333°, 48.2156°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 30,
+  "articleChars": 3214,
+  "articleTitle": "Dzhepel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dzhepel",
+  "thumbnail": null,
+  "slug": "village-dzhepel-q42239",
+  "collectedAt": "2026-12-11T08:02:51.834Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-dzhepel-q42239.html",
+  "cite": "Rare Atlas. \"Dzhepel.\" Entry Q42239, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/village-dzhepel-q42239.html. Sources: Wikidata Q42239; Wikipedia, \"Dzhepel\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q42239",
+      "url": "https://www.wikidata.org/wiki/Q42239",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dzhepel",
+      "url": "https://en.wikipedia.org/wiki/Dzhepel",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q907822",
+  "qid": "Q907822",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Dolgozó Nő",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Dolgozó nő was a monthly illustrated women's magazine which was published in Cluj-Napoca, Communist Romania, between 1945 and 1989. It was the sole publication targeting Hungarian women in the country.",
+  "categories": [
+    "1945 establishments in Romania",
+    "1989 disestablishments in Romania",
+    "Articles containing Hungarian-language text",
+    "Articles with short description",
+    "CS1: long volume value",
+    "Defunct communist magazines",
+    "Defunct magazines published in Romania",
+    "Defunct women's fashion magazines",
+    "Former state media",
+    "Hungarian-language magazines",
+    "Hungarian-language mass media in Romania",
+    "Magazines disestablished in 1989"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1949-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Hungarian"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 177,
+  "articleChars": 3946,
+  "articleTitle": "Dolgozó nő",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dolgoz%C3%B3_n%C5%91",
+  "thumbnail": null,
+  "slug": "newspaper-dolgozo-no-q907822",
+  "collectedAt": "2026-12-11T08:02:33.449Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-dolgozo-no-q907822.html",
+  "cite": "Rare Atlas. \"Dolgozó Nő.\" Entry Q907822, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/newspaper-dolgozo-no-q907822.html. Sources: Wikidata Q907822; Wikipedia, \"Dolgozó nő\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q907822",
+      "url": "https://www.wikidata.org/wiki/Q907822",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dolgozó nő",
+      "url": "https://en.wikipedia.org/wiki/Dolgoz%C3%B3_n%C5%91",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

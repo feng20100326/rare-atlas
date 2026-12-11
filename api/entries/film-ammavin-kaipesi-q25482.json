@@ -1,0 +1,69 @@
+{
+  "id": "film/Q25482",
+  "qid": "Q25482",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Ammavin Kaipesi",
+  "titleZh": null,
+  "description": "2012 Tamil film directed by Thangar Bachan",
+  "descriptionZh": null,
+  "extract": "Ammavin Kaipesi is a 2012 Tamil-language drama film directed and cinematographed by Thankar Bachan. Based on a novel of the same name written by the director, the film stars Shanthnoo Bhagyaraj and Iniya, while the director himself plays a pivotal role. The music was composed by Rohit Kulkarni with editing by Kishore Te.",
+  "categories": [
+    "2012 Indian films",
+    "2012 Tamil-language films",
+    "2012 drama films",
+    "2012 films",
+    "Album articles lacking alt text for covers",
+    "All Wikipedia articles written in Indian English",
+    "Articles with hAudio microformats",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Films based on Tamil-language novels",
+    "Films directed by Thangar Bachan",
+    "Indian drama films"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Thangar Bachan"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2012-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Shanthanu Bhagyaraj"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 34,
+  "articleChars": 7724,
+  "articleTitle": "Ammavin Kaipesi",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ammavin_Kaipesi",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/0d/Ammavin_Kaipesi_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-ammavin-kaipesi-q25482",
+  "collectedAt": "2026-12-11T08:03:37.144Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-ammavin-kaipesi-q25482.html",
+  "cite": "Rare Atlas. \"Ammavin Kaipesi.\" Entry Q25482, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/film-ammavin-kaipesi-q25482.html. Sources: Wikidata Q25482; Wikipedia, \"Ammavin Kaipesi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25482",
+      "url": "https://www.wikidata.org/wiki/Q25482",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ammavin Kaipesi",
+      "url": "https://en.wikipedia.org/wiki/Ammavin_Kaipesi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

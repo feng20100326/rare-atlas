@@ -1,0 +1,53 @@
+{
+  "id": "book/Q106447864",
+  "qid": "Q106447864",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Trixie and Katya's Guide to Modern Womanhood",
+  "titleZh": null,
+  "description": "2020 book",
+  "descriptionZh": null,
+  "extract": "Trixie and Katya's Guide to Modern Womanhood is a 2020 book by drag queens Trixie and Katya, published by Plume Books, an imprint of Penguin Group. It was published in the UK and Australia by Penguin's Ebury Publishing imprint. It is a parody of self-help and etiquette books for women. It includes both serious and satirical advice on housekeeping, fashion and relationships.",
+  "categories": [
+    "2020 LGBTQ-related literary works",
+    "2020 non-fiction books",
+    "All stub articles",
+    "Articles with short description",
+    "Books by writers from peoples indigenous to the Americas",
+    "Drag (entertainment)-related mass media",
+    "Drag (entertainment) in the United States",
+    "Katya Zamolodchikova",
+    "LGBTQ book stubs",
+    "LGBTQ non-fiction books",
+    "Plume (publisher) books",
+    "Satirical self-help books"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 141,
+  "articleChars": 9082,
+  "articleTitle": "Trixie and Katya's Guide to Modern Womanhood",
+  "wikipedia": "https://en.wikipedia.org/wiki/Trixie_and_Katya%27s_Guide_to_Modern_Womanhood",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b3/Trixie_and_Katya%27s_Guide_to_Modern_Womanhood.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-trixie-and-katya-s-guide-to-modern-womanhood-q106447864",
+  "collectedAt": "2026-12-11T08:02:18.003Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-trixie-and-katya-s-guide-to-modern-womanhood-q106447864.html",
+  "cite": "Rare Atlas. \"Trixie and Katya's Guide to Modern Womanhood.\" Entry Q106447864, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/book-trixie-and-katya-s-guide-to-modern-womanhood-q106447864.html. Sources: Wikidata Q106447864; Wikipedia, \"Trixie and Katya's Guide to Modern Womanhood\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q106447864",
+      "url": "https://www.wikidata.org/wiki/Q106447864",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Trixie and Katya's Guide to Modern Womanhood",
+      "url": "https://en.wikipedia.org/wiki/Trixie_and_Katya%27s_Guide_to_Modern_Womanhood",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "video-game/Q55227",
+  "qid": "Q55227",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Star Wars: Super Bombad Racing",
+  "titleZh": null,
+  "description": "2001 video game",
+  "descriptionZh": null,
+  "extract": "Star Wars: Super Bombad Racing is a 2001 racing and vehicular combat game with characters from Star Wars: Episode I – The Phantom Menace (1999), Star Wars (1977), and Return of the Jedi (1983). The playable characters are portrayed in a super deformed style. The game is available on PlayStation 2 only, as the Dreamcast, Windows, and Mac OS versions were cancelled due to poor sales of the PlayStation 2 version.",
+  "categories": [
+    "2001 video games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Cancelled Classic Mac OS games",
+    "Cancelled Dreamcast games",
+    "Cancelled Windows games",
+    "Kart racing video games",
+    "LucasArts games",
+    "Multiplayer and single-player video games",
+    "PlayStation 2-only games"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2001-04-23"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Q10680"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "racing video game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 168,
+  "articleChars": 21509,
+  "articleTitle": "Star Wars: Super Bombad Racing",
+  "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars:_Super_Bombad_Racing",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f5/Star_Wars_Super_Bombad_Racing_boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-star-wars-super-bombad-racing-q55227",
+  "collectedAt": "2026-12-11T08:04:02.955Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-super-bombad-racing-q55227.html",
+  "cite": "Rare Atlas. \"Star Wars: Super Bombad Racing.\" Entry Q55227, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-super-bombad-racing-q55227.html. Sources: Wikidata Q55227; Wikipedia, \"Star Wars: Super Bombad Racing\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55227",
+      "url": "https://www.wikidata.org/wiki/Q55227",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Star Wars: Super Bombad Racing",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars:_Super_Bombad_Racing",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

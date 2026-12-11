@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q3445534",
+  "qid": "Q3445534",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Rover",
+  "titleZh": null,
+  "description": "privateering ship",
+  "descriptionZh": null,
+  "extract": "Rover was a privateer brig out of Liverpool, Nova Scotia, known for several bold battles in the Napoleonic Wars.",
+  "categories": [
+    "1800 ships",
+    "Articles with short description",
+    "Brigs",
+    "Individual sailing vessels",
+    "Maritime history of Canada",
+    "Privateer ships of the United Kingdom",
+    "Sailing ships of Canada",
+    "Ships built in Nova Scotia",
+    "Short description is different from Wikidata",
+    "Tall ships of Canada"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1800-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 17,
+  "articleChars": 5794,
+  "articleTitle": "Rover (privateering ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rover_(privateering_ship)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/RoverWestinHotelHalifaxNovaScotia.jpg/330px-RoverWestinHotelHalifaxNovaScotia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-rover-q3445534",
+  "collectedAt": "2026-12-11T08:02:55.663Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-rover-q3445534.html",
+  "cite": "Rare Atlas. \"Rover.\" Entry Q3445534, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/ship-rover-q3445534.html. Sources: Wikidata Q3445534; Wikipedia, \"Rover (privateering ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3445534",
+      "url": "https://www.wikidata.org/wiki/Q3445534",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rover (privateering ship)",
+      "url": "https://en.wikipedia.org/wiki/Rover_(privateering_ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

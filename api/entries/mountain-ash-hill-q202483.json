@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q202483",
+  "qid": "Q202483",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Ash Hill",
+  "titleZh": null,
+  "description": "former volcano in Auckland, New Zealand",
+  "descriptionZh": null,
+  "extract": "Ash Hill is a volcano in Wiri, in the Auckland volcanic field, in New Zealand. A low tuff cone with an explosion crater about 150m wide, it is now covered by industrial development. It peaked at roughly 30 metres above sea level.",
+  "categories": [
+    "All Wikipedia articles written in New Zealand English",
+    "All stub articles",
+    "Articles with short description",
+    "Auckland Region geography stubs",
+    "Auckland volcanic field",
+    "Coordinates on Wikidata",
+    "Manurewa Local Board Area",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use New Zealand English from July 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "New Zealand"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Auckland Region"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "30"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-37.0028°, 174.8680°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 167,
+  "articleChars": 2708,
+  "articleTitle": "Ash Hill, New Zealand",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ash_Hill,_New_Zealand",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ash_Hill_remnant.jpg/330px-Ash_Hill_remnant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-ash-hill-q202483",
+  "collectedAt": "2026-12-11T08:03:53.061Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-ash-hill-q202483.html",
+  "cite": "Rare Atlas. \"Ash Hill.\" Entry Q202483, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/mountain-ash-hill-q202483.html. Sources: Wikidata Q202483; Wikipedia, \"Ash Hill, New Zealand\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q202483",
+      "url": "https://www.wikidata.org/wiki/Q202483",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ash Hill, New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Ash_Hill,_New_Zealand",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "building/Q165893",
+  "qid": "Q165893",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Taivani",
+  "titleZh": null,
+  "description": "Restaurant and casino complex in the Albanian capital Tirana",
+  "descriptionZh": null,
+  "extract": "Taivani or the Taiwan Center, is a restaurant complex, as well as a multifunctional recreation center located in Rinia Park, just south of Skanderbeg Square in downtown Tirana, Albania. Taivani is one of Tirana's most modern and frequented restaurants and spare time facilities. It also includes a well-equipped bowling center. It is known as Taivani or \"Taiwan\" as it is said to resemble a small island, in the middle of a park.",
+  "categories": [
+    "Albanian building and structure stubs",
+    "All stub articles",
+    "Articles with short description",
+    "Buildings and structures in Tirana",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Restaurants in Albania",
+    "Short description matches Wikidata",
+    "Tourist attractions in Tirana"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Albania"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Tirana County"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 152,
+  "articleChars": 2439,
+  "articleTitle": "Taivani",
+  "wikipedia": "https://en.wikipedia.org/wiki/Taivani",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Taivani_Tirana_2016.jpg/330px-Taivani_Tirana_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-taivani-q165893",
+  "collectedAt": "2026-12-11T08:03:48.760Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-taivani-q165893.html",
+  "cite": "Rare Atlas. \"Taivani.\" Entry Q165893, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/building-taivani-q165893.html. Sources: Wikidata Q165893; Wikipedia, \"Taivani\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q165893",
+      "url": "https://www.wikidata.org/wiki/Q165893",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Taivani",
+      "url": "https://en.wikipedia.org/wiki/Taivani",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "instrument/Q135980137",
+  "qid": "Q135980137",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Siwa",
+  "titleZh": null,
+  "description": "East African side blown horn",
+  "descriptionZh": null,
+  "extract": "Siwa is a large ceremonial side-blown horn or bassoon from east Africa, particularly on the coast of Kenya and Tanzania. These horns were owned by local chiefs of Arab descent and were in use in the 17th and early 18th century. They are no longer in use and only a few examples exist in museums including one made from a large elephant tusk in the National Museum of Nairobi. The ivory siwa from Pate Island held at the National Museum in Nairobi measures 2.15 m in length. This siwa came from the princess Mwana Darini, daughter of Sultan of Pate. Most other siwas are smaller and another one made of bronze is held at the Lamu Museum. These horns were owned by royal families and were sounded on special occasions such as the installation of a chief, at royal marriages and at circumcision ceremonies. The copper or bronze parts of the horns were richly decorated with Arabic inscriptions. Side-blown horns were found widely in sub-Saharan Africa. Many were made from antelope horns such as of Kudu and Oryx. Many were looted by the Portuguese by the end of the 17th century.",
+  "categories": [
+    "Articles needing additional categories from August 2025",
+    "Articles with short description",
+    "East African musical instruments",
+    "Horns",
+    "Natural horns and trumpets",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 48,
+  "articleChars": 3302,
+  "articleTitle": "Siwa (horn)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siwa_(horn)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Siwa_horn.jpg/330px-Siwa_horn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-siwa-q135980137",
+  "collectedAt": "2026-12-11T08:03:07.846Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-siwa-q135980137.html",
+  "cite": "Rare Atlas. \"Siwa.\" Entry Q135980137, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/instrument-siwa-q135980137.html. Sources: Wikidata Q135980137; Wikipedia, \"Siwa (horn)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q135980137",
+      "url": "https://www.wikidata.org/wiki/Q135980137",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Siwa (horn)",
+      "url": "https://en.wikipedia.org/wiki/Siwa_(horn)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q7231624",
+  "qid": "Q7231624",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Porter Hollow Embankment and Culvert",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Porter Hollow Embankment and Culvert, also known as the Grand Rapids and Indiana Railroad Culvert, is a stone bridge and trestle over the Stegman Creek along the White Pine Trail in Algoma Township, Michigan.",
+  "categories": [
+    "1885 establishments in Michigan",
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1885",
+    "Coordinates on Wikidata",
+    "Grand Rapids and Indiana Railroad",
+    "National Register of Historic Places in Kent County, Michigan",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Railroad bridges on the National Register of Historic Places in Michigan",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Michigan"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1885-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.1658°, -85.5669°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 76,
+  "articleChars": 5125,
+  "articleTitle": "Porter Hollow Embankment and Culvert",
+  "wikipedia": "https://en.wikipedia.org/wiki/Porter_Hollow_Embankment_and_Culvert",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Porter_Hollow_Embankment_and_Culvert.jpg/330px-Porter_Hollow_Embankment_and_Culvert.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-porter-hollow-embankment-and-culvert-q7231624",
+  "collectedAt": "2026-12-11T08:02:37.162Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-porter-hollow-embankment-and-culvert-q7231624.html",
+  "cite": "Rare Atlas. \"Porter Hollow Embankment and Culvert.\" Entry Q7231624, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/bridge-porter-hollow-embankment-and-culvert-q7231624.html. Sources: Wikidata Q7231624; Wikipedia, \"Porter Hollow Embankment and Culvert\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7231624",
+      "url": "https://www.wikidata.org/wiki/Q7231624",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Porter Hollow Embankment and Culvert",
+      "url": "https://en.wikipedia.org/wiki/Porter_Hollow_Embankment_and_Culvert",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

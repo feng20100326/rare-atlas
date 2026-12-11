@@ -1,0 +1,60 @@
+{
+  "id": "person/Q7383046",
+  "qid": "Q7383046",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Ruth Howard",
+  "titleZh": null,
+  "description": "Canadian artist",
+  "descriptionZh": null,
+  "extract": "Ruth Howard is a Canadian artist who creates arts and theatre projects with communities and has been called \"a key figure in the Canadian Community Play movement\". She was the founding Artistic Director of Jumblies Theatre, from 2001 to 2022.",
+  "categories": [
+    "Articles with short description",
+    "Canadian costume designers",
+    "Canadian theatre directors",
+    "Canadian women costume designers",
+    "Canadian women theatre directors",
+    "Living people",
+    "Short description matches Wikidata",
+    "Year of birth missing (living people)"
+  ],
+  "facts": [
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "costume designer"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Canada"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 12,
+  "articleChars": 10120,
+  "articleTitle": "Ruth Howard (artist)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ruth_Howard_(artist)",
+  "thumbnail": null,
+  "slug": "person-ruth-howard-q7383046",
+  "collectedAt": "2026-12-11T08:02:11.545Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-ruth-howard-q7383046.html",
+  "cite": "Rare Atlas. \"Ruth Howard.\" Entry Q7383046, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/person-ruth-howard-q7383046.html. Sources: Wikidata Q7383046; Wikipedia, \"Ruth Howard (artist)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7383046",
+      "url": "https://www.wikidata.org/wiki/Q7383046",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ruth Howard (artist)",
+      "url": "https://en.wikipedia.org/wiki/Ruth_Howard_(artist)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "castle/Q182102",
+  "qid": "Q182102",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Bunkenburg",
+  "titleZh": null,
+  "description": "castle in Lower Saxony",
+  "descriptionZh": null,
+  "extract": " Bunkenburg was a castle built during the 13th and 14th centuries in the shape of a circular fort located on the banks of the Aller opposite Ahlden in north Germany. Only a section of the rampart, roughly 60 metres long and 3 metres high, exists today. The name of the castle is probably derived from the material, bog iron, used for its construction and known in common parlance as Bunke.",
+  "categories": [
+    "Buildings and structures in Heidekreis",
+    "Castles in Lower Saxony",
+    "Coordinates on Wikidata",
+    "Hillforts in Germany",
+    "Lowland castles",
+    "Lüneburg Heath",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ahlden"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 74,
+  "articleChars": 4884,
+  "articleTitle": "Bunkenburg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bunkenburg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Brunkenburg_Panorama.jpg/330px-Brunkenburg_Panorama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-bunkenburg-q182102",
+  "collectedAt": "2026-12-11T08:03:14.965Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-bunkenburg-q182102.html",
+  "cite": "Rare Atlas. \"Bunkenburg.\" Entry Q182102, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/castle-bunkenburg-q182102.html. Sources: Wikidata Q182102; Wikipedia, \"Bunkenburg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q182102",
+      "url": "https://www.wikidata.org/wiki/Q182102",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bunkenburg",
+      "url": "https://en.wikipedia.org/wiki/Bunkenburg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

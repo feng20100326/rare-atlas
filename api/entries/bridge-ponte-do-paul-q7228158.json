@@ -1,0 +1,68 @@
+{
+  "id": "bridge/Q7228158",
+  "qid": "Q7228158",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte do Paul",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "The Ponte do Paul is a bridge that crosses the Rio Paúl, in the civil parish of Paul, municipality of Covilhã in the Portuguese in the district of Castelo Branco.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bridges in Castelo Branco District",
+    "CS1 Portuguese-language sources (pt)",
+    "CS1 maint: location missing publisher",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Portuguese bridge (structure) stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Paul"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.2035°, -7.6391°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 4834,
+  "articleTitle": "Ponte do Paul",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_do_Paul",
+  "thumbnail": null,
+  "slug": "bridge-ponte-do-paul-q7228158",
+  "collectedAt": "2026-12-11T08:02:05.319Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-do-paul-q7228158.html",
+  "cite": "Rare Atlas. \"Ponte do Paul.\" Entry Q7228158, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-do-paul-q7228158.html. Sources: Wikidata Q7228158; Wikipedia, \"Ponte do Paul\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228158",
+      "url": "https://www.wikidata.org/wiki/Q7228158",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte do Paul",
+      "url": "https://en.wikipedia.org/wiki/Ponte_do_Paul",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

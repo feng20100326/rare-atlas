@@ -1,0 +1,59 @@
+{
+  "id": "instrument/Q112610340",
+  "qid": "Q112610340",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Ninigizibara",
+  "titleZh": "尼吉兹巴拉",
+  "description": "mesopotamian goddess representing a string instrument",
+  "descriptionZh": null,
+  "extract": "Ningizibara, also known as Igizibara and Ningizippara, was a Mesopotamian goddess associated with the balaĝ instrument, usually assumed to be a type of lyre. She could be regarded both as a physical instrument and as a minor deity. In both cases, she was associated with the goddess Inanna. A connection between her and the medicine goddess Gula is also attested, and it is possible she could serve as a minor healing deity herself.",
+  "categories": [
+    "All articles with dead external links",
+    "Ancient music",
+    "Articles with dead external links from July 2024",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "CS1 maint: location missing publisher",
+    "Inanna",
+    "Mesopotamian goddesses",
+    "Mesopotamian health goddesses",
+    "Music and singing goddesses",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "Mesopotamian deity"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 24,
+  "articleChars": 14750,
+  "articleTitle": "Ninigizibara",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ninigizibara",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/The_Great_Golden_Lyre_from_Ur%2C_Iraq_Museum.jpg/330px-The_Great_Golden_Lyre_from_Ur%2C_Iraq_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-ninigizibara-q112610340",
+  "collectedAt": "2026-12-11T08:03:02.880Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-ninigizibara-q112610340.html",
+  "cite": "Rare Atlas. \"Ninigizibara.\" Entry Q112610340, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/instrument-ninigizibara-q112610340.html. Sources: Wikidata Q112610340; Wikipedia, \"Ninigizibara\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q112610340",
+      "url": "https://www.wikidata.org/wiki/Q112610340",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ninigizibara",
+      "url": "https://en.wikipedia.org/wiki/Ninigizibara",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

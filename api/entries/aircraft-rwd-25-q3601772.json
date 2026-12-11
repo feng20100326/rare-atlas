@@ -1,0 +1,56 @@
+{
+  "id": "aircraft/Q3601772",
+  "qid": "Q3601772",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "RWD-25",
+  "titleZh": null,
+  "description": "proposed Polish light fighter aircraft",
+  "descriptionZh": null,
+  "extract": "The RWD-25 was a proposed Polish low-wing light fighter aircraft of 1939 designed by RWD. The project was abandoned when Poland was invaded.",
+  "categories": [
+    "1930s Polish fighter aircraft",
+    "Low-wing aircraft",
+    "RWD aircraft",
+    "Single-engined piston aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "RWD"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 34,
+  "articleChars": 4702,
+  "articleTitle": "RWD-25",
+  "wikipedia": "https://en.wikipedia.org/wiki/RWD-25",
+  "thumbnail": null,
+  "slug": "aircraft-rwd-25-q3601772",
+  "collectedAt": "2026-12-11T08:02:57.359Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-rwd-25-q3601772.html",
+  "cite": "Rare Atlas. \"RWD-25.\" Entry Q3601772, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/aircraft-rwd-25-q3601772.html. Sources: Wikidata Q3601772; Wikipedia, \"RWD-25\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3601772",
+      "url": "https://www.wikidata.org/wiki/Q3601772",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "RWD-25",
+      "url": "https://en.wikipedia.org/wiki/RWD-25",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "ship/Q3361625",
+  "qid": "Q3361625",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Palmier",
+  "titleZh": null,
+  "description": "ship of the line of the French Navy",
+  "descriptionZh": null,
+  "extract": "Palmier was a 74-gun ship of the line of the French Navy launched in 1752 and lost in 1782.",
+  "categories": [
+    "1752 ships",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Ships built in Brest, France",
+    "Ships of the line of the French Navy",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1752-01-01"
+    },
+    {
+      "prop": "P607",
+      "label": "P607",
+      "value": "American Revolutionary War"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 26,
+  "articleChars": 6050,
+  "articleTitle": "French ship Palmier (1752)",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_ship_Palmier_(1752)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Vaisseau_de_74_canons_vu_par_Nicolas_Ozanne_vers_1764_%28cropped%29.jpg/330px-Vaisseau_de_74_canons_vu_par_Nicolas_Ozanne_vers_1764_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-palmier-q3361625",
+  "collectedAt": "2026-12-11T08:03:41.698Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-palmier-q3361625.html",
+  "cite": "Rare Atlas. \"Palmier.\" Entry Q3361625, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/ship-palmier-q3361625.html. Sources: Wikidata Q3361625; Wikipedia, \"French ship Palmier (1752)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3361625",
+      "url": "https://www.wikidata.org/wiki/Q3361625",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French ship Palmier (1752)",
+      "url": "https://en.wikipedia.org/wiki/French_ship_Palmier_(1752)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "video-game/Q55251",
+  "qid": "Q55251",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Star Wars: Behind the Magic",
+  "titleZh": null,
+  "description": "1998 video game",
+  "descriptionZh": null,
+  "extract": "Star Wars: Behind the Magic is a 1998 multimedia CD-ROM from LucasArts.",
+  "categories": [
+    "1998 software",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "CS1 Romanian-language sources (ro)",
+    "Multimedia works",
+    "Official website not in Wikidata",
+    "Short description matches Wikidata",
+    "Windows-only software",
+    "Windows software"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Lucasfilm Games"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1998-09-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Microsoft Windows"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "behind-the-scenes film"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 25,
+  "articleChars": 5966,
+  "articleTitle": "Star Wars: Behind the Magic",
+  "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars:_Behind_the_Magic",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e7/Star_Wars_Behind_the_Magic_video_game_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-star-wars-behind-the-magic-q55251",
+  "collectedAt": "2026-12-11T08:04:01.340Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-behind-the-magic-q55251.html",
+  "cite": "Rare Atlas. \"Star Wars: Behind the Magic.\" Entry Q55251, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-behind-the-magic-q55251.html. Sources: Wikidata Q55251; Wikipedia, \"Star Wars: Behind the Magic\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55251",
+      "url": "https://www.wikidata.org/wiki/Q55251",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Star Wars: Behind the Magic",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars:_Behind_the_Magic",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

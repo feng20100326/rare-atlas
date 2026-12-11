@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q41369",
+  "qid": "Q41369",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Le Socialiste picard",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Le Socialiste picard was a socialist weekly newspaper published from Amiens, France. It was founded in 1933 as served as the organ for the Somme Federation of the Socialist Party of France. Louis Lebel, member of parliament, was the director of the newspaper.",
+  "categories": [
+    "1933 establishments in France",
+    "All orphaned articles",
+    "All stub articles",
+    "Amiens",
+    "Defunct newspapers published in France",
+    "Defunct weekly newspapers",
+    "French Section of the Workers' International",
+    "Mass media in Hauts-de-France",
+    "Newspapers established in 1933",
+    "Newspapers published in France stubs",
+    "Orphaned articles from April 2020",
+    "Publications with year of disestablishment missing"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1933-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 2199,
+  "articleTitle": "Le Socialiste picard",
+  "wikipedia": "https://en.wikipedia.org/wiki/Le_Socialiste_picard",
+  "thumbnail": null,
+  "slug": "newspaper-le-socialiste-picard-q41369",
+  "collectedAt": "2026-12-11T08:03:50.701Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-le-socialiste-picard-q41369.html",
+  "cite": "Rare Atlas. \"Le Socialiste picard.\" Entry Q41369, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/newspaper-le-socialiste-picard-q41369.html. Sources: Wikidata Q41369; Wikipedia, \"Le Socialiste picard\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q41369",
+      "url": "https://www.wikidata.org/wiki/Q41369",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Le Socialiste picard",
+      "url": "https://en.wikipedia.org/wiki/Le_Socialiste_picard",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

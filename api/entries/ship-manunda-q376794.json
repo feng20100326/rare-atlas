@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q376794",
+  "qid": "Q376794",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Manunda",
+  "titleZh": null,
+  "description": "Australian registered and crewed passenger ship which was converted to a hospital ship in 1940",
+  "descriptionZh": null,
+  "extract": "TSMV Manunda was an Australian registered and crewed passenger ship which was converted to a hospital ship in 1940. During the war Manunda saw service in both the Middle East and Pacific Campaigns, specifically New Guinea. She resumed her passenger duties after the war, before being sold to a Japanese company and finally broken up in 1957.",
+  "categories": [
+    "1928 ships",
+    "All Wikipedia articles written in Australian English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from July 2015",
+    "CS1: unfit URL",
+    "Deprecated archive template links",
+    "Hospital ships of the Australian Army",
+    "Maritime history of Australia",
+    "Ships built on the River Clyde",
+    "Short description is different from Wikidata",
+    "Use Australian English from December 2013"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "William Beardmore and Company"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 30,
+  "articleChars": 15358,
+  "articleTitle": "Manunda",
+  "wikipedia": "https://en.wikipedia.org/wiki/Manunda",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/TSMV-Manunda-Postcard.jpg/330px-TSMV-Manunda-Postcard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-manunda-q376794",
+  "collectedAt": "2026-12-11T08:02:58.134Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-manunda-q376794.html",
+  "cite": "Rare Atlas. \"Manunda.\" Entry Q376794, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/ship-manunda-q376794.html. Sources: Wikidata Q376794; Wikipedia, \"Manunda\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q376794",
+      "url": "https://www.wikidata.org/wiki/Q376794",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Manunda",
+      "url": "https://en.wikipedia.org/wiki/Manunda",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

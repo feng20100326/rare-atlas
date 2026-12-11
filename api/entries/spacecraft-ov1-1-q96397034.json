@@ -1,0 +1,53 @@
+{
+  "id": "spacecraft/Q96397034",
+  "qid": "Q96397034",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "OV1-1",
+  "titleZh": null,
+  "description": "US Air Force satellite",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 1-1, was the first satellite in the OV1 series of the United States Air Force's Orbiting Vehicle program. OV1-1 was an American Earth science research satellite designed to measure radiation, micrometeoroid density, and magnetic fields in orbit. Launched 21 January 1965, the mission resulted in failure when, after a successful launch of its Atlas booster, OV1-1's onboard Altair motor failed to fire.",
+  "categories": [
+    "Articles with short description",
+    "CS1: long volume value",
+    "Geospace monitoring satellites",
+    "Military satellites",
+    "Short description matches Wikidata",
+    "Spacecraft launched in 1965"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 98,
+  "articleChars": 9050,
+  "articleTitle": "OV1-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV1-1",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/OV1-1.jpg/330px-OV1-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-ov1-1-q96397034",
+  "collectedAt": "2026-12-11T08:02:20.976Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-ov1-1-q96397034.html",
+  "cite": "Rare Atlas. \"OV1-1.\" Entry Q96397034, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/spacecraft-ov1-1-q96397034.html. Sources: Wikidata Q96397034; Wikipedia, \"OV1-1\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q96397034",
+      "url": "https://www.wikidata.org/wiki/Q96397034",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "OV1-1",
+      "url": "https://en.wikipedia.org/wiki/OV1-1",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

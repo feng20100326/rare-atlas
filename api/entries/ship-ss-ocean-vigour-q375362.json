@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q375362",
+  "qid": "Q375362",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Ocean Vigour",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "SS Ocean Vigour was a British Ocean class freighter, which served on various convoys during World War II, and then as a troopship before being used to deport illegal Jewish immigrants who attempted to enter Mandate Palestine to internment camps in Cyprus. She took part in the return of immigrants from the SS Exodus back to Europe, before being sold into commercial service. She was scrapped in 1967.",
+  "categories": [
+    "1942 ships",
+    "All Wikipedia articles written in British English",
+    "CS1: unfit URL",
+    "Mandatory Palestine",
+    "Maritime incidents in 1947",
+    "Ministry of War Transport ships",
+    "Ship bombings",
+    "Ships built in Richmond, California",
+    "Use British English from December 2017",
+    "Use dmy dates from December 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Richmond Shipyards"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 70,
+  "articleChars": 10350,
+  "articleTitle": "SS Ocean Vigour",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Ocean_Vigour",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Ocean_Traveller_LOC_fsa.8b07487.jpg/330px-Ocean_Traveller_LOC_fsa.8b07487.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ss-ocean-vigour-q375362",
+  "collectedAt": "2026-12-11T08:03:11.653Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-ocean-vigour-q375362.html",
+  "cite": "Rare Atlas. \"SS Ocean Vigour.\" Entry Q375362, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/ship-ss-ocean-vigour-q375362.html. Sources: Wikidata Q375362; Wikipedia, \"SS Ocean Vigour\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q375362",
+      "url": "https://www.wikidata.org/wiki/Q375362",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Ocean Vigour",
+      "url": "https://en.wikipedia.org/wiki/SS_Ocean_Vigour",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

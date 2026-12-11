@@ -1,0 +1,55 @@
+{
+  "id": "ship/Q376286",
+  "qid": "Q376286",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French fluyt Étoile",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "Étoile was an 18th-century fluyt of the French Navy. She was originally a merchantman named Placelière and was purchased by the Navy while still on the stocks. She was renamed Étoile in April 1763 and re-classed as a corvette. She is famous for being one of Louis Antoine de Bougainville's ships in his circumnavigation between 1766 and 1769, along with Boudeuse.",
+  "categories": [
+    "1762 ships",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Exploration ships",
+    "Pages with French IPA",
+    "Ship infoboxes without an image",
+    "Ships built in Nantes",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 26,
+  "articleChars": 5832,
+  "articleTitle": "French fluyt Étoile (1767)",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_fluyt_%C3%89toile_(1767)",
+  "thumbnail": null,
+  "slug": "ship-french-fluyt-etoile-q376286",
+  "collectedAt": "2026-12-11T08:03:00.226Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-fluyt-etoile-q376286.html",
+  "cite": "Rare Atlas. \"French fluyt Étoile.\" Entry Q376286, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/ship-french-fluyt-etoile-q376286.html. Sources: Wikidata Q376286; Wikipedia, \"French fluyt Étoile (1767)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q376286",
+      "url": "https://www.wikidata.org/wiki/Q376286",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French fluyt Étoile (1767)",
+      "url": "https://en.wikipedia.org/wiki/French_fluyt_%C3%89toile_(1767)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

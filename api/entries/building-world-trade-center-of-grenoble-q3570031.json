@@ -1,0 +1,64 @@
+{
+  "id": "building/Q3570031",
+  "qid": "Q3570031",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "World Trade Center of Grenoble",
+  "titleZh": null,
+  "description": "business and Convention center in place Robert Schuman Grenoble, France",
+  "descriptionZh": null,
+  "extract": "The World Trade Center of Grenoble is one of the 12 World Trade Centers in France and one of 330 WTCs in the world. It is located in the heart of the Europole district of Grenoble. It is certified by the World Trade Centers Association (WTCA) since 1988. \"The Silver Certification\" has been given since 2008 corresponding to the new certification expectancies.",
+  "categories": [
+    "All articles with topics of unclear notability",
+    "Articles with short description",
+    "Articles with topics of unclear notability from December 2017",
+    "Buildings and structures in Grenoble",
+    "Coordinates on Wikidata",
+    "Geography articles with topics of unclear notability",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Use dmy dates from January 2014"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Grenoble"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 8,
+  "articleChars": 8094,
+  "articleTitle": "World Trade Center of Grenoble",
+  "wikipedia": "https://en.wikipedia.org/wiki/World_Trade_Center_of_Grenoble",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a1/WTC_Grenoble.jpg/330px-WTC_Grenoble.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-world-trade-center-of-grenoble-q3570031",
+  "collectedAt": "2026-12-11T08:03:44.205Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-world-trade-center-of-grenoble-q3570031.html",
+  "cite": "Rare Atlas. \"World Trade Center of Grenoble.\" Entry Q3570031, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/building-world-trade-center-of-grenoble-q3570031.html. Sources: Wikidata Q3570031; Wikipedia, \"World Trade Center of Grenoble\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3570031",
+      "url": "https://www.wikidata.org/wiki/Q3570031",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "World Trade Center of Grenoble",
+      "url": "https://en.wikipedia.org/wiki/World_Trade_Center_of_Grenoble",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "painting/Q518940",
+  "qid": "Q518940",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Immaculate Conception",
+  "titleZh": null,
+  "description": "painting by Francisco de Zurbarán, Barcelona",
+  "descriptionZh": null,
+  "extract": "The Immaculate Conception is a painting by Francisco de Zurbarán, executed in 1632, conserved at the National Art Museum of Catalonia.",
+  "categories": [
+    "1632 paintings",
+    "Angels in art",
+    "Articles with short description",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Francisco de Zurbarán",
+    "Paintings in the Museu Nacional d'Art de Catalunya",
+    "Paintings of the Immaculate Conception",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Francisco de Zurbarán"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1632-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "angel"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Palau Nacional"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "065578-000"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 100,
+  "articleChars": 2681,
+  "articleTitle": "Immaculate Conception (Zurbarán)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Immaculate_Conception_(Zurbar%C3%A1n)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Francisco_de_Zurbar%C3%A1n_-_Immaculate_Conception_-_Google_Art_Project.jpg/330px-Francisco_de_Zurbar%C3%A1n_-_Immaculate_Conception_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-immaculate-conception-q518940",
+  "collectedAt": "2026-12-11T08:03:00.990Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-immaculate-conception-q518940.html",
+  "cite": "Rare Atlas. \"Immaculate Conception.\" Entry Q518940, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/painting-immaculate-conception-q518940.html. Sources: Wikidata Q518940; Wikipedia, \"Immaculate Conception (Zurbarán)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q518940",
+      "url": "https://www.wikidata.org/wiki/Q518940",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Immaculate Conception (Zurbarán)",
+      "url": "https://en.wikipedia.org/wiki/Immaculate_Conception_(Zurbar%C3%A1n)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "church/Q1381332",
+  "qid": "Q1381332",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Evangelical Church Centre Kronsberg",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "\nThe Evangelical Kronsberg Church Centre is a place of worship in the Kronsberg neighbourhood of Hanover, in Lower Saxony, Germany. The Church belongs to the St. Johannis-Kirchengemeinde Bemerode parish, within the Evangelical-Lutheran Church of Hanover. The church centre is a simultaneum, hosting Baptists as well as Lutherans for prayer services.",
+  "categories": [
+    "21st-century Baptist churches",
+    "All articles needing additional references",
+    "Articles containing German-language text",
+    "Articles needing additional references from December 2014",
+    "Articles with short description",
+    "Churches completed in 2000",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Expo 2000",
+    "Lutheran churches in Hanover",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kirchrode-Bemerode-Wülferode"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "modern architecture"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 6930,
+  "articleTitle": "Evangelical Church Centre Kronsberg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Evangelical_Church_Centre_Kronsberg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Evangelisches_Kirchenzentrum_Kronsberg%2C_Mai_2012.JPG/330px-Evangelisches_Kirchenzentrum_Kronsberg%2C_Mai_2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-evangelical-church-centre-kronsberg-q1381332",
+  "collectedAt": "2026-12-11T08:03:23.463Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-evangelical-church-centre-kronsberg-q1381332.html",
+  "cite": "Rare Atlas. \"Evangelical Church Centre Kronsberg.\" Entry Q1381332, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/church-evangelical-church-centre-kronsberg-q1381332.html. Sources: Wikidata Q1381332; Wikipedia, \"Evangelical Church Centre Kronsberg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1381332",
+      "url": "https://www.wikidata.org/wiki/Q1381332",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Evangelical Church Centre Kronsberg",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Church_Centre_Kronsberg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

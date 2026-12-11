@@ -1,0 +1,66 @@
+{
+  "id": "castle/Q1012939",
+  "qid": "Q1012939",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Lichtenstein Castle (Greifenstein)",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Lichtenstein Castle is a levelled spur castle on the hill of Burgberg Lichtenstein, 315 m above sea level (NN), near the Greifenstein village of Holzhausen on the old military High Road, that ran from Frankfurt via Wetzlar to Cologne. The castle site is situated to the north of, and above, the Ulmbach Reservoir in the Hessian county of Lahn-Dill-Kreis.",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Lahn-Dill-Kreis",
+    "CS1 German-language sources (de)",
+    "CS1 errors: URL",
+    "Castles in Hesse",
+    "Coordinates on Wikidata",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Holzhausen"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1225-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 7,
+  "articleChars": 5762,
+  "articleTitle": "Lichtenstein Castle (Greifenstein)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lichtenstein_Castle_(Greifenstein)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Holzhausen_-_Lichtenstein.jpg/330px-Holzhausen_-_Lichtenstein.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-lichtenstein-castle-greifenstein-q1012939",
+  "collectedAt": "2026-12-11T08:02:07.848Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-lichtenstein-castle-greifenstein-q1012939.html",
+  "cite": "Rare Atlas. \"Lichtenstein Castle (Greifenstein).\" Entry Q1012939, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/castle-lichtenstein-castle-greifenstein-q1012939.html. Sources: Wikidata Q1012939; Wikipedia, \"Lichtenstein Castle (Greifenstein)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012939",
+      "url": "https://www.wikidata.org/wiki/Q1012939",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lichtenstein Castle (Greifenstein)",
+      "url": "https://en.wikipedia.org/wiki/Lichtenstein_Castle_(Greifenstein)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

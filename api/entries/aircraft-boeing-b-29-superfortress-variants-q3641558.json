@@ -1,0 +1,53 @@
+{
+  "id": "aircraft/Q3641558",
+  "qid": "Q3641558",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Boeing B-29 Superfortress variants",
+  "titleZh": null,
+  "description": "US heavy bomber aircraft with 4 piston engines, 1942",
+  "descriptionZh": null,
+  "extract": "The Boeing B-29 Superfortress is a United States Army Air Forces long range, strategic heavy bomber that was produced in many experimental and production models from 1943 to 1946.",
+  "categories": [
+    "Articles with short description",
+    "Boeing B-29 Superfortress",
+    "CS1 maint: deprecated archival service",
+    "Lists of aircraft variants",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 500,
+  "articleChars": 31058,
+  "articleTitle": "Boeing B-29 Superfortress variants",
+  "wikipedia": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress_variants",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/B29.maxwell.750pix.jpg/330px-B29.maxwell.750pix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-boeing-b-29-superfortress-variants-q3641558",
+  "collectedAt": "2026-12-11T08:03:05.747Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-boeing-b-29-superfortress-variants-q3641558.html",
+  "cite": "Rare Atlas. \"Boeing B-29 Superfortress variants.\" Entry Q3641558, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/aircraft-boeing-b-29-superfortress-variants-q3641558.html. Sources: Wikidata Q3641558; Wikipedia, \"Boeing B-29 Superfortress variants\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3641558",
+      "url": "https://www.wikidata.org/wiki/Q3641558",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Boeing B-29 Superfortress variants",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress_variants",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

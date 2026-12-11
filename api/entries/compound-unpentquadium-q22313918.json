@@ -1,0 +1,58 @@
+{
+  "id": "compound/Q22313918",
+  "qid": "Q22313918",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "unpentquadium",
+  "titleZh": "Upq",
+  "description": "hypothetical chemical element with the atomic number 154",
+  "descriptionZh": null,
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+    "Avoided double redirects",
+    "Hypothetical chemical elements",
+    "Printworthy redirects",
+    "Redirects connected to a Wikidata item",
+    "Redirects from subtopics",
+    "Redirects with possibilities"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "hypothetical chemical element"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "superactinide"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 60,
+  "articleChars": 232,
+  "articleTitle": "Unpentquadium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unpentquadium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-unpentquadium-q22313918",
+  "collectedAt": "2026-12-11T08:04:10.364Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/compound-unpentquadium-q22313918.html",
+  "cite": "Rare Atlas. \"unpentquadium.\" Entry Q22313918, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/compound-unpentquadium-q22313918.html. Sources: Wikidata Q22313918; Wikipedia, \"Unpentquadium\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q22313918",
+      "url": "https://www.wikidata.org/wiki/Q22313918",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Unpentquadium",
+      "url": "https://en.wikipedia.org/wiki/Unpentquadium",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

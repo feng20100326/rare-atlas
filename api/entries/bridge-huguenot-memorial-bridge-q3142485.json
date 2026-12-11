@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q3142485",
+  "qid": "Q3142485",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Huguenot Memorial Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "Huguenot Memorial Bridge is located in Henrico County and the independent city of Richmond, Virginia. It carries State Route 147 across the former Chesapeake and Ohio Railway, the James River and Kanawha Canal, and the James River in the Fall Line region above the head of navigation at Richmond.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Bridges completed in 1950",
+    "Bridges in Richmond, Virginia",
+    "Bridges over the James River",
+    "Buildings and structures in Henrico County, Virginia",
+    "Coordinates on Wikidata",
+    "Monuments and memorials in Virginia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Virginia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1949-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "37.5616°, -77.5439°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 17,
+  "articleChars": 5278,
+  "articleTitle": "Huguenot Memorial Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Huguenot_Memorial_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Huguenot_Memorial_Bridge.jpg/330px-Huguenot_Memorial_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-huguenot-memorial-bridge-q3142485",
+  "collectedAt": "2026-12-11T08:02:08.580Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-huguenot-memorial-bridge-q3142485.html",
+  "cite": "Rare Atlas. \"Huguenot Memorial Bridge.\" Entry Q3142485, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/bridge-huguenot-memorial-bridge-q3142485.html. Sources: Wikidata Q3142485; Wikipedia, \"Huguenot Memorial Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3142485",
+      "url": "https://www.wikidata.org/wiki/Q3142485",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Huguenot Memorial Bridge",
+      "url": "https://en.wikipedia.org/wiki/Huguenot_Memorial_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

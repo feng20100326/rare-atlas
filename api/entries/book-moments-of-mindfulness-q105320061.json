@@ -1,0 +1,43 @@
+{
+  "id": "book/Q105320061",
+  "qid": "Q105320061",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Moments of Mindfulness",
+  "titleZh": null,
+  "description": "meditation self-help book",
+  "descriptionZh": null,
+  "extract": "Thích Nhất Hạnh was a Vietnamese Thiền Buddhist monk, peace activist, prolific author, poet, and teacher, who founded the Plum Village Tradition, historically recognized as the main inspiration for engaged Buddhism. Known as the \"father of mindfulness\", Nhất Hạnh was a major influence on Western practices of Buddhism.",
+  "categories": [
+    "Redirects connected to a Wikidata item",
+    "Redirects to related topics"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 7,
+  "articleChars": 88,
+  "articleTitle": "Moments of Mindfulness",
+  "wikipedia": "https://en.wikipedia.org/wiki/Moments_of_Mindfulness",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Thich_Nhat_Hanh_12_%28cropped%29.jpg/330px-Thich_Nhat_Hanh_12_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-moments-of-mindfulness-q105320061",
+  "collectedAt": "2026-12-11T08:02:13.818Z",
+  "day": "2026-12-11",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-moments-of-mindfulness-q105320061.html",
+  "cite": "Rare Atlas. \"Moments of Mindfulness.\" Entry Q105320061, published 2026-12-11. https://feng20100326.github.io/rare-atlas/entries/book-moments-of-mindfulness-q105320061.html. Sources: Wikidata Q105320061; Wikipedia, \"Moments of Mindfulness\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q105320061",
+      "url": "https://www.wikidata.org/wiki/Q105320061",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Moments of Mindfulness",
+      "url": "https://en.wikipedia.org/wiki/Moments_of_Mindfulness",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
