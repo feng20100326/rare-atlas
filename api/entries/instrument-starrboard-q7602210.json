@@ -1,0 +1,54 @@
+{
+  "id": "instrument/Q7602210",
+  "qid": "Q7602210",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "StarrBoard",
+  "titleZh": null,
+  "description": "stringed musical instrument",
+  "descriptionZh": null,
+  "extract": "The StarrBoard is a stringed musical instrument invented by John D. Starrett and patented on July 23, 1985.",
+  "categories": [
+    "All articles needing additional references",
+    "Amplified instruments",
+    "Articles needing additional references from July 2010",
+    "Articles with short description",
+    "Fretboard tapping instruments",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "string instrument"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 9,
+  "articleChars": 1921,
+  "articleTitle": "StarrBoard",
+  "wikipedia": "https://en.wikipedia.org/wiki/StarrBoard",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/StarrBoard1as.png/330px-StarrBoard1as.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-starrboard-q7602210",
+  "collectedAt": "2026-12-12T07:39:54.742Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-starrboard-q7602210.html",
+  "cite": "Rare Atlas. \"StarrBoard.\" Entry Q7602210, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/instrument-starrboard-q7602210.html. Sources: Wikidata Q7602210; Wikipedia, \"StarrBoard\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7602210",
+      "url": "https://www.wikidata.org/wiki/Q7602210",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "StarrBoard",
+      "url": "https://en.wikipedia.org/wiki/StarrBoard",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

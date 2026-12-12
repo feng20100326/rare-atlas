@@ -1,0 +1,52 @@
+{
+  "id": "spacecraft/Q111854289",
+  "qid": "Q111854289",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "OV1-86",
+  "titleZh": null,
+  "description": "US Air Force satellite",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 1-86 was a satellite launched 27 July 1967 to measure the temperature radiation properties of different types of terrain. Part of the OV1 series of USAF satellites, using standardized designs and sent to orbit on decommissioned Atlas ICBMs to reduce development and launching costs, OV1-86 was launched with two other satellites in the series, OV1-11 and OV1-12, in the first triple launch of the program. It was the only OV1 satellite to be cobbled together from two of its sister satellites, utilizing the unused body on OV1-8 and the unused propulsion module on OV1-6. OV1-86's was only partially successful due to the failure of its Vertistat gravity-gradient stabilization system. The satellite reentered the Earth's atmosphere on 22 February 1972.",
+  "categories": [
+    "Articles with short description",
+    "Military satellites",
+    "Short description matches Wikidata",
+    "Spacecraft launched in 1967",
+    "Spacecraft which reentered in 1972"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 72,
+  "articleChars": 10692,
+  "articleTitle": "OV1-86",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV1-86",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/OV1-86.jpg/330px-OV1-86.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-ov1-86-q111854289",
+  "collectedAt": "2026-12-12T07:38:46.965Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-ov1-86-q111854289.html",
+  "cite": "Rare Atlas. \"OV1-86.\" Entry Q111854289, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/spacecraft-ov1-86-q111854289.html. Sources: Wikidata Q111854289; Wikipedia, \"OV1-86\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q111854289",
+      "url": "https://www.wikidata.org/wiki/Q111854289",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "OV1-86",
+      "url": "https://en.wikipedia.org/wiki/OV1-86",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

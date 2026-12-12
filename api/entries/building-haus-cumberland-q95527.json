@@ -1,0 +1,60 @@
+{
+  "id": "building/Q95527",
+  "qid": "Q95527",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Haus Cumberland",
+  "titleZh": null,
+  "description": "German Grade II listed building in Berlin, previously a hotel",
+  "descriptionZh": null,
+  "extract": "The Haus Cumberland is a Grade II listed building on the Kurfürstendamm avenue between Bleibtreu and Schlüterstraße in Charlottenburg, Berlin. It was built in 1911, and has served as a hotel and as headquarters for several administrations. In 2011, the building was restored and converted to a commercial and residential building.",
+  "categories": [
+    "1911 establishments in Germany",
+    "Articles with short description",
+    "Buildings and structures completed in 1911",
+    "Buildings and structures in Berlin",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Berlin"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 12,
+  "articleChars": 6553,
+  "articleTitle": "Haus Cumberland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Haus_Cumberland",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Charlottenburg_Kurf%C3%BCrstendamm_Haus_Cumberland.jpg/330px-Charlottenburg_Kurf%C3%BCrstendamm_Haus_Cumberland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-haus-cumberland-q95527",
+  "collectedAt": "2026-12-12T07:41:11.857Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-haus-cumberland-q95527.html",
+  "cite": "Rare Atlas. \"Haus Cumberland.\" Entry Q95527, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/building-haus-cumberland-q95527.html. Sources: Wikidata Q95527; Wikipedia, \"Haus Cumberland\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q95527",
+      "url": "https://www.wikidata.org/wiki/Q95527",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Haus Cumberland",
+      "url": "https://en.wikipedia.org/wiki/Haus_Cumberland",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

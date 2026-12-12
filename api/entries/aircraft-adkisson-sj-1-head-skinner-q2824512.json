@@ -1,0 +1,55 @@
+{
+  "id": "aircraft/Q2824512",
+  "qid": "Q2824512",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Adkisson SJ-1 Head Skinner",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The SJ-1 Head Skinner was a single-seat, gull-wing sports plane built in the US by brothers Earl and Jerry Adkisson of Tuscola, Illinois in 1957.",
+  "categories": [
+    "1950s United States sport aircraft",
+    "Aircraft first flown in 1957",
+    "Articles with short description",
+    "CS1 maint: untitled periodical",
+    "Gull-wing aircraft",
+    "High-wing aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 10,
+  "articleChars": 7483,
+  "articleTitle": "Adkisson SJ-1 Head Skinner",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adkisson_SJ-1_Head_Skinner",
+  "thumbnail": null,
+  "slug": "aircraft-adkisson-sj-1-head-skinner-q2824512",
+  "collectedAt": "2026-12-12T07:39:39.107Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-adkisson-sj-1-head-skinner-q2824512.html",
+  "cite": "Rare Atlas. \"Adkisson SJ-1 Head Skinner.\" Entry Q2824512, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/aircraft-adkisson-sj-1-head-skinner-q2824512.html. Sources: Wikidata Q2824512; Wikipedia, \"Adkisson SJ-1 Head Skinner\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2824512",
+      "url": "https://www.wikidata.org/wiki/Q2824512",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Adkisson SJ-1 Head Skinner",
+      "url": "https://en.wikipedia.org/wiki/Adkisson_SJ-1_Head_Skinner",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

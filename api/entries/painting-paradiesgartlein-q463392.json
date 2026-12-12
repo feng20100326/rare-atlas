@@ -1,0 +1,79 @@
+{
+  "id": "painting/Q463392",
+  "qid": "Q463392",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Paradiesgärtlein",
+  "titleZh": null,
+  "description": "painting by the Upper Rhenish Master",
+  "descriptionZh": null,
+  "extract": "The Paradiesgärtlein is a panel painting created around 1410 by an unknown painter referred to as Upper Rhenish Master. It belongs to the Mary in the rose bower type. The Paradiesgärtlein is one of the earliest paintings to naturalistically depict flora and fauna.",
+  "categories": [
+    "1410s paintings",
+    "Angels in art",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "German paintings",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings in the Städel",
+    "Paintings of Jesus",
+    "Paintings of birds",
+    "Paintings of the Virgin Mary",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Upper Rhenish Master"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1410-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "man"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Städel Museum"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "HM 54"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 22,
+  "articleChars": 4034,
+  "articleTitle": "Paradiesgärtlein",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paradiesg%C3%A4rtlein",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Upper_Rhenish_Master_-_The_little_Garden_of_Paradise_-_Google_Art_Project.jpg/330px-Upper_Rhenish_Master_-_The_little_Garden_of_Paradise_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-paradiesgartlein-q463392",
+  "collectedAt": "2026-12-12T07:42:08.586Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-paradiesgartlein-q463392.html",
+  "cite": "Rare Atlas. \"Paradiesgärtlein.\" Entry Q463392, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/painting-paradiesgartlein-q463392.html. Sources: Wikidata Q463392; Wikipedia, \"Paradiesgärtlein\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q463392",
+      "url": "https://www.wikidata.org/wiki/Q463392",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Paradiesgärtlein",
+      "url": "https://en.wikipedia.org/wiki/Paradiesg%C3%A4rtlein",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

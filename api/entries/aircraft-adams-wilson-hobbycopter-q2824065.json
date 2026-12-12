@@ -1,0 +1,55 @@
+{
+  "id": "aircraft/Q2824065",
+  "qid": "Q2824065",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Adams-Wilson Hobbycopter",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Adams-Wilson Hobbycopter is a small, single-seat, open-framework helicopter designed for homebuilding, to be powered by a motorcycle engine.",
+  "categories": [
+    "1950s United States helicopters",
+    "1950s United States sport aircraft",
+    "Adams-Wilson aircraft",
+    "Aircraft first flown in 1958",
+    "Commons category link from Wikidata",
+    "Homebuilt aircraft",
+    "Single-engined piston helicopters",
+    "Ultralight helicopters"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 36,
+  "articleChars": 5182,
+  "articleTitle": "Adams-Wilson Hobbycopter",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adams-Wilson_Hobbycopter",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/HobbyCopter%2C_Adam-Wilson_Helicopters%2C_Inc.%2C_Lakewood%2C_California_-_Oregon_Air_and_Space_Museum_-_Eugene%2C_Oregon_-_DSC09715.jpg/330px-HobbyCopter%2C_Adam-Wilson_Helicopters%2C_Inc.%2C_Lakewood%2C_California_-_Oregon_Air_and_Space_Museum_-_Eugene%2C_Oregon_-_DSC09715.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-adams-wilson-hobbycopter-q2824065",
+  "collectedAt": "2026-12-12T07:40:56.471Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-adams-wilson-hobbycopter-q2824065.html",
+  "cite": "Rare Atlas. \"Adams-Wilson Hobbycopter.\" Entry Q2824065, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/aircraft-adams-wilson-hobbycopter-q2824065.html. Sources: Wikidata Q2824065; Wikipedia, \"Adams-Wilson Hobbycopter\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2824065",
+      "url": "https://www.wikidata.org/wiki/Q2824065",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Adams-Wilson Hobbycopter",
+      "url": "https://en.wikipedia.org/wiki/Adams-Wilson_Hobbycopter",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

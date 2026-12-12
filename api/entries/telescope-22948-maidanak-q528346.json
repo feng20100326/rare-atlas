@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q528346",
+  "qid": "Q528346",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "22948 Maidanak",
+  "titleZh": "小行星22948",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1999",
+    "Discoveries by LONEOS",
+    "Maria asteroids",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Lowell Observatory Near-Earth-Object Search"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Anderson Mesa Station"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 13,
+  "articleChars": 275,
+  "articleTitle": "22948 Maidanak",
+  "wikipedia": "https://en.wikipedia.org/wiki/22948_Maidanak",
+  "thumbnail": null,
+  "slug": "telescope-22948-maidanak-q528346",
+  "collectedAt": "2026-12-12T07:42:12.345Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-22948-maidanak-q528346.html",
+  "cite": "Rare Atlas. \"22948 Maidanak.\" Entry Q528346, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/telescope-22948-maidanak-q528346.html. Sources: Wikidata Q528346; Wikipedia, \"22948 Maidanak\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q528346",
+      "url": "https://www.wikidata.org/wiki/Q528346",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "22948 Maidanak",
+      "url": "https://en.wikipedia.org/wiki/22948_Maidanak",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

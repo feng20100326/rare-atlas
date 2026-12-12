@@ -1,0 +1,59 @@
+{
+  "id": "castle/Q1013239",
+  "qid": "Q1013239",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Neu-Signau Castle",
+  "titleZh": null,
+  "description": "Castle in Switzerland",
+  "descriptionZh": null,
+  "extract": "Neu-Signau Castle is a ruined castle in the municipality of Bowil in the canton of Bern in Switzerland.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Castles in the canton of Bern",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Berne"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 75,
+  "articleChars": 2018,
+  "articleTitle": "Neu-Signau Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neu-Signau_Castle",
+  "thumbnail": null,
+  "slug": "castle-neu-signau-castle-q1013239",
+  "collectedAt": "2026-12-12T07:40:23.723Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-neu-signau-castle-q1013239.html",
+  "cite": "Rare Atlas. \"Neu-Signau Castle.\" Entry Q1013239, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/castle-neu-signau-castle-q1013239.html. Sources: Wikidata Q1013239; Wikipedia, \"Neu-Signau Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013239",
+      "url": "https://www.wikidata.org/wiki/Q1013239",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Neu-Signau Castle",
+      "url": "https://en.wikipedia.org/wiki/Neu-Signau_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "church/Q13409",
+  "qid": "Q13409",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Church of the Holy Spirit (Aix-en-Provence)",
+  "titleZh": "圣神教堂",
+  "description": "Roman Catholic church in Aix-en-Provence, France",
+  "descriptionZh": "一座罗马天主教教堂，位于普罗旺斯地区艾克斯",
+  "extract": "The Église du Saint-Esprit is a Roman Catholic church in Aix-en-Provence.",
+  "categories": [
+    "All stub articles",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "France Roman Catholic church building stubs",
+    "Hospitals of the Holy Ghost",
+    "Monuments historiques of Aix-en-Provence",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Roman Catholic church buildings in Aix-en-Provence",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Aix-en-Provence"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 5,
+  "articleChars": 5127,
+  "articleTitle": "Église du Saint-Esprit (Aix-en-Provence)",
+  "wikipedia": "https://en.wikipedia.org/wiki/%C3%89glise_du_Saint-Esprit_(Aix-en-Provence)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Aix-%C3%89glise_Saint_Esprit-bjs180805-01.jpg/330px-Aix-%C3%89glise_Saint_Esprit-bjs180805-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-church-of-the-holy-spirit-aix-en-provence-q13409",
+  "collectedAt": "2026-12-12T07:41:09.964Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-church-of-the-holy-spirit-aix-en-provence-q13409.html",
+  "cite": "Rare Atlas. \"Church of the Holy Spirit (Aix-en-Provence).\" Entry Q13409, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/church-church-of-the-holy-spirit-aix-en-provence-q13409.html. Sources: Wikidata Q13409; Wikipedia, \"Église du Saint-Esprit (Aix-en-Provence)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q13409",
+      "url": "https://www.wikidata.org/wiki/Q13409",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Église du Saint-Esprit (Aix-en-Provence)",
+      "url": "https://en.wikipedia.org/wiki/%C3%89glise_du_Saint-Esprit_(Aix-en-Provence)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

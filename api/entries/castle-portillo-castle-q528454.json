@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q528454",
+  "qid": "Q528454",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Portillo Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Castillo de Portillo is a medieval castle in Portillo, in the province of Valladolid, Castilla y León, Spain; the earliest elements of its present construction date to the fifteenth century.",
+  "categories": [
+    "All articles lacking reliable references",
+    "All articles needing additional references",
+    "Articles lacking reliable references from June 2026",
+    "Articles needing additional references from June 2026",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Bien de Interés Cultural landmarks in the Province of Valladolid",
+    "Building and structure articles needing translation from Spanish Wikipedia",
+    "Castles in Castile and León",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Portillo"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 8,
+  "articleChars": 4060,
+  "articleTitle": "Portillo Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Portillo_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Image-Castillo_de_Portillo_2.jpg/330px-Image-Castillo_de_Portillo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-portillo-castle-q528454",
+  "collectedAt": "2026-12-12T07:39:44.312Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-portillo-castle-q528454.html",
+  "cite": "Rare Atlas. \"Portillo Castle.\" Entry Q528454, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/castle-portillo-castle-q528454.html. Sources: Wikidata Q528454; Wikipedia, \"Portillo Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q528454",
+      "url": "https://www.wikidata.org/wiki/Q528454",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Portillo Castle",
+      "url": "https://en.wikipedia.org/wiki/Portillo_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

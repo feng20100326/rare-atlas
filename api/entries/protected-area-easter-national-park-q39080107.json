@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q39080107",
+  "qid": "Q39080107",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Easter National Park",
+  "titleZh": null,
+  "description": "national park in Western Australia",
+  "descriptionZh": null,
+  "extract": "Easter National Park is a national park in the South West region of Western Australia, 294 kilometres (183 mi) south of Perth. It is located adjacent to the east of the much larger Hilliger and Milyeannup national parks, in the Shire of Nannup. The majority of the national park is located east of the Vasse Highway. It is located in the Jarrah Forest and Warren bioregions.",
+  "categories": [
+    "2004 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "Jarrah Forest",
+    "National parks of Western Australia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 2004",
+    "Short description matches Wikidata",
+    "South West (Western Australia)"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Shire of Nannup"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2004-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-34.2022°, 115.7951°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "29.7687060546875"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 119,
+  "articleChars": 4616,
+  "articleTitle": "Easter National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Easter_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-easter-national-park-q39080107",
+  "collectedAt": "2026-12-12T07:38:49.428Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-easter-national-park-q39080107.html",
+  "cite": "Rare Atlas. \"Easter National Park.\" Entry Q39080107, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/protected-area-easter-national-park-q39080107.html. Sources: Wikidata Q39080107; Wikipedia, \"Easter National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q39080107",
+      "url": "https://www.wikidata.org/wiki/Q39080107",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Easter National Park",
+      "url": "https://en.wikipedia.org/wiki/Easter_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

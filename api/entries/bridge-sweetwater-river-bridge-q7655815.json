@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7655815",
+  "qid": "Q7655815",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Sweetwater River Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Sweetwater River Bridge was built in 1929 to carry California State Route 94 over the Sweetwater River in San Diego County, California.",
+  "categories": [
+    "1929 establishments in California",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Bridges completed in 1951",
+    "Bridges completed in 1970",
+    "Bridges in San Diego County, California",
+    "Bridges on the Interstate Highway System",
+    "California building and structure stubs",
+    "California transportation stubs",
+    "Coordinates on Wikidata",
+    "Interstate 8"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "California"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "32.7332°, -116.9406°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 1484,
+  "articleTitle": "Sweetwater River Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sweetwater_River_Bridge",
+  "thumbnail": null,
+  "slug": "bridge-sweetwater-river-bridge-q7655815",
+  "collectedAt": "2026-12-12T07:39:20.820Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-sweetwater-river-bridge-q7655815.html",
+  "cite": "Rare Atlas. \"Sweetwater River Bridge.\" Entry Q7655815, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/bridge-sweetwater-river-bridge-q7655815.html. Sources: Wikidata Q7655815; Wikipedia, \"Sweetwater River Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7655815",
+      "url": "https://www.wikidata.org/wiki/Q7655815",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sweetwater River Bridge",
+      "url": "https://en.wikipedia.org/wiki/Sweetwater_River_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q152912",
+  "qid": "Q152912",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Federation of Canadian Naturists",
+  "titleZh": null,
+  "description": "naturist organization representing English-speaking Canadians",
+  "descriptionZh": null,
+  "extract": "The Federation of Canadian Naturists (FCN) is the official International Naturist Federation (INF) representative for English-speaking Canada. It was founded in 1986, and has been reported to have 1,300 members.",
+  "categories": [
+    "All Wikipedia articles written in Canadian English",
+    "All articles with topics of unclear notability",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with topics of unclear notability from April 2024",
+    "Articles with unsourced statements from January 2021",
+    "Canadian organisations established in 1985",
+    "Clothing free organizations",
+    "Federations",
+    "Naturism in Canada",
+    "Official website different in Wikidata and Wikipedia",
+    "Organizations established in 1985"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1985-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 18,
+  "articleChars": 1662,
+  "articleTitle": "Federation of Canadian Naturists",
+  "wikipedia": "https://en.wikipedia.org/wiki/Federation_of_Canadian_Naturists",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/5c/Federation_of_Canadian_Naturists.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-federation-of-canadian-naturists-q152912",
+  "collectedAt": "2026-12-12T07:38:42.705Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-federation-of-canadian-naturists-q152912.html",
+  "cite": "Rare Atlas. \"Federation of Canadian Naturists.\" Entry Q152912, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/organisation-federation-of-canadian-naturists-q152912.html. Sources: Wikidata Q152912; Wikipedia, \"Federation of Canadian Naturists\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q152912",
+      "url": "https://www.wikidata.org/wiki/Q152912",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Federation of Canadian Naturists",
+      "url": "https://en.wikipedia.org/wiki/Federation_of_Canadian_Naturists",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

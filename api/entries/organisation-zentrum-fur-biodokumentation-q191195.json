@@ -1,0 +1,54 @@
+{
+  "id": "organisation/Q191195",
+  "qid": "Q191195",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Zentrum für Biodokumentation",
+  "titleZh": null,
+  "description": "museum in Germany",
+  "descriptionZh": null,
+  "extract": "Zentrum für Biodokumentation is a museum in Saarland, Germany.",
+  "categories": [
+    "All stub articles",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Coordinates on Wikidata",
+    "German building and structure stubs",
+    "German museum stubs",
+    "Museums in Saarland",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 6,
+  "articleChars": 665,
+  "articleTitle": "Zentrum für Biodokumentation",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zentrum_f%C3%BCr_Biodokumentation",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Parapuzosia_seppenradensis_4.jpg/330px-Parapuzosia_seppenradensis_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-zentrum-fur-biodokumentation-q191195",
+  "collectedAt": "2026-12-12T07:39:06.986Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-zentrum-fur-biodokumentation-q191195.html",
+  "cite": "Rare Atlas. \"Zentrum für Biodokumentation.\" Entry Q191195, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/organisation-zentrum-fur-biodokumentation-q191195.html. Sources: Wikidata Q191195; Wikipedia, \"Zentrum für Biodokumentation\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q191195",
+      "url": "https://www.wikidata.org/wiki/Q191195",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zentrum für Biodokumentation",
+      "url": "https://en.wikipedia.org/wiki/Zentrum_f%C3%BCr_Biodokumentation",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

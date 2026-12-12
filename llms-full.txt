@@ -2485,3 +2485,862 @@ elevation: 555
 coordinates: 51.6856°, 10.4169°
 mountain range: Harz
 The Kloppstert is a hill, roughly 553 metres (1,814 ft) high, in the southwestern Harz in Lower Saxony, Germany. In the topographical map printed in 1978 it can only be made out with difficulty that the third letter is an o and the penultimate one an r. However, a contour line runs over the letter r so that it looks like a p. In the digitalised 1:25,000 topographic map, the hill is wrongly named as the Klappstept.
+
+## HDMS Langeland
+QID: Q5629229 | Type: Ship | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-hdms-langeland-q5629229.html
+Description: ship transferred to Norwegian ports from Denmark
+instance of: ship
+manufacturer: Ernst Wilhelm Stibolt
+HDMS Langeland, launched in late 1808 and fitted out in 1809, was one of four brigs transferred to Norwegian ports from Denmark on 1 January 1810. From Norway she escorted Danish cargoes or targeted British merchant shipping. She took part in a successful cruise to the North Cape along with the brig Lougen in 1810 and was later taken into the fledgling Norwegian navy after the 1814 Treaty of Kiel. She was sold into merchant service in 1827.
+
+## Ravine Bluffs Development
+QID: Q7296752 | Type: Bridge | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-ravine-bluffs-development-q7296752.html
+Description: bridge in Glencoe, United States of America
+country: United States
+located in: Glencoe
+coordinates: 42.1444°, -87.7633°
+The Ravine Bluffs Development was commissioned in 1915 by Frank Lloyd Wright's attorney, Sherman Booth Jr. It is located in Glencoe, Illinois. Six houses, three poured concrete sculptures, and one bridge were built. Five of the houses were for rent when built. All 5 rental houses share the same basic floor plan as "A Fireproof House for $5000".
+
+## Vela 5B
+QID: Q111859446 | Type: Spacecraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-vela-5b-q111859446.html
+Description: Vela 5B was one of two spin-stabilized, polyhedral satellites that comprised the fifth launch in the Vela program.
+instance of: artificial satellite
+Vela was the name of a group of reconnaissance satellites developed as the Vela Hotel element of Project Vela by the United States to detect nuclear detonations and monitor Soviet Union compliance with the 1963 Partial Test Ban Treaty.
+
+## Fløan Church
+QID: Q278707 | Type: Church building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/church-fl-an-church-q278707.html
+Description: church in Trøndelag, Norway
+country: Norway
+located in: Stjørdal Municipality
+inception: 1432-01-01
+Fløan Church was a medieval church that stood in the village of Fløan in the Skatval area of present-day Stjørdal Municipality in Trøndelag county, Norway. The church was located about 12 kilometres (7.5 mi) northwest of the town of Stjørdalshalsen. Materials from Fløan Church are displayed at the Trøndelag Folkemuseum at Sverresborg in Trondheim.
+
+## Sutersville Bridge
+QID: Q7649933 | Type: Bridge | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-sutersville-bridge-q7649933.html
+Description: bridge in United States of America
+country: United States
+located in: Pennsylvania
+inception: 1986-01-01
+coordinates: 40.2412°, -79.8053°
+The Sutersville Bridge is a structure that crosses the Youghiogheny River
+between Sutersville and Elizabeth Township, Pennsylvania. It connects a rural southeastern corner of Allegheny County with a small Westmoreland County town.
+
+## United States Deorbit Vehicle
+QID: Q126953049 | Type: Spacecraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-united-states-deorbit-vehicle-q126953049.html
+Description: proposed spacecraft to be used as the deorbit vehicle for the International Space Station
+instance of: proposed entity
+manufacturer: SpaceX
+The International Space Station (ISS) is a space station in low Earth orbit (LEO). It is the product of the International Space Station program and is operated by five partner space agencies: NASA, Roscosmos (Russia), ESA (Europe), JAXA (Japan), and CSA (Canada). It is the first space station built, maintained and crewed through international cooperation, and the largest human spacecraft ever constructed. It is an orbital research station, where scientific experiments in microgravity are conducted and the space environment is studied. Alongside China's Tiangong, it is one of two currently operational space stations.
+
+## Lake Muir National Park
+QID: Q39080092 | Type: Protected area | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-lake-muir-national-park-q39080092.html
+Description: national park in Western Australia
+country: Australia
+located in: Western Australia
+inception: 2004-12-01
+coordinates: -34.5500°, 116.6700°
+area: 96.362333984375
+Lake Muir National Park is a national park in Western Australia, located 290 kilometres (180 mi) south east of Perth to the south of Muir Highway in the Shire of Manjimup.
+
+## HMAS Air Sprite
+QID: Q5630231 | Type: Ship | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-hmas-air-sprite-q5630231.html
+Description: air-sea rescue vessel operated by the Royal Australian Navy
+instance of: ship
+HMAS Air Sprite  was an air-sea rescue vessel operated by the Royal Australian Navy (RAN). She was an Australian-built version of the 63-foot (19 m) air-sea rescue vessels which the RAN operated during World War II, with the only difference being that she was fitted with a lattice mast instead of the tripod masts in the older ships. Air Sprite was ordered in 1958 and was built by Lars Halvorsen Sons in Sydney. She was commissioned into the RAN on 15 June 1960 and was based at HMAS Creswell at Jervis Bay near the RAN Fleet Air Arm's base, HMAS Albatross.
+
+## Solalinden
+QID: Q77346 | Type: Village | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/village-solalinden-q77346.html
+Description: village south-east of Munich, Bavaria, Germany
+country: Germany
+located in: Putzbrunn
+population: 348
+coordinates: 48.0920°, 11.7070°
+Solalinden is a small village south-east of Munich, Germany. The village is a part of Putzbrunn Gemeinde, i.e. municipality.
+
+## Federation of Canadian Naturists
+QID: Q152912 | Type: Organisation | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-federation-of-canadian-naturists-q152912.html
+Description: naturist organization representing English-speaking Canadians
+country: Canada
+inception: 1985-01-01
+The Federation of Canadian Naturists (FCN) is the official International Naturist Federation (INF) representative for English-speaking Canada. It was founded in 1986, and has been reported to have 1,300 members.
+
+## The Seer
+QID: Q3989196 | Type: Newspaper | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-the-seer-q3989196.html
+Description: official periodical of The Church of Jesus Christ of Latter-day Saints
+country: United States
+inception: 1853-01-01
+publisher: Orson Pratt
+
+The Seer was a periodical authorized for publication by leaders of the Church of Jesus Christ of Latter-day Saints, which ran from January 1853–August 1854, and largely discussed the principle of Celestial Marriage.
+
+## OV1-86
+QID: Q111854289 | Type: Spacecraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-ov1-86-q111854289.html
+Description: US Air Force satellite
+instance of: spacecraft
+Orbiting Vehicle 1-86 was a satellite launched 27 July 1967 to measure the temperature radiation properties of different types of terrain. Part of the OV1 series of USAF satellites, using standardized designs and sent to orbit on decommissioned Atlas ICBMs to reduce development and launching costs, OV1-86 was launched with two other satellites in the series, OV1-11 and OV1-12, in the first triple launch of the program. It was the only OV1 satellite to be cobbled together from two of its sister satellites, utilizing the unused body on OV1-8 and the unused propulsion module on OV1-6. OV1-86's was only partially successful due to the failure of its Vertistat gravity-gradient stabilization system. The satellite reentered the Earth's atmosphere on 22 February 1972.
+
+## Easter National Park
+QID: Q39080107 | Type: Protected area | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-easter-national-park-q39080107.html
+Description: national park in Western Australia
+country: Australia
+located in: Shire of Nannup
+inception: 2004-01-01
+coordinates: -34.2022°, 115.7951°
+area: 29.7687060546875
+Easter National Park is a national park in the South West region of Western Australia, 294 kilometres (183 mi) south of Perth. It is located adjacent to the east of the much larger Hilliger and Milyeannup national parks, in the Shire of Nannup. The majority of the national park is located east of the Vasse Highway. It is located in the Jarrah Forest and Warren bioregions.
+
+## SS John Barry
+QID: Q1699280 | Type: Ship | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-ss-john-barry-q1699280.html
+Description: United States naval cargo ship
+instance of: ship
+manufacturer: Kaiser Shipyards
+SS John Barry was a 7,200-ton American Liberty ship in World War II. The ship was built at one of the Kaiser Shipyards in Portland, Oregon, and launched on 23 November 1941. Operated by Lykes Brothers Steamship Company under charter with the Maritime Commission and War Shipping Administration. The John Barry was torpedoed and sunk in the Arabian Sea at position 15.10°N 55.18°E in 1944.
+
+## Zeitschrift fuer die Alttestamentliche Wissenschaft
+QID: Q186800 | Type: Academic journal | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-zeitschrift-fuer-die-alttestamentliche-wissenschaft-q186800.html
+Description: academic journal
+publisher: De Gruyter
+language of work: English
+ISSN: 0044-2526
+country of origin: Germany
+The Zeitschrift für die Alttestamentliche Wissenschaft (ZATW/ZAW) is an academic German journal established in 1881. It is concerned with theological, linguistic and historical criticism of the Hebrew Bible. Formerly, it represented a strictly Protestant point of view on the Old Testament. At the present time, it is more ecumenical, also representing Catholic and Jewish points of view.
+
+## Protestant Church Wilnsdorf
+QID: Q1380968 | Type: Church building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/church-protestant-church-wilnsdorf-q1380968.html
+Description: Reformed church of a merged parish
+country: Germany
+located in: Wilnsdorf
+architectural style: Jugendstil
+The Protestant Church in Wilnsdorf, North Rhine-Westphalia, Germany, was completed in 1913. It has been the main church for merged parishes from 2010. The official name of the new parish is Evangelisch-Reformierte Kirchengemeinde Rödgen-Wilnsdorf, The parish is part of the Kirchenkreis Siegen in North Rhine Westphalia.
+
+## Ranney Bridge
+QID: Q7293391 | Type: Bridge | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-ranney-bridge-q7293391.html
+Description: historic bridge over the Ausable River at Keene Valley, New York, United States
+country: United States
+located in: New York
+coordinates: 44.1819°, -73.7842°
+Ranney Bridge is a historic Pratt Pony Truss Bridge over the Ausable River at Keene Valley in Essex County, New York. It was built in 1902 and was built by the Canton Iron Bridge Company. It was originally located at the hamlet of New Russia and moved to its present site about 1925. It is 15 feet, 9 inches wide and spans 59 feet, 9 inches at roughly 7 feet, 4 inches above water level.
+
+## OSAM-1
+QID: Q111939157 | Type: Spacecraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-osam-1-q111939157.html
+Description: NASA Spacecraft
+instance of: spacecraft
+OSAM-1 was a 2016-2024 conceptual NASA mission and spacecraft designed to test on-orbit refueling of satellites. The program was cancelled in 2024, two years ahead of its planned launch date. It was initially known as Restore-L.
+
+## Mendelssohn Palace
+QID: Q806775 | Type: Building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/building-mendelssohn-palace-q806775.html
+Description: palace in Berlin, Germany
+country: Germany
+located in: Bezirk Mitte
+architectural style: Neoclassical architecture
+location: Berlin-Mitte
+height: 16
+The Mendelssohn Palace is a Neoclassical-style building in Berlin-Mitte. Designed by the architects Martin Gropius and Heino Schmieden, the palace was completed in 1893. The building functioned as a residence- and bank building for the Mendelssohn family. Partly destroyed in World War II, the undamaged remnant of the palace is currently seat of a business company.
+
+## trống chầu
+QID: Q7849269 | Type: Musical instrument | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-trong-chau-q7849269.html
+Description: traditional Vietnamese drum
+instance of: drum
+A trống đế or trống chầu is a traditional Vietnamese musical instrument also known as "praise drums". It is a small double-headed drum, beaten with a long wooden stick on the top side, causing a loud snapping sound.
+
+## HMAS Anaconda
+QID: Q5630236 | Type: Ship | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-hmas-anaconda-q5630236.html
+Description: auxiliary vessel operated by the Royal Australian Navy during the Second World War
+instance of: ship
+HMAS Anaconda was an auxiliary vessel operated by the Royal Australian Navy (RAN) during the Second World War. The 125 ft (38 m) wooden hulled ship was constructed at Glenorchy, Tasmania as one of 32 motor vessels originally intended for the Department of Commerce, but later allocated to the Australian Army. Launched on 4 October 1944 as Australian Army AV 1369 Lagunta, she was subsequently transferred to the RAN and commissioned on 23 May 1945, assigned to the Services Reconnaissance Department under the command of Lieutenant Charles Haultain. The ship briefly served a workshop and headquarters function in support of clandestine operations in waters around Borneo and the Moluccas during the last days of the conflict.
+
+## Zentrum für Biodokumentation
+QID: Q191195 | Type: Organisation | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-zentrum-fur-biodokumentation-q191195.html
+Description: museum in Germany
+country: Germany
+Zentrum für Biodokumentation is a museum in Saarland, Germany.
+
+## SS City of Columbus
+QID: Q914066 | Type: Ship | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-ss-city-of-columbus-q914066.html
+Description: ship
+instance of: shipwreck
+manufacturer: John Roach & Sons
+City of Columbus was an American passenger steamer built in 1878 by Delaware River Iron Ship Building and Engine Works, at Chester, Pennsylvania. Owned by Boston & Savannah Steamship Company, the steamer made regular runs from Boston, Massachusetts, to Savannah, Georgia. City of Columbus ran aground on Devil's Bridge off the Gay Head Cliffs in Aquinnah, Massachusetts, in the early hours of January 18, 1884, resulting in 103 deaths.
+
+## Reynolds Bridge
+QID: Q7319630 | Type: Bridge | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-reynolds-bridge-q7319630.html
+Description: bridge in United States of America
+country: United States
+located in: Connecticut
+coordinates: 41.6531°, -73.0769°
+The Reynolds Bridge in Thomaston, Connecticut is an open-spandrel concrete arch bridge carrying Waterbury Road over the Naugatuck River. Built in 1928, it is one of a small number of surviving open-spandrel bridges in the state. It was listed on the National Register of Historic Places in 2004.
+
+## Visions of Light
+QID: Q24258 | Type: Film | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/film-visions-of-light-q24258.html
+Description: 1992 documentary film by Arnold Glassman
+director: Todd McCarthy
+date of publication: 1992-01-01
+cast member: John Bailey
+duration: 92
+Visions of Light is a 1992 documentary film directed by Arnold Glassman, Todd McCarthy and Stuart Samuels. The film covers the art of cinematography since the conception of cinema at the turn of the 20th century. It features numerous filmmakers and cinematographers as interview subjects, presenting their views and discussing the importance of cinematography in the craft of filmmaking.
+
+## Warnemünde Church
+QID: Q568131 | Type: Church building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/church-warnemunde-church-q568131.html
+Description: church building in Rostock, Mecklenburg-Vorpommern, Germany
+country: Germany
+located in: Warnemünde
+architectural style: Gothic Revival
+Warnemünde Church is a neogothic building in Warnemünde, which is a part of the hanseatic city of Rostock. Construction of the current brick building began in 1866 and the church was consecrated in 1871.
+The church of Warnemünde stands for over one hundred years in the middle of the town and is the center of the Evangelical Lutheran congregation.
+For the community along with many guests it is a place of rest and prayer. But it has also even given protection from flooding. 
+The maritime atmosphere is shown by the special votive ships inside.
+
+## Rennic Road Bridge
+QID: Q7313324 | Type: Bridge | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-rennic-road-bridge-q7313324.html
+Description: bridge in United States of America
+country: United States
+located in: Arkansas
+coordinates: 36.0708°, -94.4750°
+The Rennic Road Bridge is a single-span Warren truss bridge in Washington County, Arkansas. It historically carried Rennic Road across an unnamed creek in a rural part of the county about 2 miles (3.2 km) northeast of the hamlet of Cincinnati, Arkansas, but has recently been bypassed, and stands next to the modern bridge. The bridge has a span of 37 feet (11 m) and a total length of 41 feet (12 m). It was built c. 1915, probably replacing a bridge built around the time the road was laid out c. 1880. The steel for the trusses came from the Cambria Steel Company of Johnstown, Pennsylvania; the builder is not known.
+
+## Sweetwater River Bridge
+QID: Q7655815 | Type: Bridge | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-sweetwater-river-bridge-q7655815.html
+Description: bridge in United States of America
+country: United States
+located in: California
+coordinates: 32.7332°, -116.9406°
+The Sweetwater River Bridge was built in 1929 to carry California State Route 94 over the Sweetwater River in San Diego County, California.
+
+## UWO Gazette
+QID: Q3987193 | Type: Newspaper | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-uwo-gazette-q3987193.html
+Description: newspaper in Canada
+country: Canada
+inception: 1906-01-01
+language of work: English
+The University of Western Ontario is a public research university in London, Ontario, Canada. The main campus is located on 455 hectares of land, surrounded by residential neighbourhoods and the Thames River bisecting the campus's eastern portion. The university operates twelve academic faculties and schools.
+
+## lujon
+QID: Q6701540 | Type: Musical instrument | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-lujon-q6701540.html
+Description: musical instrument in the percussion family
+instance of: musical instrument
+subclass of: idiophone
+The lujon is a bass metallophone consisting of individually-pitched metal plates that are attached to the resonance chambers of a partitioned wooden box.
+
+## Milyeannup National Park
+QID: Q39080097 | Type: Protected area | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-milyeannup-national-park-q39080097.html
+Description: national park in Western Australia
+country: Australia
+located in: Shire of Nannup
+inception: 2004-01-01
+coordinates: -34.1400°, 115.6400°
+area: 186.9790625
+Milyeannup National Park is a national park in the South West region of Western Australia, 309 km (192 mi) south of Perth. It is located in the Shire of Nannup, bordering the Hilliger National Park. The park is located in the Jarrah Forest bioregion.
+
+## HDMS Lougen
+QID: Q5629234 | Type: Ship | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-hdms-lougen-q5629234.html
+Description: 1791 ship
+instance of: ship
+inception: 1791-01-01
+manufacturer: Ernst Wilhelm Stibolt
+HDMS Lougen was an 18-gun brig of the Royal Dano-Norwegian Navy. Launched in 1791, she was the lead ship of her class, designed by the shipwright Ernst Stibolt. She was the first Danish warship to be copper-sheathed. She was active protecting Danish merchant shipping and suppressing piracy in the Mediterranean and Caribbean. In March 1801, she fought off the British privateer Experiment and 22-gun post ship HMS Arab in the Battle of West Kay. When the British captured the Danish West Indies in 1801, Lougen was part of the booty. The British later returned her to Denmark where she was broken up in 1802.
+
+## Comp Air 12
+QID: Q2825618 | Type: Aircraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-comp-air-12-q2825618.html
+Description: civil utility aircraft manufactured by Comp Air Inc. in the USA
+instance of: aircraft
+manufacturer: Comp Air
+The Comp Air CA12 is a turboprop-powered civil utility aircraft, currently under development. Comp Air is seeking certification. It is configured as a conventional, low-wing monoplane with tricycle undercarriage. The first flight was on April 14, 2007.
+
+## unpentunium
+QID: Q3551921 | Type: Chemical compound | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/compound-unpentunium-q3551921.html
+Description: hypothetical chemical element with the atomic number 151
+instance of: hypothetical chemical element
+subclass of: superactinide
+An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.
+
+## Holzheim Castle
+QID: Q1012469 | Type: Castle | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-holzheim-castle-q1012469.html
+Description: castle in Langerwehe, Germany
+country: Germany
+located in: Langerwehe
+inception: 1333-01-01
+Holzheim Castle is a lowland castle west of Heistern in the municipality of Langerwehe in the county of Düren in the German state of North Rhine-Westphalia. It stands between Heistern and the Bovenberg Forest near Eschweiler-Nothberg and is used today as a farm and riding estate.
+
+## Al Fajer L-10
+QID: Q2819251 | Type: Aircraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-al-fajer-l-10-q2819251.html
+Description: Star aviation built UAV
+instance of: aircraft
+The El Fadjr L-1 is a high-altitude long-range unmanned aerial vehicle developed by Algerian aerospace company Star Aviation to serve both military and civilian purposes. It can fly at up to 7,000 m (23,000 ft) altitude, with an endurance of 36 hours. It has a wingspan of 2.3 m, small nose-mounted canards, and an engine power of 24 kW (32 hp) coupled with a rear-mounted pusher propeller. It can carry a payload of up to 70 kg (150 lb).
+
+## Adkisson SJ-1 Head Skinner
+QID: Q2824512 | Type: Aircraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-adkisson-sj-1-head-skinner-q2824512.html
+Description: type of aircraft
+instance of: aircraft
+The SJ-1 Head Skinner was a single-seat, gull-wing sports plane built in the US by brothers Earl and Jerry Adkisson of Tuscola, Illinois in 1957.
+
+## Rašćane Viaduct
+QID: Q7299882 | Type: Bridge | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-rascane-viaduct-q7299882.html
+Description: bridge in Croatia
+country: Croatia
+inception: 2008-01-01
+coordinates: 43.3031°, 17.1909°
+Rašćane Viaduct is located between the Zagvozd and Ravča interchanges of the A1 motorway in Croatia. It is 633 metres (2,077 ft) long.
+
+## Portillo Castle
+QID: Q528454 | Type: Castle | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-portillo-castle-q528454.html
+Description: castle
+country: Spain
+located in: Portillo
+The Castillo de Portillo is a medieval castle in Portillo, in the province of Valladolid, Castilla y León, Spain; the earliest elements of its present construction date to the fifteenth century.
+
+## French frigate Favorite
+QID: Q940219 | Type: Ship | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-favorite-q940219.html
+Description: ship
+instance of: ship
+manufacturer: Genoa
+Favorite was a 44-gun Pallas-class frigate Favorita of the navy of the Kingdom of Italy. The Italians exchanged her to the French Navy for the three brigs Cyclope, Écureuil and Mercure.
+
+## Swing Bridge
+QID: Q7658545 | Type: Bridge | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-swing-bridge-q7658545.html
+Description: bridge in United States of America
+country: United States
+located in: New York
+coordinates: 44.5036°, -73.4828°
+The Swing Bridge in Keeseville, New York over the Ausable River is not a swing bridge. It is a pedestrian suspension bridge that happens to swing, disconcertingly. It was designed and manufactured by the Berlin Iron Bridge Company in 1888 and it crosses from Clinton County, New York to Essex County, New York.
+
+## Foroyaa
+QID: Q374097 | Type: Newspaper | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-foroyaa-q374097.html
+Description: periodical literature
+country: The Gambia
+inception: 1987-07-01
+
+Foroyaa is a newspaper located in Serrekunda, the Gambia. It was first launched in July 1987, and is owned by the People's Democratic Organisation for Independence and Socialism (PDOIS), an opposition political party that was instrumental in bringing the downfall of ex-president Yahya Jammeh in the 1 December 2016 election.
+
+## Hohnstein Castle
+QID: Q1012461 | Type: Castle | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-hohnstein-castle-q1012461.html
+Description: Germany castle ruins
+country: Germany
+located in: Neustadt/Harz
+inception: 1120-01-01
+Hohnstein Castle is one of the largest and best-preserved castle ruins in Germany and is located near Neustadt in the vicinity of Nordhausen in Thuringia.
+
+## StarrBoard
+QID: Q7602210 | Type: Musical instrument | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-starrboard-q7602210.html
+Description: stringed musical instrument
+instance of: string instrument
+The StarrBoard is a stringed musical instrument invented by John D. Starrett and patented on July 23, 1985.
+
+## Gaita sanabresa
+QID: Q5517372 | Type: Musical instrument | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-gaita-sanabresa-q5517372.html
+Description: type of gaita in Sanabria
+instance of: musical instrument
+subclass of: gaita
+The gaita sanabresa is a type of bagpipe native to Sanabria, a comarca of the province of Zamora in northwestern Spain.
+
+## Audiocubes
+QID: Q4819902 | Type: Musical instrument | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-audiocubes-q4819902.html
+Description: Musical instrument
+instance of: musical instrument
+AudioCubes are a collection of wireless intelligent light-emitting objects, capable of detecting each other's location, orientation, and user gestures. They were created by Bert Schiettecatte as electronic musical instruments for use by musicians in live performance, sound design, musical composition, and for creating interactive applications in max/msp, pd and C++.
+
+## Tynewydd
+QID: Q62429 | Type: Village | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/village-tynewydd-q62429.html
+Description: village in Rhondda Cynon Taf, Wales
+country: United Kingdom
+located in: Rhondda Cynon Taf
+coordinates: 51.6721°, -3.5407°
+Tynewydd is a village in the county borough of Rhondda Cynon Taf, south Wales. Together with Treherbert, Blaencwm, Blaenrhondda, and Pen‑y‑r‑englyn, it forms part of the community of Treherbert. The village lies in the former industrial coal‑mining area at the head of the Rhondda Fawr, the larger of the Rhondda Valleys.
+
+## ADI Stallion
+QID: Q2819096 | Type: Aircraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-adi-stallion-q2819096.html
+Description: American home-built utility aircraft
+instance of: aircraft
+manufacturer: Aircraft Designs
+The ADI Stallion is a US civil utility aircraft that first flew in July 1994. It is marketed in kit form for homebuilding by Aircraft Designs Inc.
+
+## Comp Air 10
+QID: Q2825616 | Type: Aircraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-comp-air-10-q2825616.html
+Description: kit aircraft
+instance of: aircraft
+The Comp Air 10 is a turboprop-powered light civil utility aircraft manufactured in kit form. Very large for a homebuilt aircraft, it is configured as a mainly conventional high-wing monoplane with either taildragger or tricycle undercarriage. Its close-set twin tails are an unusual design feature for an aircraft in its class, intended to ensure that the aircraft can be parked inside standard-size hangars.
+
+## Aces High Cuby
+QID: Q2822961 | Type: Aircraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-aces-high-cuby-q2822961.html
+Description: small sportsplane
+instance of: aircraft
+manufacturer: Aces High Light Aircraft
+The Aces High Cuby is a family of Canadian single engine, high wing, strut-braced, light sports planes with conventional landing gear that was marketed for homebuilding by Aces High Light Aircraft of London, Ontario.
+
+## Three Sails
+QID: Q572199 | Type: Mountain | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-three-sails-q572199.html
+Description: nunatak
+located in: Antarctic Treaty area
+coordinates: -80.4500°, -80.5333°
+mountain range: Heritage Range
+
+Three Sails is a three small isolated nunataks in a row, located 6 nautical miles (11 km) east of Redpath Peaks at the south extremity of the Heritage Range, Ellsworth Mountains. The descriptive name was applied by the University of Minnesota Geological Party to the area, 1963–64.
+
+## Afrikahaus
+QID: Q385731 | Type: Building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/building-afrikahaus-q385731.html
+Description: building
+country: Germany
+located in: Hamburg-Mitte
+location: Hamburg-Altstadt
+The Afrikahaus is an office building at Große Reichenstraße 27 in the German city of Hamburg. It was built in 1899 as the headquarters of the C. Woermann firm by the Hamburg architect Martin Haller and was given listed monument status in 1972.
+
+## Saugūniškės
+QID: Q24934 | Type: Village | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/village-sauguniskes-q24934.html
+Description: village in Vilnius district municipality, Vilnius County, Lithuania
+country: Lithuania
+located in: Vilnius District Municipality
+population: 8
+coordinates: 54.8500°, 25.0781°
+Saugūniškės is a village in Vilnius District Municipality, eastern Lithuania. According to the Lithuanian census of 2011, it has 8 inhabitants.
+
+## Huygens-Fokker Foundation
+QID: Q195841 | Type: Organisation | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-huygens-fokker-foundation-q195841.html
+Description: foundation
+country: Netherlands
+The Huygens–Fokker Foundation is a "centre for microtonal music" founded on February 15, 1960, housed in the Muziekgebouw aan 't IJ, and named for Christiaan Huygens and Adriaan Fokker. The Foundation's library possesses a large archive of correspondence, scores, books, and other publications. The Foundation presents frequent concerts presenting contemporary, early, popular, and improvised microtonal music. They maintain contact with other organizations dedicated to microtonality including Tonalsoft, the Harry Partch Institute, the Logos Foundation, and individuals such as Kyle Gann. They published the journal Thirty-One and presented MicroFest Amsterdam 2011. They house the 31-tone Fokker organ with new MIDI-connections in the BAM Hall. The current director is Sander Germanus.
+
+## Alte Burg (Bad Münstereifel)
+QID: Q435429 | Type: Castle | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-alte-burg-bad-munstereifel-q435429.html
+Description: castle
+country: Germany
+located in: Bad Münstereifel
+The Alte Burg in Bad Münstereifel, Germany, is a circular rampart that is the remains of a fortification from the Carolingian period. The refuge castle acted as a place of retreat for the local population and as protection for the daughter monastery of Prüm Abbey. The defences dating to the 9th century have been designated as a protected monument. The castle site lies within the county of Euskirchen in the state of North Rhine-Westphalia.
+
+## Alte Burg
+QID: Q435425 | Type: Castle | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-alte-burg-q435425.html
+Description: castle in Maroldsweisach, Germany
+country: Germany
+located in: Maroldsweisach
+The Alte Burg is an early medieval ringwork between Altenstein and Lichtenstein in the borough of Market Maroldsweisach in the Lower Franconian county of Haßberge in the province of Lower Franconia in Bavaria, Germany.
+
+## Neu-Signau Castle
+QID: Q1013239 | Type: Castle | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-neu-signau-castle-q1013239.html
+Description: Castle in Switzerland
+country: Switzerland
+located in: Canton of Berne
+Neu-Signau Castle is a ruined castle in the municipality of Bowil in the canton of Bern in Switzerland.
+
+## Zoological Studies
+QID: Q220185 | Type: Academic journal | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-zoological-studies-q220185.html
+Description: scientific journal
+language of work: English
+ISSN: 1810-522X
+country of origin: Taiwan
+Zoological Studies is a peer-reviewed open access scientific journal covering zoology, with focuses on animal behavior, comparative physiology, evolution, ecology, systematics and biogeography. It is published by the Biodiversity Research Center, Academia Sinica, Taiwan. The editor-in-chief is Benny K.K. Chan. It was established in 1962 as the Bulletin of the Institute of Zoology, Academia Sinica, receiving its current title in 1994.
+
+## National Governors’ Association
+QID: Q189634 | Type: Organisation | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-national-governors-association-q189634.html
+Description: organization in Japan
+country: Japan
+inception: 1947-10-01
+headquarters: Hirakawachō
+The National Governors' Association (NGA)  is a national alliance of prefectural governors established under Article 263-3 of the Local Autonomy Law. It mainly makes requests and policy recommendations to the national government regarding local administration and finance. It has organized the Local Autonomy Establishment Measures Council together with the National Association of Prefectural Assembly Speakers, the National Association of City Mayors, the National Association of City Council Speakers, the National Association of Town and Village Speakers, and the National Association of Town and Village Council Speakers.
+
+## Río Negro
+QID: Q429592 | Type: Newspaper | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-rio-negro-q429592.html
+Description: Newspaper
+country: Argentina
+inception: 1912-01-01
+language of work: Spanish
+Diario Rio Negro is an Argentine daily newspaper edited in General Roca, and published in the provinces of Río Negro, Neuquén, the south of La Pampa, the north of Chubut, the south of Buenos Aires Province and the City of Buenos Aires.
+
+## Hatsuyuki Sakura
+QID: Q167003 | Type: Video game | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-hatsuyuki-sakura-q167003.html
+Description: 2012 video game
+developer: Saga Planets
+date of publication: 2012-01-01
+platform: Microsoft Windows
+genre: bishōjo game
+Hatsuyuki Sakura , also known as Hatsuyuki Sakura: White Graduation, is a Japanese adult visual novel developed and published by Saga Planets under Visual Art's. It was released on February 24, 2012. A PlayStation Vita port has been released on March 23, 2017, by Entergram, Inc. NekoNyan released an English release on PC.
+
+## Aero Dynamics Sparrow Hawk
+QID: Q2825603 | Type: Aircraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-aero-dynamics-sparrow-hawk-q2825603.html
+Description: American homebuilt pusher aircraft
+instance of: aircraft
+The Aero Dynamics Sparrow Hawk MK II is an American homebuilt, two seater, single-engine, pusher monoplane, manufactured by Aero Dynamics Limited. It was designed by former Boeing design engineer Charles "Chuck" Herbst.
+
+## Château de Montpensier
+QID: Q154750 | Type: Castle | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-montpensier-q154750.html
+Description: castle
+country: France
+located in: Montpensier
+The Château de Montpensier is a former castle in the commune of Montpensier in the Puy-de-Dôme département of France.
+
+## Tales of Pirates
+QID: Q166634 | Type: Video game | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-tales-of-pirates-q166634.html
+Description: 2007 video game
+date of publication: 2007-03-15
+platform: Microsoft Windows
+genre: massively multiplayer online role-playing game
+Tales of Pirates was a 3D massively multiplayer online role-playing video game developed by the Chinese company MOLI and published by IGG. The game takes place in a pirate-like environment with a top-view camera and takes inspiration cues from manga series like One Piece. In 2011, IGG released a direct sequel called Tales of Pirates 2, letting users migrate their characters from the previous game. Tales of Pirates 2 subsequently closed on February 29, 2016.
+
+## Pigment Cell & Melanoma Research
+QID: Q762851 | Type: Academic journal | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-pigment-cell-melanoma-research-q762851.html
+Description: peer-reviewed scientific journal
+publisher: Wiley
+language of work: English
+ISSN: 1755-148X
+country of origin: Denmark
+Pigment Cell & Melanoma Research is a peer-reviewed scientific journal of dermatology. It is the official journal of the International Federation of Pigment Cell Societies (IFPCS) and the Society for Melanoma Research (SMR). In 2014, it ranked the 3rd most cited journal of dermatology, out of 62.
+
+## Mayer’sche Hofkunstanstalt
+QID: Q829445 | Type: Building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/building-mayer-sche-hofkunstanstalt-q829445.html
+Description: German stained glass company
+country: Germany
+located in: Munich
+Franz Mayer of Munich is a German stained glass design and manufacturing company, based in Munich, Germany and a major exponent of the Munich style of stained glass, that has been active throughout most of the world for over 170 years. The firm was popular during the late nineteenth and early twentieth century, and was the principal provider of stained glass to the large Catholic churches that were constructed throughout the world during that period. Franz Mayer of Munich were stained glass artists to the Holy See and consequently were popular with Catholic clients. The family business is nowadays managed by the fifth generation and works in conjunction with artists around the world.
+
+## Boxberg
+QID: Q895545 | Type: Mountain | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-boxberg-q895545.html
+Description: mountain
+country: Germany
+located in: Thuringia
+coordinates: 50.9061°, 10.6511°
+mountain range: Western Thuringian hillscape
+Boxberg is a small town in the western Thuringian Basin about 5 kilometers southwest of Gotha, Germany.
+
+## Ruhmeshalle
+QID: Q808369 | Type: Building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/building-ruhmeshalle-q808369.html
+Description: historic building in Wuppertal
+country: Germany
+located in: Wuppertal
+The Barmer Ruhmeshalle is a historic building in the Barmen district of the German town of Wuppertal, originally built as a hall of fame. It was officially known as the Kaiser Wilhelm- und Friedrich-Ruhmeshalle and later as the Haus der Jugend.
+
+## Tennessee Governor's Mansion
+QID: Q421467 | Type: Building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/building-tennessee-governor-s-mansion-q421467.html
+Description: Home of the governor of Tennessee
+country: United States
+located in: Oak Hill
+architectural style: Georgian architecture
+The Tennessee Governor's Mansion, also known as the Tennessee Residence, in Oak Hill, Tennessee, a suburb of Nashville, is the official residence of the governor of Tennessee and their family. It is a three-story Georgian-style mansion that was built as a private home for William Ridley Wills and his family in 1929. It is on a 10-acre (4.0 ha) tract about 5 miles (8.0 km) south of the Tennessee State Capitol in Nashville. The state purchased the house in 1949 and it has served as the home of Tennessee's governors since then. The house is open to the public for tours by advance reservation.
+
+## Westminster Hall and Burying Ground
+QID: Q129795 | Type: Church building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/church-westminster-hall-and-burying-ground-q129795.html
+Description: graveyard and former church in Baltimore, Maryland
+country: United States
+located in: Baltimore
+Westminster Hall and Burying Ground is a graveyard and former church located at 519 West Fayette Street in Baltimore, Maryland, United States. It is currently part of the grounds of the University of Maryland's School of Law. It occupies the southeast corner of West Fayette and North Greene Street on the west side of downtown Baltimore. It sits across from the Baltimore VA hospital and is the burial site of Edgar Allan Poe (1809–1849) and several politicians and military officials. The complex was declared a national historic district in 1974.
+
+## Adams-Wilson Hobbycopter
+QID: Q2824065 | Type: Aircraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-adams-wilson-hobbycopter-q2824065.html
+Description: type of aircraft
+instance of: aircraft
+The Adams-Wilson Hobbycopter is a small, single-seat, open-framework helicopter designed for homebuilding, to be powered by a motorcycle engine.
+
+## Al-'Amal
+QID: Q1150211 | Type: Newspaper | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-al-amal-q1150211.html
+Description: Yemeni newspaper
+inception: 1957-01-01
+language of work: Arabic
+Al-'Amal was a weekly newspaper published in Aden from 1957. Al-'Amal was the organ of the Aden Trade Union Congress (ATUC). The newspaper was only allowed to print 1,500 copies weekly by the authorities. The newspaper carried the slogan 'Freedom, Bread and Peace'. After a year of existence, and had the same editor as al-Ba'ath. Al Amal was banned for having fomented dissent amongst workers.
+
+## Semanario Hebreo
+QID: Q1156383 | Type: Newspaper | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-semanario-hebreo-q1156383.html
+Description: newspaper
+inception: 1960-01-01
+Semanario Hebreo is a Spanish-language Jewish weekly newspaper published in Montevideo, Uruguay.
+
+## Tuscaloosa News
+QID: Q3989726 | Type: Newspaper | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-tuscaloosa-news-q3989726.html
+Description: daily newspaper serving Tuscaloosa, Alabama, US
+country: United States
+inception: 1818-01-01
+publisher: The New York Times Company
+language of work: English
+The  Tuscaloosa News  is a daily newspaper serving Tuscaloosa, Alabama, United States, and the surrounding area in west central Alabama. It is owned by USA Today Co.
+
+## unpenttrium
+QID: Q3551924 | Type: Chemical compound | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/compound-unpenttrium-q3551924.html
+Description: hypothetical chemical element with the atomic number 153
+instance of: hypothetical chemical element
+subclass of: superactinide
+An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.
+
+## Church of the Holy Spirit (Aix-en-Provence)
+QID: Q13409 | Type: Church building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/church-church-of-the-holy-spirit-aix-en-provence-q13409.html
+Description: Roman Catholic church in Aix-en-Provence, France
+country: France
+located in: Aix-en-Provence
+The Église du Saint-Esprit is a Roman Catholic church in Aix-en-Provence.
+
+## Haus Cumberland
+QID: Q95527 | Type: Building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/building-haus-cumberland-q95527.html
+Description: German Grade II listed building in Berlin, previously a hotel
+country: Germany
+located in: Berlin
+The Haus Cumberland is a Grade II listed building on the Kurfürstendamm avenue between Bleibtreu and Schlüterstraße in Charlottenburg, Berlin. It was built in 1911, and has served as a hotel and as headquarters for several administrations. In 2011, the building was restored and converted to a commercial and residential building.
+
+## Zorro
+QID: Q226815 | Type: Video game | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-zorro-q226815.html
+Description: 1985 video game
+date of publication: 1985-01-01
+platform: Commodore 64
+genre: action-adventure game
+Zorro is a puzzle-platform game written by James Garon and published by Datasoft in 1985. Versions were released for the Apple II, Atari 8-bit computers, Commodore 64, and Amstrad CPC. A ZX Spectrum port was published in 1986 by U.S. Gold.
+
+## Alte Kirche Leuben
+QID: Q435691 | Type: Church building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/church-alte-kirche-leuben-q435691.html
+Description: church
+country: Germany
+located in: Dresden
+The Alte Kirche was the oldest church building in the Leuben district of the German city of Dresden, built in 1512. The main church was demolished in 1901 after the construction of the Himmelfahrtskirche, but the tower survives as a cultural monument.
+
+## Bitola Gazette
+QID: Q25727 | Type: Newspaper | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-bitola-gazette-q25727.html
+Description: newspaper
+language of work: Macedonian
+Bitolski Vesnik is a regional weekly newspaper in North Macedonia. First the newspaper had only 8 pages. Since 1998 the newspaper organizes a manifestation "We select the most successful people from Bitola".
+
+## St Munn's Parish Church, Kilmun
+QID: Q3262 | Type: Church building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/church-st-munn-s-parish-church-kilmun-q3262.html
+Description: church in Kilmun on the Cowal Peninsula, Scotland
+country: United Kingdom
+located in: Argyll and Bute
+Kilmun Parish Church and Argyll Mausoleum in Kilmun, Argyll and Bute, Scotland, consists of St Munn's Church, as well as the adjacent mausoleum of the Dukes of Argyll and a historically significant churchyard. The complex is located on the summit of a slight knoll about ten metres from the shoreline of the Holy Loch on the Cowal Peninsula in Argyll, Scotland. The existing church dates from 1841 and occupies the site of an older, medieval church. A partly ruined tower from the medieval period still stands to the west of the present building.
+
+## Château de Gannat
+QID: Q530673 | Type: Castle | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-gannat-q530673.html
+Description: castle
+country: France
+located in: Gannat
+The Château de Gannat is a castle in the town of Gannat in the Allier département of France. The castle now houses a museum known as Musée Yves Machelon.
+
+## Centro Coyoacán
+QID: Q431083 | Type: Building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/building-centro-coyoacan-q431083.html
+Description: building in Mexico City, Mexico
+country: Mexico
+located in: Mexico City
+Centro Coyoacán, also known as Centro Comercial Coyoacán, was a shopping mall located on Av. Coyoacán and Av. Universidad in Mexico City, Mexico.
+
+## Holy Cross - Centre for Christian Meditation and Spirituality
+QID: Q191273 | Type: Organisation | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-holy-cross-centre-for-christian-meditation-and-spirituality-q191273.html
+Description: Profile Church of the Diocese of Limburg in Frankfurt-Bornheim, Germany for church services, contemplation, meditation courses, days of reflection, retreats, spiritual counselling and other events such as concerts (2007-2025)
+country: Germany
+inception: 2007-07-01
+The Holy Cross – Centre for Christian Meditation and Spirituality was an institution of the Diocese of Limburg, Germany founded in 2007. It was based at the Holy Cross Church in Bornheim, Frankfurt and was dedicated to services, contemplation, meditation, retreats, counseling and other events such as concerts.
+
+## Carmelite Monastery Church of the Annunciation
+QID: Q22853 | Type: Church building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/church-carmelite-monastery-church-of-the-annunciation-q22853.html
+Description: church in Hirschhorn, Neckar, Germany
+country: Germany
+located in: Hirschhorn
+architectural style: Gothic architecture
+The Carmelite Monastery Church of the Annunciation at Hirschhorn in Hesse, Germany, dates from 1406, when the Lord of Hirschhorn established a Carmelite monastery there. Its architectural style is late Gothic. In 1803, the monastery was dissolved, and the church deconsecrated. The church fell into ruin, but it has since been rebuilt, and it was reconsecrated in 1910.
+
+## OV1-15
+QID: Q113148166 | Type: Spacecraft | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-ov1-15-q113148166.html
+Description: OV1-15, also referred to as Solar Perturbation of Atmospheric Density Experimental Satellite, was designed to study synoptically the fluctuations of atmospheric density, composition, and temperature as a function of solar magnetospheric disturbances.
+instance of: spacecraft
+Orbiting Vehicle 1–15, launched 11 July 1968, was the first satellite to return long-term information on the density of the Earth's upper atmosphere. Part of the OV1 series of USAF satellites, using standardized designs and sent to orbit on decommissioned Atlas ICBMs to reduce development and launching costs, OV1-15 was launched via Atlas F side-by-side with OV1-16. Before its orbit decayed, causing the satellite to reenter on 8 November 1968, OV1-15 profoundly improved our knowledge of the upper atmosphere, proving that air density increased with solar activity rather than decreasing, as had been the prevailing theory to that time.
+
+## unquadhexium
+QID: Q3551926 | Type: Chemical compound | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/compound-unquadhexium-q3551926.html
+Description: hypothetical chemical element with the atomic number 146
+instance of: hypothetical chemical element
+subclass of: period 8
+An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.
+
+## Namatakula
+QID: Q26920 | Type: Village | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/village-namatakula-q26920.html
+Description: village in Fiji
+country: Fiji
+located in: Nadroga-Navosa
+population: 2522
+coordinates: -18.2292°, 177.7831°
+Namatakula is a village located in Fiji on the Coral Coast. The population is approximately 2,522.
+
+## unpentnilium
+QID: Q3551919 | Type: Chemical compound | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/compound-unpentnilium-q3551919.html
+Description: hypothetical chemical element with the atomic number 150
+instance of: hypothetical chemical element
+subclass of: superactinide
+An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.
+
+## Academy for Youth Leadership
+QID: Q414286 | Type: Building | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/building-academy-for-youth-leadership-q414286.html
+Description: Hitler Youth leadership school in Braunschweig, Germany
+country: Nazi Germany
+located in: Brunswick
+architectural style: Nazi architecture
+The Academy for Youth Leadership, a school in Braunschweig for Hitler Youth (HJ) leaders, was the highest Nazi training-facility for the training of full-time junior executives for the Hitler Youth movement in the Third Reich. Its premises were built between 1937 and 1939. Since 2001 the Braunschweig College for Adult Education and the Abendgymnasium Braunschweig have been housed in this building.
+
+## British GAA
+QID: Q45252 | Type: Organisation | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-british-gaa-q45252.html
+Description: organization
+country: United Kingdom
+inception: 1898-01-01
+The Gaelic Games Council of Britain (GGCB) is the national governing body for Gaelic games in England, Scotland and Wales, and is the only provincial Gaelic games council outside the island of Ireland. The council is made up of the British Provincial Council of the Gaelic Athletic Association, also known as Britain GAA, the British Provincial Council of the Ladies Gaelic Football Association, also known as Britain LGFA, and the British Board of the Camogie Association. The GGCB was recognised by the United Kingdom government as the official national governing body for Gaelic games in 2026.
+
+## WISE Campaign
+QID: Q55181 | Type: Organisation | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-wise-campaign-q55181.html
+Description: United Kingdom non-profit
+inception: 1984-01-01
+The WISE Campaign is a United Kingdom-based organization that encourages women and girls to value and pursue science, technology, engineering and maths-related courses in school or college and to move on into related careers and progress. Its mission statement aims to facilitate understanding of these disciplines among women and girls and the opportunities which they present at a professional level. It is operated by UKRC trading as WISE.
+
+## Windberg
+QID: Q6811 | Type: Mountain | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-windberg-q6811.html
+Description: hill in the borough of Freital, Germany
+country: Germany
+located in: Freital
+elevation: 353
+coordinates: 50.9969°, 13.6608°
+The Windberg is a hill in the borough of Freital near Dresden in the German federal state of Saxony. It is the town's Hausberg or local hill.
+
+## Gadeoksan
+QID: Q626018 | Type: Mountain | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-gadeoksan-q626018.html
+Description: mountain
+country: South Korea
+elevation: 858
+coordinates: 37.9406°, 127.6122°
+Gadeoksan (Korean: 가덕산) is a mountain in South Korea. Its area extends across Gapyeong County, Gyeonggi Province and Chuncheon in Gangwon Province. Gadeoksan has an elevation of 858 m (2,815 ft).
+
+## Maja e Ershellit
+QID: Q73379 | Type: Mountain | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-maja-e-ershellit-q73379.html
+Description: mountain
+country: Albania
+elevation: 2065
+coordinates: 42.2947°, 19.8525°
+The Accursed Mountains, also known as the Albanian Alps, is a mountain range in coastal Southeast Europe adjacent to the Adriatic Sea. It is the southernmost subrange of the 1,000-kilometre-long (621 mi) Dinaric Alps range (Dinarides), extending from northern Albania to southwestern Serbia to western Kosovo and northeastern Montenegro. Maja Jezercë, standing at 2,694 m (8,839 ft), is the highest point of the Accursed Mountains and of all Dinaric Alps, and the fifth highest peak in Albania. The range includes the mountain Zla Kolata, which, at 2,534 m (8,314 ft), is the tallest mountain in Montenegro. The range also includes the mountain Gjeravica, which, at 2,656 m (8,714 ft), is the second tallest mountain in Kosovo. One of the southernmost glacial masses in Europe was discovered in the Albanian part of the range in 2009.
+
+## Commission on Scientific Signs in the Quran and Sunnah
+QID: Q41526 | Type: Organisation | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-commission-on-scientific-signs-in-the-quran-and-sunnah-q41526.html
+Description: organization seeking to show, verify and publish "scientific signs" found in the Quran and Sunna
+country: Saudi Arabia
+inception: 1984-01-01
+The Commission on Scientific Signs in the Quran and Sunnah is an organization established to publicize what it calls "Scientific Signs found in the Quran and Sunna", i.e. references to what it believes are numerous discoveries of science found in the Quran and Sunnah. It was founded by Sheikh Abdul Majeed al-Zindani with the backing of the Muslim World League in 1984 in Saudi Arabia. The commission is also known as "World Book and Sunnah Association", The International Commission, or World Commission on Scientific Signs of the Qur'an and Sunnah.
+
+## Beinn Bheula
+QID: Q41208 | Type: Mountain | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-beinn-bheula-q41208.html
+Description: mountain in Argyll and Bute, Scotland, UK
+country: United Kingdom
+located in: Argyll and Bute
+elevation: 779
+coordinates: 56.1416°, -4.9727°
+Beinn Bheula is a mountain located between Loch Goil and Loch Eck. It is part of the Arrochar Alps range. Beinn Bheula appears rugged from Lochgoilhead, with several summits, the highest of which is Caisteal Dubh. It is commonly climbed from Loch Goil
+
+## St. Chrischona
+QID: Q15240 | Type: Mountain | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-st-chrischona-q15240.html
+Description: mountain in Switzerland
+country: Switzerland
+located in: Bettingen
+elevation: 522
+coordinates: 47.5733°, 7.6803°
+mountain range: Dinkelberg
+St. Chrischona is a hamlet in the Swiss canton of Basel-Stadt. It is part of the municipality of Bettingen. The centre of the village is located on the highest point of the canton, at 522 metres above sea level.
+
+## Paradiesgärtlein
+QID: Q463392 | Type: Painting | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-paradiesgartlein-q463392.html
+Description: painting by the Upper Rhenish Master
+creator: Upper Rhenish Master
+inception: 1410-01-01
+depicts: man
+location: Städel Museum
+inventory number: HM 54
+The Paradiesgärtlein is a panel painting created around 1410 by an unknown painter referred to as Upper Rhenish Master. It belongs to the Mary in the rose bower type. The Paradiesgärtlein is one of the earliest paintings to naturalistically depict flora and fauna.
+
+## 22948 Maidanak
+QID: Q528346 | Type: Telescope | Day: 2026-12-12
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-22948-maidanak-q528346.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Lowell Observatory Near-Earth-Object Search
+astronomical code: Anderson Mesa Station
+

@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q25727",
+  "qid": "Q25727",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Bitola Gazette",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Bitolski Vesnik is a regional weekly newspaper in North Macedonia. First the newspaper had only 8 pages. Since 1998 the newspaper organizes a manifestation \"We select the most successful people from Bitola\".",
+  "categories": [
+    "All stub articles",
+    "Articles containing Macedonian-language text",
+    "Articles with short description",
+    "Macedonian-language mass media",
+    "Macedonian-language newspapers",
+    "Newspapers established in 1964",
+    "Newspapers published in Europe stubs",
+    "Newspapers published in North Macedonia",
+    "Newspapers published in Yugoslavia",
+    "North Macedonia stubs",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Macedonian"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 79,
+  "articleChars": 4145,
+  "articleTitle": "Bitolski Vesnik",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bitolski_Vesnik",
+  "thumbnail": null,
+  "slug": "newspaper-bitola-gazette-q25727",
+  "collectedAt": "2026-12-12T07:41:21.279Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-bitola-gazette-q25727.html",
+  "cite": "Rare Atlas. \"Bitola Gazette.\" Entry Q25727, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/newspaper-bitola-gazette-q25727.html. Sources: Wikidata Q25727; Wikipedia, \"Bitolski Vesnik\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25727",
+      "url": "https://www.wikidata.org/wiki/Q25727",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bitolski Vesnik",
+      "url": "https://en.wikipedia.org/wiki/Bitolski_Vesnik",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

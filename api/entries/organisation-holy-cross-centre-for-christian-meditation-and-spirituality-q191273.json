@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q191273",
+  "qid": "Q191273",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Holy Cross - Centre for Christian Meditation and Spirituality",
+  "titleZh": null,
+  "description": "Profile Church of the Diocese of Limburg in Frankfurt-Bornheim, Germany for church services, contemplation, meditation courses, days of reflection, retreats, spiritual counselling and other events such as concerts (2007-2025)",
+  "descriptionZh": null,
+  "extract": "The Holy Cross – Centre for Christian Meditation and Spirituality was an institution of the Diocese of Limburg, Germany founded in 2007. It was based at the Holy Cross Church in Bornheim, Frankfurt and was dedicated to services, contemplation, meditation, retreats, counseling and other events such as concerts.",
+  "categories": [
+    "2007 establishments in Germany",
+    "2025 disestablishments in Germany",
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "Articles with dead external links from September 2023",
+    "Articles with short description",
+    "Articles with unsourced statements from January 2026",
+    "Buddhist and Christian interfaith dialogue",
+    "CS1: long volume value",
+    "CS1 German-language sources (de)",
+    "Catholic spirituality",
+    "Christian and Hindu interfaith dialogue"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2007-07-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 29,
+  "articleChars": 46070,
+  "articleTitle": "Holy Cross – Centre for Christian Meditation and Spirituality",
+  "wikipedia": "https://en.wikipedia.org/wiki/Holy_Cross_%E2%80%93_Centre_for_Christian_Meditation_and_Spirituality",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Frankfurt_heiligkreuzkirche.JPG/330px-Frankfurt_heiligkreuzkirche.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-holy-cross-centre-for-christian-meditation-and-spirituality-q191273",
+  "collectedAt": "2026-12-12T07:41:31.910Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-holy-cross-centre-for-christian-meditation-and-spirituality-q191273.html",
+  "cite": "Rare Atlas. \"Holy Cross - Centre for Christian Meditation and Spirituality.\" Entry Q191273, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/organisation-holy-cross-centre-for-christian-meditation-and-spirituality-q191273.html. Sources: Wikidata Q191273; Wikipedia, \"Holy Cross – Centre for Christian Meditation and Spirituality\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q191273",
+      "url": "https://www.wikidata.org/wiki/Q191273",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Holy Cross – Centre for Christian Meditation and Spirituality",
+      "url": "https://en.wikipedia.org/wiki/Holy_Cross_%E2%80%93_Centre_for_Christian_Meditation_and_Spirituality",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

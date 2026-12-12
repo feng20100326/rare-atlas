@@ -1,0 +1,69 @@
+{
+  "id": "church/Q1380968",
+  "qid": "Q1380968",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Protestant Church Wilnsdorf",
+  "titleZh": null,
+  "description": "Reformed church of a merged parish",
+  "descriptionZh": null,
+  "extract": "The Protestant Church in Wilnsdorf, North Rhine-Westphalia, Germany, was completed in 1913. It has been the main church for merged parishes from 2010. The official name of the new parish is Evangelisch-Reformierte Kirchengemeinde Rödgen-Wilnsdorf, The parish is part of the Kirchenkreis Siegen in North Rhine Westphalia.",
+  "categories": [
+    "20th-century churches in Germany",
+    "Art Nouveau church buildings in Germany",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Churches completed in 1913",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protestant churches in North Rhine-Westphalia",
+    "Reformed church buildings in Germany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Wilnsdorf"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Jugendstil"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 15,
+  "articleChars": 5564,
+  "articleTitle": "Protestant Church Wilnsdorf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Protestant_Church_Wilnsdorf",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Evangelische_Kirche_Wilnsdorf_Oktober_2010.jpg/330px-Evangelische_Kirche_Wilnsdorf_Oktober_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-protestant-church-wilnsdorf-q1380968",
+  "collectedAt": "2026-12-12T07:38:56.099Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-protestant-church-wilnsdorf-q1380968.html",
+  "cite": "Rare Atlas. \"Protestant Church Wilnsdorf.\" Entry Q1380968, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/church-protestant-church-wilnsdorf-q1380968.html. Sources: Wikidata Q1380968; Wikipedia, \"Protestant Church Wilnsdorf\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1380968",
+      "url": "https://www.wikidata.org/wiki/Q1380968",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Protestant Church Wilnsdorf",
+      "url": "https://en.wikipedia.org/wiki/Protestant_Church_Wilnsdorf",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

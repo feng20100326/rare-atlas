@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q895545",
+  "qid": "Q895545",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Boxberg",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Boxberg is a small town in the western Thuringian Basin about 5 kilometers southwest of Gotha, Germany.",
+  "categories": [
+    "All articles lacking reliable references",
+    "All articles needing additional references",
+    "All articles needing coordinates",
+    "All orphaned articles",
+    "Articles lacking reliable references from October 2022",
+    "Articles missing coordinates with coordinates on Wikidata",
+    "Articles needing additional references from October 2022",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Gotha",
+    "Mountains of Thuringia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Thuringia"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "50.9061°, 10.6511°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Western Thuringian hillscape"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 8,
+  "articleChars": 2421,
+  "articleTitle": "Boxberg (Gotha)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Boxberg_(Gotha)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/All_change_on_the_Th%C3%BCringerwaldbahn_at_Boxberg_Aug_1989.jpg/330px-All_change_on_the_Th%C3%BCringerwaldbahn_at_Boxberg_Aug_1989.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-boxberg-q895545",
+  "collectedAt": "2026-12-12T07:40:46.550Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-boxberg-q895545.html",
+  "cite": "Rare Atlas. \"Boxberg.\" Entry Q895545, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/mountain-boxberg-q895545.html. Sources: Wikidata Q895545; Wikipedia, \"Boxberg (Gotha)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q895545",
+      "url": "https://www.wikidata.org/wiki/Q895545",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Boxberg (Gotha)",
+      "url": "https://en.wikipedia.org/wiki/Boxberg_(Gotha)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

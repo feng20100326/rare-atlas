@@ -1,0 +1,64 @@
+{
+  "id": "building/Q431083",
+  "qid": "Q431083",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Centro Coyoacán",
+  "titleZh": null,
+  "description": "building in Mexico City, Mexico",
+  "descriptionZh": null,
+  "extract": "Centro Coyoacán, also known as Centro Comercial Coyoacán, was a shopping mall located on Av. Coyoacán and Av. Universidad in Mexico City, Mexico.",
+  "categories": [
+    "1989 establishments in Mexico",
+    "2022 disestablishments in Mexico",
+    "Articles with Spanish-language sources (es)",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Defunct shopping malls in Mexico",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Shopping malls disestablished in 2022",
+    "Shopping malls established in 1989",
+    "Shopping malls in Greater Mexico City"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Mexico"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mexico City"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 64,
+  "articleChars": 3046,
+  "articleTitle": "Centro Coyoacán",
+  "wikipedia": "https://en.wikipedia.org/wiki/Centro_Coyoac%C3%A1n",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Centro_Coyoac%C3%A1n_%282026%29_1.jpg/330px-Centro_Coyoac%C3%A1n_%282026%29_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-centro-coyoacan-q431083",
+  "collectedAt": "2026-12-12T07:41:29.659Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-centro-coyoacan-q431083.html",
+  "cite": "Rare Atlas. \"Centro Coyoacán.\" Entry Q431083, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/building-centro-coyoacan-q431083.html. Sources: Wikidata Q431083; Wikipedia, \"Centro Coyoacán\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q431083",
+      "url": "https://www.wikidata.org/wiki/Q431083",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Centro Coyoacán",
+      "url": "https://en.wikipedia.org/wiki/Centro_Coyoac%C3%A1n",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

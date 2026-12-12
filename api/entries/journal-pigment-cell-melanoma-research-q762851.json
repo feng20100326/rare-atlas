@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q762851",
+  "qid": "Q762851",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Pigment Cell & Melanoma Research",
+  "titleZh": null,
+  "description": "peer-reviewed scientific journal",
+  "descriptionZh": null,
+  "extract": "Pigment Cell & Melanoma Research is a peer-reviewed scientific journal of dermatology. It is the official journal of the International Federation of Pigment Cell Societies (IFPCS) and the Society for Melanoma Research (SMR). In 2014, it ranked the 3rd most cited journal of dermatology, out of 62.",
+  "categories": [
+    "Academic journals established in 1987",
+    "All stub articles",
+    "Articles with outdated impact factors from 2018",
+    "Articles with short description",
+    "Bimonthly journals",
+    "Bimonthly journals (infobox)",
+    "Dermatology stubs",
+    "English-language journals",
+    "Hybrid open access journals (infobox)",
+    "Oncology journal stubs",
+    "Oncology journals",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Wiley"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1755-148X"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Denmark"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 26,
+  "articleChars": 2240,
+  "articleTitle": "Pigment Cell & Melanoma Research",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pigment_Cell_%26_Melanoma_Research",
+  "thumbnail": null,
+  "slug": "journal-pigment-cell-melanoma-research-q762851",
+  "collectedAt": "2026-12-12T07:40:41.841Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-pigment-cell-melanoma-research-q762851.html",
+  "cite": "Rare Atlas. \"Pigment Cell & Melanoma Research.\" Entry Q762851, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/journal-pigment-cell-melanoma-research-q762851.html. Sources: Wikidata Q762851; Wikipedia, \"Pigment Cell & Melanoma Research\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q762851",
+      "url": "https://www.wikidata.org/wiki/Q762851",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pigment Cell & Melanoma Research",
+      "url": "https://en.wikipedia.org/wiki/Pigment_Cell_%26_Melanoma_Research",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

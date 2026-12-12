@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q1156383",
+  "qid": "Q1156383",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Semanario Hebreo",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Semanario Hebreo is a Spanish-language Jewish weekly newspaper published in Montevideo, Uruguay.",
+  "categories": [
+    "1960 establishments in Uruguay",
+    "All articles with dead external links",
+    "All stub articles",
+    "Articles needing translation from Spanish Wikipedia",
+    "Articles with dead external links from January 2026",
+    "Articles with short description",
+    "CS1 Spanish-language sources (es)",
+    "Jewish newspaper stubs",
+    "Jewish newspapers",
+    "Jews and Judaism in Montevideo",
+    "Mass media in Montevideo",
+    "Mass media in Uruguay stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1960-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 3977,
+  "articleTitle": "Semanario Hebreo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Semanario_Hebreo",
+  "thumbnail": null,
+  "slug": "newspaper-semanario-hebreo-q1156383",
+  "collectedAt": "2026-12-12T07:41:01.232Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-semanario-hebreo-q1156383.html",
+  "cite": "Rare Atlas. \"Semanario Hebreo.\" Entry Q1156383, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/newspaper-semanario-hebreo-q1156383.html. Sources: Wikidata Q1156383; Wikipedia, \"Semanario Hebreo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1156383",
+      "url": "https://www.wikidata.org/wiki/Q1156383",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Semanario Hebreo",
+      "url": "https://en.wikipedia.org/wiki/Semanario_Hebreo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q2825603",
+  "qid": "Q2825603",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Aero Dynamics Sparrow Hawk",
+  "titleZh": null,
+  "description": "American homebuilt pusher aircraft",
+  "descriptionZh": null,
+  "extract": "The Aero Dynamics Sparrow Hawk MK II is an American homebuilt, two seater, single-engine, pusher monoplane, manufactured by Aero Dynamics Limited. It was designed by former Boeing design engineer Charles \"Chuck\" Herbst.",
+  "categories": [
+    "1980s United States ultralight aircraft",
+    "Aero Dynamics Limited aircraft",
+    "All Wikipedia articles written in American English",
+    "All articles with dead external links",
+    "Articles with dead external links from August 2025",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Homebuilt aircraft",
+    "Short description matches Wikidata",
+    "Shoulder-wing aircraft",
+    "Single-engined pusher aircraft",
+    "Use American English from June 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 16,
+  "articleChars": 8477,
+  "articleTitle": "Aero Dynamics Sparrow Hawk",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aero_Dynamics_Sparrow_Hawk",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Sparrow_Hawk_II.jpg/330px-Sparrow_Hawk_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-aero-dynamics-sparrow-hawk-q2825603",
+  "collectedAt": "2026-12-12T07:40:34.182Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-aero-dynamics-sparrow-hawk-q2825603.html",
+  "cite": "Rare Atlas. \"Aero Dynamics Sparrow Hawk.\" Entry Q2825603, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/aircraft-aero-dynamics-sparrow-hawk-q2825603.html. Sources: Wikidata Q2825603; Wikipedia, \"Aero Dynamics Sparrow Hawk\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2825603",
+      "url": "https://www.wikidata.org/wiki/Q2825603",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aero Dynamics Sparrow Hawk",
+      "url": "https://en.wikipedia.org/wiki/Aero_Dynamics_Sparrow_Hawk",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

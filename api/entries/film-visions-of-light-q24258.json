@@ -1,0 +1,74 @@
+{
+  "id": "film/Q24258",
+  "qid": "Q24258",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Visions of Light",
+  "titleZh": "光影的魅力",
+  "description": "1992 documentary film by Arnold Glassman",
+  "descriptionZh": null,
+  "extract": "Visions of Light is a 1992 documentary film directed by Arnold Glassman, Todd McCarthy and Stuart Samuels. The film covers the art of cinematography since the conception of cinema at the turn of the 20th century. It features numerous filmmakers and cinematographers as interview subjects, presenting their views and discussing the importance of cinematography in the craft of filmmaking.",
+  "categories": [
+    "1992 American films",
+    "1992 English-language films",
+    "1992 Japanese films",
+    "1992 documentary films",
+    "1992 films",
+    "1992 independent films",
+    "All Wikipedia articles written in American English",
+    "All articles to be expanded",
+    "American documentary films",
+    "American independent films",
+    "Articles to be expanded from April 2024",
+    "Articles with short description"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Todd McCarthy"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1992-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "John Bailey"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "92"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 112,
+  "articleChars": 10676,
+  "articleTitle": "Visions of Light",
+  "wikipedia": "https://en.wikipedia.org/wiki/Visions_of_Light",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/52/Visionsoflightposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-visions-of-light-q24258",
+  "collectedAt": "2026-12-12T07:39:13.276Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-visions-of-light-q24258.html",
+  "cite": "Rare Atlas. \"Visions of Light.\" Entry Q24258, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/film-visions-of-light-q24258.html. Sources: Wikidata Q24258; Wikipedia, \"Visions of Light\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q24258",
+      "url": "https://www.wikidata.org/wiki/Q24258",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Visions of Light",
+      "url": "https://en.wikipedia.org/wiki/Visions_of_Light",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

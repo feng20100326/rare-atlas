@@ -1,0 +1,53 @@
+{
+  "id": "instrument/Q7849269",
+  "qid": "Q7849269",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "trống chầu",
+  "titleZh": null,
+  "description": "traditional Vietnamese drum",
+  "descriptionZh": null,
+  "extract": "A trống đế or trống chầu is a traditional Vietnamese musical instrument also known as \"praise drums\". It is a small double-headed drum, beaten with a long wooden stick on the top side, causing a loud snapping sound.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Drums",
+    "Membranophone instrument stubs",
+    "Short description matches Wikidata",
+    "Vietnamese musical instruments"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "drum"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 42,
+  "articleChars": 2201,
+  "articleTitle": "Trống chầu",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tr%E1%BB%91ng_ch%E1%BA%A7u",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tr%E1%BB%91ng_%C4%91%E1%BA%BF.jpg/330px-Tr%E1%BB%91ng_%C4%91%E1%BA%BF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-trong-chau-q7849269",
+  "collectedAt": "2026-12-12T07:39:03.702Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-trong-chau-q7849269.html",
+  "cite": "Rare Atlas. \"trống chầu.\" Entry Q7849269, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/instrument-trong-chau-q7849269.html. Sources: Wikidata Q7849269; Wikipedia, \"Trống chầu\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7849269",
+      "url": "https://www.wikidata.org/wiki/Q7849269",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Trống chầu",
+      "url": "https://en.wikipedia.org/wiki/Tr%E1%BB%91ng_ch%E1%BA%A7u",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "newspaper/Q3989196",
+  "qid": "Q3989196",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "The Seer",
+  "titleZh": null,
+  "description": "official periodical of The Church of Jesus Christ of Latter-day Saints",
+  "descriptionZh": null,
+  "extract": "\nThe Seer was a periodical authorized for publication by leaders of the Church of Jesus Christ of Latter-day Saints, which ran from January 1853–August 1854, and largely discussed the principle of Celestial Marriage.",
+  "categories": [
+    "1853 establishments in Washington, D.C.",
+    "1853 in Christianity",
+    "19th century in the Latter Day Saint movement",
+    "Defunct newspapers published in Washington, D.C.",
+    "Mormonism-related controversies",
+    "Publications disestablished in 1854",
+    "Publications established in 1853",
+    "The Church of Jesus Christ of Latter-day Saints periodicals",
+    "Works about polygamy in Mormonism"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1853-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Orson Pratt"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 64,
+  "articleChars": 7891,
+  "articleTitle": "The Seer (periodical)",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Seer_(periodical)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/The_Seer_1853.jpg/330px-The_Seer_1853.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-the-seer-q3989196",
+  "collectedAt": "2026-12-12T07:38:44.991Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-the-seer-q3989196.html",
+  "cite": "Rare Atlas. \"The Seer.\" Entry Q3989196, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/newspaper-the-seer-q3989196.html. Sources: Wikidata Q3989196; Wikipedia, \"The Seer (periodical)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3989196",
+      "url": "https://www.wikidata.org/wiki/Q3989196",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Seer (periodical)",
+      "url": "https://en.wikipedia.org/wiki/The_Seer_(periodical)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

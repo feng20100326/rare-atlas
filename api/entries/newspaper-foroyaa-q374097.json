@@ -1,0 +1,63 @@
+{
+  "id": "newspaper/Q374097",
+  "qid": "Q374097",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Foroyaa",
+  "titleZh": "Foroyaa报",
+  "description": "periodical literature",
+  "descriptionZh": null,
+  "extract": "\nForoyaa is a newspaper located in Serrekunda, the Gambia. It was first launched in July 1987, and is owned by the People's Democratic Organisation for Independence and Socialism (PDOIS), an opposition political party that was instrumental in bringing the downfall of ex-president Yahya Jammeh in the 1 December 2016 election.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "English-language newspapers published in Africa",
+    "Government and politics articles needing translation from German Wikipedia",
+    "Newspapers established in 1987",
+    "Newspapers published in Africa stubs",
+    "Newspapers published in the Gambia",
+    "Serekunda",
+    "Short description is different from Wikidata",
+    "The Gambia stubs",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "The Gambia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1987-07-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 44,
+  "articleChars": 1480,
+  "articleTitle": "Foroyaa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Foroyaa",
+  "thumbnail": null,
+  "slug": "newspaper-foroyaa-q374097",
+  "collectedAt": "2026-12-12T07:39:50.004Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-foroyaa-q374097.html",
+  "cite": "Rare Atlas. \"Foroyaa.\" Entry Q374097, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/newspaper-foroyaa-q374097.html. Sources: Wikidata Q374097; Wikipedia, \"Foroyaa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q374097",
+      "url": "https://www.wikidata.org/wiki/Q374097",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Foroyaa",
+      "url": "https://en.wikipedia.org/wiki/Foroyaa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

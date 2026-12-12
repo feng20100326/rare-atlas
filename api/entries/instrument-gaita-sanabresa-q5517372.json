@@ -1,0 +1,55 @@
+{
+  "id": "instrument/Q5517372",
+  "qid": "Q5517372",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Gaita sanabresa",
+  "titleZh": null,
+  "description": "type of gaita in Sanabria",
+  "descriptionZh": null,
+  "extract": "The gaita sanabresa is a type of bagpipe native to Sanabria, a comarca of the province of Zamora in northwestern Spain.",
+  "categories": [
+    "Bagpipes",
+    "Castilian musical instruments",
+    "Province of Zamora"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "gaita"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 126,
+  "articleChars": 1264,
+  "articleTitle": "Gaita sanabresa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gaita_sanabresa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Gaitasanabresa.jpg/330px-Gaitasanabresa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-gaita-sanabresa-q5517372",
+  "collectedAt": "2026-12-12T07:39:56.412Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-gaita-sanabresa-q5517372.html",
+  "cite": "Rare Atlas. \"Gaita sanabresa.\" Entry Q5517372, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/instrument-gaita-sanabresa-q5517372.html. Sources: Wikidata Q5517372; Wikipedia, \"Gaita sanabresa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5517372",
+      "url": "https://www.wikidata.org/wiki/Q5517372",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gaita sanabresa",
+      "url": "https://en.wikipedia.org/wiki/Gaita_sanabresa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

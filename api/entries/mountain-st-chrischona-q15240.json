@@ -1,0 +1,75 @@
+{
+  "id": "mountain/Q15240",
+  "qid": "Q15240",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "St. Chrischona",
+  "titleZh": null,
+  "description": "mountain in Switzerland",
+  "descriptionZh": null,
+  "extract": "St. Chrischona is a hamlet in the Swiss canton of Basel-Stadt. It is part of the municipality of Bettingen. The centre of the village is located on the highest point of the canton, at 522 metres above sea level.",
+  "categories": [
+    "All stub articles",
+    "Basel-Stadt",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Highest points of Swiss cantons",
+    "Pages using gadget WikiMiniAtlas",
+    "Switzerland geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bettingen"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "522"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "47.5733°, 7.6803°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Dinkelberg"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 48,
+  "articleChars": 1591,
+  "articleTitle": "St. Chrischona",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Chrischona",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Bettingen-01.jpg/330px-Bettingen-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-st-chrischona-q15240",
+  "collectedAt": "2026-12-12T07:42:06.695Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-st-chrischona-q15240.html",
+  "cite": "Rare Atlas. \"St. Chrischona.\" Entry Q15240, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/mountain-st-chrischona-q15240.html. Sources: Wikidata Q15240; Wikipedia, \"St. Chrischona\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q15240",
+      "url": "https://www.wikidata.org/wiki/Q15240",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Chrischona",
+      "url": "https://en.wikipedia.org/wiki/St._Chrischona",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

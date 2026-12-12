@@ -1,0 +1,48 @@
+{
+  "id": "spacecraft/Q111859446",
+  "qid": "Q111859446",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Vela 5B",
+  "titleZh": null,
+  "description": "Vela 5B was one of two spin-stabilized, polyhedral satellites that comprised the fifth launch in the Vela program.",
+  "descriptionZh": null,
+  "extract": "Vela was the name of a group of reconnaissance satellites developed as the Vela Hotel element of Project Vela by the United States to detect nuclear detonations and monitor Soviet Union compliance with the 1963 Partial Test Ban Treaty.",
+  "categories": [
+    "Redirects connected to a Wikidata item"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "artificial satellite"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 6,
+  "articleChars": 45,
+  "articleTitle": "Vela 5B",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vela_5B",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Vela_5B_in_Orbit.gif/330px-Vela_5B_in_Orbit.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-vela-5b-q111859446",
+  "collectedAt": "2026-12-12T07:38:22.671Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-vela-5b-q111859446.html",
+  "cite": "Rare Atlas. \"Vela 5B.\" Entry Q111859446, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/spacecraft-vela-5b-q111859446.html. Sources: Wikidata Q111859446; Wikipedia, \"Vela 5B\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q111859446",
+      "url": "https://www.wikidata.org/wiki/Q111859446",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Vela 5B",
+      "url": "https://en.wikipedia.org/wiki/Vela_5B",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

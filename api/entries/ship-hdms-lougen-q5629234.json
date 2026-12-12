@@ -1,0 +1,68 @@
+{
+  "id": "ship/Q5629234",
+  "qid": "Q5629234",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HDMS Lougen",
+  "titleZh": null,
+  "description": "1791 ship",
+  "descriptionZh": null,
+  "extract": "HDMS Lougen was an 18-gun brig of the Royal Dano-Norwegian Navy. Launched in 1791, she was the lead ship of her class, designed by the shipwright Ernst Stibolt. She was the first Danish warship to be copper-sheathed. She was active protecting Danish merchant shipping and suppressing piracy in the Mediterranean and Caribbean. In March 1801, she fought off the British privateer Experiment and 22-gun post ship HMS Arab in the Battle of West Kay. When the British captured the Danish West Indies in 1801, Lougen was part of the booty. The British later returned her to Denmark where she was broken up in 1802.",
+  "categories": [
+    "1790s in the Danish West Indies",
+    "1791 ships",
+    "1800s in the Danish West Indies",
+    "Articles with Danish-language sources (da)",
+    "Articles with short description",
+    "Brigs of the Royal Dano-Norwegian Navy",
+    "Captured ships",
+    "Ships built in Copenhagen",
+    "Ships designed by Ernst Wilhelm Stibolt",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1791-01-01"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Ernst Wilhelm Stibolt"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 182,
+  "articleChars": 8669,
+  "articleTitle": "HDMS Lougen (1791)",
+  "wikipedia": "https://en.wikipedia.org/wiki/HDMS_Lougen_(1791)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Conrad_Christian_Parnemann_-_Lougen%2C_March_1801_%28cropped%29.jpg/330px-Conrad_Christian_Parnemann_-_Lougen%2C_March_1801_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-hdms-lougen-q5629234",
+  "collectedAt": "2026-12-12T07:39:28.297Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hdms-lougen-q5629234.html",
+  "cite": "Rare Atlas. \"HDMS Lougen.\" Entry Q5629234, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/ship-hdms-lougen-q5629234.html. Sources: Wikidata Q5629234; Wikipedia, \"HDMS Lougen (1791)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5629234",
+      "url": "https://www.wikidata.org/wiki/Q5629234",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HDMS Lougen (1791)",
+      "url": "https://en.wikipedia.org/wiki/HDMS_Lougen_(1791)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

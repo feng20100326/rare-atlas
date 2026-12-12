@@ -1,0 +1,72 @@
+{
+  "id": "mountain/Q6811",
+  "qid": "Q6811",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Windberg",
+  "titleZh": null,
+  "description": "hill in the borough of Freital, Germany",
+  "descriptionZh": null,
+  "extract": "The Windberg is a hill in the borough of Freital near Dresden in the German federal state of Saxony. It is the town's Hausberg or local hill.",
+  "categories": [
+    "All stub articles",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Freital",
+    "Hills of Saxony",
+    "Nature reserves in Saxony",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected landscapes in Germany",
+    "Sächsische Schweiz-Osterzgebirge district geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Freital"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "353"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "50.9969°, 13.6608°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 11,
+  "articleChars": 4605,
+  "articleTitle": "Windberg (Freital)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Windberg_(Freital)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Windberg_bei_Freital_Seitenansicht.JPG/330px-Windberg_bei_Freital_Seitenansicht.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-windberg-q6811",
+  "collectedAt": "2026-12-12T07:41:56.636Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-windberg-q6811.html",
+  "cite": "Rare Atlas. \"Windberg.\" Entry Q6811, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/mountain-windberg-q6811.html. Sources: Wikidata Q6811; Wikipedia, \"Windberg (Freital)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6811",
+      "url": "https://www.wikidata.org/wiki/Q6811",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Windberg (Freital)",
+      "url": "https://en.wikipedia.org/wiki/Windberg_(Freital)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

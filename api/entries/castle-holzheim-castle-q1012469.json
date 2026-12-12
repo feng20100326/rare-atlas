@@ -1,0 +1,69 @@
+{
+  "id": "castle/Q1012469",
+  "qid": "Q1012469",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Holzheim Castle",
+  "titleZh": null,
+  "description": "castle in Langerwehe, Germany",
+  "descriptionZh": null,
+  "extract": "Holzheim Castle is a lowland castle west of Heistern in the municipality of Langerwehe in the county of Düren in the German state of North Rhine-Westphalia. It stands between Heistern and the Bovenberg Forest near Eschweiler-Nothberg and is used today as a farm and riding estate.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Düren (district)",
+    "Castles in North Rhine-Westphalia",
+    "Castles in the Eifel",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Lowland castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Langerwehe"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1333-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 52,
+  "articleChars": 2091,
+  "articleTitle": "Holzheim Castle (Langerwehe)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Holzheim_Castle_(Langerwehe)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Burg_Holzheim_%283%29.JPG/330px-Burg_Holzheim_%283%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-holzheim-castle-q1012469",
+  "collectedAt": "2026-12-12T07:39:33.647Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-holzheim-castle-q1012469.html",
+  "cite": "Rare Atlas. \"Holzheim Castle.\" Entry Q1012469, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/castle-holzheim-castle-q1012469.html. Sources: Wikidata Q1012469; Wikipedia, \"Holzheim Castle (Langerwehe)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012469",
+      "url": "https://www.wikidata.org/wiki/Q1012469",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Holzheim Castle (Langerwehe)",
+      "url": "https://en.wikipedia.org/wiki/Holzheim_Castle_(Langerwehe)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

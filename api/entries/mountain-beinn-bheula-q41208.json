@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q41208",
+  "qid": "Q41208",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Beinn Bheula",
+  "titleZh": null,
+  "description": "mountain in Argyll and Bute, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "Beinn Bheula is a mountain located between Loch Goil and Loch Eck. It is part of the Arrochar Alps range. Beinn Bheula appears rugged from Lochgoilhead, with several summits, the highest of which is Caisteal Dubh. It is commonly climbed from Loch Goil",
+  "categories": [
+    "All stub articles",
+    "Argyll and Bute geography stubs",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Corbetts",
+    "Marilyns of Scotland",
+    "Mountains and hills of Argyll and Bute",
+    "Mountains and hills of the Southern Highlands",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Argyll and Bute"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "779"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "56.1416°, -4.9727°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 31,
+  "articleChars": 1695,
+  "articleTitle": "Beinn Bheula",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beinn_Bheula",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Summit_cairn_on_Cruach_nam_Miseag_with_view_to_Beinn_Bheula_-_geograph.org.uk_-_958044.jpg/330px-Summit_cairn_on_Cruach_nam_Miseag_with_view_to_Beinn_Bheula_-_geograph.org.uk_-_958044.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-beinn-bheula-q41208",
+  "collectedAt": "2026-12-12T07:42:04.688Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-beinn-bheula-q41208.html",
+  "cite": "Rare Atlas. \"Beinn Bheula.\" Entry Q41208, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/mountain-beinn-bheula-q41208.html. Sources: Wikidata Q41208; Wikipedia, \"Beinn Bheula\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q41208",
+      "url": "https://www.wikidata.org/wiki/Q41208",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Beinn Bheula",
+      "url": "https://en.wikipedia.org/wiki/Beinn_Bheula",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

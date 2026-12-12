@@ -1,0 +1,69 @@
+{
+  "id": "church/Q22853",
+  "qid": "Q22853",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Carmelite Monastery Church of the Annunciation",
+  "titleZh": null,
+  "description": "church in Hirschhorn, Neckar, Germany",
+  "descriptionZh": null,
+  "extract": "The Carmelite Monastery Church of the Annunciation at Hirschhorn in Hesse, Germany, dates from 1406, when the Lord of Hirschhorn established a Carmelite monastery there. Its architectural style is late Gothic. In 1803, the monastery was dissolved, and the church deconsecrated. The church fell into ruin, but it has since been rebuilt, and it was reconsecrated in 1910.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles lacking in-text citations",
+    "Articles containing German-language text",
+    "Articles lacking in-text citations from November 2017",
+    "Buildings and structures completed in 1406",
+    "CS1 German-language sources (de)",
+    "Carmelite church buildings in Germany",
+    "Carmelite monasteries in Germany",
+    "Churches completed in the 1400s",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hirschhorn"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 51,
+  "articleChars": 9526,
+  "articleTitle": "Carmelite Monastery Church of the Annunciation",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carmelite_Monastery_Church_of_the_Annunciation",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Hirschhorn-klosterkirche-web.jpg/330px-Hirschhorn-klosterkirche-web.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-carmelite-monastery-church-of-the-annunciation-q22853",
+  "collectedAt": "2026-12-12T07:41:34.213Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-carmelite-monastery-church-of-the-annunciation-q22853.html",
+  "cite": "Rare Atlas. \"Carmelite Monastery Church of the Annunciation.\" Entry Q22853, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/church-carmelite-monastery-church-of-the-annunciation-q22853.html. Sources: Wikidata Q22853; Wikipedia, \"Carmelite Monastery Church of the Annunciation\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q22853",
+      "url": "https://www.wikidata.org/wiki/Q22853",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Carmelite Monastery Church of the Annunciation",
+      "url": "https://en.wikipedia.org/wiki/Carmelite_Monastery_Church_of_the_Annunciation",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

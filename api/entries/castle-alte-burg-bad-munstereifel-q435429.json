@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q435429",
+  "qid": "Q435429",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Alte Burg (Bad Münstereifel)",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Alte Burg in Bad Münstereifel, Germany, is a circular rampart that is the remains of a fortification from the Carolingian period. The refuge castle acted as a place of retreat for the local population and as protection for the daughter monastery of Prüm Abbey. The defences dating to the 9th century have been designated as a protected monument. The castle site lies within the county of Euskirchen in the state of North Rhine-Westphalia.",
+  "categories": [
+    "All articles needing additional references",
+    "Archaeological sites in Germany",
+    "Articles needing additional references from July 2022",
+    "Articles with short description",
+    "Castles in North Rhine-Westphalia",
+    "Coordinates on Wikidata",
+    "Euskirchen (district)",
+    "Fortifications in Germany",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruins in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bad Münstereifel"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 51,
+  "articleChars": 3318,
+  "articleTitle": "Alte Burg (Bad Münstereifel)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alte_Burg_(Bad_M%C3%BCnstereifel)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Alte_Burg_4.jpg/330px-Alte_Burg_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-alte-burg-bad-munstereifel-q435429",
+  "collectedAt": "2026-12-12T07:40:19.337Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-alte-burg-bad-munstereifel-q435429.html",
+  "cite": "Rare Atlas. \"Alte Burg (Bad Münstereifel).\" Entry Q435429, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/castle-alte-burg-bad-munstereifel-q435429.html. Sources: Wikidata Q435429; Wikipedia, \"Alte Burg (Bad Münstereifel)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q435429",
+      "url": "https://www.wikidata.org/wiki/Q435429",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alte Burg (Bad Münstereifel)",
+      "url": "https://en.wikipedia.org/wiki/Alte_Burg_(Bad_M%C3%BCnstereifel)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

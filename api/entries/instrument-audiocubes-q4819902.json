@@ -1,0 +1,59 @@
+{
+  "id": "instrument/Q4819902",
+  "qid": "Q4819902",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Audiocubes",
+  "titleZh": null,
+  "description": "Musical instrument",
+  "descriptionZh": null,
+  "extract": "AudioCubes are a collection of wireless intelligent light-emitting objects, capable of detecting each other's location, orientation, and user gestures. They were created by Bert Schiettecatte as electronic musical instruments for use by musicians in live performance, sound design, musical composition, and for creating interactive applications in max/msp, pd and C++.",
+  "categories": [
+    "All articles lacking reliable references",
+    "All articles needing additional references",
+    "All articles with a promotional tone",
+    "All articles with vague or ambiguous time",
+    "Articles lacking reliable references from July 2023",
+    "Articles needing additional references from July 2023",
+    "Articles with a promotional tone from July 2023",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "CS1 errors: redundant parameter",
+    "Commons category link is on Wikidata",
+    "Electronic musical instruments"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 18,
+  "articleChars": 10197,
+  "articleTitle": "Audiocubes",
+  "wikipedia": "https://en.wikipedia.org/wiki/Audiocubes",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Detailed_view_of_Audiocubes.jpg/330px-Detailed_view_of_Audiocubes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-audiocubes-q4819902",
+  "collectedAt": "2026-12-12T07:39:58.409Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-audiocubes-q4819902.html",
+  "cite": "Rare Atlas. \"Audiocubes.\" Entry Q4819902, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/instrument-audiocubes-q4819902.html. Sources: Wikidata Q4819902; Wikipedia, \"Audiocubes\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4819902",
+      "url": "https://www.wikidata.org/wiki/Q4819902",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Audiocubes",
+      "url": "https://en.wikipedia.org/wiki/Audiocubes",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mountain/Q572199",
+  "qid": "Q572199",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Three Sails",
+  "titleZh": null,
+  "description": "nunatak",
+  "descriptionZh": null,
+  "extract": "\nThree Sails is a three small isolated nunataks in a row, located 6 nautical miles (11 km) east of Redpath Peaks at the south extremity of the Heritage Range, Ellsworth Mountains. The descriptive name was applied by the University of Minnesota Geological Party to the area, 1963–64.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Ellsworth Land geography stubs",
+    "Nunataks of Ellsworth Land",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata",
+    "Use dmy dates from April 2022",
+    "Wikipedia articles incorporating text from the USGS Geographic Names Information System"
+  ],
+  "facts": [
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Antarctic Treaty area"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-80.4500°, -80.5333°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Heritage Range"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 5,
+  "articleChars": 517,
+  "articleTitle": "Three Sails",
+  "wikipedia": "https://en.wikipedia.org/wiki/Three_Sails",
+  "thumbnail": null,
+  "slug": "mountain-three-sails-q572199",
+  "collectedAt": "2026-12-12T07:40:10.160Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-three-sails-q572199.html",
+  "cite": "Rare Atlas. \"Three Sails.\" Entry Q572199, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/mountain-three-sails-q572199.html. Sources: Wikidata Q572199; Wikipedia, \"Three Sails\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q572199",
+      "url": "https://www.wikidata.org/wiki/Q572199",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Three Sails",
+      "url": "https://en.wikipedia.org/wiki/Three_Sails",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

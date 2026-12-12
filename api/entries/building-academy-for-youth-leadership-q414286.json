@@ -1,0 +1,69 @@
+{
+  "id": "building/Q414286",
+  "qid": "Q414286",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Academy for Youth Leadership",
+  "titleZh": "希特勒青年团领袖学院",
+  "description": "Hitler Youth leadership school in Braunschweig, Germany",
+  "descriptionZh": null,
+  "extract": "The Academy for Youth Leadership, a school in Braunschweig for Hitler Youth (HJ) leaders, was the highest Nazi training-facility for the training of full-time junior executives for the Hitler Youth movement in the Third Reich. Its premises were built between 1937 and 1939. Since 2001 the Braunschweig College for Adult Education and the Abendgymnasium Braunschweig have been housed in this building.",
+  "categories": [
+    "20th century in Lower Saxony",
+    "All articles with unsourced statements",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Articles with unsourced statements from May 2025",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Buildings and structures in Braunschweig",
+    "Coordinates on Wikidata",
+    "Education in Nazi Germany",
+    "History of Brunswick",
+    "Hitler Youth",
+    "Nazi architecture"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Nazi Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Brunswick"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Nazi architecture"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 8,
+  "articleChars": 6658,
+  "articleTitle": "Academy for Youth Leadership",
+  "wikipedia": "https://en.wikipedia.org/wiki/Academy_for_Youth_Leadership",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bundesarchiv_Bild_146-1988-106-21%2C_Braunschweig%2C_Akademie_f%C3%BCr_Jugendf%C3%BChrung.jpg/330px-Bundesarchiv_Bild_146-1988-106-21%2C_Braunschweig%2C_Akademie_f%C3%BCr_Jugendf%C3%BChrung.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-academy-for-youth-leadership-q414286",
+  "collectedAt": "2026-12-12T07:41:47.377Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-academy-for-youth-leadership-q414286.html",
+  "cite": "Rare Atlas. \"Academy for Youth Leadership.\" Entry Q414286, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/building-academy-for-youth-leadership-q414286.html. Sources: Wikidata Q414286; Wikipedia, \"Academy for Youth Leadership\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q414286",
+      "url": "https://www.wikidata.org/wiki/Q414286",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Academy for Youth Leadership",
+      "url": "https://en.wikipedia.org/wiki/Academy_for_Youth_Leadership",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

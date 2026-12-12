@@ -1,0 +1,64 @@
+{
+  "id": "building/Q829445",
+  "qid": "Q829445",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Mayer’sche Hofkunstanstalt",
+  "titleZh": null,
+  "description": "German stained glass company",
+  "descriptionZh": null,
+  "extract": "Franz Mayer of Munich is a German stained glass design and manufacturing company, based in Munich, Germany and a major exponent of the Munich style of stained glass, that has been active throughout most of the world for over 170 years. The firm was popular during the late nineteenth and early twentieth century, and was the principal provider of stained glass to the large Catholic churches that were constructed throughout the world during that period. Franz Mayer of Munich were stained glass artists to the Holy See and consequently were popular with Catholic clients. The family business is nowadays managed by the fifth generation and works in conjunction with artists around the world.",
+  "categories": [
+    "Articles with short description",
+    "Bavarian Royal Warrant holders",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "German stained glass artists and manufacturers",
+    "Glassmaking companies of Germany",
+    "Incomplete lists from January 2023",
+    "Manufacturing companies based in Munich",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata",
+    "Use dmy dates from August 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Munich"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 43,
+  "articleChars": 27025,
+  "articleTitle": "Franz Mayer of Munich",
+  "wikipedia": "https://en.wikipedia.org/wiki/Franz_Mayer_of_Munich",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Church_Music_window.jpg/330px-Church_Music_window.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-mayer-sche-hofkunstanstalt-q829445",
+  "collectedAt": "2026-12-12T07:40:43.887Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-mayer-sche-hofkunstanstalt-q829445.html",
+  "cite": "Rare Atlas. \"Mayer’sche Hofkunstanstalt.\" Entry Q829445, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/building-mayer-sche-hofkunstanstalt-q829445.html. Sources: Wikidata Q829445; Wikipedia, \"Franz Mayer of Munich\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q829445",
+      "url": "https://www.wikidata.org/wiki/Q829445",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Franz Mayer of Munich",
+      "url": "https://en.wikipedia.org/wiki/Franz_Mayer_of_Munich",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

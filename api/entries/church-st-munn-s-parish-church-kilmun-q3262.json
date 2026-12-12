@@ -1,0 +1,64 @@
+{
+  "id": "church/Q3262",
+  "qid": "Q3262",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St Munn's Parish Church, Kilmun",
+  "titleZh": null,
+  "description": "church in Kilmun on the Cowal Peninsula, Scotland",
+  "descriptionZh": null,
+  "extract": "Kilmun Parish Church and Argyll Mausoleum in Kilmun, Argyll and Bute, Scotland, consists of St Munn's Church, as well as the adjacent mausoleum of the Dukes of Argyll and a historically significant churchyard. The complex is located on the summit of a slight knoll about ten metres from the shoreline of the Holy Loch on the Cowal Peninsula in Argyll, Scotland. The existing church dates from 1841 and occupies the site of an older, medieval church. A partly ruined tower from the medieval period still stands to the west of the present building.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Burial sites of the Campbells of Argyll",
+    "CS1: unfit URL",
+    "Category A listed buildings in Argyll and Bute",
+    "Churches in Argyll and Bute",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Cowal",
+    "Listed churches in Scotland",
+    "Mausoleums in Scotland"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Argyll and Bute"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 48,
+  "articleChars": 32868,
+  "articleTitle": "Kilmun Parish Church and Argyll Mausoleum",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kilmun_Parish_Church_and_Argyll_Mausoleum",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Kilmunchurch.jpg/330px-Kilmunchurch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-munn-s-parish-church-kilmun-q3262",
+  "collectedAt": "2026-12-12T07:41:24.116Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-munn-s-parish-church-kilmun-q3262.html",
+  "cite": "Rare Atlas. \"St Munn's Parish Church, Kilmun.\" Entry Q3262, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/church-st-munn-s-parish-church-kilmun-q3262.html. Sources: Wikidata Q3262; Wikipedia, \"Kilmun Parish Church and Argyll Mausoleum\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3262",
+      "url": "https://www.wikidata.org/wiki/Q3262",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kilmun Parish Church and Argyll Mausoleum",
+      "url": "https://en.wikipedia.org/wiki/Kilmun_Parish_Church_and_Argyll_Mausoleum",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q5629229",
+  "qid": "Q5629229",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HDMS Langeland",
+  "titleZh": null,
+  "description": "ship transferred to Norwegian ports from Denmark",
+  "descriptionZh": null,
+  "extract": "HDMS Langeland, launched in late 1808 and fitted out in 1809, was one of four brigs transferred to Norwegian ports from Denmark on 1 January 1810. From Norway she escorted Danish cargoes or targeted British merchant shipping. She took part in a successful cruise to the North Cape along with the brig Lougen in 1810 and was later taken into the fledgling Norwegian navy after the 1814 Treaty of Kiel. She was sold into merchant service in 1827.",
+  "categories": [
+    "1808 ships",
+    "1814 in Norway",
+    "Brigs of the Royal Dano-Norwegian Navy",
+    "Naval ships commissioned in 1809",
+    "Naval ships decommissioned in 1827",
+    "Ship infoboxes without an image",
+    "Ships built in Kiel",
+    "Ships designed by Ernst Wilhelm Stibolt",
+    "Ships of the Royal Norwegian Navy",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Ernst Wilhelm Stibolt"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 7,
+  "articleChars": 6961,
+  "articleTitle": "HDMS Langeland",
+  "wikipedia": "https://en.wikipedia.org/wiki/HDMS_Langeland",
+  "thumbnail": null,
+  "slug": "ship-hdms-langeland-q5629229",
+  "collectedAt": "2026-12-12T07:38:16.916Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hdms-langeland-q5629229.html",
+  "cite": "Rare Atlas. \"HDMS Langeland.\" Entry Q5629229, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/ship-hdms-langeland-q5629229.html. Sources: Wikidata Q5629229; Wikipedia, \"HDMS Langeland\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5629229",
+      "url": "https://www.wikidata.org/wiki/Q5629229",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HDMS Langeland",
+      "url": "https://en.wikipedia.org/wiki/HDMS_Langeland",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

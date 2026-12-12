@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q55181",
+  "qid": "Q55181",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "WISE Campaign",
+  "titleZh": null,
+  "description": "United Kingdom non-profit",
+  "descriptionZh": null,
+  "extract": "The WISE Campaign is a United Kingdom-based organization that encourages women and girls to value and pursue science, technology, engineering and maths-related courses in school or college and to move on into related careers and progress. Its mission statement aims to facilitate understanding of these disciplines among women and girls and the opportunities which they present at a professional level. It is operated by UKRC trading as WISE.",
+  "categories": [
+    "1984 establishments in the United Kingdom",
+    "All articles needing additional references",
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "Articles needing additional references from December 2014",
+    "Articles with dead external links from February 2026",
+    "Articles with short description",
+    "Articles with unsourced statements from December 2018",
+    "CS1 maint: periodical has ISBN",
+    "Educational organisations based in the United Kingdom",
+    "Official website not in Wikidata",
+    "Organisations based in Bradford"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1984-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 71,
+  "articleChars": 7179,
+  "articleTitle": "WISE Campaign",
+  "wikipedia": "https://en.wikipedia.org/wiki/WISE_Campaign",
+  "thumbnail": null,
+  "slug": "organisation-wise-campaign-q55181",
+  "collectedAt": "2026-12-12T07:41:52.573Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-wise-campaign-q55181.html",
+  "cite": "Rare Atlas. \"WISE Campaign.\" Entry Q55181, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/organisation-wise-campaign-q55181.html. Sources: Wikidata Q55181; Wikipedia, \"WISE Campaign\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55181",
+      "url": "https://www.wikidata.org/wiki/Q55181",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "WISE Campaign",
+      "url": "https://en.wikipedia.org/wiki/WISE_Campaign",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

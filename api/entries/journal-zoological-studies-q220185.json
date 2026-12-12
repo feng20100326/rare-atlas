@@ -1,0 +1,69 @@
+{
+  "id": "journal/Q220185",
+  "qid": "Q220185",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Zoological Studies",
+  "titleZh": "動物學研究",
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "Zoological Studies is a peer-reviewed open access scientific journal covering zoology, with focuses on animal behavior, comparative physiology, evolution, ecology, systematics and biogeography. It is published by the Biodiversity Research Center, Academia Sinica, Taiwan. The editor-in-chief is Benny K.K. Chan. It was established in 1962 as the Bulletin of the Institute of Zoology, Academia Sinica, receiving its current title in 1994.",
+  "categories": [
+    "Academia Sinica",
+    "Academic journals of Taiwan",
+    "All stub articles",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "Creative Commons-licensed journals",
+    "English-language journals",
+    "Official website different in Wikidata and Wikipedia",
+    "Open access journals (infobox)",
+    "Short description is different from Wikidata",
+    "Zoology journal stubs",
+    "Zoology journals"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1810-522X"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Taiwan"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 68,
+  "articleChars": 2070,
+  "articleTitle": "Zoological Studies",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zoological_Studies",
+  "thumbnail": null,
+  "slug": "journal-zoological-studies-q220185",
+  "collectedAt": "2026-12-12T07:40:25.556Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-zoological-studies-q220185.html",
+  "cite": "Rare Atlas. \"Zoological Studies.\" Entry Q220185, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/journal-zoological-studies-q220185.html. Sources: Wikidata Q220185; Wikipedia, \"Zoological Studies\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q220185",
+      "url": "https://www.wikidata.org/wiki/Q220185",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zoological Studies",
+      "url": "https://en.wikipedia.org/wiki/Zoological_Studies",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

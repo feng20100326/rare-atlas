@@ -1,0 +1,79 @@
+{
+  "id": "building/Q806775",
+  "qid": "Q806775",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Mendelssohn Palace",
+  "titleZh": null,
+  "description": "palace in Berlin, Germany",
+  "descriptionZh": null,
+  "extract": "The Mendelssohn Palace is a Neoclassical-style building in Berlin-Mitte. Designed by the architects Martin Gropius and Heino Schmieden, the palace was completed in 1893. The building functioned as a residence- and bank building for the Mendelssohn family. Partly destroyed in World War II, the undamaged remnant of the palace is currently seat of a business company.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles lacking in-text citations from August 2018",
+    "Articles with short description",
+    "Berlin building and structure stubs",
+    "Buildings and structures in Mitte",
+    "Coordinates on Wikidata",
+    "Houses completed in 1893",
+    "Mendelssohn family",
+    "Neoclassical palaces in Germany",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bezirk Mitte"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Neoclassical architecture"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Berlin-Mitte"
+    },
+    {
+      "prop": "P2048",
+      "label": "height",
+      "value": "16"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 2592,
+  "articleTitle": "Mendelssohn Palace",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mendelssohn_Palace",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Berlin%2C_Mitte%2C_Jaegerstrasse_49-50%2C_Bankhaus_Mendelssohn_und_Co._01.jpg/330px-Berlin%2C_Mitte%2C_Jaegerstrasse_49-50%2C_Bankhaus_Mendelssohn_und_Co._01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-mendelssohn-palace-q806775",
+  "collectedAt": "2026-12-12T07:39:01.040Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-mendelssohn-palace-q806775.html",
+  "cite": "Rare Atlas. \"Mendelssohn Palace.\" Entry Q806775, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/building-mendelssohn-palace-q806775.html. Sources: Wikidata Q806775; Wikipedia, \"Mendelssohn Palace\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q806775",
+      "url": "https://www.wikidata.org/wiki/Q806775",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mendelssohn Palace",
+      "url": "https://en.wikipedia.org/wiki/Mendelssohn_Palace",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

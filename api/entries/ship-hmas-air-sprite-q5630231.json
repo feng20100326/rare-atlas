@@ -1,0 +1,57 @@
+{
+  "id": "ship/Q5630231",
+  "qid": "Q5630231",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMAS Air Sprite",
+  "titleZh": null,
+  "description": "air-sea rescue vessel operated by the Royal Australian Navy",
+  "descriptionZh": null,
+  "extract": "HMAS Air Sprite  was an air-sea rescue vessel operated by the Royal Australian Navy (RAN). She was an Australian-built version of the 63-foot (19 m) air-sea rescue vessels which the RAN operated during World War II, with the only difference being that she was fitted with a lattice mast instead of the tripod masts in the older ships. Air Sprite was ordered in 1958 and was built by Lars Halvorsen Sons in Sydney. She was commissioned into the RAN on 15 June 1960 and was based at HMAS Creswell at Jervis Bay near the RAN Fleet Air Arm's base, HMAS Albatross.",
+  "categories": [
+    "1960 ships",
+    "Auxiliary ships of the Royal Australian Navy",
+    "Maritime incidents in 1979",
+    "Naval ships commissioned in 1960",
+    "Naval ships decommissioned in 1976",
+    "Scuttled vessels of Australia",
+    "Ship infoboxes without an image",
+    "Ships built in New South Wales",
+    "Ships sunk as targets",
+    "Use dmy dates from November 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 42,
+  "articleChars": 3554,
+  "articleTitle": "HMAS Air Sprite",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMAS_Air_Sprite",
+  "thumbnail": null,
+  "slug": "ship-hmas-air-sprite-q5630231",
+  "collectedAt": "2026-12-12T07:38:37.918Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hmas-air-sprite-q5630231.html",
+  "cite": "Rare Atlas. \"HMAS Air Sprite.\" Entry Q5630231, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/ship-hmas-air-sprite-q5630231.html. Sources: Wikidata Q5630231; Wikipedia, \"HMAS Air Sprite\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5630231",
+      "url": "https://www.wikidata.org/wiki/Q5630231",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HMAS Air Sprite",
+      "url": "https://en.wikipedia.org/wiki/HMAS_Air_Sprite",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

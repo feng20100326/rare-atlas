@@ -1,0 +1,61 @@
+{
+  "id": "organisation/Q41526",
+  "qid": "Q41526",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Commission on Scientific Signs in the Quran and Sunnah",
+  "titleZh": null,
+  "description": "organization seeking to show, verify and publish \"scientific signs\" found in the Quran and Sunna",
+  "descriptionZh": null,
+  "extract": "The Commission on Scientific Signs in the Quran and Sunnah is an organization established to publicize what it calls \"Scientific Signs found in the Quran and Sunna\", i.e. references to what it believes are numerous discoveries of science found in the Quran and Sunnah. It was founded by Sheikh Abdul Majeed al-Zindani with the backing of the Muslim World League in 1984 in Saudi Arabia. The commission is also known as \"World Book and Sunnah Association\", The International Commission, or World Commission on Scientific Signs of the Qur'an and Sunnah.",
+  "categories": [
+    "All articles lacking reliable references",
+    "Articles lacking reliable references from August 2020",
+    "Articles lacking reliable references from February 2008",
+    "CS1 maint: bot: original URL status unknown",
+    "Islam and science",
+    "Islamic organisations based in Saudi Arabia",
+    "Quran",
+    "Use dmy dates from January 2025",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Saudi Arabia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1984-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 17,
+  "articleChars": 17959,
+  "articleTitle": "Commission on Scientific Signs in the Quran and Sunnah",
+  "wikipedia": "https://en.wikipedia.org/wiki/Commission_on_Scientific_Signs_in_the_Quran_and_Sunnah",
+  "thumbnail": null,
+  "slug": "organisation-commission-on-scientific-signs-in-the-quran-and-sunnah-q41526",
+  "collectedAt": "2026-12-12T07:42:02.673Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-commission-on-scientific-signs-in-the-quran-and-sunnah-q41526.html",
+  "cite": "Rare Atlas. \"Commission on Scientific Signs in the Quran and Sunnah.\" Entry Q41526, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/organisation-commission-on-scientific-signs-in-the-quran-and-sunnah-q41526.html. Sources: Wikidata Q41526; Wikipedia, \"Commission on Scientific Signs in the Quran and Sunnah\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q41526",
+      "url": "https://www.wikidata.org/wiki/Q41526",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Commission on Scientific Signs in the Quran and Sunnah",
+      "url": "https://en.wikipedia.org/wiki/Commission_on_Scientific_Signs_in_the_Quran_and_Sunnah",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

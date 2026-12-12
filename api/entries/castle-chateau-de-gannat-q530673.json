@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q530673",
+  "qid": "Q530673",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château de Gannat",
+  "titleZh": "加纳城堡",
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Château de Gannat is a castle in the town of Gannat in the Allier département of France. The castle now houses a museum known as Musée Yves Machelon.",
+  "categories": [
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Castles in Auvergne-Rhône-Alpes",
+    "Coordinates on Wikidata",
+    "Defunct prisons in France",
+    "Local museums in France",
+    "Monuments historiques of Allier",
+    "Museums in Allier",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gannat"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 2612,
+  "articleTitle": "Château de Gannat",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Gannat",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Ch%C3%A2teau_Gannat.JPG/330px-Ch%C3%A2teau_Gannat.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-de-gannat-q530673",
+  "collectedAt": "2026-12-12T07:41:26.843Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-gannat-q530673.html",
+  "cite": "Rare Atlas. \"Château de Gannat.\" Entry Q530673, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-gannat-q530673.html. Sources: Wikidata Q530673; Wikipedia, \"Château de Gannat\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q530673",
+      "url": "https://www.wikidata.org/wiki/Q530673",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château de Gannat",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Gannat",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

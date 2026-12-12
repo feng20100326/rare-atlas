@@ -1,0 +1,56 @@
+{
+  "id": "aircraft/Q2819251",
+  "qid": "Q2819251",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Al Fajer L-10",
+  "titleZh": null,
+  "description": "Star aviation built UAV",
+  "descriptionZh": null,
+  "extract": "The El Fadjr L-1 is a high-altitude long-range unmanned aerial vehicle developed by Algerian aerospace company Star Aviation to serve both military and civilian purposes. It can fly at up to 7,000 m (23,000 ft) altitude, with an endurance of 36 hours. It has a wingspan of 2.3 m, small nose-mounted canards, and an engine power of 24 kW (32 hp) coupled with a rear-mounted pusher propeller. It can carry a payload of up to 70 kg (150 lb).",
+  "categories": [
+    "2010s Algerian military aircraft",
+    "Aircraft first flown in 2013",
+    "Aircraft stubs",
+    "Aircraft with fixed tricycle landing gear",
+    "All stub articles",
+    "Single-engined pusher aircraft",
+    "Star Aviation aircraft",
+    "Three-surface aircraft",
+    "Unmanned military aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 2290,
+  "articleTitle": "El Fadjr L-10",
+  "wikipedia": "https://en.wikipedia.org/wiki/El_Fadjr_L-10",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Dr%C3%B4ne_AL_fajer_L-10.jpg/330px-Dr%C3%B4ne_AL_fajer_L-10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-al-fajer-l-10-q2819251",
+  "collectedAt": "2026-12-12T07:39:36.357Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-al-fajer-l-10-q2819251.html",
+  "cite": "Rare Atlas. \"Al Fajer L-10.\" Entry Q2819251, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/aircraft-al-fajer-l-10-q2819251.html. Sources: Wikidata Q2819251; Wikipedia, \"El Fadjr L-10\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2819251",
+      "url": "https://www.wikidata.org/wiki/Q2819251",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "El Fadjr L-10",
+      "url": "https://en.wikipedia.org/wiki/El_Fadjr_L-10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

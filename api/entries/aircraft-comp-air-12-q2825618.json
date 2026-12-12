@@ -1,0 +1,60 @@
+{
+  "id": "aircraft/Q2825618",
+  "qid": "Q2825618",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Comp Air 12",
+  "titleZh": null,
+  "description": "civil utility aircraft manufactured by Comp Air Inc. in the USA",
+  "descriptionZh": null,
+  "extract": "The Comp Air CA12 is a turboprop-powered civil utility aircraft, currently under development. Comp Air is seeking certification. It is configured as a conventional, low-wing monoplane with tricycle undercarriage. The first flight was on April 14, 2007.",
+  "categories": [
+    "2000s United States civil utility aircraft",
+    "2000s aircraft stubs",
+    "All stub articles",
+    "Comp Air aircraft",
+    "Low-wing aircraft",
+    "Official website not in Wikidata",
+    "Single-engined tractor aircraft",
+    "Single-engined turboprop aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Comp Air"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 22,
+  "articleChars": 1852,
+  "articleTitle": "Comp Air 12",
+  "wikipedia": "https://en.wikipedia.org/wiki/Comp_Air_12",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Comp_Air_12.jpg/330px-Comp_Air_12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-comp-air-12-q2825618",
+  "collectedAt": "2026-12-12T07:39:30.297Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-comp-air-12-q2825618.html",
+  "cite": "Rare Atlas. \"Comp Air 12.\" Entry Q2825618, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/aircraft-comp-air-12-q2825618.html. Sources: Wikidata Q2825618; Wikipedia, \"Comp Air 12\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2825618",
+      "url": "https://www.wikidata.org/wiki/Q2825618",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Comp Air 12",
+      "url": "https://en.wikipedia.org/wiki/Comp_Air_12",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

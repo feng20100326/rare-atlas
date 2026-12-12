@@ -1,0 +1,58 @@
+{
+  "id": "castle/Q435425",
+  "qid": "Q435425",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Alte Burg",
+  "titleZh": null,
+  "description": "castle in Maroldsweisach, Germany",
+  "descriptionZh": null,
+  "extract": "The Alte Burg is an early medieval ringwork between Altenstein and Lichtenstein in the borough of Market Maroldsweisach in the Lower Franconian county of Haßberge in the province of Lower Franconia in Bavaria, Germany.",
+  "categories": [
+    "Buildings and structures in Haßberge (district)",
+    "Castles in Bavaria",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Maroldsweisach"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 5294,
+  "articleTitle": "Alte Burg (Altenstein)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alte_Burg_(Altenstein)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Alte_Burg_Altenstein.jpg/330px-Alte_Burg_Altenstein.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-alte-burg-q435425",
+  "collectedAt": "2026-12-12T07:40:21.850Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-alte-burg-q435425.html",
+  "cite": "Rare Atlas. \"Alte Burg.\" Entry Q435425, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/castle-alte-burg-q435425.html. Sources: Wikidata Q435425; Wikipedia, \"Alte Burg (Altenstein)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q435425",
+      "url": "https://www.wikidata.org/wiki/Q435425",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alte Burg (Altenstein)",
+      "url": "https://en.wikipedia.org/wiki/Alte_Burg_(Altenstein)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

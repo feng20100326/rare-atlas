@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q3987193",
+  "qid": "Q3987193",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "UWO Gazette",
+  "titleZh": null,
+  "description": "newspaper in Canada",
+  "descriptionZh": null,
+  "extract": "The University of Western Ontario is a public research university in London, Ontario, Canada. The main campus is located on 455 hectares of land, surrounded by residential neighbourhoods and the Thames River bisecting the campus's eastern portion. The university operates twelve academic faculties and schools.",
+  "categories": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1906-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 89,
+  "articleChars": 70,
+  "articleTitle": "UWO Gazette",
+  "wikipedia": "https://en.wikipedia.org/wiki/UWO_Gazette",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/89/UWOarms2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-uwo-gazette-q3987193",
+  "collectedAt": "2026-12-12T07:39:22.799Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-uwo-gazette-q3987193.html",
+  "cite": "Rare Atlas. \"UWO Gazette.\" Entry Q3987193, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/newspaper-uwo-gazette-q3987193.html. Sources: Wikidata Q3987193; Wikipedia, \"UWO Gazette\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3987193",
+      "url": "https://www.wikidata.org/wiki/Q3987193",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "UWO Gazette",
+      "url": "https://en.wikipedia.org/wiki/UWO_Gazette",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

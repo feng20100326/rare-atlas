@@ -1,0 +1,57 @@
+{
+  "id": "aircraft/Q2825616",
+  "qid": "Q2825616",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Comp Air 10",
+  "titleZh": null,
+  "description": "kit aircraft",
+  "descriptionZh": null,
+  "extract": "The Comp Air 10 is a turboprop-powered light civil utility aircraft manufactured in kit form. Very large for a homebuilt aircraft, it is configured as a mainly conventional high-wing monoplane with either taildragger or tricycle undercarriage. Its close-set twin tails are an unusual design feature for an aircraft in its class, intended to ensure that the aircraft can be parked inside standard-size hangars.",
+  "categories": [
+    "1990s United States civil utility aircraft",
+    "1990s aircraft stubs",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Comp Air aircraft",
+    "High-wing aircraft",
+    "Homebuilt aircraft",
+    "Short description matches Wikidata",
+    "Single-engined turboprop aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 19,
+  "articleChars": 2819,
+  "articleTitle": "Comp Air 10",
+  "wikipedia": "https://en.wikipedia.org/wiki/Comp_Air_10",
+  "thumbnail": null,
+  "slug": "aircraft-comp-air-10-q2825616",
+  "collectedAt": "2026-12-12T07:40:04.849Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-comp-air-10-q2825616.html",
+  "cite": "Rare Atlas. \"Comp Air 10.\" Entry Q2825616, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/aircraft-comp-air-10-q2825616.html. Sources: Wikidata Q2825616; Wikipedia, \"Comp Air 10\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2825616",
+      "url": "https://www.wikidata.org/wiki/Q2825616",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Comp Air 10",
+      "url": "https://en.wikipedia.org/wiki/Comp_Air_10",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

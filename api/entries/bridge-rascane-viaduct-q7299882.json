@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7299882",
+  "qid": "Q7299882",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Rašćane Viaduct",
+  "titleZh": null,
+  "description": "bridge in Croatia",
+  "descriptionZh": null,
+  "extract": "Rašćane Viaduct is located between the Zagvozd and Ravča interchanges of the A1 motorway in Croatia. It is 633 metres (2,077 ft) long.",
+  "categories": [
+    "Articles with short description",
+    "Box girder bridges in Croatia",
+    "Bridges completed in 2008",
+    "Buildings and structures in Split-Dalmatia County",
+    "CS1 Croatian-language sources (hr)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Toll bridges in Croatia",
+    "Transport in Split-Dalmatia County",
+    "Viaducts in Croatia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Croatia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2008-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.3031°, 17.1909°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 10,
+  "articleChars": 3860,
+  "articleTitle": "Rašćane Viaduct",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ra%C5%A1%C4%87ane_Viaduct",
+  "thumbnail": null,
+  "slug": "bridge-rascane-viaduct-q7299882",
+  "collectedAt": "2026-12-12T07:39:41.551Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-rascane-viaduct-q7299882.html",
+  "cite": "Rare Atlas. \"Rašćane Viaduct.\" Entry Q7299882, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/bridge-rascane-viaduct-q7299882.html. Sources: Wikidata Q7299882; Wikipedia, \"Rašćane Viaduct\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7299882",
+      "url": "https://www.wikidata.org/wiki/Q7299882",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rašćane Viaduct",
+      "url": "https://en.wikipedia.org/wiki/Ra%C5%A1%C4%87ane_Viaduct",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

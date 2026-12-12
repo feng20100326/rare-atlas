@@ -1,0 +1,64 @@
+{
+  "id": "church/Q129795",
+  "qid": "Q129795",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Westminster Hall and Burying Ground",
+  "titleZh": null,
+  "description": "graveyard and former church in Baltimore, Maryland",
+  "descriptionZh": null,
+  "extract": "Westminster Hall and Burying Ground is a graveyard and former church located at 519 West Fayette Street in Baltimore, Maryland, United States. It is currently part of the grounds of the University of Maryland's School of Law. It occupies the southeast corner of West Fayette and North Greene Street on the west side of downtown Baltimore. It sits across from the Baltimore VA hospital and is the burial site of Edgar Allan Poe (1809–1849) and several politicians and military officials. The complex was declared a national historic district in 1974.",
+  "categories": [
+    "1787 establishments in Maryland",
+    "All Wikipedia articles written in American English",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from July 2023",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2026",
+    "Baltimore National Heritage Area",
+    "Brick buildings and structures in Maryland",
+    "Buildings and structures completed in 1787",
+    "Cemeteries established in the 1780s"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Baltimore"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 50,
+  "articleChars": 19413,
+  "articleTitle": "Westminster Hall and Burying Ground",
+  "wikipedia": "https://en.wikipedia.org/wiki/Westminster_Hall_and_Burying_Ground",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/WestminsterChurch1857.jpg/330px-WestminsterChurch1857.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-westminster-hall-and-burying-ground-q129795",
+  "collectedAt": "2026-12-12T07:40:53.364Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-westminster-hall-and-burying-ground-q129795.html",
+  "cite": "Rare Atlas. \"Westminster Hall and Burying Ground.\" Entry Q129795, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/church-westminster-hall-and-burying-ground-q129795.html. Sources: Wikidata Q129795; Wikipedia, \"Westminster Hall and Burying Ground\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q129795",
+      "url": "https://www.wikidata.org/wiki/Q129795",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Westminster Hall and Burying Ground",
+      "url": "https://en.wikipedia.org/wiki/Westminster_Hall_and_Burying_Ground",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

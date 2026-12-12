@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q186800",
+  "qid": "Q186800",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Zeitschrift fuer die Alttestamentliche Wissenschaft",
+  "titleZh": "旧约圣经学术研究期刊",
+  "description": "academic journal",
+  "descriptionZh": "德国学术期刊",
+  "extract": "The Zeitschrift für die Alttestamentliche Wissenschaft (ZATW/ZAW) is an academic German journal established in 1881. It is concerned with theological, linguistic and historical criticism of the Hebrew Bible. Formerly, it represented a strictly Protestant point of view on the Old Testament. At the present time, it is more ecumenical, also representing Catholic and Jewish points of view.",
+  "categories": [
+    "1881 establishments in Germany",
+    "All stub articles",
+    "Articles with short description",
+    "Biannual journals",
+    "Biannual journals (infobox)",
+    "Biblical studies journals",
+    "Biblical studies stubs",
+    "Catholic theology and doctrine",
+    "Christianity studies journal stubs",
+    "De Gruyter academic journals",
+    "Jewish theology",
+    "Multilingual journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "De Gruyter"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0044-2526"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 70,
+  "articleChars": 2632,
+  "articleTitle": "Zeitschrift für die Alttestamentliche Wissenschaft",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zeitschrift_f%C3%BCr_die_Alttestamentliche_Wissenschaft",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e3/Zeitschrift_f%C3%BCr_die_Alttestamentliche_Wissenschaft.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-zeitschrift-fuer-die-alttestamentliche-wissenschaft-q186800",
+  "collectedAt": "2026-12-12T07:38:54.125Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-zeitschrift-fuer-die-alttestamentliche-wissenschaft-q186800.html",
+  "cite": "Rare Atlas. \"Zeitschrift fuer die Alttestamentliche Wissenschaft.\" Entry Q186800, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/journal-zeitschrift-fuer-die-alttestamentliche-wissenschaft-q186800.html. Sources: Wikidata Q186800; Wikipedia, \"Zeitschrift für die Alttestamentliche Wissenschaft\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q186800",
+      "url": "https://www.wikidata.org/wiki/Q186800",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zeitschrift für die Alttestamentliche Wissenschaft",
+      "url": "https://en.wikipedia.org/wiki/Zeitschrift_f%C3%BCr_die_Alttestamentliche_Wissenschaft",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

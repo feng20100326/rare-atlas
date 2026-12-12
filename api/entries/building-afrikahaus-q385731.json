@@ -1,0 +1,67 @@
+{
+  "id": "building/Q385731",
+  "qid": "Q385731",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Afrikahaus",
+  "titleZh": null,
+  "description": "building",
+  "descriptionZh": null,
+  "extract": "The Afrikahaus is an office building at Große Reichenstraße 27 in the German city of Hamburg. It was built in 1899 as the headquarters of the C. Woermann firm by the Hamburg architect Martin Haller and was given listed monument status in 1972.",
+  "categories": [
+    "1899 establishments in Germany",
+    "19th-century architecture in Germany",
+    "Articles with short description",
+    "Buildings and structures in Hamburg-Mitte",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Office buildings completed in 1899",
+    "Office buildings in Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hamburg-Mitte"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Hamburg-Altstadt"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 4357,
+  "articleTitle": "Afrikahaus (Hamburg)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Afrikahaus_(Hamburg)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hh-afrikahaus.jpg/330px-Hh-afrikahaus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-afrikahaus-q385731",
+  "collectedAt": "2026-12-12T07:40:12.373Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-afrikahaus-q385731.html",
+  "cite": "Rare Atlas. \"Afrikahaus.\" Entry Q385731, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/building-afrikahaus-q385731.html. Sources: Wikidata Q385731; Wikipedia, \"Afrikahaus (Hamburg)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q385731",
+      "url": "https://www.wikidata.org/wiki/Q385731",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Afrikahaus (Hamburg)",
+      "url": "https://en.wikipedia.org/wiki/Afrikahaus_(Hamburg)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

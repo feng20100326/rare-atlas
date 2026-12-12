@@ -1,0 +1,53 @@
+{
+  "id": "spacecraft/Q113148166",
+  "qid": "Q113148166",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "OV1-15",
+  "titleZh": null,
+  "description": "OV1-15, also referred to as Solar Perturbation of Atmospheric Density Experimental Satellite, was designed to study synoptically the fluctuations of atmospheric density, composition, and temperature as a function of solar magnetospheric disturbances.",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 1–15, launched 11 July 1968, was the first satellite to return long-term information on the density of the Earth's upper atmosphere. Part of the OV1 series of USAF satellites, using standardized designs and sent to orbit on decommissioned Atlas ICBMs to reduce development and launching costs, OV1-15 was launched via Atlas F side-by-side with OV1-16. Before its orbit decayed, causing the satellite to reenter on 8 November 1968, OV1-15 profoundly improved our knowledge of the upper atmosphere, proving that air density increased with solar activity rather than decreasing, as had been the prevailing theory to that time.",
+  "categories": [
+    "Articles with short description",
+    "Military satellites",
+    "Satellites of the United States Air Force",
+    "Short description is different from Wikidata",
+    "Spacecraft launched in 1968",
+    "Spacecraft which reentered in 1968"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 68,
+  "articleChars": 11412,
+  "articleTitle": "OV1-15",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV1-15",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/OV1-15.jpg/330px-OV1-15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-ov1-15-q113148166",
+  "collectedAt": "2026-12-12T07:41:37.484Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-ov1-15-q113148166.html",
+  "cite": "Rare Atlas. \"OV1-15.\" Entry Q113148166, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/spacecraft-ov1-15-q113148166.html. Sources: Wikidata Q113148166; Wikipedia, \"OV1-15\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q113148166",
+      "url": "https://www.wikidata.org/wiki/Q113148166",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "OV1-15",
+      "url": "https://en.wikipedia.org/wiki/OV1-15",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

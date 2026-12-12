@@ -1,0 +1,66 @@
+{
+  "id": "church/Q568131",
+  "qid": "Q568131",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Warnemünde Church",
+  "titleZh": null,
+  "description": "church building in Rostock, Mecklenburg-Vorpommern, Germany",
+  "descriptionZh": null,
+  "extract": "Warnemünde Church is a neogothic building in Warnemünde, which is a part of the hanseatic city of Rostock. Construction of the current brick building began in 1866 and the church was consecrated in 1871.\nThe church of Warnemünde stands for over one hundred years in the middle of the town and is the center of the Evangelical Lutheran congregation.\nFor the community along with many guests it is a place of rest and prayer. But it has also even given protection from flooding. \nThe maritime atmosphere is shown by the special votive ships inside.",
+  "categories": [
+    "19th-century Lutheran churches in Germany",
+    "All articles with unsourced statements",
+    "Articles with unsourced statements from April 2014",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Lutheran churches in Rostock",
+    "Pages using gadget WikiMiniAtlas",
+    "Tourist attractions in Rostock",
+    "Use dmy dates from December 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Warnemünde"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic Revival"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 10798,
+  "articleTitle": "Warnemünde Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Warnem%C3%BCnde_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Rostock_asv2018-05_img59_Warnemuende_Church.jpg/330px-Rostock_asv2018-05_img59_Warnemuende_Church.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-warnemunde-church-q568131",
+  "collectedAt": "2026-12-12T07:39:15.492Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-warnemunde-church-q568131.html",
+  "cite": "Rare Atlas. \"Warnemünde Church.\" Entry Q568131, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/church-warnemunde-church-q568131.html. Sources: Wikidata Q568131; Wikipedia, \"Warnemünde Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q568131",
+      "url": "https://www.wikidata.org/wiki/Q568131",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Warnemünde Church",
+      "url": "https://en.wikipedia.org/wiki/Warnem%C3%BCnde_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

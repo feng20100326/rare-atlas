@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7658545",
+  "qid": "Q7658545",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Swing Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Swing Bridge in Keeseville, New York over the Ausable River is not a swing bridge. It is a pedestrian suspension bridge that happens to swing, disconcertingly. It was designed and manufactured by the Berlin Iron Bridge Company in 1888 and it crosses from Clinton County, New York to Essex County, New York.",
+  "categories": [
+    "Adirondack Mountains, New York Registered Historic Place stubs",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Ausable River (New York)",
+    "Bridges completed in 1888",
+    "Bridges in Clinton County, New York",
+    "Bridges in Essex County, New York",
+    "Bridges on the National Register of Historic Places in New York (state)",
+    "Coordinates on Wikidata",
+    "National Register of Historic Places in Clinton County, New York"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New York"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "44.5036°, -73.4828°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 17,
+  "articleChars": 2691,
+  "articleTitle": "Swing Bridge (Keeseville, New York)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Swing_Bridge_(Keeseville,_New_York)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Keeseville_suspension_bridge.jpg/330px-Keeseville_suspension_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-swing-bridge-q7658545",
+  "collectedAt": "2026-12-12T07:39:47.567Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-swing-bridge-q7658545.html",
+  "cite": "Rare Atlas. \"Swing Bridge.\" Entry Q7658545, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/bridge-swing-bridge-q7658545.html. Sources: Wikidata Q7658545; Wikipedia, \"Swing Bridge (Keeseville, New York)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7658545",
+      "url": "https://www.wikidata.org/wiki/Q7658545",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Swing Bridge (Keeseville, New York)",
+      "url": "https://en.wikipedia.org/wiki/Swing_Bridge_(Keeseville,_New_York)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q914066",
+  "qid": "Q914066",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS City of Columbus",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "City of Columbus was an American passenger steamer built in 1878 by Delaware River Iron Ship Building and Engine Works, at Chester, Pennsylvania. Owned by Boston & Savannah Steamship Company, the steamer made regular runs from Boston, Massachusetts, to Savannah, Georgia. City of Columbus ran aground on Devil's Bridge off the Gay Head Cliffs in Aquinnah, Massachusetts, in the early hours of January 18, 1884, resulting in 103 deaths.",
+  "categories": [
+    "1878 ships",
+    "Aquinnah, Massachusetts",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Maritime incidents in January 1884",
+    "Martha's Vineyard",
+    "Pages using gadget WikiMiniAtlas",
+    "Passenger ships of the United States",
+    "Ships built by John Roach & Sons",
+    "Shipwrecks of the Massachusetts coast",
+    "Short description is different from Wikidata",
+    "Steamships of the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "shipwreck"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "John Roach & Sons"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 39,
+  "articleChars": 8713,
+  "articleTitle": "SS City of Columbus",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_City_of_Columbus",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/City-of-columbus2.jpg/330px-City-of-columbus2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ss-city-of-columbus-q914066",
+  "collectedAt": "2026-12-12T07:39:09.384Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-city-of-columbus-q914066.html",
+  "cite": "Rare Atlas. \"SS City of Columbus.\" Entry Q914066, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/ship-ss-city-of-columbus-q914066.html. Sources: Wikidata Q914066; Wikipedia, \"SS City of Columbus\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q914066",
+      "url": "https://www.wikidata.org/wiki/Q914066",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS City of Columbus",
+      "url": "https://en.wikipedia.org/wiki/SS_City_of_Columbus",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

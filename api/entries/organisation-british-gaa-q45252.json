@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q45252",
+  "qid": "Q45252",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "British GAA",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Gaelic Games Council of Britain (GGCB) is the national governing body for Gaelic games in England, Scotland and Wales, and is the only provincial Gaelic games council outside the island of Ireland. The council is made up of the British Provincial Council of the Gaelic Athletic Association, also known as Britain GAA, the British Provincial Council of the Ladies Gaelic Football Association, also known as Britain LGFA, and the British Board of the Camogie Association. The GGCB was recognised by the United Kingdom government as the official national governing body for Gaelic games in 2026.",
+  "categories": [
+    "1898 establishments in England",
+    "All Wikipedia articles written in Hiberno-English",
+    "Articles with short description",
+    "British GAA",
+    "CS1 errors: missing periodical",
+    "CS1 errors: numeric name",
+    "CS1 maint: numeric names: authors list",
+    "CS1 maint: url-status",
+    "Gaelic games governing bodies in the United Kingdom",
+    "Provincial councils of the Gaelic Athletic Association",
+    "Short description is different from Wikidata",
+    "Sports organizations established in 1898"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1898-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 96,
+  "articleChars": 190264,
+  "articleTitle": "Britain GAA",
+  "wikipedia": "https://en.wikipedia.org/wiki/Britain_GAA",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e3/Britain_gaa_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-british-gaa-q45252",
+  "collectedAt": "2026-12-12T07:41:50.404Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-british-gaa-q45252.html",
+  "cite": "Rare Atlas. \"British GAA.\" Entry Q45252, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/organisation-british-gaa-q45252.html. Sources: Wikidata Q45252; Wikipedia, \"Britain GAA\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q45252",
+      "url": "https://www.wikidata.org/wiki/Q45252",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Britain GAA",
+      "url": "https://en.wikipedia.org/wiki/Britain_GAA",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

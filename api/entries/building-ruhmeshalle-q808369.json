@@ -1,0 +1,64 @@
+{
+  "id": "building/Q808369",
+  "qid": "Q808369",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Ruhmeshalle",
+  "titleZh": null,
+  "description": "historic building in Wuppertal",
+  "descriptionZh": null,
+  "extract": "The Barmer Ruhmeshalle is a historic building in the Barmen district of the German town of Wuppertal, originally built as a hall of fame. It was officially known as the Kaiser Wilhelm- und Friedrich-Ruhmeshalle and later as the Haus der Jugend.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Buildings and structures in Wuppertal",
+    "CS1 French-language sources (fr)",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "North Rhine-Westphalia building and structure stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Wuppertal"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 8415,
+  "articleTitle": "Ruhmeshalle (Wuppertal)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ruhmeshalle_(Wuppertal)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Wuppertal_Ruhmeshalle_historisch_0002.jpg/330px-Wuppertal_Ruhmeshalle_historisch_0002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-ruhmeshalle-q808369",
+  "collectedAt": "2026-12-12T07:40:48.936Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-ruhmeshalle-q808369.html",
+  "cite": "Rare Atlas. \"Ruhmeshalle.\" Entry Q808369, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/building-ruhmeshalle-q808369.html. Sources: Wikidata Q808369; Wikipedia, \"Ruhmeshalle (Wuppertal)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q808369",
+      "url": "https://www.wikidata.org/wiki/Q808369",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ruhmeshalle (Wuppertal)",
+      "url": "https://en.wikipedia.org/wiki/Ruhmeshalle_(Wuppertal)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

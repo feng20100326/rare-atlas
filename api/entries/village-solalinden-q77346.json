@@ -1,0 +1,72 @@
+{
+  "id": "village/Q77346",
+  "qid": "Q77346",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Solalinden",
+  "titleZh": null,
+  "description": "village south-east of Munich, Bavaria, Germany",
+  "descriptionZh": null,
+  "extract": "Solalinden is a small village south-east of Munich, Germany. The village is a part of Putzbrunn Gemeinde, i.e. municipality.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from November 2026",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Upper Bavaria geography stubs",
+    "Villages in Bavaria"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Putzbrunn"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "348"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "48.0920°, 11.7070°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 953,
+  "articleTitle": "Solalinden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Solalinden",
+  "thumbnail": null,
+  "slug": "village-solalinden-q77346",
+  "collectedAt": "2026-12-12T07:38:41.078Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-solalinden-q77346.html",
+  "cite": "Rare Atlas. \"Solalinden.\" Entry Q77346, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/village-solalinden-q77346.html. Sources: Wikidata Q77346; Wikipedia, \"Solalinden\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q77346",
+      "url": "https://www.wikidata.org/wiki/Q77346",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Solalinden",
+      "url": "https://en.wikipedia.org/wiki/Solalinden",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

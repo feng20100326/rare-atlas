@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7296752",
+  "qid": "Q7296752",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ravine Bluffs Development",
+  "titleZh": null,
+  "description": "bridge in Glencoe, United States of America",
+  "descriptionZh": null,
+  "extract": "The Ravine Bluffs Development was commissioned in 1915 by Frank Lloyd Wright's attorney, Sherman Booth Jr. It is located in Glencoe, Illinois. Six houses, three poured concrete sculptures, and one bridge were built. Five of the houses were for rent when built. All 5 rental houses share the same basic floor plan as \"A Fireproof House for $5000\".",
+  "categories": [
+    "1915 establishments in Illinois",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Frank Lloyd Wright buildings",
+    "Glencoe, Illinois",
+    "Historic American Engineering Record in Illinois",
+    "Houses in Cook County, Illinois",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Residential buildings completed in 1915",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Glencoe"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "42.1444°, -87.7633°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 301,
+  "articleChars": 3310,
+  "articleTitle": "Ravine Bluffs Development",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ravine_Bluffs_Development",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Ravine_Bluffs_Development_Bridge%2C_cropped%2C_%28HAER%2C_ILL%2C_16-GLENC%2C_3-7%29.jpg/330px-Ravine_Bluffs_Development_Bridge%2C_cropped%2C_%28HAER%2C_ILL%2C_16-GLENC%2C_3-7%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ravine-bluffs-development-q7296752",
+  "collectedAt": "2026-12-12T07:38:20.606Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ravine-bluffs-development-q7296752.html",
+  "cite": "Rare Atlas. \"Ravine Bluffs Development.\" Entry Q7296752, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/bridge-ravine-bluffs-development-q7296752.html. Sources: Wikidata Q7296752; Wikipedia, \"Ravine Bluffs Development\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7296752",
+      "url": "https://www.wikidata.org/wiki/Q7296752",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ravine Bluffs Development",
+      "url": "https://en.wikipedia.org/wiki/Ravine_Bluffs_Development",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

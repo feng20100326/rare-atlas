@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7293391",
+  "qid": "Q7293391",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ranney Bridge",
+  "titleZh": null,
+  "description": "historic bridge over the Ausable River at Keene Valley, New York, United States",
+  "descriptionZh": null,
+  "extract": "Ranney Bridge is a historic Pratt Pony Truss Bridge over the Ausable River at Keene Valley in Essex County, New York. It was built in 1902 and was built by the Canton Iron Bridge Company. It was originally located at the hamlet of New Russia and moved to its present site about 1925. It is 15 feet, 9 inches wide and spans 59 feet, 9 inches at roughly 7 feet, 4 inches above water level.",
+  "categories": [
+    "1902 establishments in New York (state)",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Ausable River (New York)",
+    "Bridges completed in 1902",
+    "Bridges in Essex County, New York",
+    "Canton Bridge Company",
+    "Coordinates on Wikidata",
+    "Essex County, New York Registered Historic Place stubs",
+    "Metal bridges in the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New York"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "44.1819°, -73.7842°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 12,
+  "articleChars": 2816,
+  "articleTitle": "Ranney Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ranney_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ranney_Bridge%2C_Keene_Valley%2C_New_York.jpg/330px-Ranney_Bridge%2C_Keene_Valley%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ranney-bridge-q7293391",
+  "collectedAt": "2026-12-12T07:38:57.740Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ranney-bridge-q7293391.html",
+  "cite": "Rare Atlas. \"Ranney Bridge.\" Entry Q7293391, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/bridge-ranney-bridge-q7293391.html. Sources: Wikidata Q7293391; Wikipedia, \"Ranney Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7293391",
+      "url": "https://www.wikidata.org/wiki/Q7293391",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ranney Bridge",
+      "url": "https://en.wikipedia.org/wiki/Ranney_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

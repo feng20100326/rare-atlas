@@ -1,0 +1,61 @@
+{
+  "id": "ship/Q940219",
+  "qid": "Q940219",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French frigate Favorite",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "Favorite was a 44-gun Pallas-class frigate Favorita of the navy of the Kingdom of Italy. The Italians exchanged her to the French Navy for the three brigs Cyclope, Écureuil and Mercure.",
+  "categories": [
+    "1810 ships",
+    "Age of Sail frigates of France",
+    "Articles with French-language sources (fr)",
+    "Coordinates on Wikidata",
+    "Maritime incidents in 1811",
+    "Pages using gadget WikiMiniAtlas",
+    "Pallas-class frigates (1808)",
+    "Ships built at the Venetian Arsenal",
+    "Shipwrecks in the Adriatic Sea"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Genoa"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 60,
+  "articleChars": 3802,
+  "articleTitle": "French frigate Favorite (1810)",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_frigate_Favorite_(1810)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Battle_of_Lissa%2C_1811_RCIN_735160.a_%28cropped%29.jpg/330px-Battle_of_Lissa%2C_1811_RCIN_735160.a_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-french-frigate-favorite-q940219",
+  "collectedAt": "2026-12-12T07:39:45.930Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-favorite-q940219.html",
+  "cite": "Rare Atlas. \"French frigate Favorite.\" Entry Q940219, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-favorite-q940219.html. Sources: Wikidata Q940219; Wikipedia, \"French frigate Favorite (1810)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q940219",
+      "url": "https://www.wikidata.org/wiki/Q940219",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French frigate Favorite (1810)",
+      "url": "https://en.wikipedia.org/wiki/French_frigate_Favorite_(1810)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

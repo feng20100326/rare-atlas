@@ -1,0 +1,58 @@
+{
+  "id": "ship/Q5630236",
+  "qid": "Q5630236",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMAS Anaconda",
+  "titleZh": null,
+  "description": "auxiliary vessel operated by the Royal Australian Navy during the Second World War",
+  "descriptionZh": null,
+  "extract": "HMAS Anaconda was an auxiliary vessel operated by the Royal Australian Navy (RAN) during the Second World War. The 125 ft (38 m) wooden hulled ship was constructed at Glenorchy, Tasmania as one of 32 motor vessels originally intended for the Department of Commerce, but later allocated to the Australian Army. Launched on 4 October 1944 as Australian Army AV 1369 Lagunta, she was subsequently transferred to the RAN and commissioned on 23 May 1945, assigned to the Services Reconnaissance Department under the command of Lieutenant Charles Haultain. The ship briefly served a workshop and headquarters function in support of clandestine operations in waters around Borneo and the Moluccas during the last days of the conflict.",
+  "categories": [
+    "1944 ships",
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Australian naval ship stubs",
+    "Auxiliary ships of the Royal Australian Navy",
+    "Naval ships commissioned in 1945",
+    "Naval ships decommissioned in 1945",
+    "Ship infoboxes without an image",
+    "Ships built in Tasmania",
+    "Use Australian English from April 2018",
+    "Use dmy dates from December 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 7,
+  "articleChars": 4821,
+  "articleTitle": "HMAS Anaconda",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMAS_Anaconda",
+  "thumbnail": null,
+  "slug": "ship-hmas-anaconda-q5630236",
+  "collectedAt": "2026-12-12T07:39:05.336Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hmas-anaconda-q5630236.html",
+  "cite": "Rare Atlas. \"HMAS Anaconda.\" Entry Q5630236, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/ship-hmas-anaconda-q5630236.html. Sources: Wikidata Q5630236; Wikipedia, \"HMAS Anaconda\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5630236",
+      "url": "https://www.wikidata.org/wiki/Q5630236",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HMAS Anaconda",
+      "url": "https://en.wikipedia.org/wiki/HMAS_Anaconda",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q1150211",
+  "qid": "Q1150211",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Al-'Amal",
+  "titleZh": null,
+  "description": "Yemeni newspaper",
+  "descriptionZh": null,
+  "extract": "Al-'Amal was a weekly newspaper published in Aden from 1957. Al-'Amal was the organ of the Aden Trade Union Congress (ATUC). The newspaper was only allowed to print 1,500 copies weekly by the authorities. The newspaper carried the slogan 'Freedom, Bread and Peace'. After a year of existence, and had the same editor as al-Ba'ath. Al Amal was banned for having fomented dissent amongst workers.",
+  "categories": [
+    "1957 establishments in Asia",
+    "1957 establishments in the British Empire",
+    "20th-century establishments in the Colony of Aden",
+    "All stub articles",
+    "Arabic-language newspapers",
+    "Articles with short description",
+    "Defunct newspapers published in Yemen",
+    "Defunct weekly newspapers",
+    "Mass media in Aden",
+    "Newspapers established in 1957",
+    "Newspapers published in Asia stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1957-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Arabic"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 8,
+  "articleChars": 1952,
+  "articleTitle": "Al-'Amal (Aden)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Al-%27Amal_(Aden)",
+  "thumbnail": null,
+  "slug": "newspaper-al-amal-q1150211",
+  "collectedAt": "2026-12-12T07:40:59.447Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-al-amal-q1150211.html",
+  "cite": "Rare Atlas. \"Al-'Amal.\" Entry Q1150211, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/newspaper-al-amal-q1150211.html. Sources: Wikidata Q1150211; Wikipedia, \"Al-'Amal (Aden)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1150211",
+      "url": "https://www.wikidata.org/wiki/Q1150211",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Al-'Amal (Aden)",
+      "url": "https://en.wikipedia.org/wiki/Al-%27Amal_(Aden)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

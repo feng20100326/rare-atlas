@@ -1,0 +1,58 @@
+{
+  "id": "compound/Q3551919",
+  "qid": "Q3551919",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "unpentnilium",
+  "titleZh": "Upn",
+  "description": "hypothetical chemical element with the atomic number 150",
+  "descriptionZh": null,
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+    "Avoided double redirects",
+    "Hypothetical chemical elements",
+    "Printworthy redirects",
+    "Redirects connected to a Wikidata item",
+    "Redirects from subtopics",
+    "Redirects with possibilities"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "hypothetical chemical element"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "superactinide"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 61,
+  "articleChars": 232,
+  "articleTitle": "Unpentnilium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unpentnilium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-unpentnilium-q3551919",
+  "collectedAt": "2026-12-12T07:41:44.793Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/compound-unpentnilium-q3551919.html",
+  "cite": "Rare Atlas. \"unpentnilium.\" Entry Q3551919, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/compound-unpentnilium-q3551919.html. Sources: Wikidata Q3551919; Wikipedia, \"Unpentnilium\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3551919",
+      "url": "https://www.wikidata.org/wiki/Q3551919",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Unpentnilium",
+      "url": "https://en.wikipedia.org/wiki/Unpentnilium",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

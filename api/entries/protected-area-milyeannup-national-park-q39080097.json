@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q39080097",
+  "qid": "Q39080097",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Milyeannup National Park",
+  "titleZh": null,
+  "description": "national park in Western Australia",
+  "descriptionZh": null,
+  "extract": "Milyeannup National Park is a national park in the South West region of Western Australia, 309 km (192 mi) south of Perth. It is located in the Shire of Nannup, bordering the Hilliger National Park. The park is located in the Jarrah Forest bioregion.",
+  "categories": [
+    "2004 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "Jarrah Forest",
+    "National parks of Western Australia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 2004",
+    "Short description matches Wikidata",
+    "South West (Western Australia)"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Shire of Nannup"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2004-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-34.1400°, 115.6400°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "186.9790625"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 119,
+  "articleChars": 3602,
+  "articleTitle": "Milyeannup National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Milyeannup_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-milyeannup-national-park-q39080097",
+  "collectedAt": "2026-12-12T07:39:26.082Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-milyeannup-national-park-q39080097.html",
+  "cite": "Rare Atlas. \"Milyeannup National Park.\" Entry Q39080097, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/protected-area-milyeannup-national-park-q39080097.html. Sources: Wikidata Q39080097; Wikipedia, \"Milyeannup National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q39080097",
+      "url": "https://www.wikidata.org/wiki/Q39080097",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Milyeannup National Park",
+      "url": "https://en.wikipedia.org/wiki/Milyeannup_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

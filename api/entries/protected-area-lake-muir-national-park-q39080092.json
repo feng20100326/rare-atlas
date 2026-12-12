@@ -1,0 +1,77 @@
+{
+  "id": "protected-area/Q39080092",
+  "qid": "Q39080092",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Lake Muir National Park",
+  "titleZh": null,
+  "description": "national park in Western Australia",
+  "descriptionZh": null,
+  "extract": "Lake Muir National Park is a national park in Western Australia, located 290 kilometres (180 mi) south east of Perth to the south of Muir Highway in the Shire of Manjimup.",
+  "categories": [
+    "All Wikipedia articles written in Australian English",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "Jarrah Forest",
+    "National parks of Western Australia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "South West (Western Australia)",
+    "Use Australian English from September 2014",
+    "Use dmy dates from September 2014"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Western Australia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2004-12-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-34.5500°, 116.6700°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "96.362333984375"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 121,
+  "articleChars": 2908,
+  "articleTitle": "Lake Muir National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lake_Muir_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lakemuir.JPG/330px-Lakemuir.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-lake-muir-national-park-q39080092",
+  "collectedAt": "2026-12-12T07:38:35.547Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-lake-muir-national-park-q39080092.html",
+  "cite": "Rare Atlas. \"Lake Muir National Park.\" Entry Q39080092, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/protected-area-lake-muir-national-park-q39080092.html. Sources: Wikidata Q39080092; Wikipedia, \"Lake Muir National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q39080092",
+      "url": "https://www.wikidata.org/wiki/Q39080092",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lake Muir National Park",
+      "url": "https://en.wikipedia.org/wiki/Lake_Muir_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

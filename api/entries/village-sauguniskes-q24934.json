@@ -1,0 +1,73 @@
+{
+  "id": "village/Q24934",
+  "qid": "Q24934",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Saugūniškės",
+  "titleZh": null,
+  "description": "village in Vilnius district municipality, Vilnius County, Lithuania",
+  "descriptionZh": null,
+  "extract": "Saugūniškės is a village in Vilnius District Municipality, eastern Lithuania. According to the Lithuanian census of 2011, it has 8 inhabitants.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Lithuanian-language sources (lt)",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from Lithuanian Wikipedia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Villages in Vilnius County",
+    "Vilnius County geography stubs",
+    "Vilnius District Municipality"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Lithuania"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Vilnius District Municipality"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "8"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.8500°, 25.0781°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 136,
+  "articleChars": 3153,
+  "articleTitle": "Saugūniškės",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saug%C5%ABni%C5%A1k%C4%97s",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Sauguniskes.jpg/330px-Sauguniskes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-sauguniskes-q24934",
+  "collectedAt": "2026-12-12T07:40:14.350Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-sauguniskes-q24934.html",
+  "cite": "Rare Atlas. \"Saugūniškės.\" Entry Q24934, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/village-sauguniskes-q24934.html. Sources: Wikidata Q24934; Wikipedia, \"Saugūniškės\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q24934",
+      "url": "https://www.wikidata.org/wiki/Q24934",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Saugūniškės",
+      "url": "https://en.wikipedia.org/wiki/Saug%C5%ABni%C5%A1k%C4%97s",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

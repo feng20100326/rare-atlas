@@ -1,0 +1,54 @@
+{
+  "id": "organisation/Q195841",
+  "qid": "Q195841",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Huygens-Fokker Foundation",
+  "titleZh": null,
+  "description": "foundation",
+  "descriptionZh": null,
+  "extract": "The Huygens–Fokker Foundation is a \"centre for microtonal music\" founded on February 15, 1960, housed in the Muziekgebouw aan 't IJ, and named for Christiaan Huygens and Adriaan Fokker. The Foundation's library possesses a large archive of correspondence, scores, books, and other publications. The Foundation presents frequent concerts presenting contemporary, early, popular, and improvised microtonal music. They maintain contact with other organizations dedicated to microtonality including Tonalsoft, the Harry Partch Institute, the Logos Foundation, and individuals such as Kyle Gann. They published the journal Thirty-One and presented MicroFest Amsterdam 2011. They house the 31-tone Fokker organ with new MIDI-connections in the BAM Hall. The current director is Sander Germanus.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Dutch-language text",
+    "Christiaan Huygens",
+    "Microtonality",
+    "Music organisations based in the Netherlands",
+    "Music organization stubs",
+    "Organisations based in Amsterdam"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 72,
+  "articleChars": 1762,
+  "articleTitle": "Huygens–Fokker Foundation",
+  "wikipedia": "https://en.wikipedia.org/wiki/Huygens%E2%80%93Fokker_Foundation",
+  "thumbnail": null,
+  "slug": "organisation-huygens-fokker-foundation-q195841",
+  "collectedAt": "2026-12-12T07:40:16.888Z",
+  "day": "2026-12-12",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-huygens-fokker-foundation-q195841.html",
+  "cite": "Rare Atlas. \"Huygens-Fokker Foundation.\" Entry Q195841, published 2026-12-12. https://feng20100326.github.io/rare-atlas/entries/organisation-huygens-fokker-foundation-q195841.html. Sources: Wikidata Q195841; Wikipedia, \"Huygens–Fokker Foundation\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q195841",
+      "url": "https://www.wikidata.org/wiki/Q195841",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Huygens–Fokker Foundation",
+      "url": "https://en.wikipedia.org/wiki/Huygens%E2%80%93Fokker_Foundation",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
