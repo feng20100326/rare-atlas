@@ -1,0 +1,56 @@
+{
+  "id": "spacecraft/Q132454867",
+  "qid": "Q132454867",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "NanoMagSat",
+  "titleZh": null,
+  "description": "European satellite mission",
+  "descriptionZh": null,
+  "extract": "NanoMagSat is a future satellite constellation under development by the European Space Agency (ESA) for the study of Earth's magnetic field and ionosphere.",
+  "categories": [
+    "2027 in spaceflight",
+    "Articles with short description",
+    "CS1 maint: periodical has ISBN",
+    "CubeSats",
+    "Earth observation satellites of the European Space Agency",
+    "FutureEO",
+    "Proposed European Space Agency satellites",
+    "Satellite constellations",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 355,
+  "articleChars": 7254,
+  "articleTitle": "NanoMagSat",
+  "wikipedia": "https://en.wikipedia.org/wiki/NanoMagSat",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d2/ESA_FutureEO_NanoMagSat.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "spacecraft-nanomagsat-q132454867",
+  "collectedAt": "2026-12-13T08:02:39.184Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-nanomagsat-q132454867.html",
+  "cite": "Rare Atlas. \"NanoMagSat.\" Entry Q132454867, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/spacecraft-nanomagsat-q132454867.html. Sources: Wikidata Q132454867; Wikipedia, \"NanoMagSat\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q132454867",
+      "url": "https://www.wikidata.org/wiki/Q132454867",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "NanoMagSat",
+      "url": "https://en.wikipedia.org/wiki/NanoMagSat",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

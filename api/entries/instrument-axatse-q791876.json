@@ -1,0 +1,63 @@
+{
+  "id": "instrument/Q791876",
+  "qid": "Q791876",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "axatse",
+  "titleZh": null,
+  "description": "West African vessel-rattle idiophone",
+  "descriptionZh": null,
+  "extract": "The axatse( /ˈɑː.hɑː.tʃeɪˌ/ or /ˈɑː.hɑː.tseɪˌ/) is a West African rattle-like percussion instrument. The axatse is a traditional musical instrument made from a dried gourd, wrapped in a beaded net. The axatse originated in Ghana and was used by the Ga ethnic group, Togo, and in the Volta Region by the Ewe people. The axatse is closely related to the shekere of the Yoruba people and the ichaka of the Igbo people of southern Nigeria, though the axatse is usually made from a smaller gourd. Axatse usually has a hole on the bottom of the gourd, while Shekere usually has a hole on the top of the gourd, near the stem. These holes are made to remove the seeds and the water from the gourd. This action of removing seeds adds resonance to the gourd and stops the gourd from rotting. The Axatse is traditionally percussed between the hands and the upper leg.",
+  "categories": [
+    "African percussion instruments",
+    "All stub articles",
+    "Articles with short description",
+    "Ghana stubs",
+    "Ghanaian musical instruments",
+    "Gourd musical instruments",
+    "Idiophone instrument stubs",
+    "Idiophones",
+    "Music of Togo",
+    "Short description is different from Wikidata",
+    "West African musical instruments"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "vessel rattle"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 14,
+  "articleChars": 2957,
+  "articleTitle": "Axatse",
+  "wikipedia": "https://en.wikipedia.org/wiki/Axatse",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Axatse.JPG/330px-Axatse.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-axatse-q791876",
+  "collectedAt": "2026-12-13T08:04:45.808Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-axatse-q791876.html",
+  "cite": "Rare Atlas. \"axatse.\" Entry Q791876, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/instrument-axatse-q791876.html. Sources: Wikidata Q791876; Wikipedia, \"Axatse\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q791876",
+      "url": "https://www.wikidata.org/wiki/Q791876",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Axatse",
+      "url": "https://en.wikipedia.org/wiki/Axatse",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

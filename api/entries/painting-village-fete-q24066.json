@@ -1,0 +1,79 @@
+{
+  "id": "painting/Q24066",
+  "qid": "Q24066",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Village Fête",
+  "titleZh": null,
+  "description": "painting by Claude Lorrain",
+  "descriptionZh": null,
+  "extract": "Village Fête is an oil-on-canvas painting of a village fête by the French Baroque painter Claude Lorrain, painted in 1639 and given to Louis XIV in 1693 together with its companion Seaport at Sunset, by the landscape architect and gardener André Le Nôtre. It is now in the Louvre, in Paris.",
+  "categories": [
+    "1639 paintings",
+    "Articles incorporating a citation from the 1913 Catholic Encyclopedia with Wikisource reference",
+    "Articles with short description",
+    "Landscape paintings",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Claude Lorrain",
+    "Paintings in the Louvre by French artists",
+    "Paintings of horses",
+    "Short description matches Wikidata",
+    "Use dmy dates from May 2016",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Claude Lorrain"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1639-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "tree"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Room 909"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "INV 4714"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 284,
+  "articleChars": 5849,
+  "articleTitle": "Village Fête (Claude Lorrain)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Village_F%C3%AAte_(Claude_Lorrain)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/La_F%C3%AAte_villageoise_-_Claude_Gell%C3%A9e_dit_Le_Lorrain_-_Mus%C3%A9e_du_Louvre_Peintures_INV_4714_%3B_MR_1739.jpg/330px-La_F%C3%AAte_villageoise_-_Claude_Gell%C3%A9e_dit_Le_Lorrain_-_Mus%C3%A9e_du_Louvre_Peintures_INV_4714_%3B_MR_1739.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-village-fete-q24066",
+  "collectedAt": "2026-12-13T08:06:14.722Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-village-fete-q24066.html",
+  "cite": "Rare Atlas. \"Village Fête.\" Entry Q24066, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/painting-village-fete-q24066.html. Sources: Wikidata Q24066; Wikipedia, \"Village Fête (Claude Lorrain)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q24066",
+      "url": "https://www.wikidata.org/wiki/Q24066",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Village Fête (Claude Lorrain)",
+      "url": "https://en.wikipedia.org/wiki/Village_F%C3%AAte_(Claude_Lorrain)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

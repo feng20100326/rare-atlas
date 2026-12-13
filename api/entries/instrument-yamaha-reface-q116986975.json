@@ -1,0 +1,57 @@
+{
+  "id": "instrument/Q116986975",
+  "qid": "Q116986975",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Yamaha Reface",
+  "titleZh": null,
+  "description": "series of four synthesisers",
+  "descriptionZh": null,
+  "extract": "Yamaha Reface is a series of four retro style synthesizers manufactured by the Yamaha Corporation. Released in the summer of 2015, the series serve as a tribute to Yamaha's notable past synthesizer and keyboard products.",
+  "categories": [
+    "2015 in music",
+    "Articles with short description",
+    "Electronic musical instruments",
+    "Short description is different from Wikidata",
+    "Yamaha synthesizers"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "synthesizer"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 74,
+  "articleChars": 10100,
+  "articleTitle": "Yamaha Reface",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yamaha_Reface",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Yamaha_Reface_Series_-_Reface_CP_digital_electric_piano_%28SCM_synthesis%29%2C_Reface_YC_digital_combo_organ_%28Organ_Flutes_synthesis%29_-_2016_NAMM_Show_%282016-01-24_18.50.06_by_Pete_Brown%29.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-yamaha-reface-q116986975",
+  "collectedAt": "2026-12-13T08:04:06.328Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-yamaha-reface-q116986975.html",
+  "cite": "Rare Atlas. \"Yamaha Reface.\" Entry Q116986975, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/instrument-yamaha-reface-q116986975.html. Sources: Wikidata Q116986975; Wikipedia, \"Yamaha Reface\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q116986975",
+      "url": "https://www.wikidata.org/wiki/Q116986975",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Yamaha Reface",
+      "url": "https://en.wikipedia.org/wiki/Yamaha_Reface",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q220332",
+  "qid": "Q220332",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Swiss Association of Scientific Zoos",
+  "titleZh": null,
+  "description": "Swiss zoological association",
+  "descriptionZh": null,
+  "extract": "The Swiss Association of Scientific Zoos, or zooschweiz/zoosuisse, is the zoological association responsible for the operation of zoos in Switzerland.",
+  "categories": [
+    "All stub articles",
+    "Articles containing French-language text",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Scientific organization stubs",
+    "Short description matches Wikidata",
+    "Zoo associations"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "International Union for Conservation of Nature"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 6,
+  "articleChars": 2808,
+  "articleTitle": "Swiss Association of Scientific Zoos",
+  "wikipedia": "https://en.wikipedia.org/wiki/Swiss_Association_of_Scientific_Zoos",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e4/ZooSchweiz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-swiss-association-of-scientific-zoos-q220332",
+  "collectedAt": "2026-12-13T08:05:55.996Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-swiss-association-of-scientific-zoos-q220332.html",
+  "cite": "Rare Atlas. \"Swiss Association of Scientific Zoos.\" Entry Q220332, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/organisation-swiss-association-of-scientific-zoos-q220332.html. Sources: Wikidata Q220332; Wikipedia, \"Swiss Association of Scientific Zoos\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q220332",
+      "url": "https://www.wikidata.org/wiki/Q220332",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Swiss Association of Scientific Zoos",
+      "url": "https://en.wikipedia.org/wiki/Swiss_Association_of_Scientific_Zoos",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

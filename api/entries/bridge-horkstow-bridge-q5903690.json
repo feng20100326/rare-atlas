@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q5903690",
+  "qid": "Q5903690",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Horkstow Bridge",
+  "titleZh": null,
+  "description": "listed bridge in Horkstow",
+  "descriptionZh": null,
+  "extract": "Horkstow Bridge is a suspension bridge that spans the New River Ancholme near the village of Horkstow in North Lincolnshire. It was designed by Sir John Rennie as part of the River Ancholme Drainage Scheme, completed in 1836, and is a Grade II* listed building.",
+  "categories": [
+    "Articles with short description",
+    "Bridges completed in 1836",
+    "Bridges in Lincolnshire",
+    "CS1 maint: multiple names: authors list",
+    "Coordinates on Wikidata",
+    "Grade II* listed bridges in England",
+    "Grade II* listed buildings in North Lincolnshire",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Suspension bridges in England",
+    "Use dmy dates from December 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Horkstow"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "53.6585°, -0.5280°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 22,
+  "articleChars": 10804,
+  "articleTitle": "Horkstow Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Horkstow_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Horkstow_suspension_bridge.jpg/330px-Horkstow_suspension_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-horkstow-bridge-q5903690",
+  "collectedAt": "2026-12-13T08:03:03.998Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-horkstow-bridge-q5903690.html",
+  "cite": "Rare Atlas. \"Horkstow Bridge.\" Entry Q5903690, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/bridge-horkstow-bridge-q5903690.html. Sources: Wikidata Q5903690; Wikipedia, \"Horkstow Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5903690",
+      "url": "https://www.wikidata.org/wiki/Q5903690",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Horkstow Bridge",
+      "url": "https://en.wikipedia.org/wiki/Horkstow_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

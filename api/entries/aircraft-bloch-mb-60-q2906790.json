@@ -1,0 +1,58 @@
+{
+  "id": "aircraft/Q2906790",
+  "qid": "Q2906790",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Bloch MB.60",
+  "titleZh": null,
+  "description": "French mailplane",
+  "descriptionZh": null,
+  "extract": "The Bloch MB.60, initially known as the MB.VI, was a tri-motor mailplane designed and built in France from 1930 to 1931 to an order for an aircraft suitable for use as a postal, commercial or medical transport.",
+  "categories": [
+    "Aircraft first flown in 1930",
+    "Articles with short description",
+    "Bloch aircraft",
+    "CS1 French-language sources (fr)",
+    "Short description is different from Wikidata",
+    "Three-engined aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Bloch"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 31,
+  "articleChars": 7735,
+  "articleTitle": "Bloch MB.60",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bloch_MB.60",
+  "thumbnail": null,
+  "slug": "aircraft-bloch-mb-60-q2906790",
+  "collectedAt": "2026-12-13T08:04:43.815Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-bloch-mb-60-q2906790.html",
+  "cite": "Rare Atlas. \"Bloch MB.60.\" Entry Q2906790, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/aircraft-bloch-mb-60-q2906790.html. Sources: Wikidata Q2906790; Wikipedia, \"Bloch MB.60\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2906790",
+      "url": "https://www.wikidata.org/wiki/Q2906790",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bloch MB.60",
+      "url": "https://en.wikipedia.org/wiki/Bloch_MB.60",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

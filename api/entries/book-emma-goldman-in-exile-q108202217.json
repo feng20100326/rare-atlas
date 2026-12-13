@@ -1,0 +1,59 @@
+{
+  "id": "book/Q108202217",
+  "qid": "Q108202217",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Emma Goldman in Exile",
+  "titleZh": null,
+  "description": "1989 biography by Alice Wexler",
+  "descriptionZh": null,
+  "extract": "Emma Goldman in Exile: From the Russian Revolution to the Spanish Civil War is a 1989 biography of Emma Goldman by historian Alice Wexler. It is a sequel to Emma Goldman in America (1984), which covers Goldman's first five decades.",
+  "categories": [
+    "1989 English-language non-fiction books",
+    "1989 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Anarchism book stubs",
+    "Articles with short description",
+    "Beacon Press books",
+    "Biographies of Emma Goldman",
+    "Politician book stubs",
+    "Short description matches Wikidata",
+    "Use American English from August 2021",
+    "Use mdy dates from August 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Alice Wexler"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 3245,
+  "articleTitle": "Emma Goldman in Exile",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emma_Goldman_in_Exile",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fd/Emma_Goldman_in_Exile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-emma-goldman-in-exile-q108202217",
+  "collectedAt": "2026-12-13T08:03:33.518Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-emma-goldman-in-exile-q108202217.html",
+  "cite": "Rare Atlas. \"Emma Goldman in Exile.\" Entry Q108202217, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/book-emma-goldman-in-exile-q108202217.html. Sources: Wikidata Q108202217; Wikipedia, \"Emma Goldman in Exile\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108202217",
+      "url": "https://www.wikidata.org/wiki/Q108202217",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Emma Goldman in Exile",
+      "url": "https://en.wikipedia.org/wiki/Emma_Goldman_in_Exile",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

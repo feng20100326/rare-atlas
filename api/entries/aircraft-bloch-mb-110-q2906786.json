@@ -1,0 +1,58 @@
+{
+  "id": "aircraft/Q2906786",
+  "qid": "Q2906786",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Bloch MB.110",
+  "titleZh": null,
+  "description": "1930s French aircraft",
+  "descriptionZh": null,
+  "extract": "The Bloch MB.110 was a mailplane designed and built in France in the early 1930s. It was a high-wing monoplane of all-metal construction.",
+  "categories": [
+    "Aircraft first flown in 1933",
+    "Articles with short description",
+    "Bloch aircraft",
+    "High-wing aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Bloch"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 28,
+  "articleChars": 3976,
+  "articleTitle": "Bloch MB.110",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bloch_MB.110",
+  "thumbnail": null,
+  "slug": "aircraft-bloch-mb-110-q2906786",
+  "collectedAt": "2026-12-13T08:04:20.243Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-bloch-mb-110-q2906786.html",
+  "cite": "Rare Atlas. \"Bloch MB.110.\" Entry Q2906786, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/aircraft-bloch-mb-110-q2906786.html. Sources: Wikidata Q2906786; Wikipedia, \"Bloch MB.110\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2906786",
+      "url": "https://www.wikidata.org/wiki/Q2906786",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bloch MB.110",
+      "url": "https://en.wikipedia.org/wiki/Bloch_MB.110",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

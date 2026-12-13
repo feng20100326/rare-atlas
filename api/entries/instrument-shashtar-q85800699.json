@@ -1,0 +1,57 @@
+{
+  "id": "instrument/Q85800699",
+  "qid": "Q85800699",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Shashtar",
+  "titleZh": null,
+  "description": "musical instrument",
+  "descriptionZh": null,
+  "extract": "The Shashtar, Sheshtar or Shashtay is a stringed musical instrument of the lute family. It was mentioned historically by Evliya Çelebi and Abd al-Qadir Maraghi. It is or was played in Iran/Persia, Afghanistan, Azerbaijan and elsewhere. It may have been developed during the Safavid era from the tambur. Like the tambur, it has a floating bridge and a wooden soundboard. The 6 gut strings were in 3 double courses, and thus it may be a forerunner of the Tar.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Iranian inventions",
+    "Lute stubs",
+    "Lutes",
+    "Necked bowl lutes",
+    "Short description matches Wikidata",
+    "String instruments",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 4705,
+  "articleTitle": "Shashtar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shashtar",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Shashtar_crop.jpg/330px-Shashtar_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-shashtar-q85800699",
+  "collectedAt": "2026-12-13T08:04:47.630Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-shashtar-q85800699.html",
+  "cite": "Rare Atlas. \"Shashtar.\" Entry Q85800699, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/instrument-shashtar-q85800699.html. Sources: Wikidata Q85800699; Wikipedia, \"Shashtar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q85800699",
+      "url": "https://www.wikidata.org/wiki/Q85800699",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Shashtar",
+      "url": "https://en.wikipedia.org/wiki/Shashtar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

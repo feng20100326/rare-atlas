@@ -1,0 +1,59 @@
+{
+  "id": "book/Q108101963",
+  "qid": "Q108101963",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Tout est possible!",
+  "titleZh": null,
+  "description": "1974 book",
+  "descriptionZh": null,
+  "extract": "Tout est possible! Les gauchistes français 1929–1944 is a 1974 history book of French leftism by Jean Rabaut.",
+  "categories": [
+    "1974 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Books about labor history",
+    "European history book stubs",
+    "French-language non-fiction books",
+    "French history stubs",
+    "French non-fiction books",
+    "History books about France",
+    "Labor stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Jean Rabaut"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 2095,
+  "articleTitle": "Tout est possible!",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tout_est_possible!",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/6f/Tout_est_possible%21.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-tout-est-possible-q108101963",
+  "collectedAt": "2026-12-13T08:03:29.168Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-tout-est-possible-q108101963.html",
+  "cite": "Rare Atlas. \"Tout est possible!.\" Entry Q108101963, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/book-tout-est-possible-q108101963.html. Sources: Wikidata Q108101963; Wikipedia, \"Tout est possible!\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108101963",
+      "url": "https://www.wikidata.org/wiki/Q108101963",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tout est possible!",
+      "url": "https://en.wikipedia.org/wiki/Tout_est_possible!",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

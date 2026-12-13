@@ -1,0 +1,66 @@
+{
+  "id": "instrument/Q6441836",
+  "qid": "Q6441836",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "nakkare",
+  "titleZh": null,
+  "description": "musical instrument",
+  "descriptionZh": null,
+  "extract": "Kudüm is one of the most fundamental rhythm instruments in classical Turkish music. The person playing it is called kudümzen. It is grouped with the ney, rebap, and halile as one of the four main instruments in Mevlevi music. It consists of a pair of small, hemispherical drums. Traditionally kudüm was played in religious ceremonies; in a secular context, like in mehter music, its slightly bigger cousin nakkare is played.",
+  "categories": [
+    "Articles with short description",
+    "Asian percussion instruments",
+    "Drums",
+    "Instruments of Ottoman music",
+    "Instruments of Turkish makam music",
+    "Kettledrums",
+    "Short description matches Wikidata",
+    "Turkish musical instruments",
+    "Turkish words and phrases"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "Membranophone"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Turkey"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 56,
+  "articleChars": 2936,
+  "articleTitle": "Kudüm",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kud%C3%BCm",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Kud%C3%BCm.jpg/330px-Kud%C3%BCm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-nakkare-q6441836",
+  "collectedAt": "2026-12-13T08:04:25.128Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-nakkare-q6441836.html",
+  "cite": "Rare Atlas. \"nakkare.\" Entry Q6441836, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/instrument-nakkare-q6441836.html. Sources: Wikidata Q6441836; Wikipedia, \"Kudüm\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6441836",
+      "url": "https://www.wikidata.org/wiki/Q6441836",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kudüm",
+      "url": "https://en.wikipedia.org/wiki/Kud%C3%BCm",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

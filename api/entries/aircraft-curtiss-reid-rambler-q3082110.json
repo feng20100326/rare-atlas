@@ -1,0 +1,53 @@
+{
+  "id": "aircraft/Q3082110",
+  "qid": "Q3082110",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Curtiss-Reid Rambler",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Reid Rambler, later known under the Curtiss-Reid brand after Reid was purchased by Curtiss, was a biplane trainer/sport aircraft built in Canada in the early 1930s and used in small numbers as a trainer aircraft by the Royal Canadian Air Force.",
+  "categories": [
+    "1920s Canadian sport aircraft",
+    "Aircraft first flown in 1928",
+    "Commons category link is on Wikidata",
+    "Curtiss-Reid aircraft",
+    "Sesquiplanes",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 148,
+  "articleChars": 7080,
+  "articleTitle": "Curtiss-Reid Rambler",
+  "wikipedia": "https://en.wikipedia.org/wiki/Curtiss-Reid_Rambler",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Curtiss-Reid_Rambler.jpg/330px-Curtiss-Reid_Rambler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-curtiss-reid-rambler-q3082110",
+  "collectedAt": "2026-12-13T08:04:17.362Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-curtiss-reid-rambler-q3082110.html",
+  "cite": "Rare Atlas. \"Curtiss-Reid Rambler.\" Entry Q3082110, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/aircraft-curtiss-reid-rambler-q3082110.html. Sources: Wikidata Q3082110; Wikipedia, \"Curtiss-Reid Rambler\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3082110",
+      "url": "https://www.wikidata.org/wiki/Q3082110",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Curtiss-Reid Rambler",
+      "url": "https://en.wikipedia.org/wiki/Curtiss-Reid_Rambler",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

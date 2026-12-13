@@ -1,0 +1,65 @@
+{
+  "id": "newspaper/Q3028027",
+  "qid": "Q3028027",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Dimanche-Matin",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "\nDimanche-Matin was a Québec Sunday newspaper published in Montreal between 1954 and 1985. For many years, it was the only Sunday newspaper published anywhere in Canada.",
+  "categories": [
+    "Canadian tabloids",
+    "Defunct newspapers published in Quebec",
+    "Defunct weekly newspapers",
+    "French-language newspapers published in Quebec",
+    "Newspapers disestablished in 1985",
+    "Newspapers established in 1954",
+    "Newspapers published in Montreal",
+    "Sunday newspapers"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Quebec"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1954-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 4130,
+  "articleTitle": "Dimanche-Matin",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dimanche-Matin",
+  "thumbnail": null,
+  "slug": "newspaper-dimanche-matin-q3028027",
+  "collectedAt": "2026-12-13T08:04:33.271Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-dimanche-matin-q3028027.html",
+  "cite": "Rare Atlas. \"Dimanche-Matin.\" Entry Q3028027, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/newspaper-dimanche-matin-q3028027.html. Sources: Wikidata Q3028027; Wikipedia, \"Dimanche-Matin\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3028027",
+      "url": "https://www.wikidata.org/wiki/Q3028027",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dimanche-Matin",
+      "url": "https://en.wikipedia.org/wiki/Dimanche-Matin",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q3625",
+  "qid": "Q3625",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Cudmore National Park",
+  "titleZh": null,
+  "description": "national park in Central West Queensland, Australia",
+  "descriptionZh": null,
+  "extract": "Cudmore is a national park in Central West Queensland, Australia, 844 km northwest of Brisbane. The terrain of the park has an elevation of 398 metres.",
+  "categories": [
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Central West Queensland",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Queensland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1998",
+    "Queensland protected area stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2011-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-22.9409°, 146.2939°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "204"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 266,
+  "articleChars": 2322,
+  "articleTitle": "Cudmore National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cudmore_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-cudmore-national-park-q3625",
+  "collectedAt": "2026-12-13T08:05:08.768Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-cudmore-national-park-q3625.html",
+  "cite": "Rare Atlas. \"Cudmore National Park.\" Entry Q3625, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/protected-area-cudmore-national-park-q3625.html. Sources: Wikidata Q3625; Wikipedia, \"Cudmore National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3625",
+      "url": "https://www.wikidata.org/wiki/Q3625",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cudmore National Park",
+      "url": "https://en.wikipedia.org/wiki/Cudmore_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

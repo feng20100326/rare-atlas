@@ -1,0 +1,65 @@
+{
+  "id": "mountain/Q116622",
+  "qid": "Q116622",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Mullach Coire a' Chuir",
+  "titleZh": null,
+  "description": "mountain in Argyll and Bute, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "\nMullach Coire a' Chuir is a 639 metres (2,096 ft) rugged mountain in Argyll, Scotland and forms part of the well known Arrochar Alps range. It lies to the west of Glen Goil and is visible from Lochgoilhead.",
+  "categories": [
+    "All stub articles",
+    "Argyll and Bute geography stubs",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Mountains and hills of Argyll and Bute",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Use dmy dates from December 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Argyll and Bute"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "56.1881°, -4.9478°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 684,
+  "articleTitle": "Mullach Coire a' Chuir",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mullach_Coire_a%27_Chuir",
+  "thumbnail": null,
+  "slug": "mountain-mullach-coire-a-chuir-q116622",
+  "collectedAt": "2026-12-13T08:05:43.584Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-mullach-coire-a-chuir-q116622.html",
+  "cite": "Rare Atlas. \"Mullach Coire a' Chuir.\" Entry Q116622, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/mountain-mullach-coire-a-chuir-q116622.html. Sources: Wikidata Q116622; Wikipedia, \"Mullach Coire a' Chuir\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q116622",
+      "url": "https://www.wikidata.org/wiki/Q116622",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mullach Coire a' Chuir",
+      "url": "https://en.wikipedia.org/wiki/Mullach_Coire_a%27_Chuir",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

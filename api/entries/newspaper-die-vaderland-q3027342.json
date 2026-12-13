@@ -1,0 +1,62 @@
+{
+  "id": "newspaper/Q3027342",
+  "qid": "Q3027342",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Die Vaderland",
+  "titleZh": null,
+  "description": "Afrikaans afternoon newspaper in Johannesburg from 1936 to 1988",
+  "descriptionZh": null,
+  "extract": "Die Vaderland also known as Ons Vaderland was an Afrikaans afternoon newspaper in Johannesburg from 1936 to 1988.",
+  "categories": [
+    "1936 establishments in South Africa",
+    "Afrikaans-language newspapers",
+    "Afrikaner culture in Johannesburg",
+    "Afrikaner nationalism",
+    "All stub articles",
+    "Articles with short description",
+    "Newspapers published in South Africa stubs",
+    "Propaganda in South Africa",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1936-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Afrikaans"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 10,
+  "articleChars": 4222,
+  "articleTitle": "Die Vaderland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Die_Vaderland",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ons_Vaderland_eerste_buiteblad.jpg/330px-Ons_Vaderland_eerste_buiteblad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-die-vaderland-q3027342",
+  "collectedAt": "2026-12-13T08:04:31.619Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-die-vaderland-q3027342.html",
+  "cite": "Rare Atlas. \"Die Vaderland.\" Entry Q3027342, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/newspaper-die-vaderland-q3027342.html. Sources: Wikidata Q3027342; Wikipedia, \"Die Vaderland\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3027342",
+      "url": "https://www.wikidata.org/wiki/Q3027342",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Die Vaderland",
+      "url": "https://en.wikipedia.org/wiki/Die_Vaderland",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

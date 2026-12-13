@@ -1,0 +1,62 @@
+{
+  "id": "organisation/Q973551",
+  "qid": "Q973551",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Protest Warrior",
+  "titleZh": null,
+  "description": "political activist group",
+  "descriptionZh": null,
+  "extract": "Beginning in late 2002 and continuing after the 2003 invasion of Iraq, large-scale protests against the Iraq War were held in many cities worldwide, often coordinated to occur simultaneously around the world. After the biggest series of demonstrations, on February 15, 2003, New York Times writer Patrick Tyler claimed that they showed that there were two superpowers on the planet: the United States and worldwide public opinion.",
+  "categories": [
+    "2003 establishments in Texas",
+    "American organizations established in 2003",
+    "Conservative political advocacy groups in the United States",
+    "Defunct political organizations of the United States",
+    "Organizations based in Texas",
+    "Political Internet forums",
+    "Political repression in the United States",
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects to sections"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2003-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 146,
+  "articleChars": 468,
+  "articleTitle": "Protest Warrior",
+  "wikipedia": "https://en.wikipedia.org/wiki/Protest_Warrior",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/J27_Anti-War_Demonstration_-06-_%2850970603418%29.png/330px-J27_Anti-War_Demonstration_-06-_%2850970603418%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-protest-warrior-q973551",
+  "collectedAt": "2026-12-13T08:06:02.082Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-protest-warrior-q973551.html",
+  "cite": "Rare Atlas. \"Protest Warrior.\" Entry Q973551, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/organisation-protest-warrior-q973551.html. Sources: Wikidata Q973551; Wikipedia, \"Protest Warrior\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q973551",
+      "url": "https://www.wikidata.org/wiki/Q973551",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Protest Warrior",
+      "url": "https://en.wikipedia.org/wiki/Protest_Warrior",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

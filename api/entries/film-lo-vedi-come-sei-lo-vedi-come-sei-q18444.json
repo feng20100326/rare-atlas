@@ -1,0 +1,74 @@
+{
+  "id": "film/Q18444",
+  "qid": "Q18444",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Lo vedi come sei... lo vedi come sei?",
+  "titleZh": null,
+  "description": "1939 film by Mario Mattoli",
+  "descriptionZh": null,
+  "extract": "Lo vedi come sei... lo vedi come sei? is a 1939 Italian \"white-telephones\" comedy film directed by Mario Mattoli and starring Erminio Macario. The film's sets were designed by the art director Cinecittà Studios.",
+  "categories": [
+    "1930s Italian comedy film stubs",
+    "1939 Italian-language films",
+    "1939 Italian films",
+    "1939 comedy films",
+    "1939 films",
+    "All stub articles",
+    "Articles with short description",
+    "Films directed by Mario Mattoli",
+    "Films shot at Cinecittà Studios",
+    "Italian-language comedy films",
+    "Italian black-and-white films",
+    "Italian comedy films"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Mario Mattoli"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1939-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Carlo Micheluzzi"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "75"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 107,
+  "articleChars": 2353,
+  "articleTitle": "Lo vedi come sei... lo vedi come sei?",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lo_vedi_come_sei..._lo_vedi_come_sei%3F",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Lo_vedi_come_sei_%28film_1939%29_-_Macario_e_Greta_Gonda.jpg/330px-Lo_vedi_come_sei_%28film_1939%29_-_Macario_e_Greta_Gonda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "film-lo-vedi-come-sei-lo-vedi-come-sei-q18444",
+  "collectedAt": "2026-12-13T08:06:11.107Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-lo-vedi-come-sei-lo-vedi-come-sei-q18444.html",
+  "cite": "Rare Atlas. \"Lo vedi come sei... lo vedi come sei?.\" Entry Q18444, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/film-lo-vedi-come-sei-lo-vedi-come-sei-q18444.html. Sources: Wikidata Q18444; Wikipedia, \"Lo vedi come sei... lo vedi come sei?\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q18444",
+      "url": "https://www.wikidata.org/wiki/Q18444",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lo vedi come sei... lo vedi come sei?",
+      "url": "https://en.wikipedia.org/wiki/Lo_vedi_come_sei..._lo_vedi_come_sei%3F",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

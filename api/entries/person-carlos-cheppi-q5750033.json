@@ -1,0 +1,73 @@
+{
+  "id": "person/Q5750033",
+  "qid": "Q5750033",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Carlos Cheppi",
+  "titleZh": null,
+  "description": "Argentine diplomat",
+  "descriptionZh": null,
+  "extract": "Carlos Alberto Cheppi is an Argentine politician who served as Argentina's ambassador to Venezuela.",
+  "categories": [
+    "1955 births",
+    "All stub articles",
+    "Ambassadors of Argentina to Venezuela",
+    "Argentine politician stubs",
+    "Articles with short description",
+    "CS1 Spanish-language sources (es)",
+    "Living people",
+    "Ministers of agriculture of Argentina",
+    "National University of Mar del Plata alumni",
+    "People from Mar del Plata",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1955-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Mar del Plata"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Argentina"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 2460,
+  "articleTitle": "Carlos Cheppi",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carlos_Cheppi",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cheppi.jpg/330px-Cheppi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-carlos-cheppi-q5750033",
+  "collectedAt": "2026-12-13T08:03:26.566Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-carlos-cheppi-q5750033.html",
+  "cite": "Rare Atlas. \"Carlos Cheppi.\" Entry Q5750033, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/person-carlos-cheppi-q5750033.html. Sources: Wikidata Q5750033; Wikipedia, \"Carlos Cheppi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5750033",
+      "url": "https://www.wikidata.org/wiki/Q5750033",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Carlos Cheppi",
+      "url": "https://en.wikipedia.org/wiki/Carlos_Cheppi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

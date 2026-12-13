@@ -1,0 +1,74 @@
+{
+  "id": "organisation/Q8340",
+  "qid": "Q8340",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Matte World Digital",
+  "titleZh": null,
+  "description": "former visual effects company",
+  "descriptionZh": null,
+  "extract": "Matte World Digital was a visual effects company founded by Craig Barron, Michael Pangrazio and Krystyna Demkowicz, based in Novato, California that specialized in realistic matte painting effects and digital environments for feature films, television, electronic games and IMAX large-format productions. The company closed in 2012 after 24 years of service in the entertainment industry.",
+  "categories": [
+    "1988 establishments in California",
+    "2012 disestablishments in California",
+    "Articles with short description",
+    "Best Visual Effects Academy Award winners",
+    "Cinema of the San Francisco Bay Area",
+    "Computer animation",
+    "Defunct companies based in the San Francisco Bay Area",
+    "Deprecated archive template links",
+    "Entertainment companies disestablished in 2012",
+    "Entertainment companies established in 1988",
+    "Novato, California",
+    "Official website different in Wikidata and Wikipedia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1988-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Novato"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Craig Barron"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 30,
+  "articleChars": 12115,
+  "articleTitle": "Matte World Digital",
+  "wikipedia": "https://en.wikipedia.org/wiki/Matte_World_Digital",
+  "thumbnail": null,
+  "slug": "organisation-matte-world-digital-q8340",
+  "collectedAt": "2026-12-13T08:06:04.699Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-matte-world-digital-q8340.html",
+  "cite": "Rare Atlas. \"Matte World Digital.\" Entry Q8340, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/organisation-matte-world-digital-q8340.html. Sources: Wikidata Q8340; Wikipedia, \"Matte World Digital\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q8340",
+      "url": "https://www.wikidata.org/wiki/Q8340",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Matte World Digital",
+      "url": "https://en.wikipedia.org/wiki/Matte_World_Digital",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

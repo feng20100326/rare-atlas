@@ -1,0 +1,60 @@
+{
+  "id": "building/Q1592185",
+  "qid": "Q1592185",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Berlin School of Library and Information Science",
+  "titleZh": null,
+  "description": "institute",
+  "descriptionZh": null,
+  "extract": "The Berlin School of Library and Information Science at Humboldt Universität zu Berlin offers study programmes at three levels: bachelors, masters, and doctoral. It is the only institute in Germany with a doctoral programme and the right to award doctorates. Research methods are also an integral part of the pre-doctoral curriculum.",
+  "categories": [
+    "Cremer & Wolffenstein",
+    "Humboldt University of Berlin",
+    "Information schools",
+    "Information science organizations",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Scientific organisations based in Berlin",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Berlin"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 17,
+  "articleChars": 8572,
+  "articleTitle": "Berlin School of Library and Information Science",
+  "wikipedia": "https://en.wikipedia.org/wiki/Berlin_School_of_Library_and_Information_Science",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Dorotheenstra%C3%9Fe_26%2C_Berlin%2C_Germany.jpg/330px-Dorotheenstra%C3%9Fe_26%2C_Berlin%2C_Germany.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-berlin-school-of-library-and-information-science-q1592185",
+  "collectedAt": "2026-12-13T08:05:46.320Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-berlin-school-of-library-and-information-science-q1592185.html",
+  "cite": "Rare Atlas. \"Berlin School of Library and Information Science.\" Entry Q1592185, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/building-berlin-school-of-library-and-information-science-q1592185.html. Sources: Wikidata Q1592185; Wikipedia, \"Berlin School of Library and Information Science\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1592185",
+      "url": "https://www.wikidata.org/wiki/Q1592185",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Berlin School of Library and Information Science",
+      "url": "https://en.wikipedia.org/wiki/Berlin_School_of_Library_and_Information_Science",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

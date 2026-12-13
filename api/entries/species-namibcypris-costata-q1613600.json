@@ -1,0 +1,63 @@
+{
+  "id": "species/Q1613600",
+  "qid": "Q1613600",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Namibcypris costata",
+  "titleZh": "有肋纳米比亚玻璃介",
+  "description": "species of crustacean",
+  "descriptionZh": "玻璃介科纳米比亚玻璃介属甲壳动物",
+  "extract": "Namibcypris costata is a critically endangered species of ostracod crustaceans in the family Candonidae, possibly endemic to the southern Kaokoveld in northern Namibia. It is the only species in the genus Namibcypris.",
+  "categories": [
+    "Candonidae",
+    "Crustaceans described in 1992",
+    "Printworthy redirects",
+    "Redirects connected to a Wikidata item",
+    "Redirects to animals",
+    "Redirects to monotypic taxa"
+  ],
+  "facts": [
+    {
+      "prop": "P171",
+      "label": "taxon parent",
+      "value": "Namibcypris"
+    },
+    {
+      "prop": "P141",
+      "label": "conservation status",
+      "value": "critically endangered"
+    },
+    {
+      "prop": "P225",
+      "label": "taxon name",
+      "value": "Namibcypris costata"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 5,
+  "articleChars": 152,
+  "articleTitle": "Namibcypris costata",
+  "wikipedia": "https://en.wikipedia.org/wiki/Namibcypris_costata",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Namibcypris_costata.jpg/330px-Namibcypris_costata.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "species-namibcypris-costata-q1613600",
+  "collectedAt": "2026-12-13T08:05:33.618Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/species-namibcypris-costata-q1613600.html",
+  "cite": "Rare Atlas. \"Namibcypris costata.\" Entry Q1613600, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/species-namibcypris-costata-q1613600.html. Sources: Wikidata Q1613600; Wikipedia, \"Namibcypris costata\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1613600",
+      "url": "https://www.wikidata.org/wiki/Q1613600",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Namibcypris costata",
+      "url": "https://en.wikipedia.org/wiki/Namibcypris_costata",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

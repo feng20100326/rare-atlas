@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q140007624",
+  "qid": "Q140007624",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "SOVA-S",
+  "titleZh": null,
+  "description": "European atmospheric science satellite",
+  "descriptionZh": null,
+  "extract": "SOVA-S is a future European atmospheric science satellite under development by the European Space Agency's FutureEO programme for Earth observation. Its objective is to study atmospheric gravity waves at an altitude between 80 and 120 km in order to improve climate and space weather modelling. To do this, the satellite will measure airglow using two shortwave infrared imagers.",
+  "categories": [
+    "2030 in spaceflight",
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Czech-language sources (cs)",
+    "CS1 Italian-language sources (it)",
+    "Earth observation satellites of the European Space Agency",
+    "European spacecraft stubs",
+    "Future spaceflights",
+    "Short description matches Wikidata",
+    "Space program of the Czech Republic",
+    "Use British English from May 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 471,
+  "articleChars": 10340,
+  "articleTitle": "SOVA-S",
+  "wikipedia": "https://en.wikipedia.org/wiki/SOVA-S",
+  "thumbnail": null,
+  "slug": "spacecraft-sova-s-q140007624",
+  "collectedAt": "2026-12-13T08:03:19.394Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-sova-s-q140007624.html",
+  "cite": "Rare Atlas. \"SOVA-S.\" Entry Q140007624, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/spacecraft-sova-s-q140007624.html. Sources: Wikidata Q140007624; Wikipedia, \"SOVA-S\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q140007624",
+      "url": "https://www.wikidata.org/wiki/Q140007624",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SOVA-S",
+      "url": "https://en.wikipedia.org/wiki/SOVA-S",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

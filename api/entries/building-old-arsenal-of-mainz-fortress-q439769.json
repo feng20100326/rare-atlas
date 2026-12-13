@@ -1,0 +1,64 @@
+{
+  "id": "building/Q439769",
+  "qid": "Q439769",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Old Arsenal of Mainz Fortress",
+  "titleZh": null,
+  "description": "was built in 1605 as the central arsenal",
+  "descriptionZh": null,
+  "extract": "The Old Arsenal, also referred to as Zum Sautanz, was the central arsenal of the fortress of Mainz during the 17th and 18th century. In his function it was succeeded by the new arsenal. Currently the renaissance building is used by the Rhineland-Palatinate state chancellery and the Landtag of Rhineland-Palatinate.",
+  "categories": [
+    "Arsenals in Germany",
+    "Articles with short description",
+    "Buildings and structures completed in 1605",
+    "Buildings and structures in Mainz",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Office buildings in Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Renaissance architecture in Germany",
+    "Short description is different from Wikidata",
+    "Tourist attractions in Mainz"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mainz"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 8,
+  "articleChars": 3863,
+  "articleTitle": "Arsenal, Mainz",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arsenal,_Mainz",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Altes_Zeughaus_Mainz2.jpg/330px-Altes_Zeughaus_Mainz2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-old-arsenal-of-mainz-fortress-q439769",
+  "collectedAt": "2026-12-13T08:05:19.986Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-old-arsenal-of-mainz-fortress-q439769.html",
+  "cite": "Rare Atlas. \"Old Arsenal of Mainz Fortress.\" Entry Q439769, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/building-old-arsenal-of-mainz-fortress-q439769.html. Sources: Wikidata Q439769; Wikipedia, \"Arsenal, Mainz\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q439769",
+      "url": "https://www.wikidata.org/wiki/Q439769",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Arsenal, Mainz",
+      "url": "https://en.wikipedia.org/wiki/Arsenal,_Mainz",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

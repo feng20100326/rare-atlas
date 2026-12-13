@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q3012456",
+  "qid": "Q3012456",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Dallas Voice",
+  "titleZh": null,
+  "description": "US newspaper",
+  "descriptionZh": null,
+  "extract": "Dallas Voice is a weekly LGBT newspaper based in Dallas, Texas. Established on May 11, 1984, it was the first newspaper in Dallas created specifically to serve the LGBTQ+ community. Owned by Voice Publishing Company, Inc., the newspaper publishes every Friday, circulating approximately 13,000 copies per week in Dallas, Tarrant, Collin, Parker, and Denton counties, with a weekly print readership of over 30,000 and more than 128,000 monthly website visits.",
+  "categories": [
+    "1980s LGBTQ literature",
+    "1984 establishments in Texas",
+    "All stub articles",
+    "Articles with short description",
+    "LGBTQ-related newspapers published in the United States",
+    "LGBTQ-related publication stubs",
+    "LGBTQ culture in Texas",
+    "Newspaper stubs",
+    "Newspapers published in Texas stubs",
+    "Newspapers published in the Dallas–Fort Worth metroplex",
+    "Short description is different from Wikidata",
+    "Use mdy dates from February 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1984-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 262,
+  "articleChars": 6035,
+  "articleTitle": "Dallas Voice",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dallas_Voice",
+  "thumbnail": null,
+  "slug": "newspaper-dallas-voice-q3012456",
+  "collectedAt": "2026-12-13T08:02:14.038Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-dallas-voice-q3012456.html",
+  "cite": "Rare Atlas. \"Dallas Voice.\" Entry Q3012456, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/newspaper-dallas-voice-q3012456.html. Sources: Wikidata Q3012456; Wikipedia, \"Dallas Voice\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3012456",
+      "url": "https://www.wikidata.org/wiki/Q3012456",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dallas Voice",
+      "url": "https://en.wikipedia.org/wiki/Dallas_Voice",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

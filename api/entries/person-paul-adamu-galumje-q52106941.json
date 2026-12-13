@@ -1,0 +1,61 @@
+{
+  "id": "person/Q52106941",
+  "qid": "Q52106941",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Paul Adamu Galumje",
+  "titleZh": null,
+  "description": "Nigerian jurist",
+  "descriptionZh": null,
+  "extract": "Paul Adamu Galumje is a Nigerian jurist and Justice of the Supreme Court of Nigeria.",
+  "categories": [
+    "1950 births",
+    "All orphaned articles",
+    "All stub articles",
+    "Living people",
+    "Nigerian jurists",
+    "Nigerian law biography stubs",
+    "Orphaned articles from October 2021",
+    "People from Taraba State",
+    "Supreme Court of Nigeria justices"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1950-04-21"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "jurist"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 1292,
+  "articleTitle": "Paul Adamu Galumje",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paul_Adamu_Galumje",
+  "thumbnail": null,
+  "slug": "person-paul-adamu-galumje-q52106941",
+  "collectedAt": "2026-12-13T08:03:08.228Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-paul-adamu-galumje-q52106941.html",
+  "cite": "Rare Atlas. \"Paul Adamu Galumje.\" Entry Q52106941, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/person-paul-adamu-galumje-q52106941.html. Sources: Wikidata Q52106941; Wikipedia, \"Paul Adamu Galumje\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q52106941",
+      "url": "https://www.wikidata.org/wiki/Q52106941",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Paul Adamu Galumje",
+      "url": "https://en.wikipedia.org/wiki/Paul_Adamu_Galumje",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

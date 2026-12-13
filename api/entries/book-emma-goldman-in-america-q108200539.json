@@ -1,0 +1,59 @@
+{
+  "id": "book/Q108200539",
+  "qid": "Q108200539",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Emma Goldman in America",
+  "titleZh": null,
+  "description": "1984 biography by Alice Wexler",
+  "descriptionZh": null,
+  "extract": "Emma Goldman in America is a biography of Emma Goldman by historian Alice Wexler originally published as Emma Goldman: An Intimate Life in 1984. It covers the first five decades of Goldman's life. Wexler published a second volume on the remainder: Emma Goldman in Exile (1989).",
+  "categories": [
+    "1984 English-language non-fiction books",
+    "1984 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Anarchism book stubs",
+    "Articles with short description",
+    "Biographies of Emma Goldman",
+    "CS1 French-language sources (fr)",
+    "Pantheon Books books",
+    "Short description matches Wikidata",
+    "Use American English from August 2021",
+    "Use mdy dates from August 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Alice Wexler"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 4443,
+  "articleTitle": "Emma Goldman in America",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emma_Goldman_in_America",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/55/Emma_Goldman_in_America.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-emma-goldman-in-america-q108200539",
+  "collectedAt": "2026-12-13T08:03:13.326Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-emma-goldman-in-america-q108200539.html",
+  "cite": "Rare Atlas. \"Emma Goldman in America.\" Entry Q108200539, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/book-emma-goldman-in-america-q108200539.html. Sources: Wikidata Q108200539; Wikipedia, \"Emma Goldman in America\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108200539",
+      "url": "https://www.wikidata.org/wiki/Q108200539",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Emma Goldman in America",
+      "url": "https://en.wikipedia.org/wiki/Emma_Goldman_in_America",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

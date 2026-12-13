@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q439584",
+  "qid": "Q439584",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "old castle Bümpliz",
+  "titleZh": null,
+  "description": "castle in Bümpliz in the city of Bern, Switzerland",
+  "descriptionZh": null,
+  "extract": "The Altes Schloss Bümpliz is a castle in the section of Bümpliz-Oberbottigen in the city of Bern of the canton of Bern in Switzerland.",
+  "categories": [
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "Articles containing explicitly cited English-language text",
+    "Articles with German-language sources (de)",
+    "Articles with dead external links from October 2018",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Articles with unsourced statements from October 2018",
+    "Castles in the canton of Bern",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bern"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 78,
+  "articleChars": 9352,
+  "articleTitle": "Altes Schloss Bümpliz",
+  "wikipedia": "https://en.wikipedia.org/wiki/Altes_Schloss_B%C3%BCmpliz",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/AltesSchlossBuempliz.JPG/330px-AltesSchlossBuempliz.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-old-castle-bumpliz-q439584",
+  "collectedAt": "2026-12-13T08:04:15.128Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-old-castle-bumpliz-q439584.html",
+  "cite": "Rare Atlas. \"old castle Bümpliz.\" Entry Q439584, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/castle-old-castle-bumpliz-q439584.html. Sources: Wikidata Q439584; Wikipedia, \"Altes Schloss Bümpliz\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q439584",
+      "url": "https://www.wikidata.org/wiki/Q439584",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Altes Schloss Bümpliz",
+      "url": "https://en.wikipedia.org/wiki/Altes_Schloss_B%C3%BCmpliz",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

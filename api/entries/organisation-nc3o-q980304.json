@@ -1,0 +1,47 @@
+{
+  "id": "organisation/Q980304",
+  "qid": "Q980304",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "NC3O",
+  "titleZh": null,
+  "description": "NATO agency",
+  "descriptionZh": null,
+  "extract": "The NATO Consultation, Command and Control Organization (NC3O) was formed in 1996. Its main objective is to provide a coherent, secure and interoperable C3 capability to North Atlantic Treaty Organization (NATO).",
+  "categories": [
+    "Articles with short description",
+    "Command and control",
+    "Military research institutes",
+    "NATO agencies",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [],
+  "sitelinks": 3,
+  "inboundLinks": 9,
+  "articleChars": 3411,
+  "articleTitle": "NC3O",
+  "wikipedia": "https://en.wikipedia.org/wiki/NC3O",
+  "thumbnail": null,
+  "slug": "organisation-nc3o-q980304",
+  "collectedAt": "2026-12-13T08:05:21.841Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-nc3o-q980304.html",
+  "cite": "Rare Atlas. \"NC3O.\" Entry Q980304, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/organisation-nc3o-q980304.html. Sources: Wikidata Q980304; Wikipedia, \"NC3O\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q980304",
+      "url": "https://www.wikidata.org/wiki/Q980304",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "NC3O",
+      "url": "https://en.wikipedia.org/wiki/NC3O",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

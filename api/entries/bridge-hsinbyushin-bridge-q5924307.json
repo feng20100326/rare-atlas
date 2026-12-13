@@ -1,0 +1,64 @@
+{
+  "id": "bridge/Q5924307",
+  "qid": "Q5924307",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Hsinbyushin Bridge",
+  "titleZh": null,
+  "description": "bridge in Myanmar",
+  "descriptionZh": null,
+  "extract": "Hsinbyushin Bridge, also known as Sin Phyu Shin Bridge, is a 1,487 metres (4,879 ft) long bridge over the Chindwin river between the Sagaing Region and the Magway Region in Myanmar. It is located on the Chaung-U-Pakokku highway and carries the Sagaing - Magway Railway line on it.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from February 2026",
+    "Articles with short description",
+    "Bridges in Myanmar",
+    "Buildings and structures in Magway Region",
+    "Buildings and structures in Sagaing Region",
+    "Coordinates on Wikidata",
+    "Magway Region geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road-rail bridges"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Myanmar"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "21.8029°, 95.1696°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 1735,
+  "articleTitle": "Hsinbyushin Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hsinbyushin_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Sin_Phyu_Shin_Bridge.jpg/330px-Sin_Phyu_Shin_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-hsinbyushin-bridge-q5924307",
+  "collectedAt": "2026-12-13T08:03:06.317Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-hsinbyushin-bridge-q5924307.html",
+  "cite": "Rare Atlas. \"Hsinbyushin Bridge.\" Entry Q5924307, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/bridge-hsinbyushin-bridge-q5924307.html. Sources: Wikidata Q5924307; Wikipedia, \"Hsinbyushin Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5924307",
+      "url": "https://www.wikidata.org/wiki/Q5924307",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hsinbyushin Bridge",
+      "url": "https://en.wikipedia.org/wiki/Hsinbyushin_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

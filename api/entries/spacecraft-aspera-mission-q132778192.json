@@ -1,0 +1,58 @@
+{
+  "id": "spacecraft/Q132778192",
+  "qid": "Q132778192",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Aspera Mission",
+  "titleZh": null,
+  "description": "NASA mission to study galaxy evolution",
+  "descriptionZh": null,
+  "extract": "Aspera is a NASA small satellite astrophysical mission selected in 2020 as part of the Astrophysics Pioneers Program. The mission is designed to map diffuse extreme-ultraviolet (EUV) emission from hot gas in the circumgalactic medium (CGM) and intergalactic medium (IGM) of nearby galaxies by detecting the O VI doublet at 103.2 and 103.8 nm.",
+  "categories": [
+    "2027 in spaceflight",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "American spacecraft stubs",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2026",
+    "Proposed NASA satellites",
+    "Rocket Lab",
+    "Short description matches Wikidata",
+    "Small satellites",
+    "Spacecraft launched by Electron rockets"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "artificial satellite"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 30,
+  "articleChars": 5025,
+  "articleTitle": "Aspera (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aspera_(spacecraft)",
+  "thumbnail": null,
+  "slug": "spacecraft-aspera-mission-q132778192",
+  "collectedAt": "2026-12-13T08:02:46.959Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-aspera-mission-q132778192.html",
+  "cite": "Rare Atlas. \"Aspera Mission.\" Entry Q132778192, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/spacecraft-aspera-mission-q132778192.html. Sources: Wikidata Q132778192; Wikipedia, \"Aspera (spacecraft)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q132778192",
+      "url": "https://www.wikidata.org/wiki/Q132778192",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aspera (spacecraft)",
+      "url": "https://en.wikipedia.org/wiki/Aspera_(spacecraft)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "book/Q108337126",
+  "qid": "Q108337126",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Gurus of Modern Yoga",
+  "titleZh": null,
+  "description": "2014 collection of essays by Mark Singleton and Ellen Goldberg",
+  "descriptionZh": null,
+  "extract": "Gurus of Modern Yoga is an edited 2014 collection of essays on some of the gurus (leaders) of modern yoga by the yoga scholars Mark Singleton and Ellen Goldberg.",
+  "categories": [
+    "2014 non-fiction books",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Books about modern yoga",
+    "Essay collections",
+    "Oxford University Press books",
+    "Short description matches Wikidata",
+    "Use British English from August 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Mark Singleton"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 68,
+  "articleChars": 11004,
+  "articleTitle": "Gurus of Modern Yoga",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gurus_of_Modern_Yoga",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e2/Gurus_of_Modern_Yoga.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-gurus-of-modern-yoga-q108337126",
+  "collectedAt": "2026-12-13T08:02:24.225Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-gurus-of-modern-yoga-q108337126.html",
+  "cite": "Rare Atlas. \"Gurus of Modern Yoga.\" Entry Q108337126, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/book-gurus-of-modern-yoga-q108337126.html. Sources: Wikidata Q108337126; Wikipedia, \"Gurus of Modern Yoga\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108337126",
+      "url": "https://www.wikidata.org/wiki/Q108337126",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gurus of Modern Yoga",
+      "url": "https://en.wikipedia.org/wiki/Gurus_of_Modern_Yoga",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

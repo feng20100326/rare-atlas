@@ -1,0 +1,65 @@
+{
+  "id": "ship/Q1741701",
+  "qid": "Q1741701",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS Minnemac II",
+  "titleZh": null,
+  "description": "patrol vessel of the United States Navy",
+  "descriptionZh": null,
+  "extract": "USS Minnemac II (SP-202) was a United States Navy patrol vessel in commission from 1917 to 1919.",
+  "categories": [
+    "1914 ships",
+    "Articles with short description",
+    "Great Lakes ships",
+    "Patrol boats of the United States Navy",
+    "Ships built in Boston",
+    "Short description matches Wikidata",
+    "Wikipedia articles incorporating text from the Dictionary of American Naval Fighting Ships",
+    "World War I patrol boats of the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "George Lawley & Son"
+    },
+    {
+      "prop": "P607",
+      "label": "P607",
+      "value": "World War I"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 3491,
+  "articleTitle": "USS Minnemac II",
+  "wikipedia": "https://en.wikipedia.org/wiki/USS_Minnemac_II",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Motorboat_Minnemac_II.jpg/330px-Motorboat_Minnemac_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-uss-minnemac-ii-q1741701",
+  "collectedAt": "2026-12-13T08:03:02.139Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-minnemac-ii-q1741701.html",
+  "cite": "Rare Atlas. \"USS Minnemac II.\" Entry Q1741701, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/ship-uss-minnemac-ii-q1741701.html. Sources: Wikidata Q1741701; Wikipedia, \"USS Minnemac II\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1741701",
+      "url": "https://www.wikidata.org/wiki/Q1741701",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "USS Minnemac II",
+      "url": "https://en.wikipedia.org/wiki/USS_Minnemac_II",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

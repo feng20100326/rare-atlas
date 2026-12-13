@@ -1,0 +1,61 @@
+{
+  "id": "newspaper/Q972617",
+  "qid": "Q972617",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Whitehorse Star",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "The Whitehorse Star was a newspaper in Whitehorse, Yukon, Canada.",
+  "categories": [
+    "1900 establishments in Yukon",
+    "2024 disestablishments in Yukon",
+    "Articles with short description",
+    "Daily newspapers published in Canada",
+    "Mass media in Whitehorse",
+    "Newspapers disestablished in 2024",
+    "Newspapers established in 1900",
+    "Newspapers published in Yukon",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1900-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 186,
+  "articleChars": 12429,
+  "articleTitle": "Whitehorse Star",
+  "wikipedia": "https://en.wikipedia.org/wiki/Whitehorse_Star",
+  "thumbnail": null,
+  "slug": "newspaper-whitehorse-star-q972617",
+  "collectedAt": "2026-12-13T08:02:57.217Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-whitehorse-star-q972617.html",
+  "cite": "Rare Atlas. \"Whitehorse Star.\" Entry Q972617, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/newspaper-whitehorse-star-q972617.html. Sources: Wikidata Q972617; Wikipedia, \"Whitehorse Star\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q972617",
+      "url": "https://www.wikidata.org/wiki/Q972617",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Whitehorse Star",
+      "url": "https://en.wikipedia.org/wiki/Whitehorse_Star",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

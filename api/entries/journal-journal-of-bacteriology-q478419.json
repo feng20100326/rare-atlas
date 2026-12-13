@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q478419",
+  "qid": "Q478419",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Journal of Bacteriology",
+  "titleZh": "细菌学杂志",
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "The Journal of Bacteriology is a monthly peer-reviewed scientific journal established in 1916. It is published by the American Society for Microbiology and the editor in chief is George A. O'Toole Jr.. The journal is delayed open access: content is available for free at the journal's website and at PubMed Central after a six-month embargo. The journal is also hybrid open access allowing authors to pay an article processing fee for their articles to be available for free immediately.",
+  "categories": [
+    "Academic journals established in 1916",
+    "American Society for Microbiology academic journals",
+    "Articles with outdated impact factors from 2023",
+    "Articles with short description",
+    "Biweekly journals",
+    "Delayed open-access journals",
+    "Delayed open access journals (infobox)",
+    "English-language journals",
+    "Microbiology journals",
+    "Monthly journals",
+    "Monthly journals (infobox)",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "http://www.wikidata.org/.well-known/genid/42efb111a95624a3bc2cc39b3dcf1f3a"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1067-8832"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 159,
+  "articleChars": 4019,
+  "articleTitle": "Journal of Bacteriology",
+  "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Bacteriology",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7c/Journal_of_Bacteriology_cover.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-journal-of-bacteriology-q478419",
+  "collectedAt": "2026-12-13T08:04:10.452Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-bacteriology-q478419.html",
+  "cite": "Rare Atlas. \"Journal of Bacteriology.\" Entry Q478419, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-bacteriology-q478419.html. Sources: Wikidata Q478419; Wikipedia, \"Journal of Bacteriology\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q478419",
+      "url": "https://www.wikidata.org/wiki/Q478419",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Journal of Bacteriology",
+      "url": "https://en.wikipedia.org/wiki/Journal_of_Bacteriology",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "mode": "off",
+  "currency": "USDC",
+  "network": "base-sepolia",
+  "settlement": "reserved - the interface is in place, the chain side waits for the money-path research (T-2)",
+  "payTo": null,
+  "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+  "assetNote": "USDC on Base Sepolia (testnet, free). Verified by an eth_call for symbol() on 2026-12-12. The mainnet USDC on Base is 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913.",
+  "prices": {
+    "search_entries": "0",
+    "get_entry": "0",
+    "cite_entry": "0",
+    "list_types": "0",
+    "latest_batch": "0",
+    "site_stats": "0",
+    "agent_identity": "0",
+    "pricing": "0",
+    "usage": "0"
+  }
+}

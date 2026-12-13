@@ -1,0 +1,67 @@
+{
+  "id": "bridge/Q5950801",
+  "qid": "Q5950801",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Hutiaohe Bridge",
+  "titleZh": "虎跳河大桥",
+  "description": "bridge in People's Republic of China",
+  "descriptionZh": null,
+  "extract": "The Hutiao River Viaduct is a prestressed concrete box girder bridge on the border of Pan County and Pu'an County in Guizhou, China. The bridge is 1,958 metres (6,424 ft) and forms part of the G60 Shanghai–Kunming Expressway. It stands at a height of 209 metres (686 ft) above the river, placing it amongst the highest bridges in the world.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Box girder bridges in China",
+    "Bridges completed in 2007",
+    "Chinese bridge (structure) stubs",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges in Guizhou",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "People's Republic of China"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pu'an County"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "25.8046°, 104.8709°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 10,
+  "articleChars": 2392,
+  "articleTitle": "Hutiaohe Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hutiaohe_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Hutiaohe_Bridge%2C_Guizhou%2C_China-1.JPG/330px-Hutiaohe_Bridge%2C_Guizhou%2C_China-1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-hutiaohe-bridge-q5950801",
+  "collectedAt": "2026-12-13T08:02:36.555Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-hutiaohe-bridge-q5950801.html",
+  "cite": "Rare Atlas. \"Hutiaohe Bridge.\" Entry Q5950801, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/bridge-hutiaohe-bridge-q5950801.html. Sources: Wikidata Q5950801; Wikipedia, \"Hutiaohe Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5950801",
+      "url": "https://www.wikidata.org/wiki/Q5950801",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hutiaohe Bridge",
+      "url": "https://en.wikipedia.org/wiki/Hutiaohe_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

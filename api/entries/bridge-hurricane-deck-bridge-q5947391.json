@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q5947391",
+  "qid": "Q5947391",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Hurricane Deck Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Hurricane Deck Bridge was a truss arch bridge located on Lake of the Ozarks in the unincorporated community of Hurricane Deck in Camden County, Missouri. It carried Missouri Route 5 across the Osage Arm of the lake. It was perhaps one of the most distinctive features on the lake. It was the only truss-type bridge remaining on the lake. The American Institute of Steel Construction selected the bridge as the most beautiful steel span built in 1936. It was about half a mile long. The bridge was replaced in 2013.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Bridges completed in 1936",
+    "Buildings and structures in Camden County, Missouri",
+    "CS1 maint: archived copy as title",
+    "Former toll bridges in Missouri",
+    "Lake of the Ozarks",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with id",
+    "Pages using the Kartographer extension",
+    "Road bridges in Missouri",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Missouri"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1936-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "38.1256°, -92.8042°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 17,
+  "articleChars": 4461,
+  "articleTitle": "Hurricane Deck Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hurricane_Deck_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hurricane_Deck_Bridge%2C_1939.jpg/330px-Hurricane_Deck_Bridge%2C_1939.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-hurricane-deck-bridge-q5947391",
+  "collectedAt": "2026-12-13T08:02:17.233Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-hurricane-deck-bridge-q5947391.html",
+  "cite": "Rare Atlas. \"Hurricane Deck Bridge.\" Entry Q5947391, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/bridge-hurricane-deck-bridge-q5947391.html. Sources: Wikidata Q5947391; Wikipedia, \"Hurricane Deck Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5947391",
+      "url": "https://www.wikidata.org/wiki/Q5947391",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hurricane Deck Bridge",
+      "url": "https://en.wikipedia.org/wiki/Hurricane_Deck_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

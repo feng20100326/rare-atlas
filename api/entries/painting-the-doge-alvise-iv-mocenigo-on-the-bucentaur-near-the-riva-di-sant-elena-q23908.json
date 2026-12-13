@@ -1,0 +1,79 @@
+{
+  "id": "painting/Q23908",
+  "qid": "Q23908",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "The Doge Alvise IV. Mocenigo on the Bucentaur near the Riva di Sant'Elena",
+  "titleZh": null,
+  "description": "oil on canvas by Francesco Guardi",
+  "descriptionZh": null,
+  "extract": "The Doge on the Bucintoro near the Riva di Sant'Elena is an oil painting on canvas by the Venetian painter Francesco Guardi. It was painted between 1775 and 1780, and is now in the Louvre in Paris.",
+  "categories": [
+    "1770s paintings",
+    "1780s paintings",
+    "Articles with Italian-language sources (it)",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Francesco Guardi",
+    "Paintings in the Louvre by Italian artists",
+    "Paintings of Venice",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Francesco Guardi"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1770-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Festa della Sensa"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Room 723"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "INV 20009"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 271,
+  "articleChars": 5815,
+  "articleTitle": "The Doge on the Bucintoro near the Riva di Sant'Elena",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Doge_on_the_Bucintoro_near_the_Riva_di_Sant%27Elena",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Guardi%2CFrancesco_-_The_Departure_of_Bucentaur_for_the_Lido_on_Ascension_Day.jpg/330px-Guardi%2CFrancesco_-_The_Departure_of_Bucentaur_for_the_Lido_on_Ascension_Day.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-the-doge-alvise-iv-mocenigo-on-the-bucentaur-near-the-riva-di-sant-elena-q23908",
+  "collectedAt": "2026-12-13T08:03:41.582Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-the-doge-alvise-iv-mocenigo-on-the-bucentaur-near-the-riva-di-sant-elena-q23908.html",
+  "cite": "Rare Atlas. \"The Doge Alvise IV. Mocenigo on the Bucentaur near the Riva di Sant'Elena.\" Entry Q23908, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/painting-the-doge-alvise-iv-mocenigo-on-the-bucentaur-near-the-riva-di-sant-elena-q23908.html. Sources: Wikidata Q23908; Wikipedia, \"The Doge on the Bucintoro near the Riva di Sant'Elena\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23908",
+      "url": "https://www.wikidata.org/wiki/Q23908",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Doge on the Bucintoro near the Riva di Sant'Elena",
+      "url": "https://en.wikipedia.org/wiki/The_Doge_on_the_Bucintoro_near_the_Riva_di_Sant%27Elena",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

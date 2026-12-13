@@ -1,0 +1,69 @@
+{
+  "id": "person/Q6225210",
+  "qid": "Q6225210",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "John Carmichael",
+  "titleZh": null,
+  "description": "American scientology official",
+  "descriptionZh": null,
+  "extract": "John Carmichael is an American Scientology official who has served as the president of the Church of Scientology of New York since 1987.",
+  "categories": [
+    "1947 births",
+    "American Scientologists",
+    "American former Protestants",
+    "Articles with hCards",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Cornell University alumni",
+    "Former Presbyterians",
+    "Living people",
+    "Scientology officials",
+    "Short description is different from Wikidata",
+    "Use mdy dates from January 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1947-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "United States"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 54,
+  "articleChars": 10318,
+  "articleTitle": "John Carmichael (Scientology)",
+  "wikipedia": "https://en.wikipedia.org/wiki/John_Carmichael_(Scientology)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2008_John_Carmichael_at_Scientology_building_in_New_York_%28cropped%29.jpg/330px-2008_John_Carmichael_at_Scientology_building_in_New_York_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-john-carmichael-q6225210",
+  "collectedAt": "2026-12-13T08:02:21.038Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-john-carmichael-q6225210.html",
+  "cite": "Rare Atlas. \"John Carmichael.\" Entry Q6225210, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/person-john-carmichael-q6225210.html. Sources: Wikidata Q6225210; Wikipedia, \"John Carmichael (Scientology)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6225210",
+      "url": "https://www.wikidata.org/wiki/Q6225210",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "John Carmichael (Scientology)",
+      "url": "https://en.wikipedia.org/wiki/John_Carmichael_(Scientology)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

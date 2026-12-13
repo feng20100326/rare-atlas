@@ -1,0 +1,57 @@
+{
+  "id": "spacecraft/Q140007621",
+  "qid": "Q140007621",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Hibidis",
+  "titleZh": null,
+  "description": "European Earth observation satellite for hyperspectral imaging",
+  "descriptionZh": null,
+  "extract": "Hibidis is a future Earth observation satellite for monitoring Essential Biodiversity Variables under development by the European Space Agency's FutureEO programme. The satellite will study understorey ecosystem biodiversity by observing Earth's surface from multiple angles using a hyperspectral imager to separate data about forest canopies from those about understories. The mission's primary contractor is the Italian company SITAEL and the consortium also includes Belgian companies Amos and Vito and the University of Zurich. Hibidis was selected for implementation as a Scout-type mission, together with another proposal named SOVA-S, in May 2026.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Earth observation satellites of the European Space Agency",
+    "European spacecraft stubs",
+    "Future spaceflights",
+    "Satellites of Italy",
+    "Short description matches Wikidata",
+    "Use British English from May 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 329,
+  "articleChars": 5297,
+  "articleTitle": "Hibidis",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hibidis",
+  "thumbnail": null,
+  "slug": "spacecraft-hibidis-q140007621",
+  "collectedAt": "2026-12-13T08:02:59.035Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-hibidis-q140007621.html",
+  "cite": "Rare Atlas. \"Hibidis.\" Entry Q140007621, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/spacecraft-hibidis-q140007621.html. Sources: Wikidata Q140007621; Wikipedia, \"Hibidis\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q140007621",
+      "url": "https://www.wikidata.org/wiki/Q140007621",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hibidis",
+      "url": "https://en.wikipedia.org/wiki/Hibidis",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

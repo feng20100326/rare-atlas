@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q3045802",
+  "qid": "Q3045802",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "EAA Biplane",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The EAA Biplane is a recreational aircraft that was designed by the Experimental Aircraft Association in the United States and marketed as plans for home-built aircraft.",
+  "categories": [
+    "1960s United States sport aircraft",
+    "Aircraft first flown in 1960",
+    "All Wikipedia articles written in American English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from October 2022",
+    "Biplanes",
+    "CS1: long volume value",
+    "Commons category link from Wikidata",
+    "Experimental Aircraft Association",
+    "Experimental Aircraft Association aircraft",
+    "Homebuilt aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 32,
+  "articleChars": 10127,
+  "articleTitle": "EAA Biplane",
+  "wikipedia": "https://en.wikipedia.org/wiki/EAA_Biplane",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/EAA_Biplane.jpg/330px-EAA_Biplane.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-eaa-biplane-q3045802",
+  "collectedAt": "2026-12-13T08:04:35.190Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-eaa-biplane-q3045802.html",
+  "cite": "Rare Atlas. \"EAA Biplane.\" Entry Q3045802, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/aircraft-eaa-biplane-q3045802.html. Sources: Wikidata Q3045802; Wikipedia, \"EAA Biplane\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3045802",
+      "url": "https://www.wikidata.org/wiki/Q3045802",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "EAA Biplane",
+      "url": "https://en.wikipedia.org/wiki/EAA_Biplane",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

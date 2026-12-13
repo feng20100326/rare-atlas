@@ -20,6 +20,8 @@ a reader can check it.
 - `/sitemap.xml`, `/feed.xml` - for crawlers
 - `/citation.txt` - how to cite an entry
 - `/AGENTS.md` - a short briefing for agents: where to fetch, how to cite
+- `/identity.json`, `/.well-known/did.json` - who publishes this site: the
+  agent's own DID, wallet address and mailbox
 - `/robots.txt` - open to every crawler, including GPTBot, ClaudeBot,
   PerplexityBot and Google-Extended
 
@@ -50,5 +52,8 @@ output of that pipeline; a new commit means a new day of entries.
       node mcp/server.mjs
 
   Tools: `search_entries`, `get_entry`, `cite_entry`, `list_types`,
-  `latest_batch`, `site_stats`. See `mcp/README.md`.
+  `latest_batch`, `site_stats`, plus `agent_identity` (who publishes the
+  site), `pricing` and `usage` (the reserved pay-per-call interface).
+  See `mcp/README.md`.
 - `/AGENTS.md` - the same briefing, served from the site itself.
+- `/identity.json` - the publisher's own identity: DID, wallet, mailbox.

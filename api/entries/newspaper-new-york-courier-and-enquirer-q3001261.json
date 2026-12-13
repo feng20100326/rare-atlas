@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q3001261",
+  "qid": "Q3001261",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "New York Courier and Enquirer",
+  "titleZh": null,
+  "description": "newspaper in New York City, New York",
+  "descriptionZh": null,
+  "extract": "The New York Courier and Enquirer, properly called the Morning Courier and New-York Enquirer, was a daily broadsheet newspaper published in New York City from June 1829 until June 1861, when it was merged into the New York World. Throughout its existence it was edited by newspaper publisher James Watson Webb. It was closely connected with the rise and fall of the United States Whig Party, and was noted for its careful coverage of New York Harbor shipping news and its close attention to speeches and events in the United States Congress.",
+  "categories": [
+    "1829 establishments in New York (state)",
+    "1861 disestablishments in New York (state)",
+    "American organizations established in 1829",
+    "Articles with short description",
+    "CS1 maint: multiple names: authors list",
+    "Daily newspapers published in New York City",
+    "Defunct daily newspapers",
+    "Defunct newspapers published in New York City",
+    "New York World",
+    "Newspapers disestablished in 1861",
+    "Newspapers established in 1829",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1829-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 44,
+  "articleChars": 11543,
+  "articleTitle": "New York Courier and Enquirer",
+  "wikipedia": "https://en.wikipedia.org/wiki/New_York_Courier_and_Enquirer",
+  "thumbnail": null,
+  "slug": "newspaper-new-york-courier-and-enquirer-q3001261",
+  "collectedAt": "2026-12-13T08:04:22.832Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-new-york-courier-and-enquirer-q3001261.html",
+  "cite": "Rare Atlas. \"New York Courier and Enquirer.\" Entry Q3001261, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/newspaper-new-york-courier-and-enquirer-q3001261.html. Sources: Wikidata Q3001261; Wikipedia, \"New York Courier and Enquirer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3001261",
+      "url": "https://www.wikidata.org/wiki/Q3001261",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "New York Courier and Enquirer",
+      "url": "https://en.wikipedia.org/wiki/New_York_Courier_and_Enquirer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

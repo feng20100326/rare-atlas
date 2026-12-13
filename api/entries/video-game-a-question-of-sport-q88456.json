@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q88456",
+  "qid": "Q88456",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "A Question of Sport",
+  "titleZh": null,
+  "description": "1988 video game",
+  "descriptionZh": null,
+  "extract": "A Question of Sport is a 1988 video game based on the BBC quiz show of the same name. As in the show, the player has to answer questions about sports. The game uses the same engine as Mike Read's Computer Pop Quiz.",
+  "categories": [
+    "1988 video games",
+    "All articles lacking in-text citations",
+    "All articles needing additional references",
+    "All stub articles",
+    "Amiga games",
+    "Amstrad CPC games",
+    "Articles lacking in-text citations from September 2019",
+    "Articles needing additional references from September 2019",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with multiple maintenance issues",
+    "Articles with short description"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Elite Systems"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1988-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "雅達利ST電腦"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "sports video game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 20,
+  "articleChars": 1711,
+  "articleTitle": "A Question of Sport (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/A_Question_of_Sport_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/70/AQuestionofSport.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-a-question-of-sport-q88456",
+  "collectedAt": "2026-12-13T08:03:38.478Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-a-question-of-sport-q88456.html",
+  "cite": "Rare Atlas. \"A Question of Sport.\" Entry Q88456, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/video-game-a-question-of-sport-q88456.html. Sources: Wikidata Q88456; Wikipedia, \"A Question of Sport (video game)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q88456",
+      "url": "https://www.wikidata.org/wiki/Q88456",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "A Question of Sport (video game)",
+      "url": "https://en.wikipedia.org/wiki/A_Question_of_Sport_(video_game)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

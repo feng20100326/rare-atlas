@@ -1,0 +1,56 @@
+{
+  "id": "spacecraft/Q131669794",
+  "qid": "Q131669794",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "NEOMIR",
+  "titleZh": null,
+  "description": "proposed European infrared space telescope for detecting asteroids",
+  "descriptionZh": null,
+  "extract": "NEOMIR (Near-Earth Object Mission in the Infrared) is a proposed planetary defense space telescope under development by the European Space Agency (ESA). If approved, NEOMIR will be placed into the Sun–Earth Lagrange point L1 in order to have a constant view of Near-Earth Asteroids coming toward Earth from the direction of the Sun. By observing in the infrared, NEOMIR will detect the heat emitted by asteroids that isn't drowned out by sunlight. This mode of observation will fill a gap in current asteroid-detection capabilities. Its launch is planned for early 2030s on Ariane 62 rocket.",
+  "categories": [
+    "2030s in spaceflight",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "European Space Agency",
+    "Future spaceflights",
+    "Proposed spacecraft",
+    "Short description matches Wikidata",
+    "Space telescopes",
+    "Use British English from September 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 500,
+  "articleChars": 5623,
+  "articleTitle": "NEOMIR",
+  "wikipedia": "https://en.wikipedia.org/wiki/NEOMIR",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/56/ESA_SSP_NEOMIR.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "spacecraft-neomir-q131669794",
+  "collectedAt": "2026-12-13T08:02:48.801Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-neomir-q131669794.html",
+  "cite": "Rare Atlas. \"NEOMIR.\" Entry Q131669794, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/spacecraft-neomir-q131669794.html. Sources: Wikidata Q131669794; Wikipedia, \"NEOMIR\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q131669794",
+      "url": "https://www.wikidata.org/wiki/Q131669794",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "NEOMIR",
+      "url": "https://en.wikipedia.org/wiki/NEOMIR",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

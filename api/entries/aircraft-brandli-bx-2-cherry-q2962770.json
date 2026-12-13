@@ -1,0 +1,51 @@
+{
+  "id": "aircraft/Q2962770",
+  "qid": "Q2962770",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Brändli BX-2 Cherry",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Brändli BX-2 Cherry is two-seat sport homebuilt aircraft, designed by Max Brändli. More than one hundred had been constructed by 2010.",
+  "categories": [
+    "1980s Swiss civil aircraft",
+    "Homebuilt aircraft",
+    "Low-wing aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 8165,
+  "articleTitle": "Brändli BX-2 Cherry",
+  "wikipedia": "https://en.wikipedia.org/wiki/Br%C3%A4ndli_BX-2_Cherry",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/HB-YBX_Brandli_BX-2_Cherry.jpg/330px-HB-YBX_Brandli_BX-2_Cherry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-brandli-bx-2-cherry-q2962770",
+  "collectedAt": "2026-12-13T08:04:51.706Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-brandli-bx-2-cherry-q2962770.html",
+  "cite": "Rare Atlas. \"Brändli BX-2 Cherry.\" Entry Q2962770, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/aircraft-brandli-bx-2-cherry-q2962770.html. Sources: Wikidata Q2962770; Wikipedia, \"Brändli BX-2 Cherry\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2962770",
+      "url": "https://www.wikidata.org/wiki/Q2962770",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Brändli BX-2 Cherry",
+      "url": "https://en.wikipedia.org/wiki/Br%C3%A4ndli_BX-2_Cherry",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

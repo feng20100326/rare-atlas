@@ -1,0 +1,53 @@
+{
+  "id": "organisation/Q979033",
+  "qid": "Q979033",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Amahoro Foundation",
+  "titleZh": null,
+  "description": "foundation",
+  "descriptionZh": null,
+  "extract": "Stefan Steć was a major of the Polish Armed Forces. In 1994, he served as a peacekeeper in the UNAMIR forces in Rwanda under general Roméo Dallaire. For his dedication in saving lives during Rwandan genocide at the risk to his own, he was awarded the Cross of Merit for Bravery by Polish President Lech Wałęsa. He died at the age of 40 due to complications from posttraumatic stress disorder.",
+  "categories": [
+    "Redirects connected to a Wikidata item"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2001-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "The Hague"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 2,
+  "articleChars": 26,
+  "articleTitle": "Amahoro Foundation",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amahoro_Foundation",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/StrchildNdera2003.jpg/330px-StrchildNdera2003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-amahoro-foundation-q979033",
+  "collectedAt": "2026-12-13T08:05:23.982Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-amahoro-foundation-q979033.html",
+  "cite": "Rare Atlas. \"Amahoro Foundation.\" Entry Q979033, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/organisation-amahoro-foundation-q979033.html. Sources: Wikidata Q979033; Wikipedia, \"Amahoro Foundation\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q979033",
+      "url": "https://www.wikidata.org/wiki/Q979033",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Amahoro Foundation",
+      "url": "https://en.wikipedia.org/wiki/Amahoro_Foundation",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

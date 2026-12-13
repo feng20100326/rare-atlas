@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1314514",
+  "qid": "Q1314514",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Folia (1907)",
+  "titleZh": null,
+  "description": "Italian and British passenger and cargo steam ship (1907–1917)",
+  "descriptionZh": null,
+  "extract": "SS Folia was a British passenger ship of the Cunard Line that was torpedoed and sunk by the German submarine SM U-53 4 nautical miles (7.4 km) east south east of Ram Head, Ireland in the Atlantic Ocean on 11 March 1917 with the loss of seven crew, while she was travelling from New York, United States to Avonmouth, United Kingdom while carrying general cargo.",
+  "categories": [
+    "1907 ships",
+    "Articles with short description",
+    "March 1917",
+    "Maritime incidents in 1917",
+    "Pages using gadget WikiMiniAtlas",
+    "Passenger ships",
+    "Passenger ships of England",
+    "Passenger ships of Italy",
+    "Passenger ships of the United Kingdom",
+    "Ships built in England",
+    "Ships built in the United Kingdom",
+    "Ships of the Cunard Line"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Sir James Laing and Sons"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 107,
+  "articleChars": 9971,
+  "articleTitle": "SS Folia",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Folia",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/SS_Principello.jpg/330px-SS_Principello.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ss-folia-1907-q1314514",
+  "collectedAt": "2026-12-13T08:04:04.140Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-folia-1907-q1314514.html",
+  "cite": "Rare Atlas. \"SS Folia (1907).\" Entry Q1314514, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/ship-ss-folia-1907-q1314514.html. Sources: Wikidata Q1314514; Wikipedia, \"SS Folia\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1314514",
+      "url": "https://www.wikidata.org/wiki/Q1314514",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Folia",
+      "url": "https://en.wikipedia.org/wiki/SS_Folia",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

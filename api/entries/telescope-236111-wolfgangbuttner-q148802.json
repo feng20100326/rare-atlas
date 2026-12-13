@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q148802",
+  "qid": "Q148802",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "236111 Wolfgangbüttner",
+  "titleZh": "小行星236111",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 2005",
+    "Background asteroids",
+    "Discoveries by Martin Fiedler",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Martin Fiedler"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Radebeul"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 10,
+  "articleChars": 288,
+  "articleTitle": "236111 Wolfgangbüttner",
+  "wikipedia": "https://en.wikipedia.org/wiki/236111_Wolfgangb%C3%BCttner",
+  "thumbnail": null,
+  "slug": "telescope-236111-wolfgangbuttner-q148802",
+  "collectedAt": "2026-12-13T08:04:37.168Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-236111-wolfgangbuttner-q148802.html",
+  "cite": "Rare Atlas. \"236111 Wolfgangbüttner.\" Entry Q148802, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/telescope-236111-wolfgangbuttner-q148802.html. Sources: Wikidata Q148802; Wikipedia, \"236111 Wolfgangbüttner\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q148802",
+      "url": "https://www.wikidata.org/wiki/Q148802",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "236111 Wolfgangbüttner",
+      "url": "https://en.wikipedia.org/wiki/236111_Wolfgangb%C3%BCttner",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

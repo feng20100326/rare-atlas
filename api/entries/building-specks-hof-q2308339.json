@@ -1,0 +1,64 @@
+{
+  "id": "building/Q2308339",
+  "qid": "Q2308339",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Specks Hof",
+  "titleZh": null,
+  "description": "building in Leipzig, Saxony, Germany",
+  "descriptionZh": null,
+  "extract": "Specks Hof is a commercial building with the oldest preserved shopping arcade in Leipzig, Germany. The complex near St. Nicholas Church is an example of Leipzig's trade fair and trading buildings, which were built at the beginning of the 20th century.",
+  "categories": [
+    "Art Deco architecture in Germany",
+    "Art Nouveau architecture in Germany",
+    "Articles with short description",
+    "Buildings and structures in Leipzig",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Shopping arcades",
+    "Short description is different from Wikidata",
+    "Tourist attractions in Leipzig"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Leipzig"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 12,
+  "articleChars": 11906,
+  "articleTitle": "Specks Hof",
+  "wikipedia": "https://en.wikipedia.org/wiki/Specks_Hof",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Leipzig_-_Nikolaistra%C3%9Fe_-_Specks_Hof_01_ies_cropped.jpg/330px-Leipzig_-_Nikolaistra%C3%9Fe_-_Specks_Hof_01_ies_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-specks-hof-q2308339",
+  "collectedAt": "2026-12-13T08:05:50.528Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-specks-hof-q2308339.html",
+  "cite": "Rare Atlas. \"Specks Hof.\" Entry Q2308339, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/building-specks-hof-q2308339.html. Sources: Wikidata Q2308339; Wikipedia, \"Specks Hof\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2308339",
+      "url": "https://www.wikidata.org/wiki/Q2308339",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Specks Hof",
+      "url": "https://en.wikipedia.org/wiki/Specks_Hof",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

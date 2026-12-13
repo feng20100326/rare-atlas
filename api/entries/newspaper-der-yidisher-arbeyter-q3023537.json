@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q3023537",
+  "qid": "Q3023537",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Der yidisher arbeyter",
+  "titleZh": null,
+  "description": "newspaper in France",
+  "descriptionZh": null,
+  "extract": "Der yidisher arbeyter was a Yiddish-language labour movement journal published from Paris, France. It was the first full-fledged Jewish labour periodical in the country, and catered to the Jewish branches of the Confédération générale du travail (CGT). It was the monthly organ of the Intersektionen Byuro, the coordination of Jewish trade union branches of the CGT. The first issue appeared on October 9, 1911. Der yidisher arbeyter represented a crossroads between the French labour movement and the Central and European Jewish culture.",
+  "categories": [
+    "1911 establishments in France",
+    "1914 disestablishments in France",
+    "Ashkenazi Jewish culture in Paris",
+    "Defunct newspapers published in France",
+    "General Confederation of Labour (France)",
+    "Jews and Judaism in Paris",
+    "Newspapers established in 1911",
+    "Newspapers published in Paris",
+    "Publications disestablished in 1914",
+    "Secular Jewish culture in France",
+    "Yiddish culture in France",
+    "Yiddish periodicals"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1911-10-09"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Yiddish"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 21,
+  "articleChars": 5579,
+  "articleTitle": "Der yidisher arbeyter (Paris)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Der_yidisher_arbeyter_(Paris)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Yidisherarbeytercover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-der-yidisher-arbeyter-q3023537",
+  "collectedAt": "2026-12-13T08:03:15.708Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-der-yidisher-arbeyter-q3023537.html",
+  "cite": "Rare Atlas. \"Der yidisher arbeyter.\" Entry Q3023537, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/newspaper-der-yidisher-arbeyter-q3023537.html. Sources: Wikidata Q3023537; Wikipedia, \"Der yidisher arbeyter (Paris)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3023537",
+      "url": "https://www.wikidata.org/wiki/Q3023537",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Der yidisher arbeyter (Paris)",
+      "url": "https://en.wikipedia.org/wiki/Der_yidisher_arbeyter_(Paris)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

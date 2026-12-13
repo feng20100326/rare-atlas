@@ -1,0 +1,69 @@
+{
+  "id": "village/Q19935",
+  "qid": "Q19935",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Leverstock Green",
+  "titleZh": null,
+  "description": "suburb of Hemel Hempstead, Hertfordshire, England, UK",
+  "descriptionZh": null,
+  "extract": "Leverstock Green is a village in the English county of Hertfordshire. It is located between Hemel Hempstead and St Albans",
+  "categories": [
+    "All articles lacking in-text citations",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Areas of Hemel Hempstead",
+    "Articles lacking in-text citations from February 2015",
+    "Articles needing additional references from May 2026",
+    "Articles with short description",
+    "Articles with unsourced statements from December 2022",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Hertfordshire geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dacorum"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.7500°, -0.4333°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 38,
+  "articleChars": 4253,
+  "articleTitle": "Leverstock Green",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leverstock_Green",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Leverstock_Green%2C_Holy_Trinity_Church_-_geograph.org.uk_-_128227.jpg/330px-Leverstock_Green%2C_Holy_Trinity_Church_-_geograph.org.uk_-_128227.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-leverstock-green-q19935",
+  "collectedAt": "2026-12-13T08:04:57.556Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-leverstock-green-q19935.html",
+  "cite": "Rare Atlas. \"Leverstock Green.\" Entry Q19935, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/village-leverstock-green-q19935.html. Sources: Wikidata Q19935; Wikipedia, \"Leverstock Green\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q19935",
+      "url": "https://www.wikidata.org/wiki/Q19935",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Leverstock Green",
+      "url": "https://en.wikipedia.org/wiki/Leverstock_Green",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

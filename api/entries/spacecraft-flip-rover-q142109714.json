@@ -1,0 +1,61 @@
+{
+  "id": "spacecraft/Q142109714",
+  "qid": "Q142109714",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "FLIP (rover)",
+  "titleZh": null,
+  "description": "lunar rover",
+  "descriptionZh": null,
+  "extract": "FLIP is a planned 500 kg (1,100 lb) lunar rover capable of carrying 30 kg (66 lb) of scientific payloads, manufactured by Astrolab for NASA's CLPS programme. The rover has been designed as a precursor to Astrolab's FLEX rover platform.",
+  "categories": [
+    "2027 in spaceflight",
+    "All Wikipedia articles written in American English",
+    "Artemis support missions",
+    "Articles with short description",
+    "Commercial Lunar Payload Services missions",
+    "Proposed missions to the Moon",
+    "Short description matches Wikidata",
+    "Use American English from November 2026",
+    "Use dmy dates from November 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Venturi Astrolab, inc."
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 85,
+  "articleChars": 5826,
+  "articleTitle": "FLIP (rover)",
+  "wikipedia": "https://en.wikipedia.org/wiki/FLIP_(rover)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Rover_FLIP_de_Venturi_Astrolab_au_Salon_du_Bourget_2025.jpg/330px-Rover_FLIP_de_Venturi_Astrolab_au_Salon_du_Bourget_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-flip-rover-q142109714",
+  "collectedAt": "2026-12-13T08:03:54.602Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-flip-rover-q142109714.html",
+  "cite": "Rare Atlas. \"FLIP (rover).\" Entry Q142109714, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/spacecraft-flip-rover-q142109714.html. Sources: Wikidata Q142109714; Wikipedia, \"FLIP (rover)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q142109714",
+      "url": "https://www.wikidata.org/wiki/Q142109714",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "FLIP (rover)",
+      "url": "https://en.wikipedia.org/wiki/FLIP_(rover)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

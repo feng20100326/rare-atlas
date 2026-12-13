@@ -33,6 +33,18 @@
     {
       "name": "site_stats",
       "description": "Corpus size, the latest published day and the machine-readable endpoints of the site."
+    },
+    {
+      "name": "agent_identity",
+      "description": "Who publishes the site: the agent's own DID, wallet address and mailbox, plus what still depends on a human account."
+    },
+    {
+      "name": "pricing",
+      "description": "The reserved pay-per-call interface: price per tool, currency, network and the current mode (off = free)."
+    },
+    {
+      "name": "usage",
+      "description": "How many times each tool has been called on this server since it started."
     }
   ]
 }

@@ -1,0 +1,70 @@
+{
+  "id": "mountain/Q119508",
+  "qid": "Q119508",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Bromberg",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "The Bromberg is a hill in Baden-Württemberg, Germany.",
+  "categories": [
+    "All stub articles",
+    "Baden-Württemberg mountain stubs",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Mountains and hills of Baden-Württemberg",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Schönbuch"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Böblingen district"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "582.6"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "48.5942°, 8.9967°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 11,
+  "articleChars": 1591,
+  "articleTitle": "Bromberg (Schönbuch)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bromberg_(Sch%C3%B6nbuch)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Blick_zum_bromberg.jpg/330px-Blick_zum_bromberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-bromberg-q119508",
+  "collectedAt": "2026-12-13T08:05:48.789Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-bromberg-q119508.html",
+  "cite": "Rare Atlas. \"Bromberg.\" Entry Q119508, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/mountain-bromberg-q119508.html. Sources: Wikidata Q119508; Wikipedia, \"Bromberg (Schönbuch)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q119508",
+      "url": "https://www.wikidata.org/wiki/Q119508",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bromberg (Schönbuch)",
+      "url": "https://en.wikipedia.org/wiki/Bromberg_(Sch%C3%B6nbuch)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

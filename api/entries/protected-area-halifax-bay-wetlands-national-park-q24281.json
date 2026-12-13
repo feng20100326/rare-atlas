@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q24281",
+  "qid": "Q24281",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Halifax Bay Wetlands National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Halifax Bay Wetlands is a national park at Halifax Bay in Queensland, Australia, 1179 km northwest of Brisbane.",
+  "categories": [
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Queensland",
+    "North Queensland",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1994",
+    "Queensland protected area stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1994-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-18.8675°, 146.2689°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "1798"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 281,
+  "articleChars": 2447,
+  "articleTitle": "Halifax Bay Wetlands National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Halifax_Bay_Wetlands_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-halifax-bay-wetlands-national-park-q24281",
+  "collectedAt": "2026-12-13T08:05:12.066Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-halifax-bay-wetlands-national-park-q24281.html",
+  "cite": "Rare Atlas. \"Halifax Bay Wetlands National Park.\" Entry Q24281, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/protected-area-halifax-bay-wetlands-national-park-q24281.html. Sources: Wikidata Q24281; Wikipedia, \"Halifax Bay Wetlands National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q24281",
+      "url": "https://www.wikidata.org/wiki/Q24281",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Halifax Bay Wetlands National Park",
+      "url": "https://en.wikipedia.org/wiki/Halifax_Bay_Wetlands_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "village/Q20772",
+  "qid": "Q20772",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Eidum",
+  "titleZh": null,
+  "description": "historic place on the German island of Sylt",
+  "descriptionZh": null,
+  "extract": "Eidum or Eydum was a historic place on the German island of Sylt in the North Sea. It was several hundred metres west of the present coast line of the present-day village of Westerland.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles containing Danish-language text",
+    "Articles needing additional references from April 2013",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Former populated places in Denmark",
+    "Former populated places in Germany",
+    "History of Schleswig-Holstein",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata",
+    "Sylt"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Sylt"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.9093°, 8.2867°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 8,
+  "articleChars": 3061,
+  "articleTitle": "Eidum",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eidum",
+  "thumbnail": null,
+  "slug": "village-eidum-q20772",
+  "collectedAt": "2026-12-13T08:03:52.313Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-eidum-q20772.html",
+  "cite": "Rare Atlas. \"Eidum.\" Entry Q20772, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/village-eidum-q20772.html. Sources: Wikidata Q20772; Wikipedia, \"Eidum\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q20772",
+      "url": "https://www.wikidata.org/wiki/Q20772",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Eidum",
+      "url": "https://en.wikipedia.org/wiki/Eidum",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

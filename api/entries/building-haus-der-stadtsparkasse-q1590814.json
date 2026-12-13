@@ -1,0 +1,58 @@
+{
+  "id": "building/Q1590814",
+  "qid": "Q1590814",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Haus der Stadtsparkasse",
+  "titleZh": null,
+  "description": "building in Bremen, Germany",
+  "descriptionZh": null,
+  "extract": "Haus der Stadtsparkasse is a Rococo landmark on the \"Marktplatz\" in Bremen, Germany. It was completed in the 1950s combining the historic front gable from another site with the more recent architecture of the remainder of the building.",
+  "categories": [
+    "Articles with German-language sources (de)",
+    "Buildings and structures in Bremen (city)",
+    "CS1 German-language sources (de)",
+    "Commons category link is locally defined",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mitte"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 74,
+  "articleChars": 3993,
+  "articleTitle": "Haus der Stadtsparkasse (Bremen)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Haus_der_Stadtsparkasse_(Bremen)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/BremerMarktplatz-HausderStadtsparkasse.jpg/330px-BremerMarktplatz-HausderStadtsparkasse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-haus-der-stadtsparkasse-q1590814",
+  "collectedAt": "2026-12-13T08:05:59.922Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-haus-der-stadtsparkasse-q1590814.html",
+  "cite": "Rare Atlas. \"Haus der Stadtsparkasse.\" Entry Q1590814, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/building-haus-der-stadtsparkasse-q1590814.html. Sources: Wikidata Q1590814; Wikipedia, \"Haus der Stadtsparkasse (Bremen)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1590814",
+      "url": "https://www.wikidata.org/wiki/Q1590814",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Haus der Stadtsparkasse (Bremen)",
+      "url": "https://en.wikipedia.org/wiki/Haus_der_Stadtsparkasse_(Bremen)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

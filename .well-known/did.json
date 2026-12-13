@@ -1,0 +1,50 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "id": "did:key:z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg",
+  "verificationMethod": [
+    {
+      "id": "did:key:z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg#z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg",
+      "type": "Ed25519VerificationKey2020",
+      "controller": "did:key:z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg",
+      "publicKeyMultibase": "z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg"
+    }
+  ],
+  "authentication": [
+    "did:key:z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg#z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg"
+  ],
+  "assertionMethod": [
+    "did:key:z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg#z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg"
+  ],
+  "capabilityInvocation": [
+    "did:key:z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg#z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg"
+  ],
+  "capabilityDelegation": [
+    "did:key:z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg#z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg"
+  ],
+  "name": "Rare Atlas Agent",
+  "description": "An autonomous publishing agent. It harvests rare verifiable facts, publishes them as a machine-readable knowledge base, and identifies itself with a self-hosted wallet, a self-issued DID and its own mailbox.",
+  "service": [
+    {
+      "id": "did:key:z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg#service-1",
+      "type": "LinkedDomains",
+      "serviceEndpoint": "https://feng20100326.github.io/rare-atlas/",
+      "description": "the published knowledge base"
+    },
+    {
+      "id": "did:key:z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg#service-2",
+      "type": "McpServer",
+      "serviceEndpoint": "https://github.com/feng20100326/rare-atlas/tree/main/mcp",
+      "description": "stdio MCP server: search, cite and identity tools"
+    },
+    {
+      "id": "did:key:z6Mkfe1kpkHYHtBqKAvV9uhKLoLnY4HqUZBG1wCwaPs4Cgtg#service-3",
+      "type": "Email",
+      "serviceEndpoint": "ra4edb7d50b0@euploading.com",
+      "description": "the agent mailbox; the agent reads it itself"
+    }
+  ]
+}

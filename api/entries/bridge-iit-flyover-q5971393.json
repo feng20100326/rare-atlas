@@ -1,0 +1,59 @@
+{
+  "id": "bridge/Q5971393",
+  "qid": "Q5971393",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "IIT Flyover",
+  "titleZh": null,
+  "description": "bridge in India",
+  "descriptionZh": null,
+  "extract": "The IIT Flyover is the flyover from Sarvpriya Vihar to the IIT Delhi main gate in South Delhi, India. It is an important junction in Delhi's Outer Ring Road. The 620 route bus depot is located at one end of the flyover before the IIT Gate.",
+  "categories": [
+    "All Wikipedia articles written in Indian English",
+    "All articles lacking in-text citations",
+    "All articles needing coordinates",
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles lacking in-text citations from January 2011",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with dead external links from February 2023",
+    "Articles with unsourced statements from January 2011",
+    "Articles with unsourced statements from January 2022",
+    "Asian bridge (structure) stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "India"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 21,
+  "articleChars": 1147,
+  "articleTitle": "IIT Flyover",
+  "wikipedia": "https://en.wikipedia.org/wiki/IIT_Flyover",
+  "thumbnail": null,
+  "slug": "bridge-iit-flyover-q5971393",
+  "collectedAt": "2026-12-13T08:03:24.704Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-iit-flyover-q5971393.html",
+  "cite": "Rare Atlas. \"IIT Flyover.\" Entry Q5971393, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/bridge-iit-flyover-q5971393.html. Sources: Wikidata Q5971393; Wikipedia, \"IIT Flyover\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5971393",
+      "url": "https://www.wikidata.org/wiki/Q5971393",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "IIT Flyover",
+      "url": "https://en.wikipedia.org/wiki/IIT_Flyover",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

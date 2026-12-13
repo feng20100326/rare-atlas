@@ -1,0 +1,61 @@
+{
+  "id": "ship/Q597333",
+  "qid": "Q597333",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French ship Diadème",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "Diadème was the lead ship of the Diadème-class 74-gun ship of the line of the French Navy.",
+  "categories": [
+    "1756 ships",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Diadème-class ships of the line",
+    "French naval ship stubs",
+    "Ships built in Brest, France",
+    "Ships of the line of the French Navy",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1756-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 55,
+  "articleChars": 6341,
+  "articleTitle": "French ship Diadème (1756)",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_ship_Diad%C3%A8me_(1756)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/74_canons_Manuel_Ngo.jpg/330px-74_canons_Manuel_Ngo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-french-ship-diademe-q597333",
+  "collectedAt": "2026-12-13T08:04:00.455Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-ship-diademe-q597333.html",
+  "cite": "Rare Atlas. \"French ship Diadème.\" Entry Q597333, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/ship-french-ship-diademe-q597333.html. Sources: Wikidata Q597333; Wikipedia, \"French ship Diadème (1756)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q597333",
+      "url": "https://www.wikidata.org/wiki/Q597333",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French ship Diadème (1756)",
+      "url": "https://en.wikipedia.org/wiki/French_ship_Diad%C3%A8me_(1756)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

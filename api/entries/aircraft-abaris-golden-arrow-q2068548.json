@@ -1,0 +1,62 @@
+{
+  "id": "aircraft/Q2068548",
+  "qid": "Q2068548",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Abaris Golden Arrow",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Abaris Golden Arrow was a planned homebuilt civil utility aircraft, intended to be manufactured in kit form. It was an unusually large aircraft for its type, able to seat six people and, also unusually in a homebuilt plane, powered by a turboprop engine.",
+  "categories": [
+    "Abandoned civil aircraft projects of the United States",
+    "Abaris Aircraft aircraft",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from February 2018",
+    "Articles with unsourced statements from April 2019",
+    "Homebuilt aircraft",
+    "Low-wing aircraft",
+    "Single-engined tractor aircraft",
+    "Unflown aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Abaris Aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 5076,
+  "articleTitle": "Abaris Golden Arrow",
+  "wikipedia": "https://en.wikipedia.org/wiki/Abaris_Golden_Arrow",
+  "thumbnail": null,
+  "slug": "aircraft-abaris-golden-arrow-q2068548",
+  "collectedAt": "2026-12-13T08:04:49.527Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-abaris-golden-arrow-q2068548.html",
+  "cite": "Rare Atlas. \"Abaris Golden Arrow.\" Entry Q2068548, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/aircraft-abaris-golden-arrow-q2068548.html. Sources: Wikidata Q2068548; Wikipedia, \"Abaris Golden Arrow\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2068548",
+      "url": "https://www.wikidata.org/wiki/Q2068548",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Abaris Golden Arrow",
+      "url": "https://en.wikipedia.org/wiki/Abaris_Golden_Arrow",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

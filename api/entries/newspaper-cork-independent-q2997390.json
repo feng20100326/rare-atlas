@@ -1,0 +1,55 @@
+{
+  "id": "newspaper/Q2997390",
+  "qid": "Q2997390",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Cork Independent",
+  "titleZh": null,
+  "description": "free newspaper in Cork, Ireland",
+  "descriptionZh": null,
+  "extract": "The Cork Independent is a free newspaper in Cork, Ireland. The paper is published weekly and contains local news, health and beauty, business, opinion, social events, entertainment, motoring and property as well as input from a number of columnists.",
+  "categories": [
+    "All Wikipedia articles written in Hiberno-English",
+    "Articles with short description",
+    "Mass media in County Cork",
+    "Newspapers published in the Republic of Ireland",
+    "Short description matches Wikidata",
+    "Use Hiberno-English from March 2020",
+    "Use dmy dates from July 2021",
+    "Weekly newspapers published in Ireland"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 279,
+  "articleChars": 2891,
+  "articleTitle": "Cork Independent (newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cork_Independent_(newspaper)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/04/Cork_Independent.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-cork-independent-q2997390",
+  "collectedAt": "2026-12-13T08:03:57.996Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-cork-independent-q2997390.html",
+  "cite": "Rare Atlas. \"Cork Independent.\" Entry Q2997390, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/newspaper-cork-independent-q2997390.html. Sources: Wikidata Q2997390; Wikipedia, \"Cork Independent (newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2997390",
+      "url": "https://www.wikidata.org/wiki/Q2997390",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cork Independent (newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Cork_Independent_(newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

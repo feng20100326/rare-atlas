@@ -1,0 +1,59 @@
+{
+  "id": "instrument/Q2978661",
+  "qid": "Q2978661",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Nord Stage",
+  "titleZh": null,
+  "description": "Digital keyboard manufactured by Clavia",
+  "descriptionZh": null,
+  "extract": "The Nord Stage is a digital keyboard or stage piano, manufactured by Clavia Digital Music Instruments of Stockholm, Sweden. There have been six editions of the instrument: the original Nord Stage in 2005, the Nord Stage EX in 2008, the Nord Stage 2 in 2011, the Nord Stage 2 EX in 2015, the Nord Stage 3 in 2017, and the Nord Stage 4 in 2023.",
+  "categories": [
+    "All articles with dead external links",
+    "Articles with dead external links from August 2024",
+    "Articles with dead external links from February 2026",
+    "Articles with hAudio microformats",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Commons category link is on Wikidata",
+    "Deprecated archive template links",
+    "Digital stage pianos",
+    "Electronic musical instruments",
+    "Good articles"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "music software"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 75,
+  "articleChars": 24929,
+  "articleTitle": "Nord Stage",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nord_Stage",
+  "thumbnail": null,
+  "slug": "instrument-nord-stage-q2978661",
+  "collectedAt": "2026-12-13T08:03:35.748Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-nord-stage-q2978661.html",
+  "cite": "Rare Atlas. \"Nord Stage.\" Entry Q2978661, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/instrument-nord-stage-q2978661.html. Sources: Wikidata Q2978661; Wikipedia, \"Nord Stage\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2978661",
+      "url": "https://www.wikidata.org/wiki/Q2978661",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nord Stage",
+      "url": "https://en.wikipedia.org/wiki/Nord_Stage",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

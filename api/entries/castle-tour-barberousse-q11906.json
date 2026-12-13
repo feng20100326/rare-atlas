@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q11906",
+  "qid": "Q11906",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Tour Barberousse",
+  "titleZh": "巴尔伯鲁斯塔",
+  "description": "tower in village of Gruissan, France",
+  "descriptionZh": null,
+  "extract": "The Tour Barberousse is in the coastal village of Gruissan in the Aude département of France.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from June 2015",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Aude",
+    "Occitania (administrative region) castle stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruined castles in Occitania (administrative region)",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gruissan"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 5,
+  "articleChars": 1912,
+  "articleTitle": "Tour Barberousse",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tour_Barberousse",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Blick_auf_das_Ch%C3%A2teau_de_Gruissan_04.jpg/330px-Blick_auf_das_Ch%C3%A2teau_de_Gruissan_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-tour-barberousse-q11906",
+  "collectedAt": "2026-12-13T08:05:29.791Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-tour-barberousse-q11906.html",
+  "cite": "Rare Atlas. \"Tour Barberousse.\" Entry Q11906, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/castle-tour-barberousse-q11906.html. Sources: Wikidata Q11906; Wikipedia, \"Tour Barberousse\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q11906",
+      "url": "https://www.wikidata.org/wiki/Q11906",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tour Barberousse",
+      "url": "https://en.wikipedia.org/wiki/Tour_Barberousse",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "organisation/Q983834",
+  "qid": "Q983834",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "German American Partnership Program",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The German American Partnership Program (GAPP) is a high school exchange program between schools in the United States and Germany, sponsored by the German Foreign Office and the U.S. Department of State's Bureau of Educational and Cultural Affairs. Organizational support is provided by the Goethe-Institut. The program was started in 1977. Over 200,000 students have participated in the program.",
+  "categories": [
+    "All stub articles",
+    "Bureau of Educational and Cultural Affairs",
+    "Education organization stubs",
+    "German language in the United States",
+    "Germany–United States relations",
+    "Language acquisition stubs",
+    "Language education in Germany",
+    "Language education in the United States",
+    "Language exchange programs",
+    "Linguistics stubs"
+  ],
+  "facts": [],
+  "sitelinks": 2,
+  "inboundLinks": 49,
+  "articleChars": 1936,
+  "articleTitle": "German American Partnership Program",
+  "wikipedia": "https://en.wikipedia.org/wiki/German_American_Partnership_Program",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/U.S._Department_of_State_official_seal.svg/330px-U.S._Department_of_State_official_seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-german-american-partnership-program-q983834",
+  "collectedAt": "2026-12-13T08:05:53.853Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-german-american-partnership-program-q983834.html",
+  "cite": "Rare Atlas. \"German American Partnership Program.\" Entry Q983834, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/organisation-german-american-partnership-program-q983834.html. Sources: Wikidata Q983834; Wikipedia, \"German American Partnership Program\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q983834",
+      "url": "https://www.wikidata.org/wiki/Q983834",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "German American Partnership Program",
+      "url": "https://en.wikipedia.org/wiki/German_American_Partnership_Program",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "book/Q108203154",
+  "qid": "Q108203154",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Rebel in Paradise: A Biography of Emma Goldman",
+  "titleZh": null,
+  "description": "1961 biography by Richard Drinnon",
+  "descriptionZh": null,
+  "extract": "Rebel in Paradise: A Biography of Emma Goldman is a 1961 biography of Emma Goldman by historian Richard Drinnon.",
+  "categories": [
+    "1961 English-language non-fiction books",
+    "1961 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Anarchism book stubs",
+    "Articles with Internet Archive links",
+    "Articles with short description",
+    "Biographies of Emma Goldman",
+    "Politician book stubs",
+    "Short description matches Wikidata",
+    "University of Chicago Press books",
+    "Use American English from August 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Richard T. Drinnon"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 3245,
+  "articleTitle": "Rebel in Paradise: A Biography of Emma Goldman",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rebel_in_Paradise:_A_Biography_of_Emma_Goldman",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7e/Rebel_in_Paradise%2C_A_Biography_of_Emma_Goldman.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-rebel-in-paradise-a-biography-of-emma-goldman-q108203154",
+  "collectedAt": "2026-12-13T08:02:45.354Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-rebel-in-paradise-a-biography-of-emma-goldman-q108203154.html",
+  "cite": "Rare Atlas. \"Rebel in Paradise: A Biography of Emma Goldman.\" Entry Q108203154, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/book-rebel-in-paradise-a-biography-of-emma-goldman-q108203154.html. Sources: Wikidata Q108203154; Wikipedia, \"Rebel in Paradise: A Biography of Emma Goldman\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108203154",
+      "url": "https://www.wikidata.org/wiki/Q108203154",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rebel in Paradise: A Biography of Emma Goldman",
+      "url": "https://en.wikipedia.org/wiki/Rebel_in_Paradise:_A_Biography_of_Emma_Goldman",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

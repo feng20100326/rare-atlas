@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q541462",
+  "qid": "Q541462",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Anglo Saxon",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "SS Anglo Saxon was an iron screw steam ship belonging to the Montreal Ocean Steamship Company which was wrecked with great loss of life on the Newfoundland coast on 27 April 1863.",
+  "categories": [
+    "1856 ships",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from September 2025",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Coordinates on Wikidata",
+    "Maritime incidents in April 1863",
+    "Pages using gadget WikiMiniAtlas",
+    "Passenger ship stubs",
+    "Ship groundings",
+    "Ship infoboxes without an image"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "William Denny and Brothers"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 73,
+  "articleChars": 3648,
+  "articleTitle": "SS Anglo Saxon (1856)",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Anglo_Saxon_(1856)",
+  "thumbnail": null,
+  "slug": "ship-ss-anglo-saxon-q541462",
+  "collectedAt": "2026-12-13T08:03:50.160Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-anglo-saxon-q541462.html",
+  "cite": "Rare Atlas. \"SS Anglo Saxon.\" Entry Q541462, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/ship-ss-anglo-saxon-q541462.html. Sources: Wikidata Q541462; Wikipedia, \"SS Anglo Saxon (1856)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q541462",
+      "url": "https://www.wikidata.org/wiki/Q541462",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Anglo Saxon (1856)",
+      "url": "https://en.wikipedia.org/wiki/SS_Anglo_Saxon_(1856)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

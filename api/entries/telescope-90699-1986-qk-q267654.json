@@ -1,0 +1,65 @@
+{
+  "id": "telescope/Q267654",
+  "qid": "Q267654",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "(90699) 1986 QK",
+  "titleZh": "小行星90699",
+  "description": "main-belt minor planet",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1986",
+    "Discoveries by Henri Debehogne",
+    "Flora asteroids",
+    "Minor planet object redirects (numbered)",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Henri Debehogne"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "La Silla Observatory"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 7,
+  "articleChars": 242,
+  "articleTitle": "(90699) 1986 QK",
+  "wikipedia": "https://en.wikipedia.org/wiki/(90699)_1986_QK",
+  "thumbnail": null,
+  "slug": "telescope-90699-1986-qk-q267654",
+  "collectedAt": "2026-12-13T08:04:41.488Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-90699-1986-qk-q267654.html",
+  "cite": "Rare Atlas. \"(90699) 1986 QK.\" Entry Q267654, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/telescope-90699-1986-qk-q267654.html. Sources: Wikidata Q267654; Wikipedia, \"(90699) 1986 QK\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q267654",
+      "url": "https://www.wikidata.org/wiki/Q267654",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "(90699) 1986 QK",
+      "url": "https://en.wikipedia.org/wiki/(90699)_1986_QK",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

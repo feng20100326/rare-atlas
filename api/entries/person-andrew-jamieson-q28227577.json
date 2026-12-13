@@ -1,0 +1,79 @@
+{
+  "id": "person/Q28227577",
+  "qid": "Q28227577",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Andrew Jamieson",
+  "titleZh": null,
+  "description": "Jamieson, Andrew, 1849-1912",
+  "descriptionZh": null,
+  "extract": "Andrew Jamieson (1849–1912) was a Scottish engineer and academic author.",
+  "categories": [
+    "1849 births",
+    "1912 deaths",
+    "All Wikipedia articles written in British English",
+    "Alumni of the University of Aberdeen",
+    "Articles with hCards",
+    "Articles with short description",
+    "Fellows of the Royal Society of Edinburgh",
+    "Pages where birth or death is being automatically determined",
+    "People from Banffshire",
+    "Scottish electrical engineers",
+    "Short description is different from Wikidata",
+    "Use British English from April 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1849-10-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Grange"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "engineer"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United Kingdom of Great Britain and Ireland"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "Glasgow"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 17,
+  "articleChars": 4184,
+  "articleTitle": "Andrew Jamieson",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Jamieson",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Andrew_Jamieson_-_Cassier%27s_1893-09.png/330px-Andrew_Jamieson_-_Cassier%27s_1893-09.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-andrew-jamieson-q28227577",
+  "collectedAt": "2026-12-13T08:03:10.089Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-andrew-jamieson-q28227577.html",
+  "cite": "Rare Atlas. \"Andrew Jamieson.\" Entry Q28227577, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/person-andrew-jamieson-q28227577.html. Sources: Wikidata Q28227577; Wikipedia, \"Andrew Jamieson\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q28227577",
+      "url": "https://www.wikidata.org/wiki/Q28227577",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Andrew Jamieson",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Jamieson",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

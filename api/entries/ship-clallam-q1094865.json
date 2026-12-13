@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q1094865",
+  "qid": "Q1094865",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Clallam",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "The steamboat Clallam operated for about six months from July 1903 to January 1904 in Puget Sound and the Strait of Juan de Fuca. She was sunk in a storm on what should have been an ordinary voyage to Victoria, British Columbia.",
+  "categories": [
+    "1903 ships",
+    "Articles with short description",
+    "Deprecated archive template links",
+    "January 1904",
+    "Maritime incidents in 1904",
+    "Propeller-driven steamboats of Washington (state)",
+    "Puget Sound Navigation Company",
+    "Ships built in Tacoma, Washington",
+    "Shipwrecks of the British Columbia coast",
+    "Shipwrecks of the Washington (state) coast",
+    "Short description matches Wikidata",
+    "Steamboats of Washington (state)"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 251,
+  "articleChars": 17809,
+  "articleTitle": "Clallam (steamboat)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clallam_(steamboat)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d3/Clallam_%28steamship%29_.jpg/330px-Clallam_%28steamship%29_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-clallam-q1094865",
+  "collectedAt": "2026-12-13T08:04:12.839Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-clallam-q1094865.html",
+  "cite": "Rare Atlas. \"Clallam.\" Entry Q1094865, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/ship-clallam-q1094865.html. Sources: Wikidata Q1094865; Wikipedia, \"Clallam (steamboat)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1094865",
+      "url": "https://www.wikidata.org/wiki/Q1094865",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Clallam (steamboat)",
+      "url": "https://en.wikipedia.org/wiki/Clallam_(steamboat)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "building/Q1590947",
+  "qid": "Q1590947",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Haus zum Riesen",
+  "titleZh": null,
+  "description": "building in Heidelberg, Karlsruhe Government Region, Bade-Württemberg, Germany",
+  "descriptionZh": null,
+  "extract": "The Haus zum Riesen is a baroque palace on the Hauptstrasse in Heidelberg, built in 1707/8. The building is named for a statue with decorates the façade. Since the middle of the nineteenth century, it has been used by Heidelberg University and several prominent academics have worked in it.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from May 2026",
+    "Baroque architecture in Baden-Württemberg",
+    "Baroque palaces in Germany",
+    "Buildings and structures in Heidelberg",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in Baden-Württemberg",
+    "Houses completed in 1708",
+    "Pages using gadget WikiMiniAtlas",
+    "Palaces in Baden-Württemberg"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Heidelberg"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 3449,
+  "articleTitle": "Haus zum Riesen, Heidelberg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Haus_zum_Riesen,_Heidelberg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Haus_zum_Riesen_Anatomiegarten_Heidelberg.JPG/330px-Haus_zum_Riesen_Anatomiegarten_Heidelberg.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-haus-zum-riesen-q1590947",
+  "collectedAt": "2026-12-13T08:05:57.911Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-haus-zum-riesen-q1590947.html",
+  "cite": "Rare Atlas. \"Haus zum Riesen.\" Entry Q1590947, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/building-haus-zum-riesen-q1590947.html. Sources: Wikidata Q1590947; Wikipedia, \"Haus zum Riesen, Heidelberg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1590947",
+      "url": "https://www.wikidata.org/wiki/Q1590947",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Haus zum Riesen, Heidelberg",
+      "url": "https://en.wikipedia.org/wiki/Haus_zum_Riesen,_Heidelberg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

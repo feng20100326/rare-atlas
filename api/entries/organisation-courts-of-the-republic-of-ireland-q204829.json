@@ -1,0 +1,50 @@
+{
+  "id": "organisation/Q204829",
+  "qid": "Q204829",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Courts of the Republic of Ireland",
+  "titleZh": "愛爾蘭共和國司法機構",
+  "description": "judiciary of the Republic of Ireland",
+  "descriptionZh": null,
+  "extract": "The Courts of Ireland consist of the Supreme Court, the Court of Appeal, the High Court, the Circuit Court, the District Court and the Special Criminal Court. With the exception of the Special Criminal Court, all courts exercise both civil and criminal jurisdiction, although when the High Court is exercising its criminal jurisdiction it is known as the Central Criminal Court.",
+  "categories": [
+    "All Wikipedia articles written in Hiberno-English",
+    "Articles containing Latin-language text",
+    "Articles with short description",
+    "Courts of Ireland",
+    "Courts of the Republic of Ireland",
+    "Judiciary of the Republic of Ireland",
+    "Short description matches Wikidata",
+    "Use Hiberno-English from July 2022",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [],
+  "sitelinks": 3,
+  "inboundLinks": 137,
+  "articleChars": 19247,
+  "articleTitle": "Courts of the Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Courts_of_the_Republic_of_Ireland",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Four_Courts%2C_Dublin%2C_Ireland.jpg/330px-Four_Courts%2C_Dublin%2C_Ireland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-courts-of-the-republic-of-ireland-q204829",
+  "collectedAt": "2026-12-13T08:05:39.891Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-courts-of-the-republic-of-ireland-q204829.html",
+  "cite": "Rare Atlas. \"Courts of the Republic of Ireland.\" Entry Q204829, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/organisation-courts-of-the-republic-of-ireland-q204829.html. Sources: Wikidata Q204829; Wikipedia, \"Courts of the Republic of Ireland\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q204829",
+      "url": "https://www.wikidata.org/wiki/Q204829",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Courts of the Republic of Ireland",
+      "url": "https://en.wikipedia.org/wiki/Courts_of_the_Republic_of_Ireland",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

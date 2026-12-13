@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q990291",
+  "qid": "Q990291",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Hungarian National Council of Transylvania",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Hungarian National Council of Transylvania is a civic organization that represents the ethnic Hungarians of Romania. Established in 2003, its chairman is László Tőkés. The organisation intends to present, represent and move the case of Hungarian autonomy in Transylvania.",
+  "categories": [
+    "2003 establishments in Romania",
+    "Articles containing Hungarian-language text",
+    "Articles containing Romanian-language text",
+    "Articles with short description",
+    "Hungarian organizations in Romania",
+    "Infoboxes without native name language parameter",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2003-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Oradea"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 3960,
+  "articleTitle": "Hungarian National Council of Transylvania",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hungarian_National_Council_of_Transylvania",
+  "thumbnail": null,
+  "slug": "organisation-hungarian-national-council-of-transylvania-q990291",
+  "collectedAt": "2026-12-13T08:05:25.820Z",
+  "day": "2026-12-13",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-hungarian-national-council-of-transylvania-q990291.html",
+  "cite": "Rare Atlas. \"Hungarian National Council of Transylvania.\" Entry Q990291, published 2026-12-13. https://feng20100326.github.io/rare-atlas/entries/organisation-hungarian-national-council-of-transylvania-q990291.html. Sources: Wikidata Q990291; Wikipedia, \"Hungarian National Council of Transylvania\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q990291",
+      "url": "https://www.wikidata.org/wiki/Q990291",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hungarian National Council of Transylvania",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_National_Council_of_Transylvania",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
