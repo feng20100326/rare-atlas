@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q322939",
+  "qid": "Q322939",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Aboriginal-Australian Fellowship",
+  "titleZh": null,
+  "description": "Australian nonprofit organization",
+  "descriptionZh": null,
+  "extract": "The Aboriginal-Australian Fellowship (AAF) was a Sydney-based organisation focused on changing the New South Wales Aborigines Protection Board, the wider issues of wage parity and full citizenship for Aboriginal Australians.",
+  "categories": [
+    "1956 establishments in Australia",
+    "1969 disestablishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from November 2022",
+    "Defunct organisations serving Indigenous Australians",
+    "Indigenous Australian politics",
+    "Indigenous rights organizations",
+    "New South Wales",
+    "Short description matches Wikidata",
+    "Use Australian English from December 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1956-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 23,
+  "articleChars": 10272,
+  "articleTitle": "Aboriginal-Australian Fellowship",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aboriginal-Australian_Fellowship",
+  "thumbnail": null,
+  "slug": "organisation-aboriginal-australian-fellowship-q322939",
+  "collectedAt": "2026-12-14T08:04:28.021Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-aboriginal-australian-fellowship-q322939.html",
+  "cite": "Rare Atlas. \"Aboriginal-Australian Fellowship.\" Entry Q322939, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/organisation-aboriginal-australian-fellowship-q322939.html. Sources: Wikidata Q322939; Wikipedia, \"Aboriginal-Australian Fellowship\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q322939",
+      "url": "https://www.wikidata.org/wiki/Q322939",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aboriginal-Australian Fellowship",
+      "url": "https://en.wikipedia.org/wiki/Aboriginal-Australian_Fellowship",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

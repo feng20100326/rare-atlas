@@ -1,0 +1,52 @@
+{
+  "id": "spacecraft/Q131191723",
+  "qid": "Q131191723",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Multi-slit Solar Explorer",
+  "titleZh": null,
+  "description": "planned Sun-observing satellite",
+  "descriptionZh": null,
+  "extract": "The Multi-slit Solar Explorer (MUSE) is a future NASA mission to study the heating of the solar corona and the impact of solar eruptions and flares that are at the foundation of space weather. MUSE will have two instruments, a multi-slit extreme ultraviolet (EUV) spectrograph and an EUV context imager. The satellite will be launched no earlier than 2027.",
+  "categories": [
+    "2027 in spaceflight",
+    "Articles with short description",
+    "NASA space probes",
+    "Short description matches Wikidata",
+    "Source attribution"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 169,
+  "articleChars": 17679,
+  "articleTitle": "Multi-slit Solar Explorer",
+  "wikipedia": "https://en.wikipedia.org/wiki/Multi-slit_Solar_Explorer",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Multi-slit_Solar_Explorer.webp/330px-Multi-slit_Solar_Explorer.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-multi-slit-solar-explorer-q131191723",
+  "collectedAt": "2026-12-14T08:04:21.512Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-multi-slit-solar-explorer-q131191723.html",
+  "cite": "Rare Atlas. \"Multi-slit Solar Explorer.\" Entry Q131191723, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/spacecraft-multi-slit-solar-explorer-q131191723.html. Sources: Wikidata Q131191723; Wikipedia, \"Multi-slit Solar Explorer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q131191723",
+      "url": "https://www.wikidata.org/wiki/Q131191723",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Multi-slit Solar Explorer",
+      "url": "https://en.wikipedia.org/wiki/Multi-slit_Solar_Explorer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

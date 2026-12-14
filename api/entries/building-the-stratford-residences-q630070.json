@@ -1,0 +1,66 @@
+{
+  "id": "building/Q630070",
+  "qid": "Q630070",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "The Stratford Residences",
+  "titleZh": null,
+  "description": "building",
+  "descriptionZh": null,
+  "extract": "The Stratford Residences is an unfinished high-rise residential and commercial building that will rise in Makati, Philippines. It is being developed by Picar Development Inc. The development arm and real estate subsidiary of the AMA Group of Companies owned by Ambassador Amable R. Aguiluz V.",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures under construction in Metro Manila",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Residential skyscrapers in Metro Manila",
+    "Short description is different from Wikidata",
+    "Skyscrapers in Makati"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Philippines"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "马卡蒂"
+    },
+    {
+      "prop": "P2048",
+      "label": "height",
+      "value": "312"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 416,
+  "articleChars": 8949,
+  "articleTitle": "The Stratford Residences",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Stratford_Residences",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/5a/Stratford_design.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "building-the-stratford-residences-q630070",
+  "collectedAt": "2026-12-14T08:04:35.465Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-the-stratford-residences-q630070.html",
+  "cite": "Rare Atlas. \"The Stratford Residences.\" Entry Q630070, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/building-the-stratford-residences-q630070.html. Sources: Wikidata Q630070; Wikipedia, \"The Stratford Residences\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q630070",
+      "url": "https://www.wikidata.org/wiki/Q630070",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Stratford Residences",
+      "url": "https://en.wikipedia.org/wiki/The_Stratford_Residences",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "newspaper/Q3203397",
+  "qid": "Q3203397",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "L'Express de Toronto",
+  "titleZh": null,
+  "description": "french-language weekly newspaper",
+  "descriptionZh": null,
+  "extract": "L'Express, formerly L'Express de Toronto, is a French-language weekly newspaper, published in Toronto, Ontario, Canada. The paper concentrates primarily on local and regional news for Franco-Ontarians in the Greater Toronto Area and Central Ontario, although it has also published a smaller selection of national and international news coverage. It is considered one of the most important francophone media outlets in Canada outside of Quebec; for instance, in Jacques Parizeau's first trip outside of Quebec after winning the 1994 Quebec provincial election, L'Express was the only media outlet besides the national CBC Prime Time News to whom he granted an interview.",
+  "categories": [
+    "1976 establishments in Ontario",
+    "Articles with short description",
+    "French-language newspapers published in Ontario",
+    "Newspapers established in 1976",
+    "Newspapers published in Toronto",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links",
+    "Weekly newspapers published in Ontario"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1976-03-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 58,
+  "articleChars": 4426,
+  "articleTitle": "L'Express (Toronto)",
+  "wikipedia": "https://en.wikipedia.org/wiki/L%27Express_(Toronto)",
+  "thumbnail": null,
+  "slug": "newspaper-l-express-de-toronto-q3203397",
+  "collectedAt": "2026-12-14T08:05:00.147Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-l-express-de-toronto-q3203397.html",
+  "cite": "Rare Atlas. \"L'Express de Toronto.\" Entry Q3203397, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/newspaper-l-express-de-toronto-q3203397.html. Sources: Wikidata Q3203397; Wikipedia, \"L'Express (Toronto)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3203397",
+      "url": "https://www.wikidata.org/wiki/Q3203397",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "L'Express (Toronto)",
+      "url": "https://en.wikipedia.org/wiki/L%27Express_(Toronto)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

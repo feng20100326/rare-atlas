@@ -1,0 +1,60 @@
+{
+  "id": "instrument/Q7240510",
+  "qid": "Q7240510",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Prempensua",
+  "titleZh": null,
+  "description": "large lamellophone used in the music of Ghana",
+  "descriptionZh": null,
+  "extract": "The prempensua is a large lamellophone used in the music of Ghana, similar to the marímbula or rumba box. The word prempensua is in the Akan language, although similar instruments are played by other ethnolinguistic groups in Ghana. It is also known as the \"kono\" by the Kassena people, \"animgbo\" by the Dagomba people, and the \"gyilgo\" by the Gonja people.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Comb lamellophones",
+    "Ghana stubs",
+    "Ghanaian musical instruments",
+    "Lamellophones",
+    "Musical instrument stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "lamellophone"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 42,
+  "articleChars": 2426,
+  "articleTitle": "Prempensua",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prempensua",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/e3/KooNimo-Yaw-2000.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "instrument-prempensua-q7240510",
+  "collectedAt": "2026-12-14T08:05:16.437Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-prempensua-q7240510.html",
+  "cite": "Rare Atlas. \"Prempensua.\" Entry Q7240510, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/instrument-prempensua-q7240510.html. Sources: Wikidata Q7240510; Wikipedia, \"Prempensua\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7240510",
+      "url": "https://www.wikidata.org/wiki/Q7240510",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Prempensua",
+      "url": "https://en.wikipedia.org/wiki/Prempensua",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

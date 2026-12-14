@@ -1,0 +1,56 @@
+{
+  "id": "book/Q113158869",
+  "qid": "Q113158869",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "From the Ashes",
+  "titleZh": null,
+  "description": "2019 memoir by Jesse Thistle",
+  "descriptionZh": null,
+  "extract": "From the Ashes is a 2019 memoir by Métis-Cree academic and writer Jesse Thistle.",
+  "categories": [
+    "2010s memoirs",
+    "2019 non-fiction books",
+    "Articles with short description",
+    "Canadian autobiographies",
+    "Canadian memoirs",
+    "Non-fiction books about suicide",
+    "Short description matches Wikidata",
+    "Simon & Schuster books",
+    "Works about Métis people"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Jesse Thistle"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 7725,
+  "articleTitle": "From the Ashes (memoir)",
+  "wikipedia": "https://en.wikipedia.org/wiki/From_the_Ashes_(memoir)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/31/From_the_Ashes_book_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-from-the-ashes-q113158869",
+  "collectedAt": "2026-12-14T08:04:17.345Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-from-the-ashes-q113158869.html",
+  "cite": "Rare Atlas. \"From the Ashes.\" Entry Q113158869, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/book-from-the-ashes-q113158869.html. Sources: Wikidata Q113158869; Wikipedia, \"From the Ashes (memoir)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q113158869",
+      "url": "https://www.wikidata.org/wiki/Q113158869",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "From the Ashes (memoir)",
+      "url": "https://en.wikipedia.org/wiki/From_the_Ashes_(memoir)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

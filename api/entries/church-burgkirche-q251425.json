@@ -1,0 +1,64 @@
+{
+  "id": "church/Q251425",
+  "qid": "Q251425",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Burgkirche",
+  "titleZh": null,
+  "description": "former protestant church in Königsberg, East Prussia (today's Kaliningrad, Russia)",
+  "descriptionZh": null,
+  "extract": "The Burgkirche was a Reformed Protestant church of the Prussian Union in Königsberg, Prussia.",
+  "categories": [
+    "1696 establishments in Europe",
+    "17th-century Calvinist and Reformed churches",
+    "1944 disestablishments in Germany",
+    "Articles with short description",
+    "Buildings and structures in Germany destroyed during World War II",
+    "CS1 German-language sources (de)",
+    "Churches completed in 1696",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Former churches in Königsberg",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kaliningrad"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 5,
+  "articleChars": 4712,
+  "articleTitle": "Burgkirche, Königsberg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burgkirche,_K%C3%B6nigsberg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Burgkirche_Alt_Haeuser.jpg/330px-Burgkirche_Alt_Haeuser.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-burgkirche-q251425",
+  "collectedAt": "2026-12-14T08:05:43.781Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-burgkirche-q251425.html",
+  "cite": "Rare Atlas. \"Burgkirche.\" Entry Q251425, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/church-burgkirche-q251425.html. Sources: Wikidata Q251425; Wikipedia, \"Burgkirche, Königsberg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q251425",
+      "url": "https://www.wikidata.org/wiki/Q251425",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burgkirche, Königsberg",
+      "url": "https://en.wikipedia.org/wiki/Burgkirche,_K%C3%B6nigsberg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

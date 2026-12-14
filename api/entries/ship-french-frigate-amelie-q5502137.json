@@ -1,0 +1,53 @@
+{
+  "id": "ship/Q5502137",
+  "qid": "Q5502137",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French frigate Amélie",
+  "titleZh": null,
+  "description": "46-gun Pallas-class frigate of the French Navy",
+  "descriptionZh": null,
+  "extract": "Amélie was a 46-gun Pallas-class frigate of the French Navy. On 21 October 1809, she sailed from Toulon to escort a convoy bound for Barcelona. Chased by a British squadron under Collingwood during the Battle of Maguelone, she managed to escape to Marseille in spite of a broken bowsprit, and eventually reached Toulon on 3 November.",
+  "categories": [
+    "1808 ships",
+    "Age of Sail frigates of France",
+    "CS1 French-language sources (fr)",
+    "Pallas-class frigates (1808)",
+    "Ships built in Toulon",
+    "Use dmy dates from June 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 2974,
+  "articleTitle": "French frigate Amélie",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_frigate_Am%C3%A9lie",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/La_Junon-Antoine_Roux-p59.jpg/330px-La_Junon-Antoine_Roux-p59.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-french-frigate-amelie-q5502137",
+  "collectedAt": "2026-12-14T08:04:59.103Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-amelie-q5502137.html",
+  "cite": "Rare Atlas. \"French frigate Amélie.\" Entry Q5502137, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-amelie-q5502137.html. Sources: Wikidata Q5502137; Wikipedia, \"French frigate Amélie\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5502137",
+      "url": "https://www.wikidata.org/wiki/Q5502137",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French frigate Amélie",
+      "url": "https://en.wikipedia.org/wiki/French_frigate_Am%C3%A9lie",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

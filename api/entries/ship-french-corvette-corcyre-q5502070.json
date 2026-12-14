@@ -1,0 +1,60 @@
+{
+  "id": "ship/Q5502070",
+  "qid": "Q5502070",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French corvette Corcyre",
+  "titleZh": null,
+  "description": "Russian frigate, later sold to the French Navy",
+  "descriptionZh": null,
+  "extract": "Liogkii (\"Лёгкий\"), or Legkiy or Legkii, was a 38-gun Russian Speshni-class frigate launched in 1803. She served in the Mediterranean during the Anglo-Russian war. The Russians sold her to the French Navy in 1809, which refitted her and put her into service in 1811, renaming her Corcyre. The British captured her in November 1811.",
+  "categories": [
+    "1803 ships",
+    "Age of Sail frigates of France",
+    "Articles with short description",
+    "Captured ships",
+    "Ship infoboxes without an image",
+    "Ships built in Arkhangelsk",
+    "Short description matches Wikidata",
+    "Use dmy dates from November 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Solombala Shipyard"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 5492,
+  "articleTitle": "Russian frigate Liogkii",
+  "wikipedia": "https://en.wikipedia.org/wiki/Russian_frigate_Liogkii",
+  "thumbnail": null,
+  "slug": "ship-french-corvette-corcyre-q5502070",
+  "collectedAt": "2026-12-14T08:04:55.052Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-corvette-corcyre-q5502070.html",
+  "cite": "Rare Atlas. \"French corvette Corcyre.\" Entry Q5502070, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/ship-french-corvette-corcyre-q5502070.html. Sources: Wikidata Q5502070; Wikipedia, \"Russian frigate Liogkii\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5502070",
+      "url": "https://www.wikidata.org/wiki/Q5502070",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Russian frigate Liogkii",
+      "url": "https://en.wikipedia.org/wiki/Russian_frigate_Liogkii",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

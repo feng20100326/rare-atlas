@@ -1,0 +1,74 @@
+{
+  "id": "person/Q75266925",
+  "qid": "Q75266925",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Marie Frances Lisette Hanbury",
+  "titleZh": "玛丽·弗朗西斯·里塞特·汉伯里",
+  "description": "(died 1941)",
+  "descriptionZh": null,
+  "extract": "Marie Frances Lisette Verney, Baroness Willoughby de Broke OBE was a British peeress, suffragist and writer. She was a member of the Conservative and Unionist Women's Franchise Association (CUWFA).",
+  "categories": [
+    "1868 births",
+    "1941 deaths",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "British suffragists",
+    "British women civil rights activists",
+    "British women in World War I",
+    "English baronesses by marriage",
+    "People from Hertfordshire (before 1965)",
+    "Short description is different from Wikidata",
+    "Use British English from January 2025",
+    "Use dmy dates from January 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1868-10-20"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Barnet"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "women's rights activist"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "Kineton"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 16,
+  "articleChars": 8283,
+  "articleTitle": "Marie Frances Lisette Hanbury",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marie_Frances_Lisette_Hanbury",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Marie_Frances_Lisette_Hanbury%2C_Lady_Willoughby_de_Broke_%281868%E2%80%931941%29.png/330px-Marie_Frances_Lisette_Hanbury%2C_Lady_Willoughby_de_Broke_%281868%E2%80%931941%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-marie-frances-lisette-hanbury-q75266925",
+  "collectedAt": "2026-12-14T08:06:15.029Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-marie-frances-lisette-hanbury-q75266925.html",
+  "cite": "Rare Atlas. \"Marie Frances Lisette Hanbury.\" Entry Q75266925, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/person-marie-frances-lisette-hanbury-q75266925.html. Sources: Wikidata Q75266925; Wikipedia, \"Marie Frances Lisette Hanbury\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q75266925",
+      "url": "https://www.wikidata.org/wiki/Q75266925",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Marie Frances Lisette Hanbury",
+      "url": "https://en.wikipedia.org/wiki/Marie_Frances_Lisette_Hanbury",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "aircraft/Q3566562",
+  "qid": "Q3566562",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Wassmer WA-51",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Wassmer WA-51 Pacific is a French four-seat cabin monoplane designed and built by Société Wassmer. Different-powered variants include the Wassmer WA-52 Europa and the Wassmer WA-54 Atlantic. It was the world's first composite material-built aircraft.",
+  "categories": [
+    "1960s French civil utility aircraft",
+    "Aircraft first flown in 1966",
+    "Aircraft specs templates using more performance parameter",
+    "Commons category link is locally defined",
+    "Low-wing aircraft",
+    "Single-engined piston aircraft",
+    "Single-engined tractor aircraft",
+    "Wassmer aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Wassmer"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 21,
+  "articleChars": 7805,
+  "articleTitle": "Wassmer WA-51 Pacific",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wassmer_WA-51_Pacific",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wassmer_WA-54_Atlantic_D-EERC_01.jpg/330px-Wassmer_WA-54_Atlantic_D-EERC_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-wassmer-wa-51-q3566562",
+  "collectedAt": "2026-12-14T08:05:14.375Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-wassmer-wa-51-q3566562.html",
+  "cite": "Rare Atlas. \"Wassmer WA-51.\" Entry Q3566562, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/aircraft-wassmer-wa-51-q3566562.html. Sources: Wikidata Q3566562; Wikipedia, \"Wassmer WA-51 Pacific\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3566562",
+      "url": "https://www.wikidata.org/wiki/Q3566562",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wassmer WA-51 Pacific",
+      "url": "https://en.wikipedia.org/wiki/Wassmer_WA-51_Pacific",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

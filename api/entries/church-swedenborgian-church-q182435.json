@@ -1,0 +1,74 @@
+{
+  "id": "church/Q182435",
+  "qid": "Q182435",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Swedenborgian Church",
+  "titleZh": null,
+  "description": "church in San Francisco",
+  "descriptionZh": null,
+  "extract": "The Swedenborgian Church is a historic church complex at 2107 Lyon Street in the Pacific Heights neighborhood of San Francisco, California. Built in 1895 for a Swedenborgian congregation, it is considered one of California's earliest pure Arts and Crafts buildings, with design contributions by A. C. Schweinfurth, A. Page Brown, Bernard Maybeck, William Keith, and Bruce Porter. It was designated a National Historic Landmark in 2004.",
+  "categories": [
+    "19th-century Swedenborgian church buildings",
+    "All Wikipedia articles written in American English",
+    "American Craftsman architecture in California",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Arts and Crafts architecture in California",
+    "Bernard Maybeck buildings",
+    "Churches completed in 1895",
+    "Churches in San Francisco",
+    "Churches on the National Register of Historic Places in California",
+    "Coordinates on Wikidata",
+    "National Historic Landmarks in the San Francisco Bay Area"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "San Francisco"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Arts and Crafts movement"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1895-03-17"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 287,
+  "articleChars": 5172,
+  "articleTitle": "Swedenborgian Church (San Francisco)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Swedenborgian_Church_(San_Francisco)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Swedenborgia_Church_%28San_Francisco%2C_California%29.jpg/330px-Swedenborgia_Church_%28San_Francisco%2C_California%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-swedenborgian-church-q182435",
+  "collectedAt": "2026-12-14T08:05:18.766Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-swedenborgian-church-q182435.html",
+  "cite": "Rare Atlas. \"Swedenborgian Church.\" Entry Q182435, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/church-swedenborgian-church-q182435.html. Sources: Wikidata Q182435; Wikipedia, \"Swedenborgian Church (San Francisco)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q182435",
+      "url": "https://www.wikidata.org/wiki/Q182435",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Swedenborgian Church (San Francisco)",
+      "url": "https://en.wikipedia.org/wiki/Swedenborgian_Church_(San_Francisco)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

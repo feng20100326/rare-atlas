@@ -1,0 +1,54 @@
+{
+  "id": "bridge/Q2100358",
+  "qid": "Q2100358",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Dacians' Bridge, Timișoara",
+  "titleZh": null,
+  "description": "bridge in Timișoara, Romania",
+  "descriptionZh": null,
+  "extract": "The Dacians' Bridge is the name of a bridge in the western Romanian city of Timișoara. It crosses the Bega River at Badea Cârțan Market and is one of three bridges in Fabric district. Until 1919, it was called Széna-téri híd, then for five years as Podul din Piața de Fân, meaning Hay Market Bridge. In both cases, the name was derived from the former name of Badea Cârțan Market.",
+  "categories": [
+    "Articles containing Romanian-language text",
+    "Articles with short description",
+    "Bridges in Timișoara",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "45.7603°, 21.2487°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 8,
+  "articleChars": 7813,
+  "articleTitle": "Dacians' Bridge, Timișoara",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dacians%27_Bridge,_Timi%C8%99oara",
+  "thumbnail": null,
+  "slug": "bridge-dacians-bridge-timisoara-q2100358",
+  "collectedAt": "2026-12-14T08:04:53.798Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-dacians-bridge-timisoara-q2100358.html",
+  "cite": "Rare Atlas. \"Dacians' Bridge, Timișoara.\" Entry Q2100358, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/bridge-dacians-bridge-timisoara-q2100358.html. Sources: Wikidata Q2100358; Wikipedia, \"Dacians' Bridge, Timișoara\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2100358",
+      "url": "https://www.wikidata.org/wiki/Q2100358",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dacians' Bridge, Timișoara",
+      "url": "https://en.wikipedia.org/wiki/Dacians%27_Bridge,_Timi%C8%99oara",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

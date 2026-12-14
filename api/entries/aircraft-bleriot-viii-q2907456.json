@@ -1,0 +1,61 @@
+{
+  "id": "aircraft/Q2907456",
+  "qid": "Q2907456",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Blériot VIII",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Blériot VIII was a French pioneer era aeroplane built by Louis Blériot, significant for its adoption of both a configuration and a control system that were to set a standard for decades to come.",
+  "categories": [
+    "1900s French experimental aircraft",
+    "Aircraft first flown in 1908",
+    "Aircraft specs templates hiding performance section",
+    "Articles with short description",
+    "Blériot aircraft",
+    "Commons category link from Wikidata",
+    "High-wing aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Blériot"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 66,
+  "articleChars": 4896,
+  "articleTitle": "Blériot VIII",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bl%C3%A9riot_VIII",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Bleriot_VIII.jpg/330px-Bleriot_VIII.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-bleriot-viii-q2907456",
+  "collectedAt": "2026-12-14T08:05:28.886Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-bleriot-viii-q2907456.html",
+  "cite": "Rare Atlas. \"Blériot VIII.\" Entry Q2907456, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/aircraft-bleriot-viii-q2907456.html. Sources: Wikidata Q2907456; Wikipedia, \"Blériot VIII\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2907456",
+      "url": "https://www.wikidata.org/wiki/Q2907456",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Blériot VIII",
+      "url": "https://en.wikipedia.org/wiki/Bl%C3%A9riot_VIII",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

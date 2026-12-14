@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q2080070",
+  "qid": "Q2080070",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "S Bridge II",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "\"S\" Bridge II is a historic S bridge near New Concord, Ohio, United States. A part of the National Road, the first federally-financed highway in the United States, it was built in 1828. In 1973, it was listed on the National Register of Historic Places.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Appalachian Ohio Registered Historic Place stubs",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1828",
+    "Buildings and structures in Muskingum County, Ohio",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "National Register of Historic Places in Muskingum County, Ohio",
+    "Ohio bridge (structure) stubs",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Muskingum County"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1828-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "39.9931°, -81.7467°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 1965,
+  "articleTitle": "Fox Creek S Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fox_Creek_S_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Fox_Creek_S_Bridge.jpg/330px-Fox_Creek_S_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-s-bridge-ii-q2080070",
+  "collectedAt": "2026-12-14T08:05:38.735Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-s-bridge-ii-q2080070.html",
+  "cite": "Rare Atlas. \"S Bridge II.\" Entry Q2080070, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/bridge-s-bridge-ii-q2080070.html. Sources: Wikidata Q2080070; Wikipedia, \"Fox Creek S Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2080070",
+      "url": "https://www.wikidata.org/wiki/Q2080070",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Fox Creek S Bridge",
+      "url": "https://en.wikipedia.org/wiki/Fox_Creek_S_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "book/Q112682960",
+  "qid": "Q112682960",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Halfbreed",
+  "titleZh": null,
+  "description": "1973 memoir by Maria Campbell",
+  "descriptionZh": null,
+  "extract": "Halfbreed is a memoir by Maria Campbell, published by McClelland and Stewart in 1973. The book details Campbell's life growing up Métis in Saskatchewan.",
+  "categories": [
+    "1970s memoirs",
+    "1973 non-fiction books",
+    "All stub articles",
+    "Articles with short description",
+    "Canadian memoirs",
+    "McClelland & Stewart books",
+    "Memoir stubs",
+    "Non-fiction books about Indigenous peoples of North America",
+    "Short description matches Wikidata",
+    "Works about Métis people"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Maria Campbell"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 7,
+  "articleChars": 3122,
+  "articleTitle": "Halfbreed (book)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Halfbreed_(book)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/29/Halfbreed_%28book%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-halfbreed-q112682960",
+  "collectedAt": "2026-12-14T08:04:50.177Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-halfbreed-q112682960.html",
+  "cite": "Rare Atlas. \"Halfbreed.\" Entry Q112682960, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/book-halfbreed-q112682960.html. Sources: Wikidata Q112682960; Wikipedia, \"Halfbreed (book)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q112682960",
+      "url": "https://www.wikidata.org/wiki/Q112682960",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Halfbreed (book)",
+      "url": "https://en.wikipedia.org/wiki/Halfbreed_(book)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

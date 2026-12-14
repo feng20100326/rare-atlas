@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q3209981",
+  "qid": "Q3209981",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "La Lettre",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "La Lettre is a digital investigative publication covering politics, business, and media in France, published by Indigo Publications.",
+  "categories": [
+    "Advertising-free media",
+    "All articles with unsourced statements",
+    "Articles with unsourced statements from August 2026",
+    "CS1 French-language sources (fr)",
+    "English-language websites",
+    "French-language websites",
+    "Investigative journalism",
+    "Magazines established in 1978",
+    "Magazines published in Paris",
+    "Multilingual magazines",
+    "Publications established in 1978",
+    "Weekly newspapers published in France"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1978-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 12,
+  "articleChars": 10540,
+  "articleTitle": "La Lettre (website)",
+  "wikipedia": "https://en.wikipedia.org/wiki/La_Lettre_(website)",
+  "thumbnail": null,
+  "slug": "newspaper-la-lettre-q3209981",
+  "collectedAt": "2026-12-14T08:04:57.301Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-la-lettre-q3209981.html",
+  "cite": "Rare Atlas. \"La Lettre.\" Entry Q3209981, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/newspaper-la-lettre-q3209981.html. Sources: Wikidata Q3209981; Wikipedia, \"La Lettre (website)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3209981",
+      "url": "https://www.wikidata.org/wiki/Q3209981",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "La Lettre (website)",
+      "url": "https://en.wikipedia.org/wiki/La_Lettre_(website)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

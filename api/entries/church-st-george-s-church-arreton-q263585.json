@@ -1,0 +1,67 @@
+{
+  "id": "church/Q263585",
+  "qid": "Q263585",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St. George's Church, Arreton",
+  "titleZh": null,
+  "description": "church in Arreton, Isle of Wight, England, UK",
+  "descriptionZh": null,
+  "extract": "St George's Church, Arreton, is a parish church in the Church of England located in Arreton, Isle of Wight.",
+  "categories": [
+    "Articles with short description",
+    "Church of England church buildings on the Isle of Wight",
+    "Coordinates on Wikidata",
+    "Deprecated archive template links",
+    "Grade I listed churches on the Isle of Wight",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Arreton"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1050-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 10,
+  "articleChars": 2638,
+  "articleTitle": "St George's Church, Arreton",
+  "wikipedia": "https://en.wikipedia.org/wiki/St_George%27s_Church,_Arreton",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Arreton_church%2C_IW%2C_UK.jpg/330px-Arreton_church%2C_IW%2C_UK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-george-s-church-arreton-q263585",
+  "collectedAt": "2026-12-14T08:05:36.287Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-george-s-church-arreton-q263585.html",
+  "cite": "Rare Atlas. \"St. George's Church, Arreton.\" Entry Q263585, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/church-st-george-s-church-arreton-q263585.html. Sources: Wikidata Q263585; Wikipedia, \"St George's Church, Arreton\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q263585",
+      "url": "https://www.wikidata.org/wiki/Q263585",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St George's Church, Arreton",
+      "url": "https://en.wikipedia.org/wiki/St_George%27s_Church,_Arreton",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

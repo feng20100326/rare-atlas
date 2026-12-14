@@ -1,0 +1,69 @@
+{
+  "id": "building/Q213320",
+  "qid": "Q213320",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Seaview Terrace",
+  "titleZh": null,
+  "description": "building",
+  "descriptionZh": null,
+  "extract": "Seaview Terrace, also known as the Carey Mansion, is a privately owned mansion located in Newport, Rhode Island. It was designed in the Châteauesque style based on the French chateaux of the 16th century, and completed in 1925. It was the last of the great \"Summer Cottages\" constructed and is the fifth-largest of Newport's mansions, after The Breakers, Ochre Court, Belcourt Castle, and Rough Point. The television show Dark Shadows used its exterior as the fictional Collinwood Mansion. Part of the main house and some of the outbuildings were leased to Salve Regina University until recently.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from January 2014",
+    "Articles with short description",
+    "Articles with unsourced statements from September 2010",
+    "Châteauesque architecture in the United States",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Gilded Age mansions",
+    "Houses completed in 1925",
+    "Houses in Newport, Rhode Island"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Newport"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "châteauesque"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 84,
+  "articleChars": 10886,
+  "articleTitle": "Seaview Terrace",
+  "wikipedia": "https://en.wikipedia.org/wiki/Seaview_Terrace",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/CareyMansion_crop.jpg/330px-CareyMansion_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-seaview-terrace-q213320",
+  "collectedAt": "2026-12-14T08:04:33.183Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-seaview-terrace-q213320.html",
+  "cite": "Rare Atlas. \"Seaview Terrace.\" Entry Q213320, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/building-seaview-terrace-q213320.html. Sources: Wikidata Q213320; Wikipedia, \"Seaview Terrace\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q213320",
+      "url": "https://www.wikidata.org/wiki/Q213320",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Seaview Terrace",
+      "url": "https://en.wikipedia.org/wiki/Seaview_Terrace",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

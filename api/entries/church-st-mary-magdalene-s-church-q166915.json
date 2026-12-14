@@ -1,0 +1,69 @@
+{
+  "id": "church/Q166915",
+  "qid": "Q166915",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St Mary Magdalene's Church",
+  "titleZh": null,
+  "description": "redundant Anglican church standing close to the river on the north bank of the Thames, near the village of Boveney, Buckinghamshire, England, UK",
+  "descriptionZh": null,
+  "extract": "St Mary Magdalene's Church is a redundant Anglican church standing close to the river on the north bank of the Thames, near the village of Boveney, Buckinghamshire, England. It is about 3 kilometres (2 mi) to the west of Eton College. The church, dedicated to Jesus' companion Mary Magdalene, is recorded in the National Heritage List for England as a designated Grade I listed building, and is under the care of the Friends of Friendless Churches. A 360° Google Street View Tour of the church is available.",
+  "categories": [
+    "12th-century church buildings in England",
+    "All Wikipedia articles written in British English",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Church of England church buildings in Buckinghamshire",
+    "Churches preserved by the Friends of Friendless Churches",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Grade I listed churches in Buckinghamshire",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dorney"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1101-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 207,
+  "articleChars": 9058,
+  "articleTitle": "St Mary Magdalene's Church, Boveney",
+  "wikipedia": "https://en.wikipedia.org/wiki/St_Mary_Magdalene%27s_Church,_Boveney",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mary_Magdalene%2C_Boveney_20190302_124020_%2846946431404%29.jpg/330px-Mary_Magdalene%2C_Boveney_20190302_124020_%2846946431404%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-mary-magdalene-s-church-q166915",
+  "collectedAt": "2026-12-14T08:05:53.538Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-mary-magdalene-s-church-q166915.html",
+  "cite": "Rare Atlas. \"St Mary Magdalene's Church.\" Entry Q166915, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/church-st-mary-magdalene-s-church-q166915.html. Sources: Wikidata Q166915; Wikipedia, \"St Mary Magdalene's Church, Boveney\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q166915",
+      "url": "https://www.wikidata.org/wiki/Q166915",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St Mary Magdalene's Church, Boveney",
+      "url": "https://en.wikipedia.org/wiki/St_Mary_Magdalene%27s_Church,_Boveney",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

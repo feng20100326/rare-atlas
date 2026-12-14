@@ -1,0 +1,53 @@
+{
+  "id": "book/Q113561643",
+  "qid": "Q113561643",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Online Gravity",
+  "titleZh": null,
+  "description": "non fiction by Paul X",
+  "descriptionZh": null,
+  "extract": "Online Gravity is a 2015 non-fiction book written by Paul X. McCarthy, a computational social science researcher. The first edition of the book was published in 2015 by Simon & Schuster.",
+  "categories": [
+    "2015 English-language non-fiction books",
+    "2015 non-fiction books",
+    "All orphaned articles",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Business books",
+    "Chinese-language books",
+    "Orphaned articles from September 2023",
+    "Russian-language books",
+    "Short description matches Wikidata",
+    "Simon & Schuster books",
+    "Wikipedia articles with possible conflicts of interest from August 2022"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 2,
+  "articleChars": 5499,
+  "articleTitle": "Online Gravity",
+  "wikipedia": "https://en.wikipedia.org/wiki/Online_Gravity",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/27/Online_Gravity_book_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-online-gravity-q113561643",
+  "collectedAt": "2026-12-14T08:04:22.968Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-online-gravity-q113561643.html",
+  "cite": "Rare Atlas. \"Online Gravity.\" Entry Q113561643, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/book-online-gravity-q113561643.html. Sources: Wikidata Q113561643; Wikipedia, \"Online Gravity\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q113561643",
+      "url": "https://www.wikidata.org/wiki/Q113561643",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Online Gravity",
+      "url": "https://en.wikipedia.org/wiki/Online_Gravity",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

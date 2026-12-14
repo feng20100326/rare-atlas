@@ -1,0 +1,79 @@
+{
+  "id": "organisation/Q1037430",
+  "qid": "Q1037430",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Holcim Foundation for Sustainable Construction",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Holcim Foundation for Sustainable Construction is a non-profit organization that promotes sustainable practices in the fields of architecture, engineering, urban planning, and construction. The Holcim Foundation has had six international award competition cycles, conducted more than 100 events, and produced 50 publications.",
+  "categories": [
+    "2003 establishments in Switzerland",
+    "All articles lacking reliable references",
+    "Architecture organizations",
+    "Articles lacking reliable references from July 2026",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Environmental organisations based in Switzerland",
+    "Foundations based in Switzerland",
+    "Holcim Group",
+    "Non-profit organizations",
+    "Organisations based in Zurich",
+    "Organizations established in 2003"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2003-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Zurich"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Holcim"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Q2373232"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 52,
+  "articleChars": 7354,
+  "articleTitle": "Holcim Foundation for Sustainable Construction",
+  "wikipedia": "https://en.wikipedia.org/wiki/Holcim_Foundation_for_Sustainable_Construction",
+  "thumbnail": null,
+  "slug": "organisation-holcim-foundation-for-sustainable-construction-q1037430",
+  "collectedAt": "2026-12-14T08:04:34.696Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-holcim-foundation-for-sustainable-construction-q1037430.html",
+  "cite": "Rare Atlas. \"Holcim Foundation for Sustainable Construction.\" Entry Q1037430, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/organisation-holcim-foundation-for-sustainable-construction-q1037430.html. Sources: Wikidata Q1037430; Wikipedia, \"Holcim Foundation for Sustainable Construction\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1037430",
+      "url": "https://www.wikidata.org/wiki/Q1037430",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Holcim Foundation for Sustainable Construction",
+      "url": "https://en.wikipedia.org/wiki/Holcim_Foundation_for_Sustainable_Construction",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

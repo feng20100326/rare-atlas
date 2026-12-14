@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q1217753",
+  "qid": "Q1217753",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Die Zeitung",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Die Zeitung was a German-language newspaper in London published during World War II. It had an average circulation of 15,000 to 20,000 from March 1941 to June 1945 and was read for the most part by anti-Nazi members of the German diaspora. A lighter version was sold overseas and airdropped over Nazi Germany by the Royal Air Force.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles with topics of unclear notability",
+    "Articles containing German-language text",
+    "Articles needing additional references from September 2024",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Articles with topics of unclear notability from September 2024",
+    "CS1 German-language sources (de)",
+    "Defunct German-language newspapers published in Europe",
+    "Defunct weekly newspapers",
+    "Exilliteratur",
+    "Newspapers disestablished in 1945"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1941-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 2113,
+  "articleTitle": "Die Zeitung",
+  "wikipedia": "https://en.wikipedia.org/wiki/Die_Zeitung",
+  "thumbnail": null,
+  "slug": "newspaper-die-zeitung-q1217753",
+  "collectedAt": "2026-12-14T08:05:05.544Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-die-zeitung-q1217753.html",
+  "cite": "Rare Atlas. \"Die Zeitung.\" Entry Q1217753, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/newspaper-die-zeitung-q1217753.html. Sources: Wikidata Q1217753; Wikipedia, \"Die Zeitung\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1217753",
+      "url": "https://www.wikidata.org/wiki/Q1217753",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Die Zeitung",
+      "url": "https://en.wikipedia.org/wiki/Die_Zeitung",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

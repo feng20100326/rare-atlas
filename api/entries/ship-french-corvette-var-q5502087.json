@@ -1,0 +1,56 @@
+{
+  "id": "ship/Q5502087",
+  "qid": "Q5502087",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French corvette Var",
+  "titleZh": null,
+  "description": "corvette of the French Navy",
+  "descriptionZh": null,
+  "extract": "Var was a corvette of the French Navy, launched in 1806 as the name-ship of her class of flutes. She served as a storeship until the British captured her in 1809. She became the transport HMS Chichester, and was wrecked in 1811.",
+  "categories": [
+    "1806 ships",
+    "Age of Sail corvettes of France",
+    "Captured ships",
+    "Maritime incidents in 1811",
+    "Ships built in La Ciotat",
+    "Ships of the Royal Navy",
+    "Shipwrecks in the Bay of Bengal",
+    "Shipwrecks of India",
+    "Use dmy dates from April 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 58,
+  "articleChars": 4788,
+  "articleTitle": "French corvette Var (1806)",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_corvette_Var_(1806)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/The_Capture_of_the_Var_by_HMS_Belle_Poule_off_Corfu_1809_%28451990%29.jpg/330px-The_Capture_of_the_Var_by_HMS_Belle_Poule_off_Corfu_1809_%28451990%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-french-corvette-var-q5502087",
+  "collectedAt": "2026-12-14T08:04:55.835Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-corvette-var-q5502087.html",
+  "cite": "Rare Atlas. \"French corvette Var.\" Entry Q5502087, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/ship-french-corvette-var-q5502087.html. Sources: Wikidata Q5502087; Wikipedia, \"French corvette Var (1806)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5502087",
+      "url": "https://www.wikidata.org/wiki/Q5502087",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French corvette Var (1806)",
+      "url": "https://en.wikipedia.org/wiki/French_corvette_Var_(1806)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

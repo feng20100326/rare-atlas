@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q606724",
+  "qid": "Q606724",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château Faugas",
+  "titleZh": null,
+  "description": "château in Nouvelle-Aquitaine, France",
+  "descriptionZh": null,
+  "extract": "The Château Faugas is a château in Gabarnac, Gironde, Nouvelle-Aquitaine, France.",
+  "categories": [
+    "All articles lacking sources",
+    "All stub articles",
+    "Articles lacking sources from April 2026",
+    "Articles with short description",
+    "Building and structure articles needing translation from French Wikipedia",
+    "Châteaux in Gironde",
+    "Coordinates on Wikidata",
+    "Nouvelle-Aquitaine castle stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gabarnac"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 2,
+  "articleChars": 549,
+  "articleTitle": "Château Faugas",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Faugas",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Gabarnac_-_ch%C3%A2teau_Fauga_2.jpg/330px-Gabarnac_-_ch%C3%A2teau_Fauga_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-faugas-q606724",
+  "collectedAt": "2026-12-14T08:05:52.214Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-faugas-q606724.html",
+  "cite": "Rare Atlas. \"Château Faugas.\" Entry Q606724, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-faugas-q606724.html. Sources: Wikidata Q606724; Wikipedia, \"Château Faugas\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q606724",
+      "url": "https://www.wikidata.org/wiki/Q606724",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château Faugas",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Faugas",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

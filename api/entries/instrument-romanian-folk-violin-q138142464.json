@@ -1,0 +1,64 @@
+{
+  "id": "instrument/Q138142464",
+  "qid": "Q138142464",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Romanian folk violin",
+  "titleZh": null,
+  "description": "romanian folk violin",
+  "descriptionZh": null,
+  "extract": "The Romanian folk violin is a bowed string musical instrument and the associated performance tradition that plays a leading role in Romanian lăutărească music. Unlike indigenous Romanian folk instruments, the Romanian violin was adopted into folk culture from broader European musical practice. The earliest reliable written references to it in the Romanian principalities date to the mid-17th century, and by the beginning of the 19th century it had become established throughout the Romanian lands. The violin became primarily an instrument of professional musicians – lăutari, many of them Romani – who adapted it to local repertoire, ensemble performance, and regional playing styles.",
+  "categories": [
+    "Articles containing French-language text",
+    "Articles containing German-language text",
+    "Articles containing Italian-language text",
+    "Articles containing Latin-language text",
+    "Articles containing Polish-language text",
+    "Articles containing Romani-language text",
+    "Articles containing Romanian-language text",
+    "Articles containing Turkish-language text",
+    "Articles with short description",
+    "CS1: long volume value",
+    "CS1 French-language sources (fr)",
+    "CS1 German-language sources (de)"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "bowed lute"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 42,
+  "articleChars": 68748,
+  "articleTitle": "Romanian folk violin",
+  "wikipedia": "https://en.wikipedia.org/wiki/Romanian_folk_violin",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Vioara_%28Romania%29.png/330px-Vioara_%28Romania%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-romanian-folk-violin-q138142464",
+  "collectedAt": "2026-12-14T08:05:24.654Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-romanian-folk-violin-q138142464.html",
+  "cite": "Rare Atlas. \"Romanian folk violin.\" Entry Q138142464, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/instrument-romanian-folk-violin-q138142464.html. Sources: Wikidata Q138142464; Wikipedia, \"Romanian folk violin\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q138142464",
+      "url": "https://www.wikidata.org/wiki/Q138142464",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Romanian folk violin",
+      "url": "https://en.wikipedia.org/wiki/Romanian_folk_violin",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

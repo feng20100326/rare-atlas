@@ -1,0 +1,72 @@
+{
+  "id": "organisation/Q117262",
+  "qid": "Q117262",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Austro Control",
+  "titleZh": null,
+  "description": "transport company in Austria",
+  "descriptionZh": null,
+  "extract": "Austro Control is the air navigation services provider that controls Austrian airspace. Its location and jurisdiction is Vienna, with the physical offices also being located in Vienna. Austro Control is a member of the Civil Air Navigation Services Organisation (CANSO).",
+  "categories": [
+    "Air navigation service providers",
+    "All stub articles",
+    "Articles with German-language sources (de)",
+    "Austria transport stubs",
+    "Austrian company stubs",
+    "Aviation in Austria",
+    "Aviation organization stubs",
+    "Civil aviation authorities in Europe",
+    "Organisations based in Vienna",
+    "Transport organisations based in Austria"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1993-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Vienna"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Civil Air Navigation Services Organisation"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 24,
+  "articleChars": 1107,
+  "articleTitle": "Austro Control",
+  "wikipedia": "https://en.wikipedia.org/wiki/Austro_Control",
+  "thumbnail": null,
+  "slug": "organisation-austro-control-q117262",
+  "collectedAt": "2026-12-14T08:04:25.175Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-austro-control-q117262.html",
+  "cite": "Rare Atlas. \"Austro Control.\" Entry Q117262, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/organisation-austro-control-q117262.html. Sources: Wikidata Q117262; Wikipedia, \"Austro Control\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q117262",
+      "url": "https://www.wikidata.org/wiki/Q117262",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Austro Control",
+      "url": "https://en.wikipedia.org/wiki/Austro_Control",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

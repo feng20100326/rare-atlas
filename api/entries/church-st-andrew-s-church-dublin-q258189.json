@@ -1,0 +1,64 @@
+{
+  "id": "church/Q258189",
+  "qid": "Q258189",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St Andrew's Church, Dublin",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "St Andrew's Church is a former parish church of the Church of Ireland that is located in St Andrew's Street, Dublin, Ireland. After ceasing to be a church, it housed the main Dublin tourist office of Fáilte Ireland until 2014, and later underwent redevelopment with a view to reopening as a food hall.",
+  "categories": [
+    "All articles with dead external links",
+    "Articles with dead external links from May 2018",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Church of Ireland churches in Dublin (city)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Georgian architecture in Dublin (city)",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Ireland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dublin"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 24,
+  "articleChars": 8686,
+  "articleTitle": "St Andrew's Church, Dublin (Church of Ireland)",
+  "wikipedia": "https://en.wikipedia.org/wiki/St_Andrew%27s_Church,_Dublin_(Church_of_Ireland)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/St._Andrew%27s_Church_-_St._Andrew_Street_Dublin_-_2010-03-17_night.jpg/330px-St._Andrew%27s_Church_-_St._Andrew_Street_Dublin_-_2010-03-17_night.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-andrew-s-church-dublin-q258189",
+  "collectedAt": "2026-12-14T08:05:07.076Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-andrew-s-church-dublin-q258189.html",
+  "cite": "Rare Atlas. \"St Andrew's Church, Dublin.\" Entry Q258189, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/church-st-andrew-s-church-dublin-q258189.html. Sources: Wikidata Q258189; Wikipedia, \"St Andrew's Church, Dublin (Church of Ireland)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q258189",
+      "url": "https://www.wikidata.org/wiki/Q258189",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St Andrew's Church, Dublin (Church of Ireland)",
+      "url": "https://en.wikipedia.org/wiki/St_Andrew%27s_Church,_Dublin_(Church_of_Ireland)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

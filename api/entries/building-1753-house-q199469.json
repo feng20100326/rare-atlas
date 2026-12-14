@@ -1,0 +1,62 @@
+{
+  "id": "building/Q199469",
+  "qid": "Q199469",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "1753 House",
+  "titleZh": null,
+  "description": "building in Williamstown, United States of America",
+  "descriptionZh": null,
+  "extract": "The 1753 House is a historical replica of a regulation settler's home in The Berkshires in 1753. Located in Field Park at the west end of Williamstown, Massachusetts, in the center of the roundabout at the intersection of Massachusetts Route 2 and United States Route 7, the house was constructed by volunteers in 1953 in celebration of the town's Bicentennial. Early settlers to the Hoosac Valley, the area now occupied by towns such as Williamstown and North Adams, were required by legal contract to build a house at least 15 by 18 feet and 7 feet high and to clear 5 acres of land to gain a title to their lot.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Historic house museums in Massachusetts",
+    "Houses in Berkshire County, Massachusetts",
+    "Museums in Berkshire County, Massachusetts",
+    "Short description is different from Wikidata",
+    "Use American English from September 2025",
+    "Use mdy dates from February 2025",
+    "Williamstown, Massachusetts"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Williamstown"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 4796,
+  "articleTitle": "1753 House",
+  "wikipedia": "https://en.wikipedia.org/wiki/1753_House",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Williamstown%2C_MA_-_1753_House_%28reconstruction%29.JPG/330px-Williamstown%2C_MA_-_1753_House_%28reconstruction%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-1753-house-q199469",
+  "collectedAt": "2026-12-14T08:04:36.197Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-1753-house-q199469.html",
+  "cite": "Rare Atlas. \"1753 House.\" Entry Q199469, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/building-1753-house-q199469.html. Sources: Wikidata Q199469; Wikipedia, \"1753 House\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q199469",
+      "url": "https://www.wikidata.org/wiki/Q199469",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "1753 House",
+      "url": "https://en.wikipedia.org/wiki/1753_House",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

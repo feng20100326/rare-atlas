@@ -1,0 +1,52 @@
+{
+  "id": "newspaper/Q3203298",
+  "qid": "Q3203298",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "L'Esprit public",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "\nL'Esprit public was a French political and literary magazine published from 1960 to 1966 that was seen as the unofficial mouthpiece for the Organisation armée secrète during the aftermath of the withdrawal from Algeria.",
+  "categories": [
+    "Articles containing French-language text",
+    "CS1 maint: location",
+    "Defunct magazines published in France",
+    "Far-right periodicals published in France",
+    "Literary magazines published in France",
+    "Magazines disestablished in 1966",
+    "Magazines established in 1960",
+    "Monthly magazines published in France",
+    "Organisation armée secrète",
+    "Political magazines published in France",
+    "Politics of French Algeria"
+  ],
+  "facts": [],
+  "sitelinks": 2,
+  "inboundLinks": 40,
+  "articleChars": 5166,
+  "articleTitle": "L'Esprit public",
+  "wikipedia": "https://en.wikipedia.org/wiki/L%27Esprit_public",
+  "thumbnail": null,
+  "slug": "newspaper-l-esprit-public-q3203298",
+  "collectedAt": "2026-12-14T08:05:04.836Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-l-esprit-public-q3203298.html",
+  "cite": "Rare Atlas. \"L'Esprit public.\" Entry Q3203298, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/newspaper-l-esprit-public-q3203298.html. Sources: Wikidata Q3203298; Wikipedia, \"L'Esprit public\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3203298",
+      "url": "https://www.wikidata.org/wiki/Q3203298",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "L'Esprit public",
+      "url": "https://en.wikipedia.org/wiki/L%27Esprit_public",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

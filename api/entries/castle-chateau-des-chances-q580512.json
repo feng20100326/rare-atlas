@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q580512",
+  "qid": "Q580512",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château des Chances",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Château des Chances is a ruined castle in the commune of Les Haies in the Rhône département of France, at the foot of the Pilat massif.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from July 2015",
+    "Articles with short description",
+    "Auvergne-Rhône-Alpes castle stubs",
+    "Castles in Auvergne-Rhône-Alpes",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Rhône (department)",
+    "Ruined castles in France",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Les Haies"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 1096,
+  "articleTitle": "Château des Chances",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_des_Chances",
+  "thumbnail": null,
+  "slug": "castle-chateau-des-chances-q580512",
+  "collectedAt": "2026-12-14T08:05:03.047Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-des-chances-q580512.html",
+  "cite": "Rare Atlas. \"Château des Chances.\" Entry Q580512, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-des-chances-q580512.html. Sources: Wikidata Q580512; Wikipedia, \"Château des Chances\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q580512",
+      "url": "https://www.wikidata.org/wiki/Q580512",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château des Chances",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_des_Chances",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

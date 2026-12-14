@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q2432710",
+  "qid": "Q2432710",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "St. George Island Bridge",
+  "titleZh": "圣乔治岛大桥",
+  "description": "bridge in Franklin County, Florida, United States",
+  "descriptionZh": null,
+  "extract": "The 4-mile (6.4 km) St. George Island Bridge was built in 2002 when the two original bridges that led to St. George Island, a small resort community 10 miles (16 km) from Apalachicola, Florida, were deemed unsafe due to their old age. The original bridges opened in 1965; prior to that, visitors used a ferry to get to the island. The new bridge, by bypassing the middle island, became the 3rd-longest bridge in Florida. The north end of SR 300 is at US 98 / US 319 in Eastpoint. It was opened on February 27, 2004.",
+  "categories": [
+    "2004 establishments in Florida",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Bridges completed in 2004",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges in Florida",
+    "Short description is different from Wikidata",
+    "Transportation buildings and structures in Franklin County, Florida",
+    "Use American English from January 2025",
+    "Use mdy dates from April 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Franklin County"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2004-02-27"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "29.6838°, -84.8805°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 135,
+  "articleChars": 4536,
+  "articleTitle": "St. George Island Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._George_Island_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/FL_St_George_lths_top_view_north02.jpg/330px-FL_St_George_lths_top_view_north02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-st-george-island-bridge-q2432710",
+  "collectedAt": "2026-12-14T08:05:10.364Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-st-george-island-bridge-q2432710.html",
+  "cite": "Rare Atlas. \"St. George Island Bridge.\" Entry Q2432710, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/bridge-st-george-island-bridge-q2432710.html. Sources: Wikidata Q2432710; Wikipedia, \"St. George Island Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2432710",
+      "url": "https://www.wikidata.org/wiki/Q2432710",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. George Island Bridge",
+      "url": "https://en.wikipedia.org/wiki/St._George_Island_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

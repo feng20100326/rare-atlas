@@ -1,0 +1,54 @@
+{
+  "id": "spacecraft/Q17051227",
+  "qid": "Q17051227",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "LK-1",
+  "titleZh": "LK-1飞船",
+  "description": "projected Soviet crewed lunar flyby spacecraft",
+  "descriptionZh": null,
+  "extract": "LK-1 was a projected Soviet crewed lunar flyby spacecraft. It would be launched on a three-stage Proton launch vehicle. The project started in 1962 under the lead engineer Vladimir Chelomey, with the first flight planned for 1967.",
+  "categories": [
+    "Articles with short description",
+    "Cancelled Soviet spacecraft",
+    "Crewed space program of the Soviet Union",
+    "Crewed spacecraft",
+    "NPO Mashinostroyeniya products",
+    "Short description matches Wikidata",
+    "Soviet lunar program"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 69,
+  "articleChars": 3466,
+  "articleTitle": "LK-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/LK-1",
+  "thumbnail": null,
+  "slug": "spacecraft-lk-1-q17051227",
+  "collectedAt": "2026-12-14T08:06:06.530Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-lk-1-q17051227.html",
+  "cite": "Rare Atlas. \"LK-1.\" Entry Q17051227, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/spacecraft-lk-1-q17051227.html. Sources: Wikidata Q17051227; Wikipedia, \"LK-1\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q17051227",
+      "url": "https://www.wikidata.org/wiki/Q17051227",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "LK-1",
+      "url": "https://en.wikipedia.org/wiki/LK-1",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

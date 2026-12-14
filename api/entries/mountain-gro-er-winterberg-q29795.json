@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q29795",
+  "qid": "Q29795",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Großer Winterberg",
+  "titleZh": null,
+  "description": "mountain and subpeak of the Wurmberg mountain in the High Harz of central Germany",
+  "descriptionZh": null,
+  "extract": "The Großer Winterberg is a mountain, 906.4 m above sea level (NN), and a subpeak of the Wurmberg, the highest mountain in the neighbouring state of Lower Saxony in the High Harz of central Germany. The Großer Winterberg rises within the borough of Wernigerode in the county of Harz in the state of Saxony-Anhalt.",
+  "categories": [
+    "Coordinates on Wikidata",
+    "Mountains and hills of Saxony-Anhalt",
+    "Mountains of the Harz",
+    "Mountains under 1000 metres",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Wernigerode"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Harz District"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "902"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.7606°, 10.6244°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Harz"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 11,
+  "articleChars": 2912,
+  "articleTitle": "Großer Winterberg (Harz)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Winterberg_(Harz)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Wurmbergschanze_Auslauf.JPG/330px-Wurmbergschanze_Auslauf.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-gro-er-winterberg-q29795",
+  "collectedAt": "2026-12-14T08:04:40.661Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-gro-er-winterberg-q29795.html",
+  "cite": "Rare Atlas. \"Großer Winterberg.\" Entry Q29795, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/mountain-gro-er-winterberg-q29795.html. Sources: Wikidata Q29795; Wikipedia, \"Großer Winterberg (Harz)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q29795",
+      "url": "https://www.wikidata.org/wiki/Q29795",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Großer Winterberg (Harz)",
+      "url": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Winterberg_(Harz)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

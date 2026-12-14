@@ -1,0 +1,53 @@
+{
+  "id": "building/Q1590418",
+  "qid": "Q1590418",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Paula Becker House",
+  "titleZh": null,
+  "description": "building in Bremen, Germany",
+  "descriptionZh": null,
+  "extract": "Paula Modersohn-Becker was a German Expressionist painter and draftswoman of the late 19th and early 20th centuries. She is noted for the many self-portraits, including nudes. She is considered one of the most important representatives of early expressionism, producing more than 700 paintings and over 1000 drawings during her active painting life. She is recognized both as the first known woman painter to paint nude self-portraits, and the first woman to have a museum devoted exclusively to her art. Additionally, she is believed to be the first woman artist to depict herself pregnant.",
+  "categories": [
+    "Redirects connected to a Wikidata item"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Schwachhausen"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 6,
+  "articleChars": 36,
+  "articleTitle": "Paula Becker House",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paula_Becker_House",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Modersohn-Becker_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "building-paula-becker-house-q1590418",
+  "collectedAt": "2026-12-14T08:04:27.309Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-paula-becker-house-q1590418.html",
+  "cite": "Rare Atlas. \"Paula Becker House.\" Entry Q1590418, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/building-paula-becker-house-q1590418.html. Sources: Wikidata Q1590418; Wikipedia, \"Paula Becker House\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1590418",
+      "url": "https://www.wikidata.org/wiki/Q1590418",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Paula Becker House",
+      "url": "https://en.wikipedia.org/wiki/Paula_Becker_House",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

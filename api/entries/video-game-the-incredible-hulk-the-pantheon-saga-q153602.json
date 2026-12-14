@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q153602",
+  "qid": "Q153602",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "The Incredible Hulk: The Pantheon Saga",
+  "titleZh": null,
+  "description": "1997 video game",
+  "descriptionZh": null,
+  "extract": "The Incredible Hulk: The Pantheon Saga is a 1997 video game developed by Attention to Detail and published by Eidos Interactive for the PlayStation and Sega Saturn. The game is based on the Marvel Comics superhero Hulk, who must traverse through a series of levels and destroy enemies with an assortment of offensive and defensive maneuvers. The game features visuals created on Silicon Graphics workstations and a plot based on the Pantheon storyline from the comics. The narrative revolves around the Hulk joining the titular superhero team and fighting such adversaries as Piecemeal, Trauma, and the U-Foes. The game was negatively received for its gameplay, controls, visuals, and music, and has been ranked among the worst superhero-based video games.",
+  "categories": [
+    "1997 video games",
+    "3D beat 'em ups",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Attention to Detail games",
+    "Cancelled PC games",
+    "Eidos Interactive games",
+    "Good articles",
+    "Platformers",
+    "PlayStation (console) games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Attention to Detail"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1997-02-28"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "DOS"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "platform game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 248,
+  "articleChars": 17176,
+  "articleTitle": "The Incredible Hulk: The Pantheon Saga",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Incredible_Hulk:_The_Pantheon_Saga",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/91/Hulk_Pantheon_Saga.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-the-incredible-hulk-the-pantheon-saga-q153602",
+  "collectedAt": "2026-12-14T08:05:46.391Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-the-incredible-hulk-the-pantheon-saga-q153602.html",
+  "cite": "Rare Atlas. \"The Incredible Hulk: The Pantheon Saga.\" Entry Q153602, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/video-game-the-incredible-hulk-the-pantheon-saga-q153602.html. Sources: Wikidata Q153602; Wikipedia, \"The Incredible Hulk: The Pantheon Saga\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q153602",
+      "url": "https://www.wikidata.org/wiki/Q153602",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Incredible Hulk: The Pantheon Saga",
+      "url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk:_The_Pantheon_Saga",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

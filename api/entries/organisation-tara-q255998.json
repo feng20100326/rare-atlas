@@ -1,0 +1,61 @@
+{
+  "id": "organisation/Q255998",
+  "qid": "Q255998",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Tara",
+  "titleZh": null,
+  "description": "loyalist movement",
+  "descriptionZh": null,
+  "extract": "Tara was an Ulster loyalist movement in Northern Ireland that espoused a brand of evangelical Protestantism. Preaching a hard-line and somewhat esoteric brand of loyalism, Tara enjoyed some influence in the late 1960s before declining amid a high-profile sex abuse scandal involving its leader William McGrath.",
+  "categories": [
+    "1966 establishments in Northern Ireland",
+    "All Wikipedia articles written in Hiberno-English",
+    "Anti-Catholicism in Northern Ireland",
+    "Articles with short description",
+    "Paramilitary organisations based in Northern Ireland",
+    "Short description is different from Wikidata",
+    "Use Hiberno-English from May 2025",
+    "Use dmy dates from January 2025",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1966-01-01"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "William McGrath"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 179,
+  "articleChars": 14152,
+  "articleTitle": "Tara (Northern Ireland)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tara_(Northern_Ireland)",
+  "thumbnail": null,
+  "slug": "organisation-tara-q255998",
+  "collectedAt": "2026-12-14T08:04:38.436Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-tara-q255998.html",
+  "cite": "Rare Atlas. \"Tara.\" Entry Q255998, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/organisation-tara-q255998.html. Sources: Wikidata Q255998; Wikipedia, \"Tara (Northern Ireland)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q255998",
+      "url": "https://www.wikidata.org/wiki/Q255998",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tara (Northern Ireland)",
+      "url": "https://en.wikipedia.org/wiki/Tara_(Northern_Ireland)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

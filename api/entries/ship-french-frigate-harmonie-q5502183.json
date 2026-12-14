@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q5502183",
+  "qid": "Q5502183",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French frigate Harmonie",
+  "titleZh": null,
+  "description": "French naval ship",
+  "descriptionZh": null,
+  "extract": "Harmonie was a 40-gun Virginie-class frigate of the French Navy. Her crew scuttled her on 17 March 1797 to avoid having the Royal Navy capture her. She on being burned was reported as pierced for 44 guns",
+  "categories": [
+    "1795 ships",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Maritime incidents in 1797",
+    "Naval magazine explosions",
+    "Scuttled vessels",
+    "Ship fires",
+    "Ship infoboxes without an image",
+    "Ships built in Bordeaux",
+    "Shipwrecks in the Caribbean Sea",
+    "Short description matches Wikidata",
+    "Virginie-class frigates"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1796-01-01"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 43,
+  "articleChars": 5270,
+  "articleTitle": "French frigate Harmonie",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_frigate_Harmonie",
+  "thumbnail": null,
+  "slug": "ship-french-frigate-harmonie-q5502183",
+  "collectedAt": "2026-12-14T08:04:52.610Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-harmonie-q5502183.html",
+  "cite": "Rare Atlas. \"French frigate Harmonie.\" Entry Q5502183, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-harmonie-q5502183.html. Sources: Wikidata Q5502183; Wikipedia, \"French frigate Harmonie\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5502183",
+      "url": "https://www.wikidata.org/wiki/Q5502183",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French frigate Harmonie",
+      "url": "https://en.wikipedia.org/wiki/French_frigate_Harmonie",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

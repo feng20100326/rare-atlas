@@ -1,0 +1,69 @@
+{
+  "id": "building/Q187508",
+  "qid": "Q187508",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Houghton Fire Hall",
+  "titleZh": null,
+  "description": "former fire station and Michigan State Historic Site in Houghton, Michigan",
+  "descriptionZh": null,
+  "extract": "The Houghton Fire Hall, officially called the Continental Fire Company Building, is a former fire station at the corner of Huron St. and Montezuma Ave. in Houghton, Michigan. Built in 1883, it was the original home of the Michigan Mining School. The building is listed as a Michigan State Historic Site and is a contributing property of the Shelden Avenue Historic District.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All articles containing potentially dated statements",
+    "Articles containing potentially dated statements from 2012",
+    "Articles with short description",
+    "Buildings and structures in Houghton, Michigan",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Defunct fire stations in Michigan",
+    "Fire stations completed in 1883",
+    "Historic district contributing properties in Michigan",
+    "Italianate architecture in Michigan",
+    "Michigan State Historic Sites in Houghton County"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Houghton"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Renaissance Revival architecture"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 15,
+  "articleChars": 8897,
+  "articleTitle": "Houghton Fire Hall",
+  "wikipedia": "https://en.wikipedia.org/wiki/Houghton_Fire_Hall",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Houghton_Fire_Hall.jpg/330px-Houghton_Fire_Hall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-houghton-fire-hall-q187508",
+  "collectedAt": "2026-12-14T08:04:24.444Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-houghton-fire-hall-q187508.html",
+  "cite": "Rare Atlas. \"Houghton Fire Hall.\" Entry Q187508, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/building-houghton-fire-hall-q187508.html. Sources: Wikidata Q187508; Wikipedia, \"Houghton Fire Hall\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q187508",
+      "url": "https://www.wikidata.org/wiki/Q187508",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Houghton Fire Hall",
+      "url": "https://en.wikipedia.org/wiki/Houghton_Fire_Hall",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

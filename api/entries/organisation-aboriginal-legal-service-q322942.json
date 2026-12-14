@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q322942",
+  "qid": "Q322942",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Aboriginal Legal Service",
+  "titleZh": null,
+  "description": "community-run organization in New South Wales and the Australian Capital Territory",
+  "descriptionZh": null,
+  "extract": "\n\nThe Aboriginal Legal Service (NSW/ACT) (ALS), known also as Aboriginal Legal Service, is a community-run organisation in New South Wales and the Australian Capital Territory, founded in 1970 to provide legal services to Aboriginal Australians and Torres Strait Islanders and based in the inner-Sydney suburb of Redfern. It now has branches across NSW and ACT, with its head office in Castlereagh Street, Sydney and a branch office in Regent Street, Redfern.",
+  "categories": [
+    "1970 establishments in Australia",
+    "Aboriginal organisations in New South Wales",
+    "All Wikipedia articles written in Australian English",
+    "All articles containing potentially dated statements",
+    "Articles containing potentially dated statements from August 2020",
+    "Articles with short description",
+    "Australian Capital Territory law",
+    "CS1 maint: date and year",
+    "CS1 maint: deprecated archival service",
+    "Indigenous Australians in New South Wales",
+    "Indigenous Australians in the Australian Capital Territory",
+    "Legal organisations based in Australia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1970-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 25,
+  "articleChars": 11677,
+  "articleTitle": "Aboriginal Legal Service (NSW/ACT)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aboriginal_Legal_Service_(NSW/ACT)",
+  "thumbnail": null,
+  "slug": "organisation-aboriginal-legal-service-q322942",
+  "collectedAt": "2026-12-14T08:04:39.170Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-aboriginal-legal-service-q322942.html",
+  "cite": "Rare Atlas. \"Aboriginal Legal Service.\" Entry Q322942, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/organisation-aboriginal-legal-service-q322942.html. Sources: Wikidata Q322942; Wikipedia, \"Aboriginal Legal Service (NSW/ACT)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q322942",
+      "url": "https://www.wikidata.org/wiki/Q322942",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aboriginal Legal Service (NSW/ACT)",
+      "url": "https://en.wikipedia.org/wiki/Aboriginal_Legal_Service_(NSW/ACT)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

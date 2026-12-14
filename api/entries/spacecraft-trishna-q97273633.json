@@ -1,0 +1,63 @@
+{
+  "id": "spacecraft/Q97273633",
+  "qid": "Q97273633",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "TRISHNA",
+  "titleZh": null,
+  "description": "Earth observation satellite of India",
+  "descriptionZh": null,
+  "extract": "TRISHNA or (Thermal infraRed Imaging Satellite for High-resolution Natural resource Assessment) is a planned cooperative joint satellite mission between the Indian Space Research Organisation (ISRO) of India and Centre national d'études spatiales (CNES) of France.Its orbit will provide a spatial resolution of 57 meters for land and coastal areas and 1 km for oceanic and polar regions. The mission is designed for a 5-year operational life.",
+  "categories": [
+    "2026 in spaceflight",
+    "All Wikipedia articles written in Indian English",
+    "Articles with short description",
+    "CNES satellites",
+    "Earth observation satellites of France",
+    "Earth observation satellites of India",
+    "ISRO satellites",
+    "Satellite meteorology",
+    "Short description is different from Wikidata",
+    "Use Indian English from March 2024",
+    "Use dmy dates from April 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "Earth observation satellite"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Indian Space Research Organisation"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 14,
+  "articleChars": 7253,
+  "articleTitle": "TRISHNA",
+  "wikipedia": "https://en.wikipedia.org/wiki/TRISHNA",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TRISHNA_Earth_Observation_satellite_in_deployed_configuration.png/330px-TRISHNA_Earth_Observation_satellite_in_deployed_configuration.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-trishna-q97273633",
+  "collectedAt": "2026-12-14T08:06:12.652Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-trishna-q97273633.html",
+  "cite": "Rare Atlas. \"TRISHNA.\" Entry Q97273633, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/spacecraft-trishna-q97273633.html. Sources: Wikidata Q97273633; Wikipedia, \"TRISHNA\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q97273633",
+      "url": "https://www.wikidata.org/wiki/Q97273633",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "TRISHNA",
+      "url": "https://en.wikipedia.org/wiki/TRISHNA",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

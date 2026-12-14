@@ -1,0 +1,54 @@
+{
+  "id": "newspaper/Q1215529",
+  "qid": "Q1215529",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Napred",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "The Workers Educational Society Napred was a socialist organization founded in Slovakia in February 1869. It was under the direct influence of a similar organization in Vienna. Napred represented the first emergence of the socialist movement in Slovakia.",
+  "categories": [
+    "All orphaned articles",
+    "All stub articles",
+    "Articles with short description",
+    "European organization stubs",
+    "Organisations based in Slovakia",
+    "Orphaned articles from June 2024",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Slovak"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 2,
+  "articleChars": 1032,
+  "articleTitle": "Napred",
+  "wikipedia": "https://en.wikipedia.org/wiki/Napred",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Old_puppet_theater_and_memorial_plaques_of_the_first_socialist_association_Napred_%281902_-_1918%29_and_the_founding_congress_of_the_Union_of_Young_Communist_Workers_of_Slovakia_%281920%29.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-napred-q1215529",
+  "collectedAt": "2026-12-14T08:05:09.299Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-napred-q1215529.html",
+  "cite": "Rare Atlas. \"Napred.\" Entry Q1215529, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/newspaper-napred-q1215529.html. Sources: Wikidata Q1215529; Wikipedia, \"Napred\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1215529",
+      "url": "https://www.wikidata.org/wiki/Q1215529",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Napred",
+      "url": "https://en.wikipedia.org/wiki/Napred",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "aircraft/Q2233249",
+  "qid": "Q2233249",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Schempp-Hirth Quintus",
+  "titleZh": null,
+  "description": "German single-seat glider, 2011",
+  "descriptionZh": null,
+  "extract": "The Schempp-Hirth Quintus is a single-seat 23 metre Open-Class glider built by Schempp-Hirth",
+  "categories": [
+    "2010s German sailplanes",
+    "Aircraft first flown in 2011",
+    "All articles needing additional references",
+    "Articles containing video clips",
+    "Articles needing additional references from December 2012",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Motor gliders",
+    "Schempp-Hirth aircraft",
+    "Short description matches Wikidata",
+    "T-tail aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 45,
+  "articleChars": 4753,
+  "articleTitle": "Schempp-Hirth Quintus",
+  "wikipedia": "https://en.wikipedia.org/wiki/Schempp-Hirth_Quintus",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Schempp-Hirth_Quintus.jpg/330px-Schempp-Hirth_Quintus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-schempp-hirth-quintus-q2233249",
+  "collectedAt": "2026-12-14T08:05:51.210Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-schempp-hirth-quintus-q2233249.html",
+  "cite": "Rare Atlas. \"Schempp-Hirth Quintus.\" Entry Q2233249, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/aircraft-schempp-hirth-quintus-q2233249.html. Sources: Wikidata Q2233249; Wikipedia, \"Schempp-Hirth Quintus\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2233249",
+      "url": "https://www.wikidata.org/wiki/Q2233249",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Schempp-Hirth Quintus",
+      "url": "https://en.wikipedia.org/wiki/Schempp-Hirth_Quintus",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

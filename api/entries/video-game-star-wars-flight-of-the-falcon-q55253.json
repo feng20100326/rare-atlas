@@ -1,0 +1,69 @@
+{
+  "id": "video-game/Q55253",
+  "qid": "Q55253",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Star Wars: Flight of the Falcon",
+  "titleZh": null,
+  "description": "2003 video game",
+  "descriptionZh": null,
+  "extract": "Star Wars: Flight of the Falcon is a 2003 first-person shooter video game developed by Pocket Studios and published by THQ for the Game Boy Advance. Based on the events of the original Star Wars trilogy of films, the player controls various spaceships in battles against the antagonistic Galactic Empire. The story follows the pilots of the Millennium Falcon, Han Solo and his Wookiee co-pilot Chewbacca, as they help save the galaxy from the Empire's forces.",
+  "categories": [
+    "2003 video games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "First-person shooters",
+    "Game Boy Advance-only games",
+    "Game Boy Advance games",
+    "LucasArts games",
+    "Pocket Studios games",
+    "Return of the Jedi video games",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2003-11-21"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Q188642"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "shooter game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 189,
+  "articleChars": 15211,
+  "articleTitle": "Star Wars: Flight of the Falcon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars:_Flight_of_the_Falcon",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/86/Flight_of_the_Falcon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-star-wars-flight-of-the-falcon-q55253",
+  "collectedAt": "2026-12-14T08:05:54.739Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-flight-of-the-falcon-q55253.html",
+  "cite": "Rare Atlas. \"Star Wars: Flight of the Falcon.\" Entry Q55253, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-flight-of-the-falcon-q55253.html. Sources: Wikidata Q55253; Wikipedia, \"Star Wars: Flight of the Falcon\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55253",
+      "url": "https://www.wikidata.org/wiki/Q55253",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Star Wars: Flight of the Falcon",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars:_Flight_of_the_Falcon",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

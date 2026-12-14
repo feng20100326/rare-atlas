@@ -1,0 +1,55 @@
+{
+  "id": "book/Q113554946",
+  "qid": "Q113554946",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Hurting Kind",
+  "titleZh": null,
+  "description": "2022 collection of poetry by Ada Limón",
+  "descriptionZh": null,
+  "extract": "The Hurting Kind is a 2022 collection of poetry by Ada Limón. The collection was published by Milkweed Editions.",
+  "categories": [
+    "2022 poetry books",
+    "All stub articles",
+    "American poetry collections",
+    "Articles with short description",
+    "English-language poetry collections",
+    "Milkweed Editions books",
+    "Poetry collection stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Ada Limón"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 2,
+  "articleChars": 4542,
+  "articleTitle": "The Hurting Kind",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Hurting_Kind",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/de/The_Hurting_Kind_%28poetry_collection%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-hurting-kind-q113554946",
+  "collectedAt": "2026-12-14T08:04:23.711Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-hurting-kind-q113554946.html",
+  "cite": "Rare Atlas. \"The Hurting Kind.\" Entry Q113554946, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/book-the-hurting-kind-q113554946.html. Sources: Wikidata Q113554946; Wikipedia, \"The Hurting Kind\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q113554946",
+      "url": "https://www.wikidata.org/wiki/Q113554946",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Hurting Kind",
+      "url": "https://en.wikipedia.org/wiki/The_Hurting_Kind",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

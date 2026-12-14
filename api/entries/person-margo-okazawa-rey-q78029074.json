@@ -1,0 +1,74 @@
+{
+  "id": "person/Q78029074",
+  "qid": "Q78029074",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Margo Okazawa-Rey",
+  "titleZh": null,
+  "description": "Japanese American academic",
+  "descriptionZh": null,
+  "extract": "Margo Okazawa-Rey is a Black and Japanese American professor emerita, educator, writer, and social justice activist, who is most known as a founding member of the Combahee River Collective, and for her transnational feminist advocacy.",
+  "categories": [
+    "1949 births",
+    "20th-century African-American people",
+    "21st-century African-American people",
+    "African-American feminists",
+    "All articles with failed verification",
+    "All articles with unsourced statements",
+    "American LGBTQ academics",
+    "American feminist writers",
+    "American feminists",
+    "American people of Japanese descent",
+    "Articles with failed verification from October 2026",
+    "Articles with hCards"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1949-11-26"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Kobe"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "university teacher"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 20,
+  "articleChars": 17161,
+  "articleTitle": "Margo Okazawa-Rey",
+  "wikipedia": "https://en.wikipedia.org/wiki/Margo_Okazawa-Rey",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Margo_Okazawa-Rey.jpg/330px-Margo_Okazawa-Rey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-margo-okazawa-rey-q78029074",
+  "collectedAt": "2026-12-14T08:06:11.433Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-margo-okazawa-rey-q78029074.html",
+  "cite": "Rare Atlas. \"Margo Okazawa-Rey.\" Entry Q78029074, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/person-margo-okazawa-rey-q78029074.html. Sources: Wikidata Q78029074; Wikipedia, \"Margo Okazawa-Rey\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q78029074",
+      "url": "https://www.wikidata.org/wiki/Q78029074",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Margo Okazawa-Rey",
+      "url": "https://en.wikipedia.org/wiki/Margo_Okazawa-Rey",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

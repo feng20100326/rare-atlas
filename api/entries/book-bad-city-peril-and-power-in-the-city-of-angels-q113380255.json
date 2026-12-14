@@ -1,0 +1,53 @@
+{
+  "id": "book/Q113380255",
+  "qid": "Q113380255",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Bad City: Peril and Power in the City of Angels",
+  "titleZh": null,
+  "description": "book - U.S.C. and LA Times cover-ups",
+  "descriptionZh": null,
+  "extract": "Bad City: Peril and Power in the City of Angels is a nonfiction book written by Paul Pringle. It is based on investigative reporting by a team of Los Angeles Times reporters, which included Pringle, as they cover University of Southern California and Los Angeles Times cover-ups and scandals. The book was released by Celadon Books on July 19, 2022.",
+  "categories": [
+    "2022 English-language non-fiction books",
+    "2022 non-fiction books",
+    "American non-fiction books",
+    "Articles with short description",
+    "Books about Los Angeles",
+    "Books about journalism",
+    "Books about psychoactive drugs",
+    "Investigative journalism books",
+    "Macmillan Publishers books",
+    "Official website not in Wikidata",
+    "Short description is different from Wikidata",
+    "University of Southern California mass media"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 6727,
+  "articleTitle": "Bad City: Peril and Power in the City of Angels",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bad_City:_Peril_and_Power_in_the_City_of_Angels",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/8a/Bad_City_Peril_and_Power_in_the_City_of_Angels.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-bad-city-peril-and-power-in-the-city-of-angels-q113380255",
+  "collectedAt": "2026-12-14T08:04:50.913Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-bad-city-peril-and-power-in-the-city-of-angels-q113380255.html",
+  "cite": "Rare Atlas. \"Bad City: Peril and Power in the City of Angels.\" Entry Q113380255, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/book-bad-city-peril-and-power-in-the-city-of-angels-q113380255.html. Sources: Wikidata Q113380255; Wikipedia, \"Bad City: Peril and Power in the City of Angels\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q113380255",
+      "url": "https://www.wikidata.org/wiki/Q113380255",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bad City: Peril and Power in the City of Angels",
+      "url": "https://en.wikipedia.org/wiki/Bad_City:_Peril_and_Power_in_the_City_of_Angels",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q326125",
+  "qid": "Q326125",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Cancer Science",
+  "titleZh": null,
+  "description": "peer-reviewed scientific journal",
+  "descriptionZh": null,
+  "extract": "Cancer Science is a monthly peer-reviewed medical journal covering research in oncology, which is published by Wiley-Blackwell on behalf of the Japanese Cancer Association. Established in 1907, the journal publishes original articles, editorials, and letters to the editor, describing original research in the fields of basic, translational, and clinical cancer research. The editor-in-chief is Kohei Miyazono. According to the Journal Citation Reports, the journal has a 2020 impact factor of 6.71, ranking it 50 out of 242 journals in the category \"Oncology\".",
+  "categories": [
+    "Academic journals established in 1907",
+    "All stub articles",
+    "Articles with Japanese-language sources (ja)",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "English-language journals",
+    "Monthly journals",
+    "Monthly journals (infobox)",
+    "Oncology journal stubs",
+    "Oncology journals",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Wiley-Blackwell"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Japanese"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1349-7006"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Japan"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 31,
+  "articleChars": 3491,
+  "articleTitle": "Cancer Science",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cancer_Science",
+  "thumbnail": null,
+  "slug": "journal-cancer-science-q326125",
+  "collectedAt": "2026-12-14T08:04:14.976Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-cancer-science-q326125.html",
+  "cite": "Rare Atlas. \"Cancer Science.\" Entry Q326125, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/journal-cancer-science-q326125.html. Sources: Wikidata Q326125; Wikipedia, \"Cancer Science\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q326125",
+      "url": "https://www.wikidata.org/wiki/Q326125",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cancer Science",
+      "url": "https://en.wikipedia.org/wiki/Cancer_Science",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

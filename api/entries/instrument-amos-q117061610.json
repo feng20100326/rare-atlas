@@ -1,0 +1,57 @@
+{
+  "id": "instrument/Q117061610",
+  "qid": "Q117061610",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Amos",
+  "titleZh": null,
+  "description": "1958 Gibson Flying V",
+  "descriptionZh": null,
+  "extract": "Amos is a 1958 Gibson Flying V guitar. The guitar was one of only 98 Flying Vs manufactured by Gibson Brands between 1958 and 1959. In 1958 it was shipped to an Indiana music store. In 1975 the guitar resurfaced in the collection of a Tarzana, California guitar seller named Norman Harris. The guitar appeared in the 1984 movie This Is Spinal Tap. It is now in American musician Joe Bonamassa's guitar collection.",
+  "categories": [
+    "1958 musical instruments",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Gibson electric guitars",
+    "Individual guitars",
+    "Instruments of musicians",
+    "Short description is different from Wikidata",
+    "Use American English from March 2023",
+    "Use dmy dates from March 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "Gibson Flying V"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 12,
+  "articleChars": 5761,
+  "articleTitle": "Amos (guitar)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amos_(guitar)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Joe_Bonamassa_2-18-23_Riverside_Theatre_in_Milwaukee.jpg/330px-Joe_Bonamassa_2-18-23_Riverside_Theatre_in_Milwaukee.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-amos-q117061610",
+  "collectedAt": "2026-12-14T08:05:13.219Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-amos-q117061610.html",
+  "cite": "Rare Atlas. \"Amos.\" Entry Q117061610, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/instrument-amos-q117061610.html. Sources: Wikidata Q117061610; Wikipedia, \"Amos (guitar)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q117061610",
+      "url": "https://www.wikidata.org/wiki/Q117061610",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Amos (guitar)",
+      "url": "https://en.wikipedia.org/wiki/Amos_(guitar)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

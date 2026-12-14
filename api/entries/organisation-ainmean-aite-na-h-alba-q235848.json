@@ -1,0 +1,58 @@
+{
+  "id": "organisation/Q235848",
+  "qid": "Q235848",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Ainmean-Àite na h-Alba",
+  "titleZh": null,
+  "description": "national advisory partnership for Gaelic place names in Scotland",
+  "descriptionZh": null,
+  "extract": "Ainmean-Àite na h-Alba is the national advisory partnership for Scottish Gaelic place names in Scotland. Ainmean-Àite na h-Alba are based at Sabhal Mòr Ostaig on Skye.",
+  "categories": [
+    "2000 establishments in Scotland",
+    "All articles needing additional references",
+    "Articles containing Scottish Gaelic-language text",
+    "Articles needing additional references from December 2020",
+    "Articles with short description",
+    "Organisations based in Highland (council area)",
+    "Pages with Scottish Gaelic IPA",
+    "Scottish Gaelic language",
+    "Scottish toponymy",
+    "Short description matches Wikidata",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 427,
+  "articleChars": 2441,
+  "articleTitle": "Ainmean-Àite na h-Alba",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ainmean-%C3%80ite_na_h-Alba",
+  "thumbnail": null,
+  "slug": "organisation-ainmean-aite-na-h-alba-q235848",
+  "collectedAt": "2026-12-14T08:04:29.879Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-ainmean-aite-na-h-alba-q235848.html",
+  "cite": "Rare Atlas. \"Ainmean-Àite na h-Alba.\" Entry Q235848, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/organisation-ainmean-aite-na-h-alba-q235848.html. Sources: Wikidata Q235848; Wikipedia, \"Ainmean-Àite na h-Alba\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q235848",
+      "url": "https://www.wikidata.org/wiki/Q235848",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ainmean-Àite na h-Alba",
+      "url": "https://en.wikipedia.org/wiki/Ainmean-%C3%80ite_na_h-Alba",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

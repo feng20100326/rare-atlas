@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q5502138",
+  "qid": "Q5502138",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French frigate Andromaque",
+  "titleZh": null,
+  "description": "ariane-class frigate of the French Navy",
+  "descriptionZh": null,
+  "extract": "Andromaque was a 40-gun Ariane-class frigate of the French Navy.",
+  "categories": [
+    "1811 ships",
+    "Age of Sail frigates of France",
+    "All articles needing coordinates",
+    "Ariane-class frigates",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Celtic Sea articles missing geocoordinate data",
+    "Maritime incidents in 1812",
+    "Scuttled vessels",
+    "Ships built in Nantes",
+    "Short description matches Wikidata",
+    "Use dmy dates from June 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 42,
+  "articleChars": 3303,
+  "articleTitle": "French frigate Andromaque (1811)",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_frigate_Andromaque_(1811)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Thomas_Whitcombe_-_The_Capture_of_La_Clorinde_February_26th_1814_%28cropped%29.jpg/330px-Thomas_Whitcombe_-_The_Capture_of_La_Clorinde_February_26th_1814_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-french-frigate-andromaque-q5502138",
+  "collectedAt": "2026-12-14T08:04:56.592Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-andromaque-q5502138.html",
+  "cite": "Rare Atlas. \"French frigate Andromaque.\" Entry Q5502138, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-andromaque-q5502138.html. Sources: Wikidata Q5502138; Wikipedia, \"French frigate Andromaque (1811)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5502138",
+      "url": "https://www.wikidata.org/wiki/Q5502138",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French frigate Andromaque (1811)",
+      "url": "https://en.wikipedia.org/wiki/French_frigate_Andromaque_(1811)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

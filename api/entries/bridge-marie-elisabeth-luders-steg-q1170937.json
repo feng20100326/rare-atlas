@@ -1,0 +1,73 @@
+{
+  "id": "bridge/Q1170937",
+  "qid": "Q1170937",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Marie-Elisabeth-Lüders-Steg",
+  "titleZh": null,
+  "description": "bridge in Berlin, Germany",
+  "descriptionZh": null,
+  "extract": "The Jakob-Mierscheidt Bridge (steg) is one of the popular names for the upper bridge that crosses the Spree Canal. This double decker pedestrian bridge connects the committee rooms and parliamentary offices with the parliament's scientific service center. The lower bridge has a gentle arc and is attached to two horizontal steel trusses above it. The upper truss bridge has a weather protection roof and connects the sixth floors of the Paul-Löbe-Haus (PLH) with the Marie-Elisabeth-Lüders-Haus (MELH) on the Spreebogen. The railing of the upper bridge once had the inscription Jakob-Mierscheid-Steg. The bridge is also called the \"higher civil service career path\". On Google maps, the bridge is named after the reclusive, but esteemed SPD parliamentarian Jakob Mierscheid. The upper bridge is only for parliamentarians. The lower bridge is open for everybody.",
+  "categories": [
+    "All orphaned articles",
+    "Articles with short description",
+    "Bridges in Berlin",
+    "CS1 German-language sources (de)",
+    "Orphaned articles from October 2026",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using multiple image with auto scaled images",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bezirk Mitte"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2003-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "52.5206°, 13.3765°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 3176,
+  "articleTitle": "Jakob Mierscheidt Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jakob_Mierscheidt_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Upper_and_lower_bridges.jpg/330px-Upper_and_lower_bridges.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-marie-elisabeth-luders-steg-q1170937",
+  "collectedAt": "2026-12-14T08:05:48.733Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-marie-elisabeth-luders-steg-q1170937.html",
+  "cite": "Rare Atlas. \"Marie-Elisabeth-Lüders-Steg.\" Entry Q1170937, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/bridge-marie-elisabeth-luders-steg-q1170937.html. Sources: Wikidata Q1170937; Wikipedia, \"Jakob Mierscheidt Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1170937",
+      "url": "https://www.wikidata.org/wiki/Q1170937",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jakob Mierscheidt Bridge",
+      "url": "https://en.wikipedia.org/wiki/Jakob_Mierscheidt_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

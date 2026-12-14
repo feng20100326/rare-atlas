@@ -1,0 +1,74 @@
+{
+  "id": "film/Q3208",
+  "qid": "Q3208",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Alien Raiders",
+  "titleZh": "恐怖异形入侵",
+  "description": "2008 film directed by Ben Rock",
+  "descriptionZh": null,
+  "extract": "Alien Raiders is a 2008 American science fiction horror film, starring Carlos Bernard, Rockmond Dunbar and Mathew St. Patrick. The film is Ben Rock's first feature film as a director. The film was produced by Daniel Myrick, John Shiban, and Tony Krantz.",
+  "categories": [
+    "2008 American films",
+    "2008 English-language films",
+    "2008 films",
+    "2008 science fiction horror films",
+    "American films about extraterrestrial life",
+    "American science fiction horror films",
+    "Articles with short description",
+    "English-language science fiction horror films",
+    "Films about alien invasions",
+    "Films produced by Daniel Myrick",
+    "Films shot in California",
+    "Rotten Tomatoes ID same as Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Ben Rock"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2008-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Bonita Friedericy"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "85"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 26,
+  "articleChars": 7631,
+  "articleTitle": "Alien Raiders",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alien_Raiders",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/13/Alien_Raiders_DVD_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-alien-raiders-q3208",
+  "collectedAt": "2026-12-14T08:04:44.596Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-alien-raiders-q3208.html",
+  "cite": "Rare Atlas. \"Alien Raiders.\" Entry Q3208, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/film-alien-raiders-q3208.html. Sources: Wikidata Q3208; Wikipedia, \"Alien Raiders\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3208",
+      "url": "https://www.wikidata.org/wiki/Q3208",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alien Raiders",
+      "url": "https://en.wikipedia.org/wiki/Alien_Raiders",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

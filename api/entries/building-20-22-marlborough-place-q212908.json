@@ -1,0 +1,74 @@
+{
+  "id": "building/Q212908",
+  "qid": "Q212908",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "20–22 Marlborough Place",
+  "titleZh": null,
+  "description": "building in Brighton, England",
+  "descriptionZh": null,
+  "extract": "The building at 20–22 Marlborough Place in the seaside resort of Brighton, part of the city of Brighton and Hove, is a 1930s office building originally erected for the Citizens' Permanent Building Society. The \"elegant\" Neo-Georgian premises were later occupied by a branch of the Allied Irish Bank, which opened in the 1980s; and in 2022 it was announced that the premises would be converted into a restaurant. Designed by John Leopold Denman, \"master of this sort of mid-century Neo-Georgian\", the three-storey offices contrast strikingly with their contemporary neighbour, the elaborate King and Queen pub. The building features a series of carved reliefs by Joseph Cribb depicting workers in the building trade—including one showing Denman himself. It is a Grade II Listed building.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Allied Irish Banks",
+    "Articles with short description",
+    "Commons category link is locally defined",
+    "Coordinates on Wikidata",
+    "Georgian Revival architecture in the United Kingdom",
+    "Georgian architecture in England",
+    "Grade II listed banks",
+    "Grade II listed buildings in Brighton and Hove",
+    "Office buildings completed in 1933",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Brighton and Hove"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Georgian architecture"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Brighton"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 261,
+  "articleChars": 15232,
+  "articleTitle": "20–22 Marlborough Place, Brighton",
+  "wikipedia": "https://en.wikipedia.org/wiki/20%E2%80%9322_Marlborough_Place,_Brighton",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/20%E2%80%9322_Marlborough_Place%2C_Brighton_%28NHLE_Code_1381771%29.JPG/330px-20%E2%80%9322_Marlborough_Place%2C_Brighton_%28NHLE_Code_1381771%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-20-22-marlborough-place-q212908",
+  "collectedAt": "2026-12-14T08:04:31.795Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-20-22-marlborough-place-q212908.html",
+  "cite": "Rare Atlas. \"20–22 Marlborough Place.\" Entry Q212908, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/building-20-22-marlborough-place-q212908.html. Sources: Wikidata Q212908; Wikipedia, \"20–22 Marlborough Place, Brighton\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q212908",
+      "url": "https://www.wikidata.org/wiki/Q212908",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "20–22 Marlborough Place, Brighton",
+      "url": "https://en.wikipedia.org/wiki/20%E2%80%9322_Marlborough_Place,_Brighton",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q55223",
+  "qid": "Q55223",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Star Wars: Racer Arcade",
+  "titleZh": "星球大战",
+  "description": "2000 video game",
+  "descriptionZh": null,
+  "extract": "Star Wars: Racer Arcade is a 2000 arcade racing game developed by AM5 and LucasArts, and the final Star Wars game released by Sega. It is based on the Podrace scenes in the 1999 film Star Wars: Episode I – The Phantom Menace.",
+  "categories": [
+    "2000 video games",
+    "Arcade-only video games",
+    "Arcade video games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "CS1 Japanese-language sources (ja)",
+    "KLOV game ID same as Wikidata",
+    "LucasArts games",
+    "Multiplayer and single-player video games",
+    "Racing video games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "世嘉AM3"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2000-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "arcade video game machine"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "racing video game"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 195,
+  "articleChars": 6111,
+  "articleTitle": "Star Wars: Racer Arcade",
+  "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars:_Racer_Arcade",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f0/StarWarsRacerArcade_flyer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-star-wars-racer-arcade-q55223",
+  "collectedAt": "2026-12-14T08:06:02.345Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-racer-arcade-q55223.html",
+  "cite": "Rare Atlas. \"Star Wars: Racer Arcade.\" Entry Q55223, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-racer-arcade-q55223.html. Sources: Wikidata Q55223; Wikipedia, \"Star Wars: Racer Arcade\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55223",
+      "url": "https://www.wikidata.org/wiki/Q55223",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Star Wars: Racer Arcade",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars:_Racer_Arcade",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "bridge/Q2409793",
+  "qid": "Q2409793",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Pont du Diable",
+  "titleZh": null,
+  "description": "13th century bridge in southern France",
+  "descriptionZh": null,
+  "extract": "The Pont du Diable de Villemagne-l'Argentière is a romanesque bridge in Villemagne-l'Argentière, in the Hérault department in France. It crosses the river Mare. It is built at a slope due to the different levels of the banks of the Mare.",
+  "categories": [
+    "18th-century architecture in France",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Bridges completed in the 18th century",
+    "Bridges in Hérault",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Hérault",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Tourist attractions in Hérault"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Villemagne-l'Argentière"
+    },
+    {
+      "prop": "P2048",
+      "label": "height",
+      "value": "16"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.6250°, 3.1166°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 2828,
+  "articleTitle": "Pont du Diable (Villemagne-l'Argentière)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pont_du_Diable_(Villemagne-l%27Argenti%C3%A8re)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Villemagne-l%27Argenti%C3%A8re_Pont-du-Diable.JPG/330px-Villemagne-l%27Argenti%C3%A8re_Pont-du-Diable.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-pont-du-diable-q2409793",
+  "collectedAt": "2026-12-14T08:05:37.503Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-pont-du-diable-q2409793.html",
+  "cite": "Rare Atlas. \"Pont du Diable.\" Entry Q2409793, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/bridge-pont-du-diable-q2409793.html. Sources: Wikidata Q2409793; Wikipedia, \"Pont du Diable (Villemagne-l'Argentière)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2409793",
+      "url": "https://www.wikidata.org/wiki/Q2409793",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pont du Diable (Villemagne-l'Argentière)",
+      "url": "https://en.wikipedia.org/wiki/Pont_du_Diable_(Villemagne-l%27Argenti%C3%A8re)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

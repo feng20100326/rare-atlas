@@ -1,0 +1,64 @@
+{
+  "id": "bridge/Q2103639",
+  "qid": "Q2103639",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Pont Serme",
+  "titleZh": null,
+  "description": "Roman bridge of the Via Domitia in Hérault, southern France",
+  "descriptionZh": null,
+  "extract": "The Pont Serme or Pons Selinus, later called the Pons Septimus, was a Roman bridge of the Via Domitia in the Aude department, commune of Coursan, Occitania southern France. The approximately 1500 m long viaduct crossed the wide marshes of the Aude River and the Etang de Capestang west of Béziers, surpassing in length even the Trajan's Bridge over the Danube. Today, few traces remain of the viaduct, other than its name, which has passed over to a nearby wine-estate called \"Domaine de Pontserme \"",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures in Hérault",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Roman bridges in France",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hérault"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.2686°, 3.0491°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 98,
+  "articleChars": 2402,
+  "articleTitle": "Pont Serme",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pont_Serme",
+  "thumbnail": null,
+  "slug": "bridge-pont-serme-q2103639",
+  "collectedAt": "2026-12-14T08:05:11.330Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-pont-serme-q2103639.html",
+  "cite": "Rare Atlas. \"Pont Serme.\" Entry Q2103639, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/bridge-pont-serme-q2103639.html. Sources: Wikidata Q2103639; Wikipedia, \"Pont Serme\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2103639",
+      "url": "https://www.wikidata.org/wiki/Q2103639",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pont Serme",
+      "url": "https://en.wikipedia.org/wiki/Pont_Serme",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

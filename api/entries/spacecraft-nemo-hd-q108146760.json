@@ -1,0 +1,58 @@
+{
+  "id": "spacecraft/Q108146760",
+  "qid": "Q108146760",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "NEMO-HD",
+  "titleZh": null,
+  "description": "Slovenian Earth observation satellite",
+  "descriptionZh": null,
+  "extract": "Nemo HD is an Earth observation satellite development by the University of Toronto's Space Flight Laboratory for the Slovenian Centre of Excellence for Space Sciences and Technologies (Space-SI). It was launched to low Earth orbit in September 2020 Vega flight VV16 together with another Slovenian satellite named TriSat, as the first two space missions of Slovenia. The spacecraft's primary instrument is a multispectral imager working in four spectral bands ground sample distance of 2.8 m on a swath of 10 km. The secondary imager works at a ground sample distance of 40 m with a wider field of view. Both instruments can also capture real-time video at 25 frames per second The satellite's data are used in monitoring agriculture, forestry, urban development, and marine transport.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Earth observation satellites",
+    "First artificial satellites of a country",
+    "Satellites of Slovenia",
+    "Science and technology in Slovenia",
+    "Short description matches Wikidata",
+    "Spacecraft launched by Vega rockets",
+    "Spacecraft launched in 2020",
+    "Spacecraft stubs",
+    "Use dmy dates from September 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 72,
+  "articleChars": 3388,
+  "articleTitle": "Nemo HD",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nemo_HD",
+  "thumbnail": null,
+  "slug": "spacecraft-nemo-hd-q108146760",
+  "collectedAt": "2026-12-14T08:06:04.834Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-nemo-hd-q108146760.html",
+  "cite": "Rare Atlas. \"NEMO-HD.\" Entry Q108146760, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/spacecraft-nemo-hd-q108146760.html. Sources: Wikidata Q108146760; Wikipedia, \"Nemo HD\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108146760",
+      "url": "https://www.wikidata.org/wiki/Q108146760",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nemo HD",
+      "url": "https://en.wikipedia.org/wiki/Nemo_HD",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

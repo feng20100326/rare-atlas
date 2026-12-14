@@ -1,0 +1,61 @@
+{
+  "id": "aircraft/Q2232491",
+  "qid": "Q2232491",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Scheibe SF 34",
+  "titleZh": null,
+  "description": "German two-seat glider, 1978",
+  "descriptionZh": null,
+  "extract": "The Scheibe SF 34 Delphin is a two-seat sailplane that was produced by Scheibe in Germany in the late 1970s and 1980s. Designed by Wolf Hoffmann and originally designated the SF H34, it was Scheibe's first unpowered aircraft of composite construction.",
+  "categories": [
+    "1970s German sailplanes",
+    "Aircraft first flown in 1978",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from August 2017",
+    "Commons category link is on Wikidata",
+    "Glider aircraft",
+    "Scheibe aircraft",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Scheibe Flugzeugbau"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 36,
+  "articleChars": 5341,
+  "articleTitle": "Scheibe SF 34",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scheibe_SF_34",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Scheibe_A34_%27Alliance%27.jpg/330px-Scheibe_A34_%27Alliance%27.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-scheibe-sf-34-q2232491",
+  "collectedAt": "2026-12-14T08:05:50.085Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-scheibe-sf-34-q2232491.html",
+  "cite": "Rare Atlas. \"Scheibe SF 34.\" Entry Q2232491, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/aircraft-scheibe-sf-34-q2232491.html. Sources: Wikidata Q2232491; Wikipedia, \"Scheibe SF 34\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2232491",
+      "url": "https://www.wikidata.org/wiki/Q2232491",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Scheibe SF 34",
+      "url": "https://en.wikipedia.org/wiki/Scheibe_SF_34",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

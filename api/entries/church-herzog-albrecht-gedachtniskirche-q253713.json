@@ -1,0 +1,69 @@
+{
+  "id": "church/Q253713",
+  "qid": "Q253713",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Herzog-Albrecht-Gedächtniskirche",
+  "titleZh": null,
+  "description": "church building in Maraunenhof, Soviet Union",
+  "descriptionZh": null,
+  "extract": "The Herzog-Albrecht-Gedächtniskirche was a Protestant church in northern Königsberg, Germany. Its name honored Albert I, Duke of Prussia (1490–1568), an early supporter of Lutheranism.",
+  "categories": [
+    "1913 establishments in Germany",
+    "1945 disestablishments in Germany",
+    "20th-century Lutheran churches in Germany",
+    "All articles lacking in-text citations",
+    "All stub articles",
+    "Articles lacking in-text citations from December 2012",
+    "Articles with short description",
+    "Buildings and structures in Germany destroyed during World War II",
+    "CS1 German-language sources (de)",
+    "Christian organizations established in 1913",
+    "Churches completed in 1913",
+    "Coordinates on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Maraunenhof"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1911-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 5,
+  "articleChars": 2823,
+  "articleTitle": "Herzog-Albrecht-Gedächtniskirche",
+  "wikipedia": "https://en.wikipedia.org/wiki/Herzog-Albrecht-Ged%C3%A4chtniskirche",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%D0%90%D0%BB%D0%B1%D1%80%D0%B5%D1%85%D1%82%D0%BA%D0%B8%D1%80%D1%85%D0%B0.png/330px-%D0%90%D0%BB%D0%B1%D1%80%D0%B5%D1%85%D1%82%D0%BA%D0%B8%D1%80%D1%85%D0%B0.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-herzog-albrecht-gedachtniskirche-q253713",
+  "collectedAt": "2026-12-14T08:05:44.806Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-herzog-albrecht-gedachtniskirche-q253713.html",
+  "cite": "Rare Atlas. \"Herzog-Albrecht-Gedächtniskirche.\" Entry Q253713, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/church-herzog-albrecht-gedachtniskirche-q253713.html. Sources: Wikidata Q253713; Wikipedia, \"Herzog-Albrecht-Gedächtniskirche\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q253713",
+      "url": "https://www.wikidata.org/wiki/Q253713",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Herzog-Albrecht-Gedächtniskirche",
+      "url": "https://en.wikipedia.org/wiki/Herzog-Albrecht-Ged%C3%A4chtniskirche",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q1215461",
+  "qid": "Q1215461",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Napi Gazdaság",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Napi Gazdaság was a Budapest-based daily newspaper published from 1991 to 2015. The daily focused on financial and business news. It was succeeded by Magyar Idők, a conservative political daily on 1 September 2015.",
+  "categories": [
+    "1991 establishments in Hungary",
+    "2015 disestablishments in Hungary",
+    "Articles containing Hungarian-language text",
+    "Articles with short description",
+    "Business newspapers",
+    "CS1 Hungarian-language sources (hu)",
+    "Daily newspapers published in Hungary",
+    "Defunct daily newspapers",
+    "Defunct newspapers published in Hungary",
+    "Hungarian-language newspapers",
+    "Newspapers disestablished in 2015",
+    "Newspapers established in 1991"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1991-09-17"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Hungarian"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 16,
+  "articleChars": 6835,
+  "articleTitle": "Napi Gazdaság",
+  "wikipedia": "https://en.wikipedia.org/wiki/Napi_Gazdas%C3%A1g",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Napi_Gazdas%C3%A1g_logo.jpg/330px-Napi_Gazdas%C3%A1g_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-napi-gazdasag-q1215461",
+  "collectedAt": "2026-12-14T08:05:00.875Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-napi-gazdasag-q1215461.html",
+  "cite": "Rare Atlas. \"Napi Gazdaság.\" Entry Q1215461, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/newspaper-napi-gazdasag-q1215461.html. Sources: Wikidata Q1215461; Wikipedia, \"Napi Gazdaság\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1215461",
+      "url": "https://www.wikidata.org/wiki/Q1215461",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Napi Gazdaság",
+      "url": "https://en.wikipedia.org/wiki/Napi_Gazdas%C3%A1g",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

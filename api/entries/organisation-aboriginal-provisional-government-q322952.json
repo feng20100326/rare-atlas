@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q322952",
+  "qid": "Q322952",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Aboriginal Provisional Government",
+  "titleZh": "土著临时政府",
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Aboriginal Provisional Government (APG) is an Indigenous Australian independence movement in Australia.",
+  "categories": [
+    "All Wikipedia articles written in Australian English",
+    "All articles lacking in-text citations",
+    "All articles needing additional references",
+    "Articles lacking in-text citations from June 2024",
+    "Articles needing additional references from June 2024",
+    "Articles with short description",
+    "Australian organisations established in 1990",
+    "Indigenous Australian politics",
+    "Indigenous rights organizations",
+    "Short description is different from Wikidata",
+    "Use Australian English from June 2011",
+    "Use dmy dates from January 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1990-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Tasmania"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 31,
+  "articleChars": 7746,
+  "articleTitle": "Aboriginal Provisional Government",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aboriginal_Provisional_Government",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7e/Aboriginal_Provisional_Government_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-aboriginal-provisional-government-q322952",
+  "collectedAt": "2026-12-14T08:04:29.089Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-aboriginal-provisional-government-q322952.html",
+  "cite": "Rare Atlas. \"Aboriginal Provisional Government.\" Entry Q322952, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/organisation-aboriginal-provisional-government-q322952.html. Sources: Wikidata Q322952; Wikipedia, \"Aboriginal Provisional Government\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q322952",
+      "url": "https://www.wikidata.org/wiki/Q322952",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aboriginal Provisional Government",
+      "url": "https://en.wikipedia.org/wiki/Aboriginal_Provisional_Government",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

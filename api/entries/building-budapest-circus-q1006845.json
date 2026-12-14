@@ -1,0 +1,59 @@
+{
+  "id": "building/Q1006845",
+  "qid": "Q1006845",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Budapest Circus",
+  "titleZh": null,
+  "description": "circus in Állatkerti körút , Hungary",
+  "descriptionZh": null,
+  "extract": "The Capital Circus of Budapest is a circus building located in Budapest, Hungary. It originally opened in 1889, although it has changed locations since then. Its current building opened in 1971 and is the only stone circus in Central Europe. The building seats 1850 people, and features animals, clowns, and artistic performing acts. The building is in Városliget city park, near which are the Budapest Zoo, the former Budapest Amusement park, Vajdahunyad Castle, and the Széchenyi thermal bath.",
+  "categories": [
+    "1889 establishments in Romania",
+    "All articles with unsourced statements",
+    "Articles containing Hungarian-language text",
+    "Articles with short description",
+    "Articles with unsourced statements from October 2021",
+    "Buildings and structures in Budapest",
+    "Circuses",
+    "Companies established in 1889",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 12,
+  "articleChars": 6129,
+  "articleTitle": "Capital Circus of Budapest",
+  "wikipedia": "https://en.wikipedia.org/wiki/Capital_Circus_of_Budapest",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/F%C5%91v%C3%A1rosi_Nagycirkusz_Nemzetk%C3%B6zi_Cirkuszfesztiv%C3%A1l_2012.jpg/330px-F%C5%91v%C3%A1rosi_Nagycirkusz_Nemzetk%C3%B6zi_Cirkuszfesztiv%C3%A1l_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-budapest-circus-q1006845",
+  "collectedAt": "2026-12-14T08:04:25.907Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-budapest-circus-q1006845.html",
+  "cite": "Rare Atlas. \"Budapest Circus.\" Entry Q1006845, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/building-budapest-circus-q1006845.html. Sources: Wikidata Q1006845; Wikipedia, \"Capital Circus of Budapest\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1006845",
+      "url": "https://www.wikidata.org/wiki/Q1006845",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Capital Circus of Budapest",
+      "url": "https://en.wikipedia.org/wiki/Capital_Circus_of_Budapest",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

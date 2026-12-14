@@ -1,0 +1,66 @@
+{
+  "id": "castle/Q608801",
+  "qid": "Q608801",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château de la Roche",
+  "titleZh": null,
+  "description": "French castle in Beaulieu, France",
+  "descriptionZh": null,
+  "extract": "The Château de la Roche is a 19th-century château built by Count Grigory Kushelev-Bezborodko in Annesse-et-Beaulieu, Dordogne, Nouvelle-Aquitaine, France.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Building and structure articles needing translation from French Wikipedia",
+    "CS1 French-language sources (fr)",
+    "Châteaux in Dordogne",
+    "Coordinates on Wikidata",
+    "Nouvelle-Aquitaine castle stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Annesse-et-Beaulieu"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Neoclassical architecture"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 1456,
+  "articleTitle": "Château de la Roche (Annesse-et-Beaulieu)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_la_Roche_(Annesse-et-Beaulieu)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Annesse_et_Beaulieu_la_Roche_%286%29.JPG/330px-Annesse_et_Beaulieu_la_Roche_%286%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-de-la-roche-q608801",
+  "collectedAt": "2026-12-14T08:05:31.036Z",
+  "day": "2026-12-14",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-la-roche-q608801.html",
+  "cite": "Rare Atlas. \"Château de la Roche.\" Entry Q608801, published 2026-12-14. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-la-roche-q608801.html. Sources: Wikidata Q608801; Wikipedia, \"Château de la Roche (Annesse-et-Beaulieu)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q608801",
+      "url": "https://www.wikidata.org/wiki/Q608801",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château de la Roche (Annesse-et-Beaulieu)",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_la_Roche_(Annesse-et-Beaulieu)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
