@@ -1,0 +1,65 @@
+{
+  "id": "bridge/Q3908074",
+  "qid": "Q3908074",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte dei Mulini, Mantua",
+  "titleZh": null,
+  "description": "bridge in Italy",
+  "descriptionZh": null,
+  "extract": "The Ponte dei Mulini is the name attached to the mainly man-made separations made across the Mincio River at Mantua, region of Lombardy, Italy. Never truly one \"bridge\" however the harnessed passage of the water from the upper, Lago Superiore, to the lower Lago di Mezzo, has been utilized by the local inhabitants to power mills for nearly 900 years, and hydroelectric generation in the present.",
+  "categories": [
+    "All stub articles",
+    "Bridges in Lombardy",
+    "Buildings and structures in Mantua",
+    "Coordinates on Wikidata",
+    "European bridge (structure) stubs",
+    "Italian building and structure stubs",
+    "Italy transport stubs",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mantua"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "45.1658°, 10.7885°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 2,
+  "articleChars": 2958,
+  "articleTitle": "Ponte dei Mulini, Mantua",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_dei_Mulini,_Mantua",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Ponte_dei_Mulini_di_Mantova.jpg/330px-Ponte_dei_Mulini_di_Mantova.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-dei-mulini-mantua-q3908074",
+  "collectedAt": "2026-12-15T08:03:02.614Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-dei-mulini-mantua-q3908074.html",
+  "cite": "Rare Atlas. \"Ponte dei Mulini, Mantua.\" Entry Q3908074, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-dei-mulini-mantua-q3908074.html. Sources: Wikidata Q3908074; Wikipedia, \"Ponte dei Mulini, Mantua\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3908074",
+      "url": "https://www.wikidata.org/wiki/Q3908074",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte dei Mulini, Mantua",
+      "url": "https://en.wikipedia.org/wiki/Ponte_dei_Mulini,_Mantua",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

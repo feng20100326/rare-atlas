@@ -1,0 +1,69 @@
+{
+  "id": "building/Q4861467",
+  "qid": "Q4861467",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Barncastle",
+  "titleZh": null,
+  "description": "building in Maine, United States",
+  "descriptionZh": null,
+  "extract": "\"Barncastle\", also known as Kline Cottage, is a historic house, now an inn and restaurant, at 125 South Street in Blue Hill, Maine, United States. It is one of the earliest and largest summer cottages in Blue Hill, and remains one of its most visible and idiosyncratic. Listed on the National Register of Historic Places and originally called \"Ideal Lodge\" after the Boston Ideal Opera Company founded by its builder, Effie Hinckley Ober, the house was finished in 1884 to a design by George Asa Clough, Blue Hill native and noted Boston architect, Effie's childhood friend.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Blue Hill, Maine",
+    "Coordinates on Wikidata",
+    "George A. Clough buildings",
+    "Houses completed in 1884",
+    "Houses in Hancock County, Maine",
+    "Houses on the National Register of Historic Places in Maine",
+    "National Register of Historic Places in Hancock County, Maine",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Blue Hill"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Shingle style architecture"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 132,
+  "articleChars": 3002,
+  "articleTitle": "Barncastle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barncastle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Barncastle%2C_125_South_St%2C_Blue_Hill%2C_Maine_%281884%29_06.jpg/330px-Barncastle%2C_125_South_St%2C_Blue_Hill%2C_Maine_%281884%29_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-barncastle-q4861467",
+  "collectedAt": "2026-12-15T08:02:26.446Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-barncastle-q4861467.html",
+  "cite": "Rare Atlas. \"Barncastle.\" Entry Q4861467, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/building-barncastle-q4861467.html. Sources: Wikidata Q4861467; Wikipedia, \"Barncastle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4861467",
+      "url": "https://www.wikidata.org/wiki/Q4861467",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barncastle",
+      "url": "https://en.wikipedia.org/wiki/Barncastle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

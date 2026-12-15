@@ -1,0 +1,67 @@
+{
+  "id": "bridge/Q3397434",
+  "qid": "Q3397434",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Devil's Bridge",
+  "titleZh": null,
+  "description": "building located in Ariège, France",
+  "descriptionZh": null,
+  "extract": "The Pont du Diable is a bridge over the Ariège river between Foix and Tarascon-sur-Ariège, located in the commune of Montoulieu, in the Ariège department of France. It dates from the Middle Ages. It is one of 49 Devil's Bridges in France.",
+  "categories": [
+    "Bridges completed in 1836",
+    "Bridges in Occitania (administrative region)",
+    "Buildings and structures in Ariège (department)",
+    "CS1 French-language sources (fr)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Ariège (department)",
+    "Pages using gadget WikiMiniAtlas",
+    "Stone bridges in France",
+    "The Devil in legend"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mercus-Garrabet"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "42.9063°, 1.6407°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 5538,
+  "articleTitle": "Pont du Diable (Ariège)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pont_du_Diable_(Ari%C3%A8ge)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Pont_du_Diable_%28Montoulieu%2C_09%29.JPG/330px-Pont_du_Diable_%28Montoulieu%2C_09%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-devil-s-bridge-q3397434",
+  "collectedAt": "2026-12-15T08:03:51.063Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-devil-s-bridge-q3397434.html",
+  "cite": "Rare Atlas. \"Devil's Bridge.\" Entry Q3397434, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/bridge-devil-s-bridge-q3397434.html. Sources: Wikidata Q3397434; Wikipedia, \"Pont du Diable (Ariège)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3397434",
+      "url": "https://www.wikidata.org/wiki/Q3397434",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pont du Diable (Ariège)",
+      "url": "https://en.wikipedia.org/wiki/Pont_du_Diable_(Ari%C3%A8ge)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

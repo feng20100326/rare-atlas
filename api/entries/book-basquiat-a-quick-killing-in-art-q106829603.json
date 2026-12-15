@@ -1,0 +1,48 @@
+{
+  "id": "book/Q106829603",
+  "qid": "Q106829603",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Basquiat: A Quick Killing in Art",
+  "titleZh": null,
+  "description": "1998 biography by Phoebe Hoban",
+  "descriptionZh": null,
+  "extract": "Basquiat: A Quick Killing in Art is a book by journalist Phoebe Hoban, chronicling the life of American artist Jean-Michel Basquiat. Released in 1998 by Viking, the unauthorized biography was not endorsed by Basquiat's estate, but various people who were close to Basquiat contributed their recollections of him.",
+  "categories": [
+    "1998 non-fiction books",
+    "Articles with short description",
+    "Biographies about artists",
+    "Jean-Michel Basquiat",
+    "Short description matches Wikidata",
+    "Unauthorized biographies",
+    "Viking Press books"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 66,
+  "articleChars": 4642,
+  "articleTitle": "Basquiat: A Quick Killing in Art",
+  "wikipedia": "https://en.wikipedia.org/wiki/Basquiat:_A_Quick_Killing_in_Art",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/2a/Basquiat-A-Killing-In-Art-1998.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-basquiat-a-quick-killing-in-art-q106829603",
+  "collectedAt": "2026-12-15T08:04:28.713Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-basquiat-a-quick-killing-in-art-q106829603.html",
+  "cite": "Rare Atlas. \"Basquiat: A Quick Killing in Art.\" Entry Q106829603, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/book-basquiat-a-quick-killing-in-art-q106829603.html. Sources: Wikidata Q106829603; Wikipedia, \"Basquiat: A Quick Killing in Art\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q106829603",
+      "url": "https://www.wikidata.org/wiki/Q106829603",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Basquiat: A Quick Killing in Art",
+      "url": "https://en.wikipedia.org/wiki/Basquiat:_A_Quick_Killing_in_Art",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q125591553",
+  "qid": "Q125591553",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Plasma Observatory",
+  "titleZh": null,
+  "description": "proposed European space mission",
+  "descriptionZh": null,
+  "extract": "Plasma Observatory is a future space mission under study by the European Space Agency (ESA) as a medium-class mission (M7) within the agency's Science programme. Its purpose is to study how charged particles interact with Earth's magnetic field in order to improve the understanding of fundamental plasma physics phenomena that are ubiquituous in the Plasma Universe such as magnetic reconnection, charged particle acceleration, plasma turbulence, and energy transport. Deep space at the interface between the solar wind and the Earth's magnetosphere is an ideal laboratory to study these phenomena that shape our space weather. The mission will consist of seven sister spacecraft (SSC) carrying an advanced suite of instruments. It builds on the legacy of the previous ESA magnetospheric mission Cluster. It is expected to launch in 2038.",
+  "categories": [
+    "2030s in spaceflight",
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Spanish-language sources (es)",
+    "European Space Agency",
+    "European spacecraft stubs",
+    "Proposed spacecraft",
+    "Short description is different from Wikidata",
+    "Space program of Poland",
+    "Space program of the Czech Republic",
+    "Space weather"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 500,
+  "articleChars": 7745,
+  "articleTitle": "Plasma Observatory",
+  "wikipedia": "https://en.wikipedia.org/wiki/Plasma_Observatory",
+  "thumbnail": null,
+  "slug": "spacecraft-plasma-observatory-q125591553",
+  "collectedAt": "2026-12-15T08:02:57.546Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-plasma-observatory-q125591553.html",
+  "cite": "Rare Atlas. \"Plasma Observatory.\" Entry Q125591553, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/spacecraft-plasma-observatory-q125591553.html. Sources: Wikidata Q125591553; Wikipedia, \"Plasma Observatory\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q125591553",
+      "url": "https://www.wikidata.org/wiki/Q125591553",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Plasma Observatory",
+      "url": "https://en.wikipedia.org/wiki/Plasma_Observatory",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

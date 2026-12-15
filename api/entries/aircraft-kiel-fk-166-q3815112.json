@@ -1,0 +1,55 @@
+{
+  "id": "aircraft/Q3815112",
+  "qid": "Q3815112",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Kiel FK 166",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Kiel FK 166 was a single-seat prototype \"exercise\" biplane built by Kiel Flugzeugbau in the 1930s.",
+  "categories": [
+    "1940s German military trainer aircraft",
+    "Aircraft first flown in 1941",
+    "Aircraft with fixed conventional landing gear",
+    "Articles with short description",
+    "Biplanes",
+    "Kiel Flugzeugbau aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 335,
+  "articleChars": 4712,
+  "articleTitle": "Kiel FK 166",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kiel_FK_166",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Fk166.png/330px-Fk166.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-kiel-fk-166-q3815112",
+  "collectedAt": "2026-12-15T08:04:40.320Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-kiel-fk-166-q3815112.html",
+  "cite": "Rare Atlas. \"Kiel FK 166.\" Entry Q3815112, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/aircraft-kiel-fk-166-q3815112.html. Sources: Wikidata Q3815112; Wikipedia, \"Kiel FK 166\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3815112",
+      "url": "https://www.wikidata.org/wiki/Q3815112",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kiel FK 166",
+      "url": "https://en.wikipedia.org/wiki/Kiel_FK_166",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

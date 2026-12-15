@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q2494863",
+  "qid": "Q2494863",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Fred G. Redmon Bridge",
+  "titleZh": null,
+  "description": "twin arch bridge in the northwest United States, in Yakima County, Washington",
+  "descriptionZh": null,
+  "extract": "The Fred G. Redmon Bridge, also known as the Selah Creek Bridge, is a twin arch bridge in the northwest United States, in Yakima County, Washington. It carries Interstate 82 across Selah Creek near Selah, between Yakima and Ellensburg.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Bridges completed in 1971",
+    "Bridges of the United States Numbered Highway System",
+    "Bridges on the Interstate Highway System",
+    "Commons category link is on Wikidata",
+    "Concrete bridges in the United States",
+    "Coordinates on Wikidata",
+    "Open-spandrel deck arch bridges in the United States",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Yakima County"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1971-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.7000°, -120.4410°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 22,
+  "articleChars": 6071,
+  "articleTitle": "Fred G. Redmon Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fred_G._Redmon_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Fred_G_Redmon_Bridge_060329.jpg/330px-Fred_G_Redmon_Bridge_060329.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-fred-g-redmon-bridge-q2494863",
+  "collectedAt": "2026-12-15T08:04:00.333Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-fred-g-redmon-bridge-q2494863.html",
+  "cite": "Rare Atlas. \"Fred G. Redmon Bridge.\" Entry Q2494863, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/bridge-fred-g-redmon-bridge-q2494863.html. Sources: Wikidata Q2494863; Wikipedia, \"Fred G. Redmon Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2494863",
+      "url": "https://www.wikidata.org/wiki/Q2494863",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Fred G. Redmon Bridge",
+      "url": "https://en.wikipedia.org/wiki/Fred_G._Redmon_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

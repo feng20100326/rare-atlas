@@ -1,0 +1,53 @@
+{
+  "id": "book/Q106866751",
+  "qid": "Q106866751",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Shqipria më 1927, e illustruar",
+  "titleZh": null,
+  "description": "Albanian guide book",
+  "descriptionZh": null,
+  "extract": "Shqipria më 1927, e illustruar is a 1928 Albanian encyclopedic guide book authored by Teki Selenica.",
+  "categories": [
+    "1928 non-fiction books",
+    "All stub articles",
+    "Articles with short description",
+    "Encyclopedia stubs",
+    "Encyclopedic books about Albania",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Albanian"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 3087,
+  "articleTitle": "Shqipria më 1927, e illustruar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shqipria_m%C3%AB_1927,_e_illustruar",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Shqipria_m%C3%AB_1927%2C_e_illustruar_%28lib%C3%ABr%29.jpg/330px-Shqipria_m%C3%AB_1927%2C_e_illustruar_%28lib%C3%ABr%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-shqipria-me-1927-e-illustruar-q106866751",
+  "collectedAt": "2026-12-15T08:02:46.073Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-shqipria-me-1927-e-illustruar-q106866751.html",
+  "cite": "Rare Atlas. \"Shqipria më 1927, e illustruar.\" Entry Q106866751, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/book-shqipria-me-1927-e-illustruar-q106866751.html. Sources: Wikidata Q106866751; Wikipedia, \"Shqipria më 1927, e illustruar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q106866751",
+      "url": "https://www.wikidata.org/wiki/Q106866751",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Shqipria më 1927, e illustruar",
+      "url": "https://en.wikipedia.org/wiki/Shqipria_m%C3%AB_1927,_e_illustruar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

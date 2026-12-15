@@ -1,0 +1,75 @@
+{
+  "id": "mountain/Q198806",
+  "qid": "Q198806",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Ziegenkopf",
+  "titleZh": null,
+  "description": "mountain in Saxony-Anhalt, Germany",
+  "descriptionZh": null,
+  "extract": "The Ziegenkopf is a hill, 400.7 m above sea level (NN), near Blankenburg in the Harz mountains in the German state of Saxony-Anhalt.",
+  "categories": [
+    "All stub articles",
+    "Blankenburg (Harz)",
+    "Coordinates on Wikidata",
+    "Hills of the Harz",
+    "Mountains and hills of Saxony-Anhalt",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Saxony-Anhalt geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Blankenburg"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "406.1"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.7883°, 10.9342°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Harz"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 7,
+  "articleChars": 1605,
+  "articleTitle": "Ziegenkopf (Harz)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ziegenkopf_(Harz)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ziegenkopfturm.jpg/330px-Ziegenkopfturm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-ziegenkopf-q198806",
+  "collectedAt": "2026-12-15T08:06:08.550Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-ziegenkopf-q198806.html",
+  "cite": "Rare Atlas. \"Ziegenkopf.\" Entry Q198806, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/mountain-ziegenkopf-q198806.html. Sources: Wikidata Q198806; Wikipedia, \"Ziegenkopf (Harz)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q198806",
+      "url": "https://www.wikidata.org/wiki/Q198806",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ziegenkopf (Harz)",
+      "url": "https://en.wikipedia.org/wiki/Ziegenkopf_(Harz)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q3389419",
+  "qid": "Q3389419",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Pitts Model 12",
+  "titleZh": null,
+  "description": "American aerobatic aircraft",
+  "descriptionZh": null,
+  "extract": "The Pitts Model 12 is a high-performance aerobatic biplane designed around the Vedeneyev M14P/PF radial engine. The aircraft can be built from plans or as a kitplane, or bought ready-to-fly from the factory.",
+  "categories": [
+    "Aerobatic aircraft",
+    "Aircraft first flown in 1996",
+    "Aircraft with fixed conventional landing gear",
+    "All articles containing potentially dated statements",
+    "All articles with unsourced statements",
+    "Articles containing potentially dated statements from December 2011",
+    "Articles with short description",
+    "Articles with unsourced statements from November 2025",
+    "Biplanes",
+    "CS1 errors: missing title",
+    "Commons category link is on Wikidata",
+    "Homebuilt aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 16,
+  "articleChars": 6839,
+  "articleTitle": "Pitts Model 12",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pitts_Model_12",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Pitts_12S_Python%2C_Private_JP7640684.jpg/330px-Pitts_12S_Python%2C_Private_JP7640684.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-pitts-model-12-q3389419",
+  "collectedAt": "2026-12-15T08:04:17.705Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-pitts-model-12-q3389419.html",
+  "cite": "Rare Atlas. \"Pitts Model 12.\" Entry Q3389419, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/aircraft-pitts-model-12-q3389419.html. Sources: Wikidata Q3389419; Wikipedia, \"Pitts Model 12\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3389419",
+      "url": "https://www.wikidata.org/wiki/Q3389419",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pitts Model 12",
+      "url": "https://en.wikipedia.org/wiki/Pitts_Model_12",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q169191",
+  "qid": "Q169191",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Indian Council of World Affairs",
+  "titleZh": null,
+  "description": "India’s first independent international affairs think tank",
+  "descriptionZh": null,
+  "extract": "The Indian Council of World Affairs (ICWA) is a New Delhi based Indian think-tank. Established in 1943, it was India's first independent international affairs think tank. It was founded in 1943 when several members of the Indian Institute of International Affairs (IIIA) decided to form a separate institute. The ICWA affiliated itself with the Indian National Congress, whereas the IIIA supported the British Indian government.",
+  "categories": [
+    "All Wikipedia articles written in Indian English",
+    "All stub articles",
+    "Articles with short description",
+    "Foreign policy and strategy think tanks in India",
+    "Indian organisation stubs",
+    "Organisations based in Delhi",
+    "Research institutes in Delhi",
+    "Research institutes of international relations",
+    "Short description is different from Wikidata",
+    "Think tanks based in India",
+    "Use Indian English from September 2018",
+    "Use dmy dates from September 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "India"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1943-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "New Delhi"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 59,
+  "articleChars": 4261,
+  "articleTitle": "Indian Council of World Affairs",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indian_Council_of_World_Affairs",
+  "thumbnail": null,
+  "slug": "organisation-indian-council-of-world-affairs-q169191",
+  "collectedAt": "2026-12-15T08:05:37.810Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-indian-council-of-world-affairs-q169191.html",
+  "cite": "Rare Atlas. \"Indian Council of World Affairs.\" Entry Q169191, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/organisation-indian-council-of-world-affairs-q169191.html. Sources: Wikidata Q169191; Wikipedia, \"Indian Council of World Affairs\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q169191",
+      "url": "https://www.wikidata.org/wiki/Q169191",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Indian Council of World Affairs",
+      "url": "https://en.wikipedia.org/wiki/Indian_Council_of_World_Affairs",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

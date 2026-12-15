@@ -1,0 +1,53 @@
+{
+  "id": "spacecraft/Q85782806",
+  "qid": "Q85782806",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "MANTIS",
+  "titleZh": "螳螂号",
+  "description": "proposed NASA asteroid exploration mission",
+  "descriptionZh": null,
+  "extract": "MANTIS is a mission concept that would flyby 14 asteroids covering a wide range of types and masses, and obtaining remote sensing and in-situ data. This mission would explore the diversity of asteroids to understand the Solar system's history, its present processes, and hazards. The concept was proposed in 2019 to NASA's Discovery Program to compete for funding and development.",
+  "categories": [
+    "All stub articles",
+    "American spacecraft stubs",
+    "Articles with short description",
+    "Discovery program proposals",
+    "Missions to main-belt asteroids",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 131,
+  "articleChars": 5641,
+  "articleTitle": "MANTIS (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/MANTIS_(spacecraft)",
+  "thumbnail": null,
+  "slug": "spacecraft-mantis-q85782806",
+  "collectedAt": "2026-12-15T08:05:18.266Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-mantis-q85782806.html",
+  "cite": "Rare Atlas. \"MANTIS.\" Entry Q85782806, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/spacecraft-mantis-q85782806.html. Sources: Wikidata Q85782806; Wikipedia, \"MANTIS (spacecraft)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q85782806",
+      "url": "https://www.wikidata.org/wiki/Q85782806",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MANTIS (spacecraft)",
+      "url": "https://en.wikipedia.org/wiki/MANTIS_(spacecraft)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

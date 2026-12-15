@@ -1,0 +1,61 @@
+{
+  "id": "instrument/Q4306652",
+  "qid": "Q4306652",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Baroque instrument",
+  "titleZh": null,
+  "description": "Musical instruments that developed c. 1600 – 1750",
+  "descriptionZh": null,
+  "extract": "Baroque instruments are musical instruments used in Baroque music. The movement to perform Baroque music in a historically informed manner, that is to attempt to recreate the sound of the period, has led to the use of historic instruments of the time and to the reconstruction of said instruments.",
+  "categories": [
+    "Articles containing French-language text",
+    "Articles containing German-language text",
+    "Articles containing Italian-language text",
+    "Articles with short description",
+    "Baroque instruments",
+    "Baroque music",
+    "Brass",
+    "CS1 maint: others",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 315,
+  "articleChars": 10054,
+  "articleTitle": "Baroque instruments",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baroque_instruments",
+  "thumbnail": null,
+  "slug": "instrument-baroque-instrument-q4306652",
+  "collectedAt": "2026-12-15T08:06:56.818Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-baroque-instrument-q4306652.html",
+  "cite": "Rare Atlas. \"Baroque instrument.\" Entry Q4306652, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/instrument-baroque-instrument-q4306652.html. Sources: Wikidata Q4306652; Wikipedia, \"Baroque instruments\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4306652",
+      "url": "https://www.wikidata.org/wiki/Q4306652",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Baroque instruments",
+      "url": "https://en.wikipedia.org/wiki/Baroque_instruments",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

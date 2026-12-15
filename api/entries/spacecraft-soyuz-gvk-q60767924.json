@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q60767924",
+  "qid": "Q60767924",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Soyuz GVK",
+  "titleZh": "联盟GVK",
+  "description": "planned reusable cargo spacecraft",
+  "descriptionZh": null,
+  "extract": "The Soyuz GVK is a Russian uncrewed cargo spacecraft currently under development. Its first flight was expected to occur in 2022; however, this has not happened. Like the uncrewed Progress cargo spacecraft, the Soyuz GVK is based on the crewed Soyuz spacecraft. However, the Soyuz GVK will be capable of returning to Earth and bringing cargo back, whereas the Progress burns up in Earth's atmosphere at the end of its mission. The only other resupply spacecraft capable of bringing cargo down from orbit is the SpaceX Dragon 2 cargo spacecraft. The Soyuz GVK will be able to deliver 2,000 kg to orbit and return 500 kg to Earth.",
+  "categories": [
+    "Articles with short description",
+    "CS1 Russian-language sources (ru)",
+    "Cancelled Russian spacecraft",
+    "Cargo spacecraft",
+    "Crewed space program of Russia",
+    "Short description is different from Wikidata",
+    "Supply vehicles for the International Space Station"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2022-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 35,
+  "articleChars": 3599,
+  "articleTitle": "Soyuz GVK",
+  "wikipedia": "https://en.wikipedia.org/wiki/Soyuz_GVK",
+  "thumbnail": null,
+  "slug": "spacecraft-soyuz-gvk-q60767924",
+  "collectedAt": "2026-12-15T08:05:25.113Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-gvk-q60767924.html",
+  "cite": "Rare Atlas. \"Soyuz GVK.\" Entry Q60767924, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-gvk-q60767924.html. Sources: Wikidata Q60767924; Wikipedia, \"Soyuz GVK\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q60767924",
+      "url": "https://www.wikidata.org/wiki/Q60767924",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Soyuz GVK",
+      "url": "https://en.wikipedia.org/wiki/Soyuz_GVK",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

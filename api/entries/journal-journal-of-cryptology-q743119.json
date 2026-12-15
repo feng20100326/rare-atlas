@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q743119",
+  "qid": "Q743119",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Journal of Cryptology",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": "英语期刊",
+  "extract": "The Journal of Cryptology is a scientific journal in the field of cryptology and cryptography. The journal is published quarterly by the International Association for Cryptologic Research. Its editor-in-chief is Vincent Rijmen.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from April 2024",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "Computer science journal stubs",
+    "Computer science journals",
+    "Cryptography journals",
+    "Cryptography stubs",
+    "Hybrid open access journals (infobox)",
+    "Publications with year of establishment missing",
+    "Quarterly journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Springer Science+Business Media"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0933-2790"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 70,
+  "articleChars": 1495,
+  "articleTitle": "Journal of Cryptology",
+  "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Cryptology",
+  "thumbnail": null,
+  "slug": "journal-journal-of-cryptology-q743119",
+  "collectedAt": "2026-12-15T08:03:29.444Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-cryptology-q743119.html",
+  "cite": "Rare Atlas. \"Journal of Cryptology.\" Entry Q743119, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-cryptology-q743119.html. Sources: Wikidata Q743119; Wikipedia, \"Journal of Cryptology\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q743119",
+      "url": "https://www.wikidata.org/wiki/Q743119",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Journal of Cryptology",
+      "url": "https://en.wikipedia.org/wiki/Journal_of_Cryptology",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

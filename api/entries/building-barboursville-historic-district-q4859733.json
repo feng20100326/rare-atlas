@@ -1,0 +1,69 @@
+{
+  "id": "building/Q4859733",
+  "qid": "Q4859733",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Barboursville Historic District",
+  "titleZh": null,
+  "description": "building in West Virginia, United States",
+  "descriptionZh": null,
+  "extract": "Barboursville Historic District is a national historic district located at Barboursville, Cabell County, West Virginia. The district encompasses 20 contributing buildings in the central business district of Barboursville and mostly contains several good examples of late 19th and early 20th century commercial architecture. Notable buildings include the First United Methodist Church Parsonage, Brady Hardware Building (1906), First National Bank (1870), Ossie Mills General Store, Barber Shop, Adams Building (1950), and Miller/Thornburg Store (1854).",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Buildings and structures in Barboursville, West Virginia",
+    "Commercial buildings on the National Register of Historic Places in West Virginia",
+    "Coordinates on Wikidata",
+    "Historic districts in Cabell County, West Virginia",
+    "Historic districts on the National Register of Historic Places in West Virginia",
+    "Metro Valley Registered Historic Place stubs",
+    "NRHP infobox with nocat",
+    "National Register of Historic Places in Cabell County, West Virginia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "West Virginia"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Neoclassical architecture"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 3,
+  "articleChars": 2754,
+  "articleTitle": "Barboursville Historic District",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barboursville_Historic_District",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Barboursville_West_Virginia.jpg/330px-Barboursville_West_Virginia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-barboursville-historic-district-q4859733",
+  "collectedAt": "2026-12-15T08:02:28.140Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-barboursville-historic-district-q4859733.html",
+  "cite": "Rare Atlas. \"Barboursville Historic District.\" Entry Q4859733, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/building-barboursville-historic-district-q4859733.html. Sources: Wikidata Q4859733; Wikipedia, \"Barboursville Historic District\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4859733",
+      "url": "https://www.wikidata.org/wiki/Q4859733",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barboursville Historic District",
+      "url": "https://en.wikipedia.org/wiki/Barboursville_Historic_District",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

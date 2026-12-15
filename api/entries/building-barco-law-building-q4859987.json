@@ -1,0 +1,65 @@
+{
+  "id": "building/Q4859987",
+  "qid": "Q4859987",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Barco Law Building",
+  "titleZh": null,
+  "description": "Home of the University of Pittsburgh School of Law",
+  "descriptionZh": null,
+  "extract": "Barco Law Building is an academic building housing the University of Pittsburgh School of Law on the campus of the University of Pittsburgh in Pittsburgh, Pennsylvania, United States. The $8.5 million six-story building was opened in January 1976 and dedicated on May 1, 1976. The Barco Law Building was designed by the architectural firm of Johnstone, Newcomer and Valentour and is a classic example of brutalist architecture.",
+  "categories": [
+    "Articles with short description",
+    "Brutalist architecture in Pennsylvania",
+    "CS1 errors: bare URL",
+    "CS1 errors: missing title",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "University of Pittsburgh academic buildings"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pittsburgh"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "brutalist architecture"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 177,
+  "articleChars": 10068,
+  "articleTitle": "Barco Law Building",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barco_Law_Building",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/BarcoSummerRear.jpg/330px-BarcoSummerRear.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-barco-law-building-q4859987",
+  "collectedAt": "2026-12-15T08:05:55.523Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-barco-law-building-q4859987.html",
+  "cite": "Rare Atlas. \"Barco Law Building.\" Entry Q4859987, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/building-barco-law-building-q4859987.html. Sources: Wikidata Q4859987; Wikipedia, \"Barco Law Building\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4859987",
+      "url": "https://www.wikidata.org/wiki/Q4859987",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barco Law Building",
+      "url": "https://en.wikipedia.org/wiki/Barco_Law_Building",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

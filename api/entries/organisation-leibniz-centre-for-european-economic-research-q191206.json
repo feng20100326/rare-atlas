@@ -1,0 +1,76 @@
+{
+  "id": "organisation/Q191206",
+  "qid": "Q191206",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Leibniz Centre for European Economic Research",
+  "titleZh": "歐洲經濟研究中心",
+  "description": "economic research institute based in Germany",
+  "descriptionZh": null,
+  "extract": "The ZEW - Leibniz Centre for European Economic Research in Mannheim is an economic research institute in the Gottfried Wilhelm Leibniz Science Association (WGL). It is headed by President Achim Wambach and Managing Director Claudia von Schuttenbach. According to the RePEc ranking, ZEW is one of the leading European economic research institutes. Currently, ZEW has 189 employees, 115 of whom are scientists.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from March 2012",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Economic research institutes",
+    "Pages using gadget WikiMiniAtlas",
+    "Research institutes in Germany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1990-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Mannheim"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Q1600522"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Leibniz Association"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 69,
+  "articleChars": 6861,
+  "articleTitle": "Zentrum für Europäische Wirtschaftsforschung",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zentrum_f%C3%BCr_Europ%C3%A4ische_Wirtschaftsforschung",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/ZEW_Mannheim.jpg/330px-ZEW_Mannheim.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-leibniz-centre-for-european-economic-research-q191206",
+  "collectedAt": "2026-12-15T08:06:13.100Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-leibniz-centre-for-european-economic-research-q191206.html",
+  "cite": "Rare Atlas. \"Leibniz Centre for European Economic Research.\" Entry Q191206, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/organisation-leibniz-centre-for-european-economic-research-q191206.html. Sources: Wikidata Q191206; Wikipedia, \"Zentrum für Europäische Wirtschaftsforschung\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q191206",
+      "url": "https://www.wikidata.org/wiki/Q191206",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zentrum für Europäische Wirtschaftsforschung",
+      "url": "https://en.wikipedia.org/wiki/Zentrum_f%C3%BCr_Europ%C3%A4ische_Wirtschaftsforschung",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

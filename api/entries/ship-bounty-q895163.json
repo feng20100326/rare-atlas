@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q895163",
+  "qid": "Q895163",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Bounty",
+  "titleZh": "歐洲古典帆船",
+  "description": "1978 ship",
+  "descriptionZh": null,
+  "extract": "Bounty is an enlarged reconstruction of the original 1787 Royal Navy sailing ship HMS Bounty, built in Whangarei, New Zealand in 1978 for the movie The Bounty starring Mel Gibson and Anthony Hopkins. The ship launched on 16 December 1978 and was decommissioned in 2017. Its current location is unknown.",
+  "categories": [
+    "1978 ships",
+    "20th-century sailing vessels",
+    "All articles with dead external links",
+    "Articles containing Chinese-language text",
+    "Articles with dead external links from August 2025",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "HMS Bounty",
+    "IMO numbers",
+    "Replica ships",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 42,
+  "articleChars": 10161,
+  "articleTitle": "Bounty (1978 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bounty_(1978_ship)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/1978_replica_of_the_Bounty_at_dock_in_Sydney.jpg/330px-1978_replica_of_the_Bounty_at_dock_in_Sydney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-bounty-q895163",
+  "collectedAt": "2026-12-15T08:03:27.354Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-bounty-q895163.html",
+  "cite": "Rare Atlas. \"Bounty.\" Entry Q895163, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/ship-bounty-q895163.html. Sources: Wikidata Q895163; Wikipedia, \"Bounty (1978 ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q895163",
+      "url": "https://www.wikidata.org/wiki/Q895163",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bounty (1978 ship)",
+      "url": "https://en.wikipedia.org/wiki/Bounty_(1978_ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

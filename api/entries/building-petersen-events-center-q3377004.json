@@ -1,0 +1,64 @@
+{
+  "id": "building/Q3377004",
+  "qid": "Q3377004",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Petersen Events Center",
+  "titleZh": "彼得森活動中心",
+  "description": "Multi-purpose basketball arena and recreation center at the University of Pittsburgh",
+  "descriptionZh": null,
+  "extract": "The Petersen Events Center is a 12,508-seat multi-purpose arena on the campus of the University of Pittsburgh in the Oakland neighborhood. The arena is named for philanthropists John Petersen and his wife Gertrude, who donated $10 million for its construction. John Petersen, a Pitt alumnus, is a native of nearby Erie and is the retired president and CEO of Erie Insurance Group. The center won the 2003 Innovative Architecture & Design Honor Award from Recreation Management magazine.",
+  "categories": [
+    "2002 establishments in Pennsylvania",
+    "All Wikipedia articles written in American English",
+    "All articles with dead external links",
+    "Articles with dead external links from June 2016",
+    "Articles with short description",
+    "Basketball venues in Pittsburgh",
+    "CS1 maint: deprecated archival service",
+    "College basketball venues in Pennsylvania",
+    "College volleyball venues in Pennsylvania",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Deprecated archive template links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Philippines"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 500,
+  "articleChars": 25054,
+  "articleTitle": "Petersen Events Center",
+  "wikipedia": "https://en.wikipedia.org/wiki/Petersen_Events_Center",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/PetersenEventsCenter_at_Pitt.jpg/330px-PetersenEventsCenter_at_Pitt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-petersen-events-center-q3377004",
+  "collectedAt": "2026-12-15T08:06:04.721Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-petersen-events-center-q3377004.html",
+  "cite": "Rare Atlas. \"Petersen Events Center.\" Entry Q3377004, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/building-petersen-events-center-q3377004.html. Sources: Wikidata Q3377004; Wikipedia, \"Petersen Events Center\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3377004",
+      "url": "https://www.wikidata.org/wiki/Q3377004",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Petersen Events Center",
+      "url": "https://en.wikipedia.org/wiki/Petersen_Events_Center",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

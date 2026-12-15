@@ -1,0 +1,72 @@
+{
+  "id": "church/Q54874",
+  "qid": "Q54874",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Church of Saint Mary",
+  "titleZh": null,
+  "description": "church in Requena, Spain",
+  "descriptionZh": null,
+  "extract": "Santa María is Gothic and Baroque-style, Roman Catholic church located in Requena, Valencia, Spain.",
+  "categories": [
+    "15th-century Roman Catholic church buildings in Spain",
+    "Articles with short description",
+    "Baroque architecture in the Valencian Community",
+    "Coordinates on Wikidata",
+    "Gothic architecture in the Valencian Community",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Roman Catholic church buildings in Requena-Utiel",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Requena"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1400-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 1,
+  "articleChars": 1433,
+  "articleTitle": "Santa Maria, Requena",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santa_Maria,_Requena",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/ReqIgStaMaria.JPG/330px-ReqIgStaMaria.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-church-of-saint-mary-q54874",
+  "collectedAt": "2026-12-15T08:04:45.482Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-church-of-saint-mary-q54874.html",
+  "cite": "Rare Atlas. \"Church of Saint Mary.\" Entry Q54874, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/church-church-of-saint-mary-q54874.html. Sources: Wikidata Q54874; Wikipedia, \"Santa Maria, Requena\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q54874",
+      "url": "https://www.wikidata.org/wiki/Q54874",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Santa Maria, Requena",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria,_Requena",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

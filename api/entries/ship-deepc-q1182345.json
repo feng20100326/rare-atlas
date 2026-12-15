@@ -1,0 +1,54 @@
+{
+  "id": "ship/Q1182345",
+  "qid": "Q1182345",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "DeepC",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "The DeepC is a hydrogen-fueled Autonomous Underwater Vehicle (AUV), power-assisted by an electric motor that gets its electricity from a fuel cell. It debuted in 2004. The project was funded by the German Federal Ministry for Education and Research.",
+  "categories": [
+    "2004 ships",
+    "Articles with short description",
+    "Autonomous underwater vehicles",
+    "Hydrogen ships",
+    "Pages displaying short descriptions of redirect targets via Module:Annotated link",
+    "Robotic submarines",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 10,
+  "articleChars": 1286,
+  "articleTitle": "DeepC",
+  "wikipedia": "https://en.wikipedia.org/wiki/DeepC",
+  "thumbnail": null,
+  "slug": "ship-deepc-q1182345",
+  "collectedAt": "2026-12-15T08:05:07.472Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-deepc-q1182345.html",
+  "cite": "Rare Atlas. \"DeepC.\" Entry Q1182345, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/ship-deepc-q1182345.html. Sources: Wikidata Q1182345; Wikipedia, \"DeepC\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1182345",
+      "url": "https://www.wikidata.org/wiki/Q1182345",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "DeepC",
+      "url": "https://en.wikipedia.org/wiki/DeepC",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

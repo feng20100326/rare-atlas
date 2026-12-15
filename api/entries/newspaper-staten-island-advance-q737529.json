@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q737529",
+  "qid": "Q737529",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Staten Island Advance",
+  "titleZh": "斯塔騰島先進報",
+  "description": "American newspaper",
+  "descriptionZh": null,
+  "extract": "The Staten Island Advance is the only daily newspaper published in Staten Island, one of the five boroughs of New York City. It is the only major daily newspaper focused exclusively on covering Staten Island. Staten Island Advance covers news of local and community interest, including Staten Island politics. Staten Island Advance is the namesake and nominal flagship publication of Advance Publications.",
+  "categories": [
+    "1886 establishments in New York (state)",
+    "Advance Publications",
+    "All Wikipedia articles in need of updating",
+    "All Wikipedia articles written in American English",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "American corporate subsidiaries",
+    "Articles needing additional references from August 2008",
+    "Articles with short description",
+    "Articles with unsourced statements from January 2010",
+    "Commons category link from Wikidata",
+    "Daily newspapers published in New York City"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1886-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 500,
+  "articleChars": 9569,
+  "articleTitle": "Staten Island Advance",
+  "wikipedia": "https://en.wikipedia.org/wiki/Staten_Island_Advance",
+  "thumbnail": null,
+  "slug": "newspaper-staten-island-advance-q737529",
+  "collectedAt": "2026-12-15T08:03:45.438Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-staten-island-advance-q737529.html",
+  "cite": "Rare Atlas. \"Staten Island Advance.\" Entry Q737529, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/newspaper-staten-island-advance-q737529.html. Sources: Wikidata Q737529; Wikipedia, \"Staten Island Advance\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q737529",
+      "url": "https://www.wikidata.org/wiki/Q737529",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Staten Island Advance",
+      "url": "https://en.wikipedia.org/wiki/Staten_Island_Advance",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

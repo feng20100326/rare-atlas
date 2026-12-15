@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q2842936",
+  "qid": "Q2842936",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "American Free Press",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "The American Free Press is a far-right weekly newspaper published in the United States. Established in August 2001, the newspaper is the successor of The Spotlight, which ceased publication in July when its parent organization, Liberty Lobby, was forced into bankruptcy. American Free Press was founded a month later. It is similar to its predecessor in terms of content.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Antisemitic periodicals",
+    "Antisemitism in the United States",
+    "Articles with short description",
+    "Conspiracist periodicals",
+    "Far-right periodicals published in the United States",
+    "Newspapers published in Washington, D.C.",
+    "Short description is different from Wikidata",
+    "Use American English from August 2026",
+    "Use mdy dates from August 2026",
+    "Weekly newspapers published in the United States",
+    "White supremacy in the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2001-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 93,
+  "articleChars": 14493,
+  "articleTitle": "American Free Press",
+  "wikipedia": "https://en.wikipedia.org/wiki/American_Free_Press",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/6a/American_Free_Press%2C_August_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-american-free-press-q2842936",
+  "collectedAt": "2026-12-15T08:05:05.205Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-american-free-press-q2842936.html",
+  "cite": "Rare Atlas. \"American Free Press.\" Entry Q2842936, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/newspaper-american-free-press-q2842936.html. Sources: Wikidata Q2842936; Wikipedia, \"American Free Press\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2842936",
+      "url": "https://www.wikidata.org/wiki/Q2842936",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "American Free Press",
+      "url": "https://en.wikipedia.org/wiki/American_Free_Press",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q1012327",
+  "qid": "Q1012327",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Hertenstein Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Hertenstein Castle is a ruined spur castle approximately 900 metres southwest of the village of Billingsbach, part of the municipality of Blaufelden, in the district of Schwäbisch Hall in the state of Baden-Württemberg, Germany.",
+  "categories": [
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "CS1 errors: generic name",
+    "Castles in Schwäbisch Hall (district)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Blaufelden"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 11,
+  "articleChars": 5625,
+  "articleTitle": "Hertenstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hertenstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Hertenstein_Castle%2C_remains_of_the_keep.jpg/330px-Hertenstein_Castle%2C_remains_of_the_keep.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-hertenstein-castle-q1012327",
+  "collectedAt": "2026-12-15T08:03:32.379Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-hertenstein-castle-q1012327.html",
+  "cite": "Rare Atlas. \"Hertenstein Castle.\" Entry Q1012327, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/castle-hertenstein-castle-q1012327.html. Sources: Wikidata Q1012327; Wikipedia, \"Hertenstein Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012327",
+      "url": "https://www.wikidata.org/wiki/Q1012327",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hertenstein Castle",
+      "url": "https://en.wikipedia.org/wiki/Hertenstein_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

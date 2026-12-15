@@ -1,0 +1,73 @@
+{
+  "id": "journal/Q692195",
+  "qid": "Q692195",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Transactions of the American Neurological Association",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "Transactions of the American Neurological Association was an American journal published between 1875 and 1981. It covered the field of neurology.",
+  "categories": [
+    "Academic journals established in 1875",
+    "All stub articles",
+    "Annual journals",
+    "Annual journals (infobox)",
+    "Articles with short description",
+    "Neurology journal stubs",
+    "Neurology journals",
+    "Pages calling infobox journal with no website parameter",
+    "Publications disestablished in 1981",
+    "Short description is different from Wikidata",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Springer Publishing"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0065-9479"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 19,
+  "articleChars": 1492,
+  "articleTitle": "Transactions of the American Neurological Association",
+  "wikipedia": "https://en.wikipedia.org/wiki/Transactions_of_the_American_Neurological_Association",
+  "thumbnail": null,
+  "slug": "journal-transactions-of-the-american-neurological-association-q692195",
+  "collectedAt": "2026-12-15T08:03:34.191Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-transactions-of-the-american-neurological-association-q692195.html",
+  "cite": "Rare Atlas. \"Transactions of the American Neurological Association.\" Entry Q692195, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/journal-transactions-of-the-american-neurological-association-q692195.html. Sources: Wikidata Q692195; Wikipedia, \"Transactions of the American Neurological Association\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q692195",
+      "url": "https://www.wikidata.org/wiki/Q692195",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Transactions of the American Neurological Association",
+      "url": "https://en.wikipedia.org/wiki/Transactions_of_the_American_Neurological_Association",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

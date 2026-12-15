@@ -1,0 +1,69 @@
+{
+  "id": "village/Q62436",
+  "qid": "Q62436",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Trelew",
+  "titleZh": null,
+  "description": "village in Cornwall, England, United Kingdom",
+  "descriptionZh": null,
+  "extract": "Trelew is a hamlet in the civil parish of Mylor, in south west Cornwall in England, United Kingdom. The settlement is between the villages of Mylor Bridge and Mylor Churchtown 2 miles (3.2 km) north of Falmouth and two miles east of Penryn at grid reference SW 811 352. The hamlet is situated on the south shore of the tidal Mylor Creek, an inlet on the west side of Carrick Roads.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Carrick geography stubs",
+    "Coordinates on Wikidata",
+    "Hamlets in Cornwall",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use British English from June 2025",
+    "Use dmy dates from October 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mylor"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "50.1780°, -5.0650°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 11,
+  "articleChars": 2097,
+  "articleTitle": "Trelew, Cornwall",
+  "wikipedia": "https://en.wikipedia.org/wiki/Trelew,_Cornwall",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Rotting_boat%2C_Mylor_Creek_-_geograph.org.uk_-_125385.jpg/330px-Rotting_boat%2C_Mylor_Creek_-_geograph.org.uk_-_125385.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-trelew-q62436",
+  "collectedAt": "2026-12-15T08:06:53.556Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-trelew-q62436.html",
+  "cite": "Rare Atlas. \"Trelew.\" Entry Q62436, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/village-trelew-q62436.html. Sources: Wikidata Q62436; Wikipedia, \"Trelew, Cornwall\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q62436",
+      "url": "https://www.wikidata.org/wiki/Q62436",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Trelew, Cornwall",
+      "url": "https://en.wikipedia.org/wiki/Trelew,_Cornwall",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q2533056",
+  "qid": "Q2533056",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Diezebrug",
+  "titleZh": null,
+  "description": "bridge in Netherlands",
+  "descriptionZh": null,
+  "extract": "The Dieze Bridge is a bridge for road traffic, which spans the rivers Dieze and Aa, just north of 's-Hertogenbosch, Netherlands. The Dieze Railway bridge is somewhat further downstream.",
+  "categories": [
+    "Articles with short description",
+    "Bridges in North Brabant",
+    "Buildings and structures in 's-Hertogenbosch",
+    "CS1 Dutch-language sources (nl)",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "'s-Hertogenbosch"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1939-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.6957°, 5.3012°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 17359,
+  "articleTitle": "Dieze Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dieze_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Diezebrug_Den_Bosch.jpg/330px-Diezebrug_Den_Bosch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-diezebrug-q2533056",
+  "collectedAt": "2026-12-15T08:04:43.963Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-diezebrug-q2533056.html",
+  "cite": "Rare Atlas. \"Diezebrug.\" Entry Q2533056, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/bridge-diezebrug-q2533056.html. Sources: Wikidata Q2533056; Wikipedia, \"Dieze Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2533056",
+      "url": "https://www.wikidata.org/wiki/Q2533056",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dieze Bridge",
+      "url": "https://en.wikipedia.org/wiki/Dieze_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

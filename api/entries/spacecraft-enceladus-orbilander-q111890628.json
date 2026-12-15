@@ -1,0 +1,54 @@
+{
+  "id": "spacecraft/Q111890628",
+  "qid": "Q111890628",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Enceladus Orbilander",
+  "titleZh": null,
+  "description": "proposed space probe",
+  "descriptionZh": null,
+  "extract": "The Enceladus Orbilander is a proposed NASA Flagship mission to Saturn's moon Enceladus. The Enceladus Orbilander would spend a year and a half orbiting Enceladus and sampling its water plumes, which stretch into space, before landing on the surface for a two-year mission to study materials for evidence of life. The mission, with an estimated cost of $4.9 billion, could launch in the late 2030s on a Space Launch System or Falcon Heavy with a landing in the early 2050s. It was proposed in the 2023–2032 Planetary Science Decadal Survey as the second highest priority Flagship mission, after the Uranus Orbiter and Probe.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Enceladus",
+    "Proposed NASA space probes",
+    "Short description is different from Wikidata",
+    "Use American English from March 2021",
+    "Use dmy dates from March 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 480,
+  "articleChars": 18518,
+  "articleTitle": "Enceladus Orbilander",
+  "wikipedia": "https://en.wikipedia.org/wiki/Enceladus_Orbilander",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/22J_SUM2023_EnceladusLife-Artist_OrbilanderGraphic_LIVE.jpg/330px-22J_SUM2023_EnceladusLife-Artist_OrbilanderGraphic_LIVE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-enceladus-orbilander-q111890628",
+  "collectedAt": "2026-12-15T08:05:30.950Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-enceladus-orbilander-q111890628.html",
+  "cite": "Rare Atlas. \"Enceladus Orbilander.\" Entry Q111890628, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/spacecraft-enceladus-orbilander-q111890628.html. Sources: Wikidata Q111890628; Wikipedia, \"Enceladus Orbilander\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q111890628",
+      "url": "https://www.wikidata.org/wiki/Q111890628",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Enceladus Orbilander",
+      "url": "https://en.wikipedia.org/wiki/Enceladus_Orbilander",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

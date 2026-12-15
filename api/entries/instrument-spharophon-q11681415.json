@@ -1,0 +1,51 @@
+{
+  "id": "instrument/Q11681415",
+  "qid": "Q11681415",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Spharophon",
+  "titleZh": null,
+  "description": "electrical musical instrument",
+  "descriptionZh": null,
+  "extract": "The Sphärophon or a Spherophone is an electrical musical instrument that was first made as the \"Electrophon\" around 1921 by Jörg Mager, later modified, renamed and exhibited in 1926.",
+  "categories": [
+    "Articles with short description",
+    "Continuous pitch instruments",
+    "Electronic musical instruments",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 13,
+  "articleChars": 3919,
+  "articleTitle": "Spharophon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spharophon",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/J%C3%B6rg_Mager_playing_on_Spherophone.jpg/330px-J%C3%B6rg_Mager_playing_on_Spherophone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-spharophon-q11681415",
+  "collectedAt": "2026-12-15T08:04:08.125Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-spharophon-q11681415.html",
+  "cite": "Rare Atlas. \"Spharophon.\" Entry Q11681415, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/instrument-spharophon-q11681415.html. Sources: Wikidata Q11681415; Wikipedia, \"Spharophon\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q11681415",
+      "url": "https://www.wikidata.org/wiki/Q11681415",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Spharophon",
+      "url": "https://en.wikipedia.org/wiki/Spharophon",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

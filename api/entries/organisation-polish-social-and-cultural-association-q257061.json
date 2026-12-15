@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q257061",
+  "qid": "Q257061",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Polish Social and Cultural Association",
+  "titleZh": null,
+  "description": "Polish organization (London, Great Britain)",
+  "descriptionZh": null,
+  "extract": "The Polish Social and Cultural Centre is a Polish cultural centre in west London, England. It was founded in 1967 and funded by public subscription, on the initiative of Polish engineer Roman Wajda, at 238–246 King Street, Hammersmith.",
+  "categories": [
+    "1967 establishments in the United Kingdom",
+    "All Wikipedia articles written in British English",
+    "All articles with unsourced statements",
+    "Articles containing Polish-language text",
+    "Articles with short description",
+    "Articles with unsourced statements from August 2022",
+    "Buildings and structures in the London Borough of Hammersmith and Fulham",
+    "CS1 Polish-language sources (pl)",
+    "Coordinates on Wikidata",
+    "Cultural organisations based in London",
+    "Pages using gadget WikiMiniAtlas",
+    "Poland–United Kingdom relations"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1964-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 29,
+  "articleChars": 8648,
+  "articleTitle": "Polish Social and Cultural Centre",
+  "wikipedia": "https://en.wikipedia.org/wiki/Polish_Social_and_Cultural_Centre",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Posk.JPG/330px-Posk.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-polish-social-and-cultural-association-q257061",
+  "collectedAt": "2026-12-15T08:05:59.070Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-polish-social-and-cultural-association-q257061.html",
+  "cite": "Rare Atlas. \"Polish Social and Cultural Association.\" Entry Q257061, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/organisation-polish-social-and-cultural-association-q257061.html. Sources: Wikidata Q257061; Wikipedia, \"Polish Social and Cultural Centre\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q257061",
+      "url": "https://www.wikidata.org/wiki/Q257061",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Polish Social and Cultural Centre",
+      "url": "https://en.wikipedia.org/wiki/Polish_Social_and_Cultural_Centre",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

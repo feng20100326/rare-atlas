@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q186586",
+  "qid": "Q186586",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Zug Castle",
+  "titleZh": null,
+  "description": "castle in the city of Zug, Switzerland",
+  "descriptionZh": null,
+  "extract": "Zug Castle is a castle in the municipality of Zug of the Canton of Zug in Switzerland. It is a Swiss heritage site of national significance.",
+  "categories": [
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Castles in the canton of Zug",
+    "Coordinates on Wikidata",
+    "Cultural property of national significance in the canton of Zug",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Zug"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Zug"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 4699,
+  "articleTitle": "Zug Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zug_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/BurgZug.JPG/330px-BurgZug.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-zug-castle-q186586",
+  "collectedAt": "2026-12-15T08:05:10.921Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-zug-castle-q186586.html",
+  "cite": "Rare Atlas. \"Zug Castle.\" Entry Q186586, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/castle-zug-castle-q186586.html. Sources: Wikidata Q186586; Wikipedia, \"Zug Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q186586",
+      "url": "https://www.wikidata.org/wiki/Q186586",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zug Castle",
+      "url": "https://en.wikipedia.org/wiki/Zug_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

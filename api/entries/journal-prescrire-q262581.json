@@ -1,0 +1,66 @@
+{
+  "id": "journal/Q262581",
+  "qid": "Q262581",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Prescrire",
+  "titleZh": "处方",
+  "description": "medical journal, focuses on developments in diseases, medications, medical techniques, and medical technologies",
+  "descriptionZh": null,
+  "extract": "Prescrire also known as La Revue Prescrire is a monthly medical journal in French which addresses developments in diseases, medications, and in medical techniques and technologies. Prescrire contains no advertising, and is internally financed by subscriptions and the sale of various personnel training. In contrast to many traditional medical journals, which review and publish articles submitted by external researchers, Prescrire mainly publishes reviews prepared by its own staff.",
+  "categories": [
+    "Academic journals established in 1981",
+    "All stub articles",
+    "Articles with short description",
+    "French-language journals",
+    "Monthly journals",
+    "Monthly journals (infobox)",
+    "Pharmacology journal stubs",
+    "Pharmacology journals",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1961-909X"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "France"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 34,
+  "articleChars": 3686,
+  "articleTitle": "Prescrire",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prescrire",
+  "thumbnail": null,
+  "slug": "journal-prescrire-q262581",
+  "collectedAt": "2026-12-15T08:05:48.930Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-prescrire-q262581.html",
+  "cite": "Rare Atlas. \"Prescrire.\" Entry Q262581, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/journal-prescrire-q262581.html. Sources: Wikidata Q262581; Wikipedia, \"Prescrire\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q262581",
+      "url": "https://www.wikidata.org/wiki/Q262581",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Prescrire",
+      "url": "https://en.wikipedia.org/wiki/Prescrire",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "building/Q4861631",
+  "qid": "Q4861631",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Barnett Homestead",
+  "titleZh": null,
+  "description": "grade II listed building in London Borough of Barnet, United Kingdom",
+  "descriptionZh": null,
+  "extract": "The Barnett Homestead is a grade II listed building in Erskine Hill, Hampstead Garden Suburb, in north London, England. Designed by architect John Soutar, the building comprises 12 apartments intended for soldiers' widows and their children, and its construction was funded by shipbuilder and philanthropist Sir Alfred Yarrow in 1916. The building was given its name as a memorial to clergyman and social reformer Samuel Augustus Barnett, who was a friend of Yarrow's. It was listed in November 1996.",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures in Hampstead Garden Suburb",
+    "Coordinates on Wikidata",
+    "Grade II listed buildings in the London Borough of Barnet",
+    "Grade II listed houses in London",
+    "Houses completed in 1916",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Use dmy dates from March 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "London Borough of Barnet"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 1957,
+  "articleTitle": "Barnett Homestead",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barnett_Homestead",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Barnett_Homestead_side_profile_in_December_2016.jpg/330px-Barnett_Homestead_side_profile_in_December_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-barnett-homestead-q4861631",
+  "collectedAt": "2026-12-15T08:02:29.659Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-barnett-homestead-q4861631.html",
+  "cite": "Rare Atlas. \"Barnett Homestead.\" Entry Q4861631, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/building-barnett-homestead-q4861631.html. Sources: Wikidata Q4861631; Wikipedia, \"Barnett Homestead\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4861631",
+      "url": "https://www.wikidata.org/wiki/Q4861631",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barnett Homestead",
+      "url": "https://en.wikipedia.org/wiki/Barnett_Homestead",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

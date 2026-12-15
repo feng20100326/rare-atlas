@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q592870",
+  "qid": "Q592870",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Wild Cattle Island National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Wild Cattle Island is a national park in Queensland, Australia, approximately 25 km southeast of Gladstone.",
+  "categories": [
+    "1992 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from January 2023",
+    "Articles with short description",
+    "CS1 maint: multiple names: authors list",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Central Queensland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1994-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-23.9583°, 151.3844°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "5.32083618164063"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 308,
+  "articleChars": 2006,
+  "articleTitle": "Wild Cattle Island National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wild_Cattle_Island_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-wild-cattle-island-national-park-q592870",
+  "collectedAt": "2026-12-15T08:04:57.892Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-wild-cattle-island-national-park-q592870.html",
+  "cite": "Rare Atlas. \"Wild Cattle Island National Park.\" Entry Q592870, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/protected-area-wild-cattle-island-national-park-q592870.html. Sources: Wikidata Q592870; Wikipedia, \"Wild Cattle Island National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q592870",
+      "url": "https://www.wikidata.org/wiki/Q592870",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wild Cattle Island National Park",
+      "url": "https://en.wikipedia.org/wiki/Wild_Cattle_Island_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

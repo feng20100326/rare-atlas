@@ -1,0 +1,46 @@
+{
+  "id": "book/Q106679380",
+  "qid": "Q106679380",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The $64 Tomato",
+  "titleZh": null,
+  "description": "Memoir of a gardening project",
+  "descriptionZh": null,
+  "extract": "The $64 Tomato: How One Man Nearly Lost His Sanity, Spent a Fortune, and Endured an Existential Crisis in the Quest for the Perfect Garden is a nonfiction book by William Alexander, published in 2006. The $64 Tomato was a nominee for Quill Award in the debut author of the year category and was selected for the 2006 National Book Festival.",
+  "categories": [
+    "2006 non-fiction books",
+    "Algonquin Books books",
+    "Articles with short description",
+    "Short description matches Wikidata",
+    "Use mdy dates from April 2021"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 9881,
+  "articleTitle": "The $64 Tomato",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_$64_Tomato",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/33/The_%2464_Tomato_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-64-tomato-q106679380",
+  "collectedAt": "2026-12-15T08:02:52.023Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-64-tomato-q106679380.html",
+  "cite": "Rare Atlas. \"The $64 Tomato.\" Entry Q106679380, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/book-the-64-tomato-q106679380.html. Sources: Wikidata Q106679380; Wikipedia, \"The $64 Tomato\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q106679380",
+      "url": "https://www.wikidata.org/wiki/Q106679380",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The $64 Tomato",
+      "url": "https://en.wikipedia.org/wiki/The_$64_Tomato",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

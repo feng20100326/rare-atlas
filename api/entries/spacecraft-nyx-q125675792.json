@@ -1,0 +1,58 @@
+{
+  "id": "spacecraft/Q125675792",
+  "qid": "Q125675792",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Nyx",
+  "titleZh": null,
+  "description": "European reusable space capsule",
+  "descriptionZh": null,
+  "extract": "Nyx is a reusable spacecraft under development by the European company The Exploration Company (TEC) with the support of the European Space Agency (ESA) for cargo missions to low Earth orbit and beyond. It is designed to provide independent European access to space logistics services, including resupply of space stations. The first launch of Nyx is expected in 2028.",
+  "categories": [
+    "2028 in spaceflight",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "CS1 Italian-language sources (it)",
+    "CS1 maint: periodical has ISBN",
+    "Cargo spacecraft",
+    "Proposed European Space Agency spacecraft",
+    "Reusable spacecraft",
+    "Short description matches Wikidata",
+    "Use British English from September 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 483,
+  "articleChars": 13659,
+  "articleTitle": "Nyx (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nyx_(spacecraft)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Nyx_Spacecraft_2026.png/330px-Nyx_Spacecraft_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-nyx-q125675792",
+  "collectedAt": "2026-12-15T08:05:14.362Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-nyx-q125675792.html",
+  "cite": "Rare Atlas. \"Nyx.\" Entry Q125675792, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/spacecraft-nyx-q125675792.html. Sources: Wikidata Q125675792; Wikipedia, \"Nyx (spacecraft)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q125675792",
+      "url": "https://www.wikidata.org/wiki/Q125675792",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nyx (spacecraft)",
+      "url": "https://en.wikipedia.org/wiki/Nyx_(spacecraft)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

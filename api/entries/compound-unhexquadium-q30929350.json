@@ -1,0 +1,52 @@
+{
+  "id": "compound/Q30929350",
+  "qid": "Q30929350",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "unhexquadium",
+  "titleZh": "Uhq",
+  "description": "hypothetical chemical element with the atomic number 164",
+  "descriptionZh": null,
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+    "Hypothetical chemical elements",
+    "Printworthy redirects",
+    "Redirects connected to a Wikidata item",
+    "Redirects from subtopics",
+    "Redirects with possibilities"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "chemical element"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 67,
+  "articleChars": 212,
+  "articleTitle": "Unhexquadium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unhexquadium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-unhexquadium-q30929350",
+  "collectedAt": "2026-12-15T08:06:16.938Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/compound-unhexquadium-q30929350.html",
+  "cite": "Rare Atlas. \"unhexquadium.\" Entry Q30929350, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/compound-unhexquadium-q30929350.html. Sources: Wikidata Q30929350; Wikipedia, \"Unhexquadium\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q30929350",
+      "url": "https://www.wikidata.org/wiki/Q30929350",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Unhexquadium",
+      "url": "https://en.wikipedia.org/wiki/Unhexquadium",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

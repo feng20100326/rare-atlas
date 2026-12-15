@@ -1,0 +1,54 @@
+{
+  "id": "book/Q106611219",
+  "qid": "Q106611219",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Thoughts on March 8",
+  "titleZh": null,
+  "description": "ding Ling 1942",
+  "descriptionZh": null,
+  "extract": "Thoughts on March 8 was written in 1942 by Ding Ling, wherein she discusses her thoughts on politics and the role of women in China in the context of March 8, Women's Day. The essay was originally published in Liberation Daily, a newspaper that Ding Ling edited. She understood the Chinese Communist Party's (CCP) policies surrounding women's rights to be inconsistent and insufficient. Ding Ling further criticizes the double standard between men and women surrounding social issues such as divorce, abortion, and remaining unmarried. She invites women to strengthen themselves against the oppression that they face, as well as advocating for the CCP to act on liberating women through creating a discussion on the topic as well as monitoring their own \"moral conduct.\"",
+  "categories": [
+    "1942 works",
+    "Articles containing Chinese-language text",
+    "Articles with short description",
+    "Chinese non-fiction literature",
+    "Short description is different from Wikidata",
+    "Works by Chinese writers",
+    "Works by Ding Ling"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Chinese"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 22174,
+  "articleTitle": "Thoughts on March 8",
+  "wikipedia": "https://en.wikipedia.org/wiki/Thoughts_on_March_8",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/73/%E4%B8%89%E5%85%AB%E8%8A%82%E6%9C%89%E6%84%9F_%28Thoughts_on_March_8%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-thoughts-on-march-8-q106611219",
+  "collectedAt": "2026-12-15T08:02:44.013Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-thoughts-on-march-8-q106611219.html",
+  "cite": "Rare Atlas. \"Thoughts on March 8.\" Entry Q106611219, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/book-thoughts-on-march-8-q106611219.html. Sources: Wikidata Q106611219; Wikipedia, \"Thoughts on March 8\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q106611219",
+      "url": "https://www.wikidata.org/wiki/Q106611219",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Thoughts on March 8",
+      "url": "https://en.wikipedia.org/wiki/Thoughts_on_March_8",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

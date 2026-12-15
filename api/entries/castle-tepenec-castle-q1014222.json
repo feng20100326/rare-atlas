@@ -1,0 +1,69 @@
+{
+  "id": "castle/Q1014222",
+  "qid": "Q1014222",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Tepenec Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Tepenec Castle is a former castle in the vicinity of Jívová in Moravia, in the Czech Republic. The castle was built by Emperor Charles IV between 1340 and 1346. It stood in the Bělkovic valley, 4 kilometres (2.5 mi) east of Sternberg in Moravia. Charles named it Twingenberg after an eponymous castle in Luxembourg. The castle was ruined in 1391.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from August 2015",
+    "Articles with Czech-language sources (cs)",
+    "Articles with short description",
+    "CS1 Czech-language sources (cs)",
+    "Coordinates on Wikidata",
+    "Czech castle stubs",
+    "Former castles in the Czech Republic",
+    "Founded by Charles IV, Holy Roman Emperor",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Czech Republic"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Jívová"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1340-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 1507,
+  "articleTitle": "Tepenec Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tepenec_Castle",
+  "thumbnail": null,
+  "slug": "castle-tepenec-castle-q1014222",
+  "collectedAt": "2026-12-15T08:04:02.699Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-tepenec-castle-q1014222.html",
+  "cite": "Rare Atlas. \"Tepenec Castle.\" Entry Q1014222, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/castle-tepenec-castle-q1014222.html. Sources: Wikidata Q1014222; Wikipedia, \"Tepenec Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014222",
+      "url": "https://www.wikidata.org/wiki/Q1014222",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tepenec Castle",
+      "url": "https://en.wikipedia.org/wiki/Tepenec_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q1014219",
+  "qid": "Q1014219",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Tecklenburg",
+  "titleZh": null,
+  "description": "castle in Tecklenburg, Germany",
+  "descriptionZh": null,
+  "extract": "Tecklenburg Castle, or simply the Tecklenburg, is a ruined castle and venue for the Tecklenburg Open-Air Theatre in the eponymous town of Tecklenburg in the county of Steinfurt in the state of North Rhine-Westphalia, Germany. It was once the seat of the rulers of the County of Tecklenburg.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Steinfurt (district)",
+    "CS1 German-language sources (de)",
+    "Castles in North Rhine-Westphalia",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "County of Steinfurt",
+    "Outdoor theatres",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Tecklenburg"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 13276,
+  "articleTitle": "Tecklenburg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tecklenburg_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Tecklenburg_Burgruine_Mauritztor_05.jpg/330px-Tecklenburg_Burgruine_Mauritztor_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-tecklenburg-q1014219",
+  "collectedAt": "2026-12-15T08:03:39.706Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-tecklenburg-q1014219.html",
+  "cite": "Rare Atlas. \"Tecklenburg.\" Entry Q1014219, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/castle-tecklenburg-q1014219.html. Sources: Wikidata Q1014219; Wikipedia, \"Tecklenburg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014219",
+      "url": "https://www.wikidata.org/wiki/Q1014219",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tecklenburg Castle",
+      "url": "https://en.wikipedia.org/wiki/Tecklenburg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

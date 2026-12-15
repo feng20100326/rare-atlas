@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q832784",
+  "qid": "Q832784",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Steinfleckberg",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Steinfleckberg is a mountain of Bavaria, Germany.",
+  "categories": [
+    "All articles lacking sources",
+    "All stub articles",
+    "Articles lacking sources from April 2026",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Bavaria mountain stubs",
+    "Bohemian Forest",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Mountains of Bavaria",
+    "Mountains of the Bavarian Forest",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bavaria"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1341"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "48.9529°, 13.5225°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Bavarian Forest"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 7,
+  "articleChars": 776,
+  "articleTitle": "Steinfleckberg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steinfleckberg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Steinfleck.jpg/330px-Steinfleck.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-steinfleckberg-q832784",
+  "collectedAt": "2026-12-15T08:06:51.277Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-steinfleckberg-q832784.html",
+  "cite": "Rare Atlas. \"Steinfleckberg.\" Entry Q832784, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/mountain-steinfleckberg-q832784.html. Sources: Wikidata Q832784; Wikipedia, \"Steinfleckberg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q832784",
+      "url": "https://www.wikidata.org/wiki/Q832784",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Steinfleckberg",
+      "url": "https://en.wikipedia.org/wiki/Steinfleckberg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

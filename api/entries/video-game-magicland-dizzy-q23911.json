@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q23911",
+  "qid": "Q23911",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Magicland Dizzy",
+  "titleZh": null,
+  "description": "1990 video game",
+  "descriptionZh": null,
+  "extract": "Magicland Dizzy is a 1990 platform adventure game developed by Big Red Software and published by Codemasters for the Amstrad CPC, ZX Spectrum, Commodore 64, Atari ST and Amiga platforms and initially only available as part of The Dizzy Collection. By 1992 the game was sold by itself and an MS-DOS version was available. It is the sixth game in the Dizzy series, and the fourth adventure-based Dizzy title. The story, set in a fantasy world called Magicland, follows on from the events of Fantasy World Dizzy, the previous adventure title. In Magicland Dizzy the player controls Dizzy, an egg-shaped character, who is trying to save six of his friends who have been placed under spells by the Evil Wizard Zaks.",
+  "categories": [
+    "1990 video games",
+    "All Wikipedia articles written in British English",
+    "All articles with unsourced statements",
+    "Amiga CD32 games",
+    "Amiga games",
+    "Amstrad CPC games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Articles with unsourced statements from October 2026",
+    "Atari ST games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Big Red Software"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1990-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Q100047"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "adventure video game"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 57,
+  "articleChars": 16405,
+  "articleTitle": "Magicland Dizzy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Magicland_Dizzy",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f2/Magicland_Dizzy_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-magicland-dizzy-q23911",
+  "collectedAt": "2026-12-15T08:04:33.394Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-magicland-dizzy-q23911.html",
+  "cite": "Rare Atlas. \"Magicland Dizzy.\" Entry Q23911, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/video-game-magicland-dizzy-q23911.html. Sources: Wikidata Q23911; Wikipedia, \"Magicland Dizzy\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23911",
+      "url": "https://www.wikidata.org/wiki/Q23911",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Magicland Dizzy",
+      "url": "https://en.wikipedia.org/wiki/Magicland_Dizzy",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

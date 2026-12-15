@@ -1,0 +1,67 @@
+{
+  "id": "church/Q318507",
+  "qid": "Q318507",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Église Saint-Louis de La Flèche",
+  "titleZh": "拉弗莱什圣路易教堂",
+  "description": "church located in Sarthe, in France",
+  "descriptionZh": null,
+  "extract": "The Church of Saint-Louis is located in La Flèche, in the French department of Sarthe. It was built from 1607 onwards in the grounds of the Collège Henri-IV, a Jesuit college founded in 1603 by Henri IV, and completed in 1621. Since 1808, it has been part of the Prytanée National Militaire, where the ashes of the hearts of Henri IV and Queen Marie de Médicis are kept, and is a parish of the Diocese of the French Armed Forces.",
+  "categories": [
+    "Articles containing French-language text",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Coordinates on Wikidata",
+    "Infobox religious building with unknown affiliation",
+    "Jesuit church buildings in France",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "La Flèche"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1621-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 27851,
+  "articleTitle": "Church of Saint-Louis, La Flèche",
+  "wikipedia": "https://en.wikipedia.org/wiki/Church_of_Saint-Louis,_La_Fl%C3%A8che",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/La_Fl%C3%A8che%2C_Eglise_St_Louis_%28du_coll%C3%A8ge_j%C3%A9suite%29.JPG/330px-La_Fl%C3%A8che%2C_Eglise_St_Louis_%28du_coll%C3%A8ge_j%C3%A9suite%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-eglise-saint-louis-de-la-fleche-q318507",
+  "collectedAt": "2026-12-15T08:05:03.095Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-eglise-saint-louis-de-la-fleche-q318507.html",
+  "cite": "Rare Atlas. \"Église Saint-Louis de La Flèche.\" Entry Q318507, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/church-eglise-saint-louis-de-la-fleche-q318507.html. Sources: Wikidata Q318507; Wikipedia, \"Church of Saint-Louis, La Flèche\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q318507",
+      "url": "https://www.wikidata.org/wiki/Q318507",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Church of Saint-Louis, La Flèche",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Saint-Louis,_La_Fl%C3%A8che",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

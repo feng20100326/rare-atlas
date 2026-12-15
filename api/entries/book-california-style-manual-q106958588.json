@@ -1,0 +1,50 @@
+{
+  "id": "book/Q106958588",
+  "qid": "Q106958588",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "California Style Manual",
+  "titleZh": null,
+  "description": "legal style manual for California courts",
+  "descriptionZh": null,
+  "extract": "The California Style Manual is \"the official organ for the styles to be used in the publication of the Official Reports\" of decisions by California's courts, as specified by order of the Supreme Court of California and pursuant to statute. A person filing a document in a California state court may use either the style for legal citations prescribed in the Manual or the very different system promulgated in The Bluebook: A Uniform System of Citation but must use the same style consistently throughout the document. Most California state courts and lawyers practicing in those courts use the Manual's citation style. As of 2025, the latest edition of the Manual is the fourth edition, which was published in 2000 by West Group.",
+  "categories": [
+    "All articles containing potentially dated statements",
+    "All stub articles",
+    "Articles containing potentially dated statements from 2025",
+    "Articles with short description",
+    "Bibliography",
+    "California law",
+    "Legal citation guides",
+    "Short description matches Wikidata",
+    "United States law stubs"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 76,
+  "articleChars": 4021,
+  "articleTitle": "California Style Manual",
+  "wikipedia": "https://en.wikipedia.org/wiki/California_Style_Manual",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/61/California_Style_Manual%2C_Fourth_Edition_first_page.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-california-style-manual-q106958588",
+  "collectedAt": "2026-12-15T08:02:32.549Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-california-style-manual-q106958588.html",
+  "cite": "Rare Atlas. \"California Style Manual.\" Entry Q106958588, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/book-california-style-manual-q106958588.html. Sources: Wikidata Q106958588; Wikipedia, \"California Style Manual\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q106958588",
+      "url": "https://www.wikidata.org/wiki/Q106958588",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "California Style Manual",
+      "url": "https://en.wikipedia.org/wiki/California_Style_Manual",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

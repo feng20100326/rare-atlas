@@ -1,0 +1,66 @@
+{
+  "id": "castle/Q1014236",
+  "qid": "Q1014236",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Thuisbrunn Castle",
+  "titleZh": null,
+  "description": "cultural heritage monument in Bavaria, Germany",
+  "descriptionZh": null,
+  "extract": "Thuisbrunn Castle is located centrally within the parish of Thuisbrunn in the municipality of Gräfenberg in the Bavarian province of Upper Franconia. After having been destroyed and rebuilt several times, the castle is now in private ownership.",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Forchheim (district)",
+    "Castles in Bavaria",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Gräfenberg, Bavaria",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gräfenberg"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1348-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 53,
+  "articleChars": 4195,
+  "articleTitle": "Thuisbrunn Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Thuisbrunn_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Burg_Thuisbrunn01.JPG/330px-Burg_Thuisbrunn01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-thuisbrunn-castle-q1014236",
+  "collectedAt": "2026-12-15T08:03:41.937Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-thuisbrunn-castle-q1014236.html",
+  "cite": "Rare Atlas. \"Thuisbrunn Castle.\" Entry Q1014236, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/castle-thuisbrunn-castle-q1014236.html. Sources: Wikidata Q1014236; Wikipedia, \"Thuisbrunn Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014236",
+      "url": "https://www.wikidata.org/wiki/Q1014236",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Thuisbrunn Castle",
+      "url": "https://en.wikipedia.org/wiki/Thuisbrunn_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

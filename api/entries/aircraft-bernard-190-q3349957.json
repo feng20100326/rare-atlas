@@ -1,0 +1,61 @@
+{
+  "id": "aircraft/Q3349957",
+  "qid": "Q3349957",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Bernard 190",
+  "titleZh": null,
+  "description": "1928 French airliner",
+  "descriptionZh": null,
+  "extract": "The Bernard 190 or Bernard-Hubert 190 was a French airliner of 1928.",
+  "categories": [
+    "1920s French airliners",
+    "Aircraft first flown in 1928",
+    "Articles with short description",
+    "Bernard aircraft",
+    "CS1 French-language sources (fr)",
+    "Commons category link is on Wikidata",
+    "High-wing aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Société des Avions Bernard"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 45,
+  "articleChars": 12008,
+  "articleTitle": "Bernard 190",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bernard_190",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Bernard_191_GR_-_Oiseau_Canari.JPG/330px-Bernard_191_GR_-_Oiseau_Canari.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-bernard-190-q3349957",
+  "collectedAt": "2026-12-15T08:03:36.175Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-bernard-190-q3349957.html",
+  "cite": "Rare Atlas. \"Bernard 190.\" Entry Q3349957, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/aircraft-bernard-190-q3349957.html. Sources: Wikidata Q3349957; Wikipedia, \"Bernard 190\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3349957",
+      "url": "https://www.wikidata.org/wiki/Q3349957",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bernard 190",
+      "url": "https://en.wikipedia.org/wiki/Bernard_190",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

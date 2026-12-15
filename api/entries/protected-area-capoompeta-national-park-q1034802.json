@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q1034802",
+  "qid": "Q1034802",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Capoompeta National Park",
+  "titleZh": null,
+  "description": "National Park in New South Wales, Australia",
+  "descriptionZh": null,
+  "extract": "Capoompeta is a national park in New South Wales, Australia, 505 kilometres (314 mi) north of Sydney. The park is mountainous with dry forests and rainforests, with fern basins and with important areas for wildlife. Apart from the picturesque roads leading to Glen Innes (68 km), Deepwater (28 km) and Tenterfield (42 km) there are no facilities in the park.",
+  "categories": [
+    "1999 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from October 2021",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Glen Innes Severn",
+    "IUCN Category II",
+    "National parks of New South Wales",
+    "New South Wales protected area stubs",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New South Wales"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2003-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-29.3928°, 152.0089°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "42.79"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 182,
+  "articleChars": 2246,
+  "articleTitle": "Capoompeta National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Capoompeta_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Capoompeta_NP-2_NSW.jpg/330px-Capoompeta_NP-2_NSW.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-capoompeta-national-park-q1034802",
+  "collectedAt": "2026-12-15T08:04:24.124Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-capoompeta-national-park-q1034802.html",
+  "cite": "Rare Atlas. \"Capoompeta National Park.\" Entry Q1034802, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/protected-area-capoompeta-national-park-q1034802.html. Sources: Wikidata Q1034802; Wikipedia, \"Capoompeta National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1034802",
+      "url": "https://www.wikidata.org/wiki/Q1034802",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Capoompeta National Park",
+      "url": "https://en.wikipedia.org/wiki/Capoompeta_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "mountain/Q151882",
+  "qid": "Q151882",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Irechek",
+  "titleZh": null,
+  "description": "mountain peak in Bulgaria",
+  "descriptionZh": null,
+  "extract": "Irechek is a summit in the eastern part of the Rila Mountain in southwestern Bulgaria. Its altitude is 2,852 m, making it the third highest peak in Rila after Musala (2,925 m) and Malka Musala (2,902 m). It is situated in the vicinity of the summits of Musala and Deno (2,790 m) in the eastern part of the Musala Cirque which contains the Musala Lakes. It is named after the Czech historian Konstantin Jireček, who researched extensively Bulgarian history and following the reestablishment of the Bulgarian state in 1878 was employed by the Bulgarian government.",
+  "categories": [
+    "Articles containing Bulgarian-language text",
+    "Articles with short description",
+    "CS1 Bulgarian-language sources (bg)",
+    "Landforms of Sofia Province",
+    "Mountains of Rila",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Two-thousanders of Bulgaria"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Bulgaria"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2852"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "42.1860°, 23.5921°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Rila"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 9,
+  "articleChars": 2000,
+  "articleTitle": "Irechek (peak)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Irechek_(peak)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Irechek.jpg/330px-Irechek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-irechek-q151882",
+  "collectedAt": "2026-12-15T08:06:33.497Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-irechek-q151882.html",
+  "cite": "Rare Atlas. \"Irechek.\" Entry Q151882, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/mountain-irechek-q151882.html. Sources: Wikidata Q151882; Wikipedia, \"Irechek (peak)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q151882",
+      "url": "https://www.wikidata.org/wiki/Q151882",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Irechek (peak)",
+      "url": "https://en.wikipedia.org/wiki/Irechek_(peak)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

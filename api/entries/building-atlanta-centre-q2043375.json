@@ -1,0 +1,59 @@
+{
+  "id": "building/Q2043375",
+  "qid": "Q2043375",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Atlanta Centre",
+  "titleZh": null,
+  "description": "office in Metro Manila, Philippines",
+  "descriptionZh": null,
+  "extract": "The Atlanta Centre is an office skyscraper in San Juan, Metro Manila, Philippines. It is also the highest building in the city with a total height of 179 metres from the ground to its architectural spire. The building houses DWWW 774, DZXL 558 RMN Manila & 93.9 iFM",
+  "categories": [
+    "20th-century architecture in the Philippines",
+    "Articles with short description",
+    "Buildings and structures in San Juan, Metro Manila",
+    "Coordinates on Wikidata",
+    "Office buildings completed in 1998",
+    "Office buildings in Metro Manila",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Skyscrapers in Metro Manila",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Philippines"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 101,
+  "articleChars": 4741,
+  "articleTitle": "Atlanta Centre",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atlanta_Centre",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a2/Atlanta_Center_-_Aerial_Shot_From_BSA_Twin_Towers_Ortigas_%28Annapolis%2C_Greenhills%2C_San_Juan%3B_2015-05-26%29.jpg/330px-Atlanta_Center_-_Aerial_Shot_From_BSA_Twin_Towers_Ortigas_%28Annapolis%2C_Greenhills%2C_San_Juan%3B_2015-05-26%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-atlanta-centre-q2043375",
+  "collectedAt": "2026-12-15T08:05:46.170Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-atlanta-centre-q2043375.html",
+  "cite": "Rare Atlas. \"Atlanta Centre.\" Entry Q2043375, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/building-atlanta-centre-q2043375.html. Sources: Wikidata Q2043375; Wikipedia, \"Atlanta Centre\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2043375",
+      "url": "https://www.wikidata.org/wiki/Q2043375",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Atlanta Centre",
+      "url": "https://en.wikipedia.org/wiki/Atlanta_Centre",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

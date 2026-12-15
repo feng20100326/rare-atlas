@@ -1,0 +1,68 @@
+{
+  "id": "church/Q1212528",
+  "qid": "Q1212528",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Second Church, Boston",
+  "titleZh": "波士頓第二教堂",
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "The Second Church was a congregation active during 1649–1970 which occupied a number of locations around Boston, Massachusetts, United States. It was first a Congregational church, and then beginning in 1802, a Unitarian church. In 1970, it merged with Boston's First Church.",
+  "categories": [
+    "1649 establishments in the Massachusetts Bay Colony",
+    "1970 disestablishments in Massachusetts",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Churches in Boston",
+    "Commons category link is on Wikidata",
+    "Copley Square",
+    "History of Boston",
+    "North End, Boston",
+    "Short description is different from Wikidata",
+    "Use American English from January 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Boston"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1649-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 41,
+  "articleChars": 8300,
+  "articleTitle": "Second Church, Boston",
+  "wikipedia": "https://en.wikipedia.org/wiki/Second_Church,_Boston",
+  "thumbnail": null,
+  "slug": "church-second-church-boston-q1212528",
+  "collectedAt": "2026-12-15T08:04:59.599Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-second-church-boston-q1212528.html",
+  "cite": "Rare Atlas. \"Second Church, Boston.\" Entry Q1212528, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/church-second-church-boston-q1212528.html. Sources: Wikidata Q1212528; Wikipedia, \"Second Church, Boston\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1212528",
+      "url": "https://www.wikidata.org/wiki/Q1212528",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Second Church, Boston",
+      "url": "https://en.wikipedia.org/wiki/Second_Church,_Boston",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

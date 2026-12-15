@@ -1,0 +1,64 @@
+{
+  "id": "building/Q4860015",
+  "qid": "Q4860015",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Bard's Field",
+  "titleZh": null,
+  "description": "building in Maryland, United States",
+  "descriptionZh": null,
+  "extract": "Bard's Field, or Bard's Field on Trinity Manor, is a historic home located at Ridge, St. Mary's County, Maryland, United States. It was built in the early 19th century. It is a 1+1⁄2-story frame house on a brick foundation with double exterior end chimneys. The house is representative of a common, 18th century, Southern Maryland house type. Formerly operated as a bed and breakfast.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bed and breakfasts in Maryland",
+    "Coordinates on Wikidata",
+    "Historic American Buildings Survey in Maryland",
+    "Houses in St. Mary's County, Maryland",
+    "Houses on the National Register of Historic Places in Maryland",
+    "National Register of Historic Places in St. Mary's County, Maryland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Maryland"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 2222,
+  "articleTitle": "Bard's Field",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bard%27s_Field",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Bards_Field_Jul_09.JPG/330px-Bards_Field_Jul_09.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-bard-s-field-q4860015",
+  "collectedAt": "2026-12-15T08:05:51.930Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-bard-s-field-q4860015.html",
+  "cite": "Rare Atlas. \"Bard's Field.\" Entry Q4860015, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/building-bard-s-field-q4860015.html. Sources: Wikidata Q4860015; Wikipedia, \"Bard's Field\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4860015",
+      "url": "https://www.wikidata.org/wiki/Q4860015",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bard's Field",
+      "url": "https://en.wikipedia.org/wiki/Bard%27s_Field",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q200901",
+  "qid": "Q200901",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Shōshinkai",
+  "titleZh": "初心会",
+  "description": "Japanese Nichiren Buddhist dissenting group formed in July 1980",
+  "descriptionZh": null,
+  "extract": "Shōshinkai (正信会), full name Nichiren-Shōshū-Shōshinkai (日蓮正宗正信会), is a Japanese Nichiren Buddhist dissenting group formed in July 1980 by approximately 200 Nichiren Shōshū priests who were mostly the disciples of the former High Priest Nittatsu Hosoi, along with their lay followers who were critical of the Soka Gakkai.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles that may contain original research",
+    "All articles with unsourced statements",
+    "Articles containing Japanese-language text",
+    "Articles needing additional references from November 2013",
+    "Articles that may contain original research from September 2017",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Articles with unsourced statements from September 2017",
+    "Buddhist new religious movements",
+    "Critics of Sōka Gakkai",
+    "Japanese new religions"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Japan"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1980-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 65,
+  "articleChars": 7648,
+  "articleTitle": "Shōshinkai",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sh%C5%8Dshinkai",
+  "thumbnail": null,
+  "slug": "organisation-shoshinkai-q200901",
+  "collectedAt": "2026-12-15T08:06:18.915Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-shoshinkai-q200901.html",
+  "cite": "Rare Atlas. \"Shōshinkai.\" Entry Q200901, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/organisation-shoshinkai-q200901.html. Sources: Wikidata Q200901; Wikipedia, \"Shōshinkai\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q200901",
+      "url": "https://www.wikidata.org/wiki/Q200901",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Shōshinkai",
+      "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dshinkai",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "newspaper/Q2840261",
+  "qid": "Q2840261",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "La Nueva Provincia",
+  "titleZh": null,
+  "description": "Argentinian newspaper",
+  "descriptionZh": null,
+  "extract": "La Nueva is a local newspaper published in Bahía Blanca, Argentina.",
+  "categories": [
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Argentine company stubs",
+    "Articles with Spanish-language sources (es)",
+    "Articles with unsourced statements from April 2018",
+    "Mass media in Argentina stubs",
+    "Newspapers established in 1898",
+    "Newspapers published in Argentina",
+    "Newspapers published in South America stubs",
+    "Spanish-language newspapers"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Argentina"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1898-08-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Spanish"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 47,
+  "articleChars": 2126,
+  "articleTitle": "La Nueva Provincia",
+  "wikipedia": "https://en.wikipedia.org/wiki/La_Nueva_Provincia",
+  "thumbnail": null,
+  "slug": "newspaper-la-nueva-provincia-q2840261",
+  "collectedAt": "2026-12-15T08:03:05.455Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-la-nueva-provincia-q2840261.html",
+  "cite": "Rare Atlas. \"La Nueva Provincia.\" Entry Q2840261, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/newspaper-la-nueva-provincia-q2840261.html. Sources: Wikidata Q2840261; Wikipedia, \"La Nueva Provincia\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2840261",
+      "url": "https://www.wikidata.org/wiki/Q2840261",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "La Nueva Provincia",
+      "url": "https://en.wikipedia.org/wiki/La_Nueva_Provincia",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q1200379",
+  "qid": "Q1200379",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Derzhava",
+  "titleZh": null,
+  "description": "yacht",
+  "descriptionZh": null,
+  "extract": "The Derzhava was a royal yacht of the House of Romanov. It was laid down in 1866 and launched in 1871. The Derzhava and the Livadia were the last wooden paddle steamers built for the Romanovs. The Derzhava served the Romanovs until 1898, when she was converted into a training ship and renamed Dvina.",
+  "categories": [
+    "1871 ships",
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Maritime incidents in June 1879",
+    "Maritime incidents in May 1874",
+    "Royal and presidential yachts",
+    "Ships built at Admiralty Shipyard",
+    "Ships of the Imperial Russian Navy",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P2067",
+      "label": "length",
+      "value": "3543.5"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 71,
+  "articleChars": 4776,
+  "articleTitle": "Derzhava (yacht)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Derzhava_(yacht)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Imperial_Yacht_Derzhava.jpg/330px-The_Imperial_Yacht_Derzhava.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-derzhava-q1200379",
+  "collectedAt": "2026-12-15T08:03:12.570Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-derzhava-q1200379.html",
+  "cite": "Rare Atlas. \"Derzhava.\" Entry Q1200379, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/ship-derzhava-q1200379.html. Sources: Wikidata Q1200379; Wikipedia, \"Derzhava (yacht)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1200379",
+      "url": "https://www.wikidata.org/wiki/Q1200379",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Derzhava (yacht)",
+      "url": "https://en.wikipedia.org/wiki/Derzhava_(yacht)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

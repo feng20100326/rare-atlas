@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q125577827",
+  "qid": "Q125577827",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Sever",
+  "titleZh": null,
+  "description": "planned crewed spacecraft of the early Soyuz programme",
+  "descriptionZh": null,
+  "extract": "Soyuz Sever, also spelled Soyuz Siber,, was an early (1959–1962) design of the Soyuz spacecraft. The Soyuz Sever design of a crewed spacecraft started the Soyuz programme. In 1956, the Soyuz Sever spacecraft was proposed as the replacement for the Vostok spacecraft. Vostok spacecraft had only a crew of one; the Soyuz Sever plan would have crew of three. Sever was planned to be launched on a R7 rocket or Vostok rocket. The Sever plans were made by the Experimental Design Bureau (OKB-1) of the Soviet Union. While the Sever spacecraft was never built and launched, many of the designs and testing outcomes became part of the first generation Soyuz spacecraft, Soyuz 7K-OK and the Soyuz 1 mission launched on 23 April 1967. Sever final plan was to take crews to a Sever space station, OS-1962.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2026",
+    "Commons link is locally defined",
+    "Crewed spacecraft",
+    "Pages using infobox spacecraft class with unknown parameters",
+    "Short description matches Wikidata",
+    "Soyuz programme",
+    "Use British English from October 2020",
+    "Use dmy dates from October 2020",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 37,
+  "articleChars": 12686,
+  "articleTitle": "Sever (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sever_(spacecraft)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Conceptual_Siber_space_station_and_ferry.jpg/330px-Conceptual_Siber_space_station_and_ferry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-sever-q125577827",
+  "collectedAt": "2026-12-15T08:05:36.255Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-sever-q125577827.html",
+  "cite": "Rare Atlas. \"Sever.\" Entry Q125577827, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/spacecraft-sever-q125577827.html. Sources: Wikidata Q125577827; Wikipedia, \"Sever (spacecraft)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q125577827",
+      "url": "https://www.wikidata.org/wiki/Q125577827",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sever (spacecraft)",
+      "url": "https://en.wikipedia.org/wiki/Sever_(spacecraft)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q581883",
+  "qid": "Q581883",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Mummel Gulf National Park",
+  "titleZh": null,
+  "description": "National Park in New South Wales, Australia",
+  "descriptionZh": null,
+  "extract": "Mummel Gulf is a national park located in New South Wales, Australia, approximately 487 kilometres (303 mi) by road north of Sydney. It is situated approximately 50 kilometres (31 mi) southeast of Walcha on the unsealed Enfield Forest Road and 12 kilometres (7.5 mi) south of the Oxley Highway.",
+  "categories": [
+    "1999 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of New South Wales",
+    "Northern Tablelands",
+    "Official website not in Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1999",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New South Wales"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1999-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-31.3125°, 151.8444°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "140.57"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 339,
+  "articleChars": 6665,
+  "articleTitle": "Mummel Gulf National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mummel_Gulf_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/NewCountrySwamp.JPG/330px-NewCountrySwamp.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-mummel-gulf-national-park-q581883",
+  "collectedAt": "2026-12-15T08:04:26.823Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-mummel-gulf-national-park-q581883.html",
+  "cite": "Rare Atlas. \"Mummel Gulf National Park.\" Entry Q581883, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/protected-area-mummel-gulf-national-park-q581883.html. Sources: Wikidata Q581883; Wikipedia, \"Mummel Gulf National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q581883",
+      "url": "https://www.wikidata.org/wiki/Q581883",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mummel Gulf National Park",
+      "url": "https://en.wikipedia.org/wiki/Mummel_Gulf_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

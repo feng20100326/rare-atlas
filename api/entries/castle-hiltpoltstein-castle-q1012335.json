@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q1012335",
+  "qid": "Q1012335",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Hiltpoltstein Castle",
+  "titleZh": null,
+  "description": "cultural heritage monument D-4-74-138-6 (0) in Hiltpoltstein, Bavaria",
+  "descriptionZh": null,
+  "extract": "Hiltpoltstein Castle was originally a high mediaeval aristocratic castle dating to the 11th or 12th century. It stands in the centre of the market village of Markt Hiltpoltstein in the Upper Franconian county of Forchheim in the south German state of Bavaria. Its present appearance as a triple-winged building goes back to renovations carried out at the end of the 16th century.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Forchheim (district)",
+    "Franconian Switzerland",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hiltpoltstein"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 53,
+  "articleChars": 30519,
+  "articleTitle": "Hiltpoltstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hiltpoltstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hiltpoltstein_1270287.jpg/330px-Hiltpoltstein_1270287.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-hiltpoltstein-castle-q1012335",
+  "collectedAt": "2026-12-15T08:03:56.570Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-hiltpoltstein-castle-q1012335.html",
+  "cite": "Rare Atlas. \"Hiltpoltstein Castle.\" Entry Q1012335, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/castle-hiltpoltstein-castle-q1012335.html. Sources: Wikidata Q1012335; Wikipedia, \"Hiltpoltstein Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012335",
+      "url": "https://www.wikidata.org/wiki/Q1012335",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hiltpoltstein Castle",
+      "url": "https://en.wikipedia.org/wiki/Hiltpoltstein_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

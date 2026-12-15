@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q3519722",
+  "qid": "Q3519722",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "The Advocate",
+  "titleZh": null,
+  "description": "daily newspaper based in Stamford, Connecticut",
+  "descriptionZh": null,
+  "extract": "The Advocate is a seven-day daily newspaper based in Stamford, Connecticut. The paper is owned and operated by Hearst Communications.",
+  "categories": [
+    "1829 establishments in Connecticut",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from July 2020",
+    "CS1 maint: deprecated archival service",
+    "Companies based in Stamford, Connecticut",
+    "Hearst Communications publications",
+    "Mass media in Fairfield County, Connecticut",
+    "Mass media in Stamford, Connecticut",
+    "Newspapers established in 1829",
+    "Newspapers published in Connecticut",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1829-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 401,
+  "articleChars": 13569,
+  "articleTitle": "Stamford Advocate",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stamford_Advocate",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/StamfordAdvocateNewsBox072207.JPG/330px-StamfordAdvocateNewsBox072207.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-the-advocate-q3519722",
+  "collectedAt": "2026-12-15T08:03:09.294Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-the-advocate-q3519722.html",
+  "cite": "Rare Atlas. \"The Advocate.\" Entry Q3519722, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/newspaper-the-advocate-q3519722.html. Sources: Wikidata Q3519722; Wikipedia, \"Stamford Advocate\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3519722",
+      "url": "https://www.wikidata.org/wiki/Q3519722",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Stamford Advocate",
+      "url": "https://en.wikipedia.org/wiki/Stamford_Advocate",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

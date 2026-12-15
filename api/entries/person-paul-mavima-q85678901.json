@@ -1,0 +1,67 @@
+{
+  "id": "person/Q85678901",
+  "qid": "Q85678901",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Paul Mavima",
+  "titleZh": null,
+  "description": "Zimbabwean politician",
+  "descriptionZh": null,
+  "extract": "Paul Mavima is Zimbabwe's Minister of National Housing and Social Amenities and a member of Zanu-PF. He has also served as the Minister of Primary and Secondary Education and the Deputy Minister of Primary and Secondary Education in the Emmerson Mnangagwa government.",
+  "categories": [
+    "1963 births",
+    "All stub articles",
+    "Articles with short description",
+    "Government ministers of Zimbabwe",
+    "Living people",
+    "Place of birth missing (living people)",
+    "Short description matches Wikidata",
+    "Use dmy dates from November 2019",
+    "ZANU–PF politicians",
+    "Zimbabwean politician stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1963-09-25"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Zimbabwe"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 125,
+  "articleChars": 6008,
+  "articleTitle": "Paul Mavima",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paul_Mavima",
+  "thumbnail": null,
+  "slug": "person-paul-mavima-q85678901",
+  "collectedAt": "2026-12-15T08:02:39.431Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-paul-mavima-q85678901.html",
+  "cite": "Rare Atlas. \"Paul Mavima.\" Entry Q85678901, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/person-paul-mavima-q85678901.html. Sources: Wikidata Q85678901; Wikipedia, \"Paul Mavima\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q85678901",
+      "url": "https://www.wikidata.org/wiki/Q85678901",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Paul Mavima",
+      "url": "https://en.wikipedia.org/wiki/Paul_Mavima",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

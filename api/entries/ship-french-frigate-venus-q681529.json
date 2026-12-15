@@ -1,0 +1,65 @@
+{
+  "id": "ship/Q681529",
+  "qid": "Q681529",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French frigate Vénus",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "Vénus was a 38-gun Hébé-class frigate of the French Navy.",
+  "categories": [
+    "1782 ships",
+    "Age of Sail frigates of France",
+    "All stub articles",
+    "French naval ship stubs",
+    "Hébé-class frigates",
+    "Maritime incidents in 1788",
+    "Ships built in Brest, France",
+    "Use dmy dates from August 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1782-01-01"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Brest Arsenal"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 23,
+  "articleChars": 2355,
+  "articleTitle": "French frigate Vénus (1782)",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_frigate_V%C3%A9nus_(1782)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/John_Christian_Schetky_%281778-1874%29_-_HMS_%27Amelia%27_Chasing_the_French_Frigate_%27Arethuse%27%2C_1813_-_NWHCM%2C_1902.15.1%2C_F_-_Norfolk_Museums_Collections.jpg/330px-John_Christian_Schetky_%281778-1874%29_-_HMS_%27Amelia%27_Chasing_the_French_Frigate_%27Arethuse%27%2C_1813_-_NWHCM%2C_1902.15.1%2C_F_-_Norfolk_Museums_Collections.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-french-frigate-venus-q681529",
+  "collectedAt": "2026-12-15T08:03:37.708Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-venus-q681529.html",
+  "cite": "Rare Atlas. \"French frigate Vénus.\" Entry Q681529, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-venus-q681529.html. Sources: Wikidata Q681529; Wikipedia, \"French frigate Vénus (1782)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q681529",
+      "url": "https://www.wikidata.org/wiki/Q681529",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French frigate Vénus (1782)",
+      "url": "https://en.wikipedia.org/wiki/French_frigate_V%C3%A9nus_(1782)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

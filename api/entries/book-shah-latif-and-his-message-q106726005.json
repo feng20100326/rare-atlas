@@ -1,0 +1,51 @@
+{
+  "id": "book/Q106726005",
+  "qid": "Q106726005",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Shah Latif and his message",
+  "titleZh": null,
+  "description": "1992 book",
+  "descriptionZh": null,
+  "extract": "Ghulam Murtaza Syed, known as G. M. Syed was a Sindhi nationalist and politician, who is known for his scholarly work, later proposing ideological groundwork for separate Sindhi identity and laying the foundations of Sindhudesh movement. He is regarded as one of the founding fathers of modern Sindhi nationalism. He was known as \"Saeen\" by his supporters.",
+  "categories": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from books",
+    "Redirects from merges",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Sindhi"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 10,
+  "articleChars": 57,
+  "articleTitle": "Shah Latif and his message",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shah_Latif_and_his_message",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Syed_Ghulam_Murtaza_Shah.jpg/330px-Syed_Ghulam_Murtaza_Shah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-shah-latif-and-his-message-q106726005",
+  "collectedAt": "2026-12-15T08:02:37.046Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-shah-latif-and-his-message-q106726005.html",
+  "cite": "Rare Atlas. \"Shah Latif and his message.\" Entry Q106726005, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/book-shah-latif-and-his-message-q106726005.html. Sources: Wikidata Q106726005; Wikipedia, \"Shah Latif and his message\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q106726005",
+      "url": "https://www.wikidata.org/wiki/Q106726005",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Shah Latif and his message",
+      "url": "https://en.wikipedia.org/wiki/Shah_Latif_and_his_message",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

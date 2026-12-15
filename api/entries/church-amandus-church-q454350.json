@@ -1,0 +1,68 @@
+{
+  "id": "church/Q454350",
+  "qid": "Q454350",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Amandus Church",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "The Protestant Amandus Church in Freiberg am Neckar, Germany, is a late Gothic fortified former village church. Apart from the collegiate church in Bad Urach it is the only church of that name in Baden-Württemberg. Situated on a hill above the old village centre, it is notable for a diversity of architectural styles and for its paintings and organ.",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures in Ludwigsburg (district)",
+    "CS1 German-language sources (de)",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Evangelical-Lutheran Church in Württemberg church buildings",
+    "Gothic architecture in Germany",
+    "Lutheran churches converted from Roman Catholicism",
+    "Pages using gadget WikiMiniAtlas",
+    "Renaissance architecture in Germany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Freiberg am Neckar"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 11378,
+  "articleTitle": "Amandus Church (Freiberg am Neckar)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amandus_Church_(Freiberg_am_Neckar)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/BeihingenAmanduskirche.jpg/330px-BeihingenAmanduskirche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-amandus-church-q454350",
+  "collectedAt": "2026-12-15T08:04:42.532Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-amandus-church-q454350.html",
+  "cite": "Rare Atlas. \"Amandus Church.\" Entry Q454350, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/church-amandus-church-q454350.html. Sources: Wikidata Q454350; Wikipedia, \"Amandus Church (Freiberg am Neckar)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q454350",
+      "url": "https://www.wikidata.org/wiki/Q454350",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Amandus Church (Freiberg am Neckar)",
+      "url": "https://en.wikipedia.org/wiki/Amandus_Church_(Freiberg_am_Neckar)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

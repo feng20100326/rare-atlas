@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q371937",
+  "qid": "Q371937",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Catalina Flyer",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "Catalina Flyer is a 350-passenger catamaran ferry operated by Catalina Passenger Service.",
+  "categories": [
+    "1988 ships",
+    "All articles with dead external links",
+    "Articles with dead external links from December 2024",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Channel Islands of California",
+    "Coordinates on Wikidata",
+    "Ferries of California",
+    "Individual catamarans",
+    "Newport Beach, California",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 70,
+  "articleChars": 5269,
+  "articleTitle": "Catalina Flyer",
+  "wikipedia": "https://en.wikipedia.org/wiki/Catalina_Flyer",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Catalina_Flyer.jpg/330px-Catalina_Flyer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-catalina-flyer-q371937",
+  "collectedAt": "2026-12-15T08:04:10.039Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-catalina-flyer-q371937.html",
+  "cite": "Rare Atlas. \"Catalina Flyer.\" Entry Q371937, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/ship-catalina-flyer-q371937.html. Sources: Wikidata Q371937; Wikipedia, \"Catalina Flyer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q371937",
+      "url": "https://www.wikidata.org/wiki/Q371937",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Catalina Flyer",
+      "url": "https://en.wikipedia.org/wiki/Catalina_Flyer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "painting/Q611358",
+  "qid": "Q611358",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Apparatus and Hand",
+  "titleZh": null,
+  "description": "painting by Salvador Dali",
+  "descriptionZh": null,
+  "extract": "Apparatus and Hand is a 1927 oil painting by Salvador Dalí. The painting currently resides at the Salvador Dalí Museum in St. Petersburg, Florida. This work is on loan from the collection of Mr. and Mrs. A Reynolds Morse.",
+  "categories": [
+    "1927 paintings",
+    "Articles with short description",
+    "Insects in art",
+    "Oil paintings on panel",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Salvador Dalí",
+    "Paintings in St. Petersburg, Florida",
+    "Paintings of donkeys",
+    "Short description is different from Wikidata",
+    "Surrealist paintings"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Salvador Dalí"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1927-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "nudity"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Salvador Dalí Museum"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "surrealism"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "1991.1"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 107,
+  "articleChars": 4748,
+  "articleTitle": "Apparatus and Hand",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apparatus_and_Hand",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/Apparatus_and_Hand.jpg/330px-Apparatus_and_Hand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-apparatus-and-hand-q611358",
+  "collectedAt": "2026-12-15T08:02:54.812Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-apparatus-and-hand-q611358.html",
+  "cite": "Rare Atlas. \"Apparatus and Hand.\" Entry Q611358, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/painting-apparatus-and-hand-q611358.html. Sources: Wikidata Q611358; Wikipedia, \"Apparatus and Hand\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q611358",
+      "url": "https://www.wikidata.org/wiki/Q611358",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Apparatus and Hand",
+      "url": "https://en.wikipedia.org/wiki/Apparatus_and_Hand",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

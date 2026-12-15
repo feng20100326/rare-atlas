@@ -1,0 +1,71 @@
+{
+  "id": "newspaper/Q703888",
+  "qid": "Q703888",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Arrêt sur images",
+  "titleZh": null,
+  "description": "French TV show",
+  "descriptionZh": null,
+  "extract": "Arrêt sur images was initially a weekly French television program, created and presented by journalist Daniel Schneidermann and broadcast on La Cinquième from 1995 to 2007 and produced by Carrere group. Funding for the show ceased in 2007 on Philippe Vilamitjana's decision.",
+  "categories": [
+    "1990s French television series",
+    "1995 French television series debuts",
+    "2000s French television series",
+    "2007 French television series endings",
+    "All articles with unsourced statements",
+    "Articles with French-language sources (fr)",
+    "Articles with unsourced statements from September 2016",
+    "CS1 French-language sources (fr)",
+    "Deprecated archive template links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2007-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Q116152913"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 52,
+  "articleChars": 8780,
+  "articleTitle": "Arrêt sur images",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arr%C3%AAt_sur_images",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Arr%C3%AAt_sur_images_website_logo.svg/330px-Arr%C3%AAt_sur_images_website_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-arret-sur-images-q703888",
+  "collectedAt": "2026-12-15T08:03:19.262Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-arret-sur-images-q703888.html",
+  "cite": "Rare Atlas. \"Arrêt sur images.\" Entry Q703888, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/newspaper-arret-sur-images-q703888.html. Sources: Wikidata Q703888; Wikipedia, \"Arrêt sur images\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q703888",
+      "url": "https://www.wikidata.org/wiki/Q703888",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Arrêt sur images",
+      "url": "https://en.wikipedia.org/wiki/Arr%C3%AAt_sur_images",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

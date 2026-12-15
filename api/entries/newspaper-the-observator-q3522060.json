@@ -1,0 +1,57 @@
+{
+  "id": "newspaper/Q3522060",
+  "qid": "Q3522060",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "The Observator",
+  "titleZh": null,
+  "description": "UK newspaper",
+  "descriptionZh": null,
+  "extract": "The Observator was a newspaper written in the form of a dialogue by Roger L'Estrange, and published from April 13, 1681, to March 9, 1687.",
+  "categories": [
+    "1681 establishments in England",
+    "Articles with Project Gutenberg links",
+    "Articles with short description",
+    "Defunct newspapers published in the United Kingdom",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1681-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 1416,
+  "articleTitle": "The Observator",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Observator",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Observator.jpg/330px-Observator.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-the-observator-q3522060",
+  "collectedAt": "2026-12-15T08:04:04.398Z",
+  "day": "2026-12-15",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-the-observator-q3522060.html",
+  "cite": "Rare Atlas. \"The Observator.\" Entry Q3522060, published 2026-12-15. https://feng20100326.github.io/rare-atlas/entries/newspaper-the-observator-q3522060.html. Sources: Wikidata Q3522060; Wikipedia, \"The Observator\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3522060",
+      "url": "https://www.wikidata.org/wiki/Q3522060",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Observator",
+      "url": "https://en.wikipedia.org/wiki/The_Observator",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
