@@ -1,0 +1,55 @@
+{
+  "id": "castle/Q1014172",
+  "qid": "Q1014172",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Stupferich",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Stupferich is a district of Karlsruhe. The high-altitude district is one of the Bergdörfer of Karlsruhe and is located about 100 meters above the city center in the hilly landscape on the southeastern edge of the city area. In terms of natural geography, it belongs to the southern Kraichgau and has been part of the Central/North Black Forest Nature Park since January 2021.",
+  "categories": [
+    "Redirects connected to a Wikidata item",
+    "Redirects to related topics",
+    "Redirects to sections"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Stupferich"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 0,
+  "articleChars": 90,
+  "articleTitle": "Burg Stupferich",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burg_Stupferich",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Locator_map_Stupferich_in_Karlsruhe.svg/330px-Locator_map_Stupferich_in_Karlsruhe.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-stupferich-q1014172",
+  "collectedAt": "2026-12-16T08:05:33.031Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-stupferich-q1014172.html",
+  "cite": "Rare Atlas. \"Burg Stupferich.\" Entry Q1014172, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/castle-burg-stupferich-q1014172.html. Sources: Wikidata Q1014172; Wikipedia, \"Burg Stupferich\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014172",
+      "url": "https://www.wikidata.org/wiki/Q1014172",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burg Stupferich",
+      "url": "https://en.wikipedia.org/wiki/Burg_Stupferich",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

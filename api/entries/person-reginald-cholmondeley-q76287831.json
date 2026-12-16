@@ -1,0 +1,64 @@
+{
+  "id": "person/Q76287831",
+  "qid": "Q76287831",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Reginald Cholmondeley",
+  "titleZh": null,
+  "description": "English artist (1826-1896)",
+  "descriptionZh": null,
+  "extract": "Reginald Cholmondeley of Condover Hall, Shropshire, was an English landowner, artist and collector. He was a Justice of the Peace and Deputy Lieutenant of Shropshire and held the rank of Major, 1st battalion 28th Shropshire Rifle Volunteers. The Condover estate passed to him on the death of his brother, Thomas, in 1864.",
+  "categories": [
+    "1826 births",
+    "1896 deaths",
+    "19th-century English artists",
+    "19th-century English landowners",
+    "All Wikipedia articles written in British English",
+    "Alumni of Trinity College, Cambridge",
+    "Articles with hCards",
+    "Articles with short description",
+    "Artists from Shropshire",
+    "CS1: long volume value",
+    "Cholmondeley family",
+    "Commons category link from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1826-04-20"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Hodnet"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 18,
+  "articleChars": 36784,
+  "articleTitle": "Reginald Cholmondeley",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reginald_Cholmondeley",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Reginald_Cholmondeley_%281826-1896%29_by_George_Richmond.jpg/330px-Reginald_Cholmondeley_%281826-1896%29_by_George_Richmond.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-reginald-cholmondeley-q76287831",
+  "collectedAt": "2026-12-16T08:05:12.410Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-reginald-cholmondeley-q76287831.html",
+  "cite": "Rare Atlas. \"Reginald Cholmondeley.\" Entry Q76287831, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/person-reginald-cholmondeley-q76287831.html. Sources: Wikidata Q76287831; Wikipedia, \"Reginald Cholmondeley\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q76287831",
+      "url": "https://www.wikidata.org/wiki/Q76287831",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Reginald Cholmondeley",
+      "url": "https://en.wikipedia.org/wiki/Reginald_Cholmondeley",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

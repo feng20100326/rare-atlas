@@ -1,0 +1,74 @@
+{
+  "id": "village/Q60759",
+  "qid": "Q60759",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Ballela",
+  "titleZh": null,
+  "description": "village in County Down, Northern Ireland, UK",
+  "descriptionZh": null,
+  "extract": "Ballela is a small village and parish in County Down, Northern Ireland. It is about 5 miles (8.0 km) east of Banbridge, located on top of one of the many drumlins that are common in the county. There are a number of prehistoric ringforts near the village.",
+  "categories": [
+    "All articles with unsourced statements",
+    "Articles containing Irish-language text",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Articles with unsourced statements from July 2025",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use dmy dates from October 2019",
+    "Villages in County Down",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Northern Ireland"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "90"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.3540°, -6.1490°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 248,
+  "articleChars": 3113,
+  "articleTitle": "Ballela",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ballela",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ballela_Chapel_-_geograph.org.uk_-_1061357.jpg/330px-Ballela_Chapel_-_geograph.org.uk_-_1061357.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-ballela-q60759",
+  "collectedAt": "2026-12-16T08:05:51.558Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-ballela-q60759.html",
+  "cite": "Rare Atlas. \"Ballela.\" Entry Q60759, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/village-ballela-q60759.html. Sources: Wikidata Q60759; Wikipedia, \"Ballela\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q60759",
+      "url": "https://www.wikidata.org/wiki/Q60759",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ballela",
+      "url": "https://en.wikipedia.org/wiki/Ballela",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

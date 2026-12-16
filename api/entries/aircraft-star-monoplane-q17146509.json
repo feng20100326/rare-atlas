@@ -1,0 +1,53 @@
+{
+  "id": "aircraft/Q17146509",
+  "qid": "Q17146509",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Star Monoplane",
+  "titleZh": null,
+  "description": "aircraft model",
+  "descriptionZh": null,
+  "extract": "The Star Monoplane was an early British aircraft built by the Star Engineering Company of Wolverhampton. A tractor configuration monoplane resembling the French Antoinette aircraft, its most remarkable feature was the arrangement of the rear control surfaces. It was exhibited at the Aero Exhibition at Olympia in London, in 1910.",
+  "categories": [
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Star Motor Company"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 6295,
+  "articleTitle": "Star Monoplane",
+  "wikipedia": "https://en.wikipedia.org/wiki/Star_Monoplane",
+  "thumbnail": null,
+  "slug": "aircraft-star-monoplane-q17146509",
+  "collectedAt": "2026-12-16T08:04:55.059Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-star-monoplane-q17146509.html",
+  "cite": "Rare Atlas. \"Star Monoplane.\" Entry Q17146509, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/aircraft-star-monoplane-q17146509.html. Sources: Wikidata Q17146509; Wikipedia, \"Star Monoplane\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q17146509",
+      "url": "https://www.wikidata.org/wiki/Q17146509",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Star Monoplane",
+      "url": "https://en.wikipedia.org/wiki/Star_Monoplane",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

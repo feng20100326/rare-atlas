@@ -1,0 +1,58 @@
+{
+  "id": "spacecraft/Q132756765",
+  "qid": "Q132756765",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "HydroGNSS",
+  "titleZh": null,
+  "description": "European Earth observation satellite mission",
+  "descriptionZh": null,
+  "extract": "HydroGNSS is an Earth observation satellite mission by the European Space Agency (ESA) consisting of two identical small satellites carrying GNSS reflectometry instruments. The mission is using satellite navigation signals reflected from the Earth surface to monitor various Essential Climate Variables related to the hydrological cycle. It was launched in November 2025 on a Falcon 9 rocket.",
+  "categories": [
+    "2025 in Florida",
+    "All Wikipedia articles written in British English",
+    "Articles tagged with the inline citation overkill template from September 2026",
+    "Articles with short description",
+    "Citation overkill",
+    "Earth observation satellites of the European Space Agency",
+    "FutureEO",
+    "November 2025 in the United States",
+    "Short description matches Wikidata",
+    "Spacecraft launched in 2025",
+    "Use British English from September 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 430,
+  "articleChars": 13294,
+  "articleTitle": "HydroGNSS",
+  "wikipedia": "https://en.wikipedia.org/wiki/HydroGNSS",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/FutureEO_ESA23861197_%28HydroGNSS_cropped%29.jpeg/330px-FutureEO_ESA23861197_%28HydroGNSS_cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-hydrognss-q132756765",
+  "collectedAt": "2026-12-16T08:05:37.556Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-hydrognss-q132756765.html",
+  "cite": "Rare Atlas. \"HydroGNSS.\" Entry Q132756765, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/spacecraft-hydrognss-q132756765.html. Sources: Wikidata Q132756765; Wikipedia, \"HydroGNSS\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q132756765",
+      "url": "https://www.wikidata.org/wiki/Q132756765",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HydroGNSS",
+      "url": "https://en.wikipedia.org/wiki/HydroGNSS",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

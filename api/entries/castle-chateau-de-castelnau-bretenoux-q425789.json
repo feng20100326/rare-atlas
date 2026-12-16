@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q425789",
+  "qid": "Q425789",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château de Castelnau-Bretenoux",
+  "titleZh": null,
+  "description": "castle in France",
+  "descriptionZh": null,
+  "extract": "The Château de Castelnau-Bretenoux is a castle in the commune of Prudhomat, Lot département, France. One of the most impressive in the Quercy region, it has been listed as a monument historique by the French Ministry of Culture since 1862.",
+  "categories": [
+    "Articles containing French-language text",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "CS1 maint: location missing publisher",
+    "Châteaux in Lot (department)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Historic house museums in Occitania (administrative region)",
+    "Monuments historiques of Lot (department)",
+    "Monuments of the Centre des monuments nationaux",
+    "Museums in Lot (department)"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Prudhomat"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 20,
+  "articleChars": 29737,
+  "articleTitle": "Château de Castelnau-Bretenoux",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Castelnau-Bretenoux",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Chateau_de_Castelnau-Bretenoux.jpg/330px-Chateau_de_Castelnau-Bretenoux.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-de-castelnau-bretenoux-q425789",
+  "collectedAt": "2026-12-16T08:05:41.695Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-castelnau-bretenoux-q425789.html",
+  "cite": "Rare Atlas. \"Château de Castelnau-Bretenoux.\" Entry Q425789, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-castelnau-bretenoux-q425789.html. Sources: Wikidata Q425789; Wikipedia, \"Château de Castelnau-Bretenoux\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q425789",
+      "url": "https://www.wikidata.org/wiki/Q425789",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château de Castelnau-Bretenoux",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Castelnau-Bretenoux",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

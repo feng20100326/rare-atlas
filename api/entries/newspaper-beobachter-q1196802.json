@@ -1,0 +1,74 @@
+{
+  "id": "newspaper/Q1196802",
+  "qid": "Q1196802",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Beobachter",
+  "titleZh": null,
+  "description": "Swiss medium with a focus on law and justice",
+  "descriptionZh": null,
+  "extract": "Beobachter, also known by its former name Der Schweizerische Beobachter, is a German-language Swiss magazine.",
+  "categories": [
+    "1926 establishments in Switzerland",
+    "All articles containing potentially dated statements",
+    "Articles containing potentially dated statements from November 2014",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "CS1 errors: periodical ignored",
+    "CS1 maint: location missing publisher",
+    "CS1 maint: multiple names: authors list",
+    "Consumer protection magazines",
+    "Environmental magazines",
+    "German-language magazines published in Switzerland"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1926-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Ringier"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 230,
+  "articleChars": 7873,
+  "articleTitle": "Beobachter",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beobachter",
+  "thumbnail": null,
+  "slug": "newspaper-beobachter-q1196802",
+  "collectedAt": "2026-12-16T08:06:15.119Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-beobachter-q1196802.html",
+  "cite": "Rare Atlas. \"Beobachter.\" Entry Q1196802, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/newspaper-beobachter-q1196802.html. Sources: Wikidata Q1196802; Wikipedia, \"Beobachter\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1196802",
+      "url": "https://www.wikidata.org/wiki/Q1196802",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Beobachter",
+      "url": "https://en.wikipedia.org/wiki/Beobachter",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

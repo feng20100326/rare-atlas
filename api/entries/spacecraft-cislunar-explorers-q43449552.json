@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q43449552",
+  "qid": "Q43449552",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Cislunar Explorers",
+  "titleZh": null,
+  "description": "pair of spacecraft",
+  "descriptionZh": null,
+  "extract": "Cislunar Explorers is a pair of spacecraft that will show the viability of water electrolysis propulsion and interplanetary optical navigation to orbit the Moon. Both spacecraft will launch mated together as two L-shaped 3U CubeSats, which fit together as a 6U CubeSat of about 10 cm × 20 cm × 30 cm.",
+  "categories": [
+    "2023 in spaceflight",
+    "2023 in the United States",
+    "All Wikipedia articles written in American English",
+    "Artemis I",
+    "Articles with short description",
+    "CubeSats",
+    "Proposed NASA space probes",
+    "Proposed missions to the Moon",
+    "Secondary payloads",
+    "Short description matches Wikidata",
+    "Source attribution",
+    "Use American English from March 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 255,
+  "articleChars": 7401,
+  "articleTitle": "Cislunar Explorers",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cislunar_Explorers",
+  "thumbnail": null,
+  "slug": "spacecraft-cislunar-explorers-q43449552",
+  "collectedAt": "2026-12-16T08:05:04.743Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-cislunar-explorers-q43449552.html",
+  "cite": "Rare Atlas. \"Cislunar Explorers.\" Entry Q43449552, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/spacecraft-cislunar-explorers-q43449552.html. Sources: Wikidata Q43449552; Wikipedia, \"Cislunar Explorers\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43449552",
+      "url": "https://www.wikidata.org/wiki/Q43449552",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cislunar Explorers",
+      "url": "https://en.wikipedia.org/wiki/Cislunar_Explorers",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

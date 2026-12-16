@@ -1,0 +1,59 @@
+{
+  "id": "compound/Q11289368",
+  "qid": "Q11289368",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "unsepttrium",
+  "titleZh": "Ust",
+  "description": "hypothetical chemical element with the atomic number 173",
+  "descriptionZh": "原子序173的元素",
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+    "Hypothetical chemical elements",
+    "Printworthy redirects",
+    "Redirects connected to a Wikidata item",
+    "Redirects from subtopics",
+    "Redirects with possibilities",
+    "Redirects with short description",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "hypothetical chemical element"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "transactinide element"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 44,
+  "articleChars": 238,
+  "articleTitle": "Unsepttrium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unsepttrium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-unsepttrium-q11289368",
+  "collectedAt": "2026-12-16T08:06:16.548Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/compound-unsepttrium-q11289368.html",
+  "cite": "Rare Atlas. \"unsepttrium.\" Entry Q11289368, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/compound-unsepttrium-q11289368.html. Sources: Wikidata Q11289368; Wikipedia, \"Unsepttrium\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q11289368",
+      "url": "https://www.wikidata.org/wiki/Q11289368",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Unsepttrium",
+      "url": "https://en.wikipedia.org/wiki/Unsepttrium",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q114535",
+  "qid": "Q114535",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "IJmuider Courant",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "IJmuider Courant is a Dutch newspaper oriented towards the city of IJmuiden and surrounding region. The paper is published by Mediahuis and had a circulation of 5,500 copies in 2014.",
+  "categories": [
+    "1915 establishments in the Netherlands",
+    "Articles with Dutch-language sources (nl)",
+    "Articles with short description",
+    "CS1 Dutch-language sources (nl)",
+    "Daily newspapers published in the Netherlands",
+    "Newspapers established in 1915",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1915-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Dutch"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 62,
+  "articleChars": 9184,
+  "articleTitle": "IJmuider Courant",
+  "wikipedia": "https://en.wikipedia.org/wiki/IJmuider_Courant",
+  "thumbnail": null,
+  "slug": "newspaper-ijmuider-courant-q114535",
+  "collectedAt": "2026-12-16T08:05:42.407Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-ijmuider-courant-q114535.html",
+  "cite": "Rare Atlas. \"IJmuider Courant.\" Entry Q114535, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/newspaper-ijmuider-courant-q114535.html. Sources: Wikidata Q114535; Wikipedia, \"IJmuider Courant\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q114535",
+      "url": "https://www.wikidata.org/wiki/Q114535",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "IJmuider Courant",
+      "url": "https://en.wikipedia.org/wiki/IJmuider_Courant",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

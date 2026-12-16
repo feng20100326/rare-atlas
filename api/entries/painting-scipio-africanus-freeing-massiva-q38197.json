@@ -1,0 +1,81 @@
+{
+  "id": "painting/Q38197",
+  "qid": "Q38197",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Scipio Africanus Freeing Massiva",
+  "titleZh": null,
+  "description": "painting by Giovanni Battista Tiepolo",
+  "descriptionZh": null,
+  "extract": "Scipio Africanus Freeing Massiva  is a painting depicting a scene from ancient Roman history by the Venetian artist Giovanni Battista Tiepolo, painted between 1719 and 1721. The painting depicts the Roman general Scipio Africanus after the 209 BCE Battle of Baecula in present-day Spain where he defeated the Carthaginians, capturing their Iberian and North African allies. The painting details the moment in which one of the captured Africans is brought before Scipio, who recognises him to be Massiva, the nephew of a chieftain of Eastern Numidia, Massinissa. Scipio reportedly frees Massiva, sending him home to his uncle laden with gifts and so winning Massinissa's loyalty for Rome.",
+  "categories": [
+    "1720s paintings",
+    "Articles with short description",
+    "History paintings",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Giovanni Battista Tiepolo",
+    "Paintings in the Walters Art Museum",
+    "Short description matches Wikidata",
+    "Use mdy dates from September 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Giovanni Battista Tiepolo"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1719-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Scipio Africanus"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Walters Art Museum"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Rococo"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "37.657"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 20,
+  "articleChars": 9776,
+  "articleTitle": "Scipio Africanus Freeing Massiva",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scipio_Africanus_Freeing_Massiva",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Giovanni_Battista_Tiepolo_-_Scipio_Africanus_Freeing_Massiva_-_Walters_37657.jpg/330px-Giovanni_Battista_Tiepolo_-_Scipio_Africanus_Freeing_Massiva_-_Walters_37657.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-scipio-africanus-freeing-massiva-q38197",
+  "collectedAt": "2026-12-16T08:06:13.696Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-scipio-africanus-freeing-massiva-q38197.html",
+  "cite": "Rare Atlas. \"Scipio Africanus Freeing Massiva.\" Entry Q38197, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/painting-scipio-africanus-freeing-massiva-q38197.html. Sources: Wikidata Q38197; Wikipedia, \"Scipio Africanus Freeing Massiva\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q38197",
+      "url": "https://www.wikidata.org/wiki/Q38197",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Scipio Africanus Freeing Massiva",
+      "url": "https://en.wikipedia.org/wiki/Scipio_Africanus_Freeing_Massiva",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

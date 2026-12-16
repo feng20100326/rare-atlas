@@ -1,0 +1,73 @@
+{
+  "id": "organisation/Q195109",
+  "qid": "Q195109",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "msg systems ag",
+  "titleZh": null,
+  "description": "German Business and information technology company",
+  "descriptionZh": null,
+  "extract": "msg systems ag is a German information technology services and systems integration company headquartered in Ismaning, near Munich. It was founded on 31 January 1980 by Hans Zehetmaier, Herbert Enzbrenner and Pius Pflügler and forms the core of the msg group of companies.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Companies based in Bavaria",
+    "Consulting firms established in 1980",
+    "German companies established in 1980",
+    "German company stubs",
+    "Information technology company stubs",
+    "Information technology consulting firms of Germany",
+    "Privately held companies of Germany",
+    "Short description is different from Wikidata",
+    "Software companies of Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1980-01-31"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Ismaning"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Economic Council Germany"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 1,
+  "articleChars": 2575,
+  "articleTitle": "Msg systems ag",
+  "wikipedia": "https://en.wikipedia.org/wiki/Msg_systems_ag",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Msg_systems_Logo.svg/330px-Msg_systems_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-msg-systems-ag-q195109",
+  "collectedAt": "2026-12-16T08:06:20.234Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-msg-systems-ag-q195109.html",
+  "cite": "Rare Atlas. \"msg systems ag.\" Entry Q195109, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/organisation-msg-systems-ag-q195109.html. Sources: Wikidata Q195109; Wikipedia, \"Msg systems ag\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q195109",
+      "url": "https://www.wikidata.org/wiki/Q195109",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Msg systems ag",
+      "url": "https://en.wikipedia.org/wiki/Msg_systems_ag",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

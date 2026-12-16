@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q17100673",
+  "qid": "Q17100673",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Synairgie Jet Ranger",
+  "titleZh": null,
+  "description": "French homebuilt aircraft",
+  "descriptionZh": null,
+  "extract": "The Synairgie Jet Ranger is a French homebuilt ultralight aircraft that was designed and produced by Synairgie of Montauban, introduced in the 1990s. When it was available the aircraft was supplied as a kit for amateur construction.",
+  "categories": [
+    "1990s French civil utility aircraft",
+    "1990s French sport aircraft",
+    "1990s French ultralight aircraft",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "High-wing aircraft",
+    "Homebuilt aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft",
+    "Synairgie aircraft",
+    "Use British English from January 2022",
+    "Use dmy dates from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Synairgie"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 11,
+  "articleChars": 6812,
+  "articleTitle": "Synairgie Jet Ranger",
+  "wikipedia": "https://en.wikipedia.org/wiki/Synairgie_Jet_Ranger",
+  "thumbnail": null,
+  "slug": "aircraft-synairgie-jet-ranger-q17100673",
+  "collectedAt": "2026-12-16T08:04:54.079Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-synairgie-jet-ranger-q17100673.html",
+  "cite": "Rare Atlas. \"Synairgie Jet Ranger.\" Entry Q17100673, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/aircraft-synairgie-jet-ranger-q17100673.html. Sources: Wikidata Q17100673; Wikipedia, \"Synairgie Jet Ranger\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q17100673",
+      "url": "https://www.wikidata.org/wiki/Q17100673",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Synairgie Jet Ranger",
+      "url": "https://en.wikipedia.org/wiki/Synairgie_Jet_Ranger",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q626656",
+  "qid": "Q626656",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Cheontaesan",
+  "titleZh": null,
+  "description": "mountain in South Korea",
+  "descriptionZh": null,
+  "extract": "Cheontaesan (Korean: 천태산) is a South Korean mountain in the counties of Geumsan, South Chungcheong Province and Yeongdong, North Chungcheong Province in South Korea. It has an elevation of 714.7 m (2,345 ft).",
+  "categories": [
+    "All stub articles",
+    "Articles containing Korean-language text",
+    "Articles with short description",
+    "CS1 Korean-language sources (ko)",
+    "CS1 uses Korean-language script (ko)",
+    "Coordinates on Wikidata",
+    "Geumsan County",
+    "Mountains of North Chungcheong Province",
+    "Mountains of South Chungcheong Province",
+    "Mountains of South Korea",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "South Korea"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "South Chungcheong"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "714.7"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "36.1589°, 127.6000°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 1637,
+  "articleTitle": "Cheontaesan (Chungcheong)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cheontaesan_(Chungcheong)",
+  "thumbnail": null,
+  "slug": "mountain-cheontaesan-q626656",
+  "collectedAt": "2026-12-16T08:05:47.153Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-cheontaesan-q626656.html",
+  "cite": "Rare Atlas. \"Cheontaesan.\" Entry Q626656, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/mountain-cheontaesan-q626656.html. Sources: Wikidata Q626656; Wikipedia, \"Cheontaesan (Chungcheong)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q626656",
+      "url": "https://www.wikidata.org/wiki/Q626656",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cheontaesan (Chungcheong)",
+      "url": "https://en.wikipedia.org/wiki/Cheontaesan_(Chungcheong)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

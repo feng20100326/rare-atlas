@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q741557",
+  "qid": "Q741557",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Japoon National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Japoon is a national park in Queensland, Australia, 1,306 km northwest of Brisbane. The park forms part of the Wooroonooran Important Bird Area, identified as such by BirdLife International because it supports populations of a range of bird species endemic to Queensland's Wet Tropics.",
+  "categories": [
+    "1992 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "Important Bird Areas of Queensland",
+    "National parks of Far North Queensland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1992",
+    "Queensland protected area stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1992-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-17.7397°, 145.8872°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "247.940078125"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 314,
+  "articleChars": 1907,
+  "articleTitle": "Japoon National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Japoon_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-japoon-national-park-q741557",
+  "collectedAt": "2026-12-16T08:05:52.997Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-japoon-national-park-q741557.html",
+  "cite": "Rare Atlas. \"Japoon National Park.\" Entry Q741557, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/protected-area-japoon-national-park-q741557.html. Sources: Wikidata Q741557; Wikipedia, \"Japoon National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q741557",
+      "url": "https://www.wikidata.org/wiki/Q741557",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Japoon National Park",
+      "url": "https://en.wikipedia.org/wiki/Japoon_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

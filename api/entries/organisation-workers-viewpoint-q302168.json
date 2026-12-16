@@ -1,0 +1,53 @@
+{
+  "id": "organisation/Q302168",
+  "qid": "Q302168",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Workers Viewpoint",
+  "titleZh": "工人观点",
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The League for the Fifth International (L5I) was an international grouping of revolutionary Trotskyist organisations that existed from 1984 until it merged into the International Socialist League in December 2025.",
+  "categories": [
+    "Communism in Austria",
+    "League for the Fifth International",
+    "Organizations with year of establishment missing",
+    "Political organisations based in Austria",
+    "Redirects connected to a Wikidata item",
+    "Trotskyist organizations in Europe"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 6,
+  "articleChars": 294,
+  "articleTitle": "Workers Viewpoint",
+  "wikipedia": "https://en.wikipedia.org/wiki/Workers_Viewpoint",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Liga_der_fuenften_Internationale.svg/330px-Liga_der_fuenften_Internationale.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-workers-viewpoint-q302168",
+  "collectedAt": "2026-12-16T08:05:15.335Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-workers-viewpoint-q302168.html",
+  "cite": "Rare Atlas. \"Workers Viewpoint.\" Entry Q302168, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/organisation-workers-viewpoint-q302168.html. Sources: Wikidata Q302168; Wikipedia, \"Workers Viewpoint\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q302168",
+      "url": "https://www.wikidata.org/wiki/Q302168",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Workers Viewpoint",
+      "url": "https://en.wikipedia.org/wiki/Workers_Viewpoint",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

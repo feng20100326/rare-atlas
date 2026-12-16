@@ -1,0 +1,63 @@
+{
+  "id": "building/Q2588027",
+  "qid": "Q2588027",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Wohnheimsiedlung Maßmannplatz",
+  "titleZh": null,
+  "description": "cultural heritage monument in Bavaria, Germany",
+  "descriptionZh": null,
+  "extract": "Wohnheimsiedlung Maßmannplatz is located in Maxvorstadt, Munich, Bavaria, Germany.",
+  "categories": [
+    "All articles lacking sources",
+    "All stub articles",
+    "Articles lacking sources from March 2026",
+    "Articles with short description",
+    "Bavaria building and structure stubs",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Buildings and structures in Munich",
+    "Coordinates on Wikidata",
+    "Maxvorstadt",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Munich"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 584,
+  "articleTitle": "Wohnheimsiedlung Maßmannplatz",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wohnheimsiedlung_Ma%C3%9Fmannplatz",
+  "thumbnail": null,
+  "slug": "building-wohnheimsiedlung-ma-mannplatz-q2588027",
+  "collectedAt": "2026-12-16T08:05:17.410Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-wohnheimsiedlung-ma-mannplatz-q2588027.html",
+  "cite": "Rare Atlas. \"Wohnheimsiedlung Maßmannplatz.\" Entry Q2588027, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/building-wohnheimsiedlung-ma-mannplatz-q2588027.html. Sources: Wikidata Q2588027; Wikipedia, \"Wohnheimsiedlung Maßmannplatz\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2588027",
+      "url": "https://www.wikidata.org/wiki/Q2588027",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wohnheimsiedlung Maßmannplatz",
+      "url": "https://en.wikipedia.org/wiki/Wohnheimsiedlung_Ma%C3%9Fmannplatz",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

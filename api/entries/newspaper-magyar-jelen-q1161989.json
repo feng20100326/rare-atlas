@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q1161989",
+  "qid": "Q1161989",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Magyar Jelen",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Magyar Jelen is a radical nationalist online newspaper published in Budapest, Hungary, since 2020. Between 2003 and 2013 it was a biweekly print magazine, before ceasing publication.",
+  "categories": [
+    "2003 establishments in Hungary",
+    "2013 disestablishments in Hungary",
+    "All stub articles",
+    "Articles containing Hungarian-language text",
+    "Articles with short description",
+    "CS1 Hungarian-language sources (hu)",
+    "Defunct biweekly newspapers",
+    "Defunct newspapers published in Hungary",
+    "Far-right politics in Hungary",
+    "Hungarian-language newspapers",
+    "Mass media in Hungary stubs",
+    "Newspapers disestablished in 2013"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2003-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Hungarian"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 30,
+  "articleChars": 4397,
+  "articleTitle": "Magyar Jelen",
+  "wikipedia": "https://en.wikipedia.org/wiki/Magyar_Jelen",
+  "thumbnail": null,
+  "slug": "newspaper-magyar-jelen-q1161989",
+  "collectedAt": "2026-12-16T08:05:39.589Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-magyar-jelen-q1161989.html",
+  "cite": "Rare Atlas. \"Magyar Jelen.\" Entry Q1161989, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/newspaper-magyar-jelen-q1161989.html. Sources: Wikidata Q1161989; Wikipedia, \"Magyar Jelen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1161989",
+      "url": "https://www.wikidata.org/wiki/Q1161989",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Magyar Jelen",
+      "url": "https://en.wikipedia.org/wiki/Magyar_Jelen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

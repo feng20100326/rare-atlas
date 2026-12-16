@@ -1,0 +1,69 @@
+{
+  "id": "castle/Q1014079",
+  "qid": "Q1014079",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Steckelberg Castle",
+  "titleZh": null,
+  "description": "castle in Schlüchtern",
+  "descriptionZh": null,
+  "extract": "Steckelberg Castle is a ruined hill castle near Ramholz, in the borough of the East Hessian town of Schlüchtern in Germany.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Main-Kinzig-Kreis",
+    "Castles in Hesse",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Germany",
+    "Short description is different from Wikidata",
+    "Stumm family",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Schlüchtern"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1131-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 10,
+  "articleChars": 11384,
+  "articleTitle": "Steckelberg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steckelberg_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Burgruine_Steckelberg_08.jpg/330px-Burgruine_Steckelberg_08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-steckelberg-castle-q1014079",
+  "collectedAt": "2026-12-16T08:05:31.519Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-steckelberg-castle-q1014079.html",
+  "cite": "Rare Atlas. \"Steckelberg Castle.\" Entry Q1014079, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/castle-steckelberg-castle-q1014079.html. Sources: Wikidata Q1014079; Wikipedia, \"Steckelberg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014079",
+      "url": "https://www.wikidata.org/wiki/Q1014079",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Steckelberg Castle",
+      "url": "https://en.wikipedia.org/wiki/Steckelberg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

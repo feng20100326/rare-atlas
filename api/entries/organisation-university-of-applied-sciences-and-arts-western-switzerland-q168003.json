@@ -1,0 +1,68 @@
+{
+  "id": "organisation/Q168003",
+  "qid": "Q168003",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "University of Applied Sciences and Arts Western Switzerland",
+  "titleZh": "瑞士西部應用科技大學",
+  "description": "university in Switzerland",
+  "descriptionZh": null,
+  "extract": "The University of Applied Sciences and Arts of Western Switzerland is situated in Western Switzerland. It is formally accredited by the Swiss Accreditation Council. The university is divided into six faculties: Design and Fine Arts; Business, Management and Services; Engineering and Architecture; Music and Performing Arts; Health; and Social Work.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles containing French-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Universities of Applied Sciences in Switzerland",
+    "Use British English from April 2015",
+    "Use dmy dates from April 2015"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1998-01-01"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Coalition for Advancing Research Assessment"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 20,
+  "articleChars": 6140,
+  "articleTitle": "University of Applied Sciences and Arts of Western Switzerland",
+  "wikipedia": "https://en.wikipedia.org/wiki/University_of_Applied_Sciences_and_Arts_of_Western_Switzerland",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fachhochschule_Westschweiz_2012_logo.svg/330px-Fachhochschule_Westschweiz_2012_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-university-of-applied-sciences-and-arts-western-switzerland-q168003",
+  "collectedAt": "2026-12-16T08:05:48.281Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-university-of-applied-sciences-and-arts-western-switzerland-q168003.html",
+  "cite": "Rare Atlas. \"University of Applied Sciences and Arts Western Switzerland.\" Entry Q168003, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/organisation-university-of-applied-sciences-and-arts-western-switzerland-q168003.html. Sources: Wikidata Q168003; Wikipedia, \"University of Applied Sciences and Arts of Western Switzerland\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q168003",
+      "url": "https://www.wikidata.org/wiki/Q168003",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "University of Applied Sciences and Arts of Western Switzerland",
+      "url": "https://en.wikipedia.org/wiki/University_of_Applied_Sciences_and_Arts_of_Western_Switzerland",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

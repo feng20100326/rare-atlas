@@ -1,0 +1,80 @@
+{
+  "id": "painting/Q75846",
+  "qid": "Q75846",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Christ Washing the Disciples' Feet",
+  "titleZh": null,
+  "description": "painting by Jacopo Tintoretto in the Museo del Prado",
+  "descriptionZh": null,
+  "extract": "The Washing of the Feet or El Lavatorio is a work by the Venetian artist Tintoretto which he produced between 1548 and 1549. It is considered one of his finest works. It is currently on display in the Museo del Prado.",
+  "categories": [
+    "Articles containing Spanish-language text",
+    "Articles with short description",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Tintoretto",
+    "Paintings in the Museo del Prado by Italian artists",
+    "Paintings of Christ washing the disciples' feet",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Jacopo Tintoretto"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1548-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Christ washing the Disciples' feet"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Prado Hall 025"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Venetian school"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "P002824"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 295,
+  "articleChars": 4382,
+  "articleTitle": "The Washing of the Feet",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Washing_of_the_Feet",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/El_Lavatorio_%28Tintoretto%29.jpg/330px-El_Lavatorio_%28Tintoretto%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-christ-washing-the-disciples-feet-q75846",
+  "collectedAt": "2026-12-16T08:06:22.117Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-christ-washing-the-disciples-feet-q75846.html",
+  "cite": "Rare Atlas. \"Christ Washing the Disciples' Feet.\" Entry Q75846, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/painting-christ-washing-the-disciples-feet-q75846.html. Sources: Wikidata Q75846; Wikipedia, \"The Washing of the Feet\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q75846",
+      "url": "https://www.wikidata.org/wiki/Q75846",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Washing of the Feet",
+      "url": "https://en.wikipedia.org/wiki/The_Washing_of_the_Feet",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

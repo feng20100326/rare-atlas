@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q1169331",
+  "qid": "Q1169331",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Das Kleine Blatt",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Das Kleine Blatt was an Austrian newspaper which was published in Vienna. The paper was affiliated with the Social Democratic Workers' Party, known as the Social Democratic Party. It was started in 1927 and published until 1971 with some interruptions.",
+  "categories": [
+    "1927 establishments in Austria",
+    "1971 disestablishments in Austria",
+    "Articles with short description",
+    "Banned newspapers",
+    "CS1 German-language sources (de)",
+    "Censorship in Austria",
+    "Daily newspapers published in Austria",
+    "Defunct daily newspapers",
+    "Defunct newspapers published in Austria",
+    "Defunct weekly newspapers",
+    "Fascist newspapers",
+    "German-language newspapers published in Austria"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1927-03-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 17,
+  "articleChars": 7609,
+  "articleTitle": "Das Kleine Blatt",
+  "wikipedia": "https://en.wikipedia.org/wiki/Das_Kleine_Blatt",
+  "thumbnail": null,
+  "slug": "newspaper-das-kleine-blatt-q1169331",
+  "collectedAt": "2026-12-16T08:05:55.896Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-das-kleine-blatt-q1169331.html",
+  "cite": "Rare Atlas. \"Das Kleine Blatt.\" Entry Q1169331, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/newspaper-das-kleine-blatt-q1169331.html. Sources: Wikidata Q1169331; Wikipedia, \"Das Kleine Blatt\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1169331",
+      "url": "https://www.wikidata.org/wiki/Q1169331",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Das Kleine Blatt",
+      "url": "https://en.wikipedia.org/wiki/Das_Kleine_Blatt",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

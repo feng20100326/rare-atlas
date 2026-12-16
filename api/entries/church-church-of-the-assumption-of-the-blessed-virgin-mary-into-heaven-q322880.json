@@ -1,0 +1,74 @@
+{
+  "id": "church/Q322880",
+  "qid": "Q322880",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Church of the Assumption of the Blessed Virgin Mary into Heaven",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "The Church of the Assumption of the Blessed Virgin Mary into Heaven is a Roman Catholic church in Telšiai, Lithuania.",
+  "categories": [
+    "19th-century Roman Catholic church buildings in Lithuania",
+    "All stub articles",
+    "Articles containing Lithuanian-language text",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Europe Roman Catholic church building stubs",
+    "Lithuanian church stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Roman Catholic church buildings in Telšiai County",
+    "Roman Catholic churches completed in 1867"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Lithuania"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Telšiai District Municipality"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic Revival"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1867-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 3648,
+  "articleTitle": "Church of the Assumption of the Blessed Virgin Mary into Heaven, Telšiai",
+  "wikipedia": "https://en.wikipedia.org/wiki/Church_of_the_Assumption_of_the_Blessed_Virgin_Mary_into_Heaven,_Tel%C5%A1iai",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Telsiai_minor_church_2.jpg/330px-Telsiai_minor_church_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-church-of-the-assumption-of-the-blessed-virgin-mary-into-heaven-q322880",
+  "collectedAt": "2026-12-16T08:05:36.708Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-church-of-the-assumption-of-the-blessed-virgin-mary-into-heaven-q322880.html",
+  "cite": "Rare Atlas. \"Church of the Assumption of the Blessed Virgin Mary into Heaven.\" Entry Q322880, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/church-church-of-the-assumption-of-the-blessed-virgin-mary-into-heaven-q322880.html. Sources: Wikidata Q322880; Wikipedia, \"Church of the Assumption of the Blessed Virgin Mary into Heaven, Telšiai\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q322880",
+      "url": "https://www.wikidata.org/wiki/Q322880",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Church of the Assumption of the Blessed Virgin Mary into Heaven, Telšiai",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Assumption_of_the_Blessed_Virgin_Mary_into_Heaven,_Tel%C5%A1iai",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

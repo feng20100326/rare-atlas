@@ -1,0 +1,52 @@
+{
+  "id": "book/Q107721655",
+  "qid": "Q107721655",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Anarchism Today",
+  "titleZh": null,
+  "description": "1971 book",
+  "descriptionZh": null,
+  "extract": "Anarchism Today is a 1971 book on the connection between the 1960s New Left and classical anarchism. Edited by David E. Apter and James Joll, it was published by Macmillan Press in 1971.",
+  "categories": [
+    "1971 English-language non-fiction books",
+    "1971 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Anarchism book stubs",
+    "Articles with short description",
+    "Books about anarchism",
+    "Macmillan Publishers books",
+    "Short description matches Wikidata",
+    "Use American English from July 2021",
+    "Use mdy dates from July 2021"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 10,
+  "articleChars": 2090,
+  "articleTitle": "Anarchism Today",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anarchism_Today",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e4/Anarchism_Today_book_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-anarchism-today-q107721655",
+  "collectedAt": "2026-12-16T08:05:24.302Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-anarchism-today-q107721655.html",
+  "cite": "Rare Atlas. \"Anarchism Today.\" Entry Q107721655, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/book-anarchism-today-q107721655.html. Sources: Wikidata Q107721655; Wikipedia, \"Anarchism Today\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q107721655",
+      "url": "https://www.wikidata.org/wiki/Q107721655",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Anarchism Today",
+      "url": "https://en.wikipedia.org/wiki/Anarchism_Today",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

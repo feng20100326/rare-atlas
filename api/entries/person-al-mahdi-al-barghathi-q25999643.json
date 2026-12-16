@@ -1,0 +1,65 @@
+{
+  "id": "person/Q25999643",
+  "qid": "Q25999643",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Al-Mahdi Al-Barghathi",
+  "titleZh": null,
+  "description": "Libyan politician",
+  "descriptionZh": null,
+  "extract": "Al Mahdi Ibrahim Abdulhamid Al Barghathi was an important figure in the Awakir tribe and army commander based in Benghazi who was likely executed in October 2023. Al Barghathi was an army commander of the Libyan National Army the commander of the 204th Tank Battalion of the, serving under General Khalifa Haftar in the Libyan Civil War. Al Barghathi became disillusioned with Haftar's policies, and in 2016 became the Minister of Defense of the opposing Libyan Government of National Accord, serving in that function until 2018. Since 2016, Al Barghathi and allies have been targeted for assassination by Haftar, and on 6 October 2023, Al Barghathi was abducted in Benghazi, along with close supporters, family, and other friends. On 30 October 2023 Al Barghathi was reported to have died while in detention.",
+  "categories": [
+    "1968 births",
+    "2023 deaths",
+    "Articles with short description",
+    "Libyan generals",
+    "People from Benghazi",
+    "People of the Libyan civil war (2014–2020)",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1968-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Benghazi"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "Benghazi"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 171,
+  "articleChars": 10732,
+  "articleTitle": "Al-Mahdi Al-Barghathi",
+  "wikipedia": "https://en.wikipedia.org/wiki/Al-Mahdi_Al-Barghathi",
+  "thumbnail": null,
+  "slug": "person-al-mahdi-al-barghathi-q25999643",
+  "collectedAt": "2026-12-16T08:05:19.083Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-al-mahdi-al-barghathi-q25999643.html",
+  "cite": "Rare Atlas. \"Al-Mahdi Al-Barghathi.\" Entry Q25999643, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/person-al-mahdi-al-barghathi-q25999643.html. Sources: Wikidata Q25999643; Wikipedia, \"Al-Mahdi Al-Barghathi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25999643",
+      "url": "https://www.wikidata.org/wiki/Q25999643",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Al-Mahdi Al-Barghathi",
+      "url": "https://en.wikipedia.org/wiki/Al-Mahdi_Al-Barghathi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

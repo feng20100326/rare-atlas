@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q10351466",
+  "qid": "Q10351466",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte de Prozelo",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "The Bridge of Prozelo is a bridge in the civil parish of Ferreiros, Prozelo e Besteiros, municipality of Amares, in the Portuguese district of Braga, that crosses the Cávado River.",
+  "categories": [
+    "Articles containing Portuguese-language text",
+    "Articles with short description",
+    "Bridges in Braga District",
+    "Bridges over the Cávado River",
+    "Buildings and structures in Amares",
+    "CS1 Portuguese-language sources (pt)",
+    "CS1 maint: location missing publisher",
+    "Coordinates on Wikidata",
+    "Listed bridges in Portugal",
+    "National monuments in Braga District",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Crespos e Pousada"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1400-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.6161°, -8.3425°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 5516,
+  "articleTitle": "Ponte de Prozelo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_de_Prozelo",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ponte_do_Porto_%284%29.JPG/330px-Ponte_do_Porto_%284%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-de-prozelo-q10351466",
+  "collectedAt": "2026-12-16T08:05:00.739Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-prozelo-q10351466.html",
+  "cite": "Rare Atlas. \"Ponte de Prozelo.\" Entry Q10351466, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-prozelo-q10351466.html. Sources: Wikidata Q10351466; Wikipedia, \"Ponte de Prozelo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q10351466",
+      "url": "https://www.wikidata.org/wiki/Q10351466",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte de Prozelo",
+      "url": "https://en.wikipedia.org/wiki/Ponte_de_Prozelo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

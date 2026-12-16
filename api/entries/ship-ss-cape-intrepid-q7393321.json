@@ -1,0 +1,61 @@
+{
+  "id": "ship/Q7393321",
+  "qid": "Q7393321",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Cape Intrepid",
+  "titleZh": null,
+  "description": "American cargo ship of the U.S. Maritime Administration",
+  "descriptionZh": null,
+  "extract": "SS Cape Intrepid was originally laid down in 1975 as SS Arizona a Type C7 ship intended for both commercial or military use. The ship was launched in 1975 and turned over to the Maritime Administration for commercial use and acquired by the Lykes Brothers and named the SS Lipscomb Lykes. On June 8th 1976 she was removed from commercial duty and reacquired by the United States Navy and renamed USNS Jupiter to serve alongside USNS Mercury. On 8 June 1976 she was transferred to Military Sealift Command, and renamed the SS Cape Intrepid. Since then the ship has been active in transport roles including a long term attachment to the 833rd Transportation Battalion. She is currently in reserve status and can be activated if called upon in 5 days as part of the ready reserve fleet. The ship is currently moored in Tacoma, Washington.",
+  "categories": [
+    "1976 ships",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "IMO numbers",
+    "Ships built in Bath, Maine",
+    "Ships of the Lykes Line",
+    "Short description matches Wikidata",
+    "Use American English from September 2026",
+    "Wikipedia articles incorporating text from the Naval Vessel Register"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Bath Iron Works"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 10,
+  "articleChars": 3606,
+  "articleTitle": "SS Cape Intrepid",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Cape_Intrepid",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/SS_Cape_Island_MSC.jpg/330px-SS_Cape_Island_MSC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ss-cape-intrepid-q7393321",
+  "collectedAt": "2026-12-16T08:05:03.343Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-cape-intrepid-q7393321.html",
+  "cite": "Rare Atlas. \"SS Cape Intrepid.\" Entry Q7393321, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/ship-ss-cape-intrepid-q7393321.html. Sources: Wikidata Q7393321; Wikipedia, \"SS Cape Intrepid\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7393321",
+      "url": "https://www.wikidata.org/wiki/Q7393321",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Cape Intrepid",
+      "url": "https://en.wikipedia.org/wiki/SS_Cape_Intrepid",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "video-game/Q259450",
+  "qid": "Q259450",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Moon Whistle",
+  "titleZh": null,
+  "description": "1999 video game",
+  "descriptionZh": null,
+  "extract": "Moon Whistle  is a Japanese-language freeware role-playing video game created with RPG Maker 95. Mainly made by Kōichirō Takaki, also known as Kannazuki Sasuke (神無月サスケ), this game involves an adventure of a five-year-old kindergartner in a pseudo-Japanese city of the 1980s and 1990s.",
+  "categories": [
+    "1999 video games",
+    "All articles needing additional references",
+    "Articles containing Japanese-language text",
+    "Articles needing additional references from May 2026",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles with Japanese-language sources (ja)",
+    "Articles with short description",
+    "Japanese role-playing video games",
+    "RPG Maker games",
+    "Short description matches Wikidata",
+    "Single-player video games",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1999-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Microsoft Windows"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "role-playing video game"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 8753,
+  "articleTitle": "Moon Whistle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Moon_Whistle",
+  "thumbnail": null,
+  "slug": "video-game-moon-whistle-q259450",
+  "collectedAt": "2026-12-16T08:05:26.329Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-moon-whistle-q259450.html",
+  "cite": "Rare Atlas. \"Moon Whistle.\" Entry Q259450, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/video-game-moon-whistle-q259450.html. Sources: Wikidata Q259450; Wikipedia, \"Moon Whistle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q259450",
+      "url": "https://www.wikidata.org/wiki/Q259450",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Moon Whistle",
+      "url": "https://en.wikipedia.org/wiki/Moon_Whistle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

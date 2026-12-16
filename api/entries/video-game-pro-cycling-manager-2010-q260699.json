@@ -1,0 +1,58 @@
+{
+  "id": "video-game/Q260699",
+  "qid": "Q260699",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Pro Cycling Manager 2010",
+  "titleZh": null,
+  "description": "video game",
+  "descriptionZh": null,
+  "extract": "Pro Cycling Manager is a series of cycling management and real-time simulation games created by Cyanide. The game was first launched in 2001 as Cycling Manager, but the series took on the Pro label in June 2005. A new version is released every year to coincide with the Tour de France. The game is offered in a variety of languages although the actual language configuration depends on the local publisher. Pro Cycling Manager runs on the PC. The game is produced in cooperation with most of the main professional cycling teams under the aegis of the IPCT and the AIGCP. In September 2007 a PlayStation Portable version of the game was released, called Pro Cycling. It is engineered to take advantage of PSP gameplay capabilities and offers a limited management mode.",
+  "categories": [
+    "Redirects connected to a Wikidata item"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Cyanide"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "PlayStation Portable"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "sports video game"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 33,
+  "articleTitle": "Pro Cycling Manager 2010",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pro_Cycling_Manager_2010",
+  "thumbnail": null,
+  "slug": "video-game-pro-cycling-manager-2010-q260699",
+  "collectedAt": "2026-12-16T08:05:33.716Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-pro-cycling-manager-2010-q260699.html",
+  "cite": "Rare Atlas. \"Pro Cycling Manager 2010.\" Entry Q260699, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/video-game-pro-cycling-manager-2010-q260699.html. Sources: Wikidata Q260699; Wikipedia, \"Pro Cycling Manager 2010\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q260699",
+      "url": "https://www.wikidata.org/wiki/Q260699",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pro Cycling Manager 2010",
+      "url": "https://en.wikipedia.org/wiki/Pro_Cycling_Manager_2010",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

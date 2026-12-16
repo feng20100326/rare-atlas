@@ -1,0 +1,64 @@
+{
+  "id": "building/Q2263929",
+  "qid": "Q2263929",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Vijzelstraat 31",
+  "titleZh": null,
+  "description": "building in Amsterdam, Netherlands",
+  "descriptionZh": null,
+  "extract": "Vijzelstraat 31 in Amsterdam, The Netherlands, is a historical establishment, probably dating from the 17th century. It has a gable roof from the first half of the 18th century. The building is currently used as a shop, together with the adjacent buildings by Aurora, a supplier of electrical and electronic products. The building has the status of \"Rijksmonument\".",
+  "categories": [
+    "17th century in the Dutch Republic",
+    "18th century in the Dutch Republic",
+    "All stub articles",
+    "Articles containing Dutch-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Dutch building and structure stubs",
+    "Houses completed in the 17th century",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Rijksmonuments in Amsterdam"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Amsterdam"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 3174,
+  "articleTitle": "Vijzelstraat 31",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vijzelstraat_31",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Amsterdam_-_Vijzelstraat_27-35_%28halsgevel%29.JPG/330px-Amsterdam_-_Vijzelstraat_27-35_%28halsgevel%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-vijzelstraat-31-q2263929",
+  "collectedAt": "2026-12-16T08:06:05.755Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-vijzelstraat-31-q2263929.html",
+  "cite": "Rare Atlas. \"Vijzelstraat 31.\" Entry Q2263929, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/building-vijzelstraat-31-q2263929.html. Sources: Wikidata Q2263929; Wikipedia, \"Vijzelstraat 31\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2263929",
+      "url": "https://www.wikidata.org/wiki/Q2263929",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Vijzelstraat 31",
+      "url": "https://en.wikipedia.org/wiki/Vijzelstraat_31",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

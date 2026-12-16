@@ -1,0 +1,74 @@
+{
+  "id": "church/Q431339",
+  "qid": "Q431339",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Church of the Transfiguration, Episcopal",
+  "titleZh": "圣公会显圣容堂",
+  "description": "church in New York City",
+  "descriptionZh": null,
+  "extract": "The Church of the Transfiguration, also known as the Little Church Around the Corner, is an Episcopal parish church located at 1 East 29th Street, between Madison and Fifth Avenues in the NoMad neighborhood of Manhattan, New York City. The congregation was founded in 1848 by George Hendric Houghton and worshiped in a home at 48 East 29th Street until the church was built and consecrated in 1849.",
+  "categories": [
+    "1848 establishments in New York (state)",
+    "19th-century Episcopal church buildings",
+    "All Wikipedia articles written in American English",
+    "Anglo-Catholic church buildings in the United States",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Churches completed in 1849",
+    "Churches in Manhattan",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Episcopal Diocese of New York",
+    "Episcopal church buildings in New York City"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Manhattan"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic Revival"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1849-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 500,
+  "articleChars": 15511,
+  "articleTitle": "Church of the Transfiguration, Episcopal (Manhattan)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Church_of_the_Transfiguration,_Episcopal_(Manhattan)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Church_o_the_Transfiguration_LC-USZC4-2657_crop_vertical.jpg/330px-Church_o_the_Transfiguration_LC-USZC4-2657_crop_vertical.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-church-of-the-transfiguration-episcopal-q431339",
+  "collectedAt": "2026-12-16T08:06:10.061Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-church-of-the-transfiguration-episcopal-q431339.html",
+  "cite": "Rare Atlas. \"Church of the Transfiguration, Episcopal.\" Entry Q431339, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/church-church-of-the-transfiguration-episcopal-q431339.html. Sources: Wikidata Q431339; Wikipedia, \"Church of the Transfiguration, Episcopal (Manhattan)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q431339",
+      "url": "https://www.wikidata.org/wiki/Q431339",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Church of the Transfiguration, Episcopal (Manhattan)",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Transfiguration,_Episcopal_(Manhattan)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

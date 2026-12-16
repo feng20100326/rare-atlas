@@ -1,0 +1,59 @@
+{
+  "id": "book/Q107366244",
+  "qid": "Q107366244",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "A Forgotten Ambassador in Cairo",
+  "titleZh": null,
+  "description": "ambassador of India",
+  "descriptionZh": null,
+  "extract": "A Forgotten Ambassador in Cairo: The Life and Times of Syud Hossain is a biography of Syud Hossain - who was a journalist, an Indian independence activist, and the first ever Indian ambassador to Egypt - written by N.S. Vinodh and published by Simon and Schuster India in 2020.",
+  "categories": [
+    "2020 non-fiction books",
+    "21st-century Indian books",
+    "All Wikipedia articles written in Indian English",
+    "All orphaned articles",
+    "Articles with short description",
+    "Books about diplomats",
+    "Egypt–India relations",
+    "English non-fiction books",
+    "Indian biographies",
+    "India–Jordan relations",
+    "India–Syria relations",
+    "Literature of the Indian independence movement"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "印度英語"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 5772,
+  "articleTitle": "A Forgotten Ambassador in Cairo",
+  "wikipedia": "https://en.wikipedia.org/wiki/A_Forgotten_Ambassador_in_Cairo",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d4/A_Forgotten_Ambassador_in_Cairo.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-a-forgotten-ambassador-in-cairo-q107366244",
+  "collectedAt": "2026-12-16T08:05:08.305Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-a-forgotten-ambassador-in-cairo-q107366244.html",
+  "cite": "Rare Atlas. \"A Forgotten Ambassador in Cairo.\" Entry Q107366244, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/book-a-forgotten-ambassador-in-cairo-q107366244.html. Sources: Wikidata Q107366244; Wikipedia, \"A Forgotten Ambassador in Cairo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q107366244",
+      "url": "https://www.wikidata.org/wiki/Q107366244",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "A Forgotten Ambassador in Cairo",
+      "url": "https://en.wikipedia.org/wiki/A_Forgotten_Ambassador_in_Cairo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

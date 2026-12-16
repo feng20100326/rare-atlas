@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q17144239",
+  "qid": "Q17144239",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Sunair Sunlight",
+  "titleZh": null,
+  "description": "German ultralight trike",
+  "descriptionZh": null,
+  "extract": "The Sunair Sunlight is a German ultralight trike electric aircraft, designed and produced by Sunair UG of Scheidegg, Bavaria. The aircraft is supplied as a complete ready-to-fly-aircraft.",
+  "categories": [
+    "2010s German sport aircraft",
+    "2010s German ultralight aircraft",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Electric aircraft",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description matches Wikidata",
+    "Single-engined pusher aircraft",
+    "Sunair aircraft",
+    "Ultralight trikes",
+    "Use British English from January 2022",
+    "Use dmy dates from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 5230,
+  "articleTitle": "Sunair Sunlight",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sunair_Sunlight",
+  "thumbnail": null,
+  "slug": "aircraft-sunair-sunlight-q17144239",
+  "collectedAt": "2026-12-16T08:05:27.922Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-sunair-sunlight-q17144239.html",
+  "cite": "Rare Atlas. \"Sunair Sunlight.\" Entry Q17144239, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/aircraft-sunair-sunlight-q17144239.html. Sources: Wikidata Q17144239; Wikipedia, \"Sunair Sunlight\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q17144239",
+      "url": "https://www.wikidata.org/wiki/Q17144239",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sunair Sunlight",
+      "url": "https://en.wikipedia.org/wiki/Sunair_Sunlight",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

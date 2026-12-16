@@ -1,0 +1,69 @@
+{
+  "id": "person/Q85060837",
+  "qid": "Q85060837",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Claudius Herr",
+  "titleZh": null,
+  "description": "Austrian painter (1775–1838)",
+  "descriptionZh": null,
+  "extract": "Johann Claudius Herr, alternatively spelled Klaudius Herr or Claudius Heer, was an Austrian painter and miniaturist. He was well known as an exceptional artist of the Vienna Porcelain Manufactory.",
+  "categories": [
+    "1775 births",
+    "Articles with short description",
+    "CS1 errors: ISBN date",
+    "CS1 maint: multiple names: authors list",
+    "Painters from the Austrian Empire",
+    "Short description is different from Wikidata",
+    "Year of death missing"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1775-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Vienna"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "painter"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Austria"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 3719,
+  "articleTitle": "Claudius Herr",
+  "wikipedia": "https://en.wikipedia.org/wiki/Claudius_Herr",
+  "thumbnail": null,
+  "slug": "person-claudius-herr-q85060837",
+  "collectedAt": "2026-12-16T08:05:09.294Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-claudius-herr-q85060837.html",
+  "cite": "Rare Atlas. \"Claudius Herr.\" Entry Q85060837, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/person-claudius-herr-q85060837.html. Sources: Wikidata Q85060837; Wikipedia, \"Claudius Herr\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q85060837",
+      "url": "https://www.wikidata.org/wiki/Q85060837",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Claudius Herr",
+      "url": "https://en.wikipedia.org/wiki/Claudius_Herr",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

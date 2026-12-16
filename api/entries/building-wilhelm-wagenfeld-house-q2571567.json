@@ -1,0 +1,64 @@
+{
+  "id": "building/Q2571567",
+  "qid": "Q2571567",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Wilhelm Wagenfeld House",
+  "titleZh": null,
+  "description": "museum in Germany",
+  "descriptionZh": null,
+  "extract": "Wilhelm Wagenfeld House is a design museum and exhibition centre in Bremen, Germany. Completed in the Neoclassical style in 1828, the building now carries the name of Bremen-born Wilhelm Wagenfeld (1900–1990), a major contributor to the 20th-century design of household objects. In addition to a collection of Wagenfeld's creations, the building hosts temporary design exhibitions. It is located in Bremen's Old Town (Altstadt) close to the Kunsthalle Bremen art museum.",
+  "categories": [
+    "1998 establishments in Germany",
+    "Art museums and galleries in Bremen (state)",
+    "Articles containing German-language text",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Buildings and structures completed in 1828",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Design museums",
+    "Museums established in 1998",
+    "Museums in Bremen (city)",
+    "Neoclassical architecture in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mitte"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 78,
+  "articleChars": 4017,
+  "articleTitle": "Wilhelm Wagenfeld House",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wilhelm_Wagenfeld_House",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Bremen_Wilhelm_Wagenfeld.jpg/330px-Bremen_Wilhelm_Wagenfeld.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-wilhelm-wagenfeld-house-q2571567",
+  "collectedAt": "2026-12-16T08:06:11.488Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-wilhelm-wagenfeld-house-q2571567.html",
+  "cite": "Rare Atlas. \"Wilhelm Wagenfeld House.\" Entry Q2571567, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/building-wilhelm-wagenfeld-house-q2571567.html. Sources: Wikidata Q2571567; Wikipedia, \"Wilhelm Wagenfeld House\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2571567",
+      "url": "https://www.wikidata.org/wiki/Q2571567",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wilhelm Wagenfeld House",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_Wagenfeld_House",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

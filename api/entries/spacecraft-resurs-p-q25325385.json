@@ -1,0 +1,60 @@
+{
+  "id": "spacecraft/Q25325385",
+  "qid": "Q25325385",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Resurs-P",
+  "titleZh": null,
+  "description": "series of Russian commercial Earth observation satellites",
+  "descriptionZh": null,
+  "extract": "Resurs-P is a series of Russian commercial Earth observation satellites capable of acquiring high-resolution hyperspectral (HSI), wide-field multispectral (MSI), and panchromatic imagery. These spacecraft cost over 5 billion rubles and are operated by Roscosmos replacing the Resurs-DK No.1 satellite.",
+  "categories": [
+    "Articles with short description",
+    "CS1 Russian-language sources (ru)",
+    "Pages using infobox spacecraft class with unknown parameters",
+    "Resurs satellites",
+    "Short description matches Wikidata",
+    "Spacecraft launched by Soyuz-2 rockets",
+    "Spacecraft launched in 2024",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Progress State Research and Production Rocket Space Center"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 292,
+  "articleChars": 20251,
+  "articleTitle": "Resurs-P",
+  "wikipedia": "https://en.wikipedia.org/wiki/Resurs-P",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/MAKS_Airshow_2013_%28Ramenskoye_Airport%2C_Russia%29_%28525-06%29.jpg/330px-MAKS_Airshow_2013_%28Ramenskoye_Airport%2C_Russia%29_%28525-06%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-resurs-p-q25325385",
+  "collectedAt": "2026-12-16T08:05:23.311Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-resurs-p-q25325385.html",
+  "cite": "Rare Atlas. \"Resurs-P.\" Entry Q25325385, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/spacecraft-resurs-p-q25325385.html. Sources: Wikidata Q25325385; Wikipedia, \"Resurs-P\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25325385",
+      "url": "https://www.wikidata.org/wiki/Q25325385",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Resurs-P",
+      "url": "https://en.wikipedia.org/wiki/Resurs-P",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "aircraft/Q17109446",
+  "qid": "Q17109446",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Lucas L6B",
+  "titleZh": null,
+  "description": "French homebuilt aeroplane",
+  "descriptionZh": null,
+  "extract": "The Lucas L-6B is a French homebuilt aircraft that was designed by Émile Lucas. When it was available the aircraft was supplied in the form of plans for amateur construction.",
+  "categories": [
+    "1990s French civil utility aircraft",
+    "1990s French sport aircraft",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Homebuilt aircraft",
+    "Low-wing aircraft",
+    "Lucas aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft",
+    "Use British English from January 2022",
+    "Use dmy dates from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 6219,
+  "articleTitle": "Lucas L6B",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lucas_L6B",
+  "thumbnail": null,
+  "slug": "aircraft-lucas-l6b-q17109446",
+  "collectedAt": "2026-12-16T08:04:59.969Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-lucas-l6b-q17109446.html",
+  "cite": "Rare Atlas. \"Lucas L6B.\" Entry Q17109446, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/aircraft-lucas-l6b-q17109446.html. Sources: Wikidata Q17109446; Wikipedia, \"Lucas L6B\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q17109446",
+      "url": "https://www.wikidata.org/wiki/Q17109446",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lucas L6B",
+      "url": "https://en.wikipedia.org/wiki/Lucas_L6B",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

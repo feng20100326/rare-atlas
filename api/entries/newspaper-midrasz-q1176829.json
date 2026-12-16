@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q1176829",
+  "qid": "Q1176829",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Midrasz",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Midrasz was a Polish-language monthly journal covering Jewish culture, literature and other topics published in Warsaw, Poland. It existed between April 1997 and December 2019.",
+  "categories": [
+    "1997 establishments in Poland",
+    "2019 disestablishments in Poland",
+    "All stub articles",
+    "Articles containing Hebrew-language text",
+    "Articles with short description",
+    "CS1 Polish-language sources (pl)",
+    "Defunct Jewish magazines",
+    "Defunct Polish-language magazines",
+    "Defunct literary magazines published in Poland",
+    "Jewish history in Warsaw",
+    "Magazines disestablished in 2019",
+    "Magazines established in 1997"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Poland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1997-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Polish"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 94,
+  "articleChars": 3493,
+  "articleTitle": "Midrasz",
+  "wikipedia": "https://en.wikipedia.org/wiki/Midrasz",
+  "thumbnail": null,
+  "slug": "newspaper-midrasz-q1176829",
+  "collectedAt": "2026-12-16T08:06:10.790Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-midrasz-q1176829.html",
+  "cite": "Rare Atlas. \"Midrasz.\" Entry Q1176829, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/newspaper-midrasz-q1176829.html. Sources: Wikidata Q1176829; Wikipedia, \"Midrasz\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1176829",
+      "url": "https://www.wikidata.org/wiki/Q1176829",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Midrasz",
+      "url": "https://en.wikipedia.org/wiki/Midrasz",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

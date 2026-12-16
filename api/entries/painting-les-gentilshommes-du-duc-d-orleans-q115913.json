@@ -1,0 +1,74 @@
+{
+  "id": "painting/Q115913",
+  "qid": "Q115913",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Les Gentilshommes du Duc d'Orléans",
+  "titleZh": null,
+  "description": "painting by Henri Félix Emmanuel Philippoteaux",
+  "descriptionZh": null,
+  "extract": "Les Gentilshommes du Duc d’Orléans dans l’habit de Saint-Cloud is one of Henri Félix Emmanuel Philippoteaux best known paintings which he painted in 1839. However, this painting is only a copy of the original gouache by Louis Carrogis Carmontelle from 1770.",
+  "categories": [
+    "1839 paintings",
+    "Articles with short description",
+    "Group portraits by French artists",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Henri Félix Emmanuel Philippoteaux",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Henri Félix Emmanuel Philippoteaux"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1839-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "wig"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Musée Nissim de Camondo"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "CAM 568.1"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 13,
+  "articleChars": 3140,
+  "articleTitle": "Les Gentilshommes du Duc d'Orléans",
+  "wikipedia": "https://en.wikipedia.org/wiki/Les_Gentilshommes_du_Duc_d%27Orl%C3%A9ans",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Les_gentilhommes_du_duc_d%E2%80%99Orl%C3%A9ans.jpg/330px-Les_gentilhommes_du_duc_d%E2%80%99Orl%C3%A9ans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-les-gentilshommes-du-duc-d-orleans-q115913",
+  "collectedAt": "2026-12-16T08:05:13.856Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-les-gentilshommes-du-duc-d-orleans-q115913.html",
+  "cite": "Rare Atlas. \"Les Gentilshommes du Duc d'Orléans.\" Entry Q115913, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/painting-les-gentilshommes-du-duc-d-orleans-q115913.html. Sources: Wikidata Q115913; Wikipedia, \"Les Gentilshommes du Duc d'Orléans\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q115913",
+      "url": "https://www.wikidata.org/wiki/Q115913",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Les Gentilshommes du Duc d'Orléans",
+      "url": "https://en.wikipedia.org/wiki/Les_Gentilshommes_du_Duc_d%27Orl%C3%A9ans",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

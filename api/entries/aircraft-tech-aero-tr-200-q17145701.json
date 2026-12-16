@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q17145701",
+  "qid": "Q17145701",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Tech Aero TR 200",
+  "titleZh": null,
+  "description": "French homebuilt aircraft",
+  "descriptionZh": null,
+  "extract": "The Tech Aero TR 200 is a French homebuilt aerobatic aircraft that was designed and produced by Tech Aero of Glisolles, first flown in August 1988. When it was available, the aircraft was supplied as a kit for amateur construction.",
+  "categories": [
+    "1980s French sport aircraft",
+    "Aerobatic aircraft",
+    "Aircraft first flown in 1988",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "High-wing aircraft",
+    "Homebuilt aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft",
+    "Tech Aero aircraft",
+    "Use British English from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 8,
+  "articleChars": 6298,
+  "articleTitle": "Tech Aero TR 200",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tech_Aero_TR_200",
+  "thumbnail": null,
+  "slug": "aircraft-tech-aero-tr-200-q17145701",
+  "collectedAt": "2026-12-16T08:04:57.036Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-tech-aero-tr-200-q17145701.html",
+  "cite": "Rare Atlas. \"Tech Aero TR 200.\" Entry Q17145701, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/aircraft-tech-aero-tr-200-q17145701.html. Sources: Wikidata Q17145701; Wikipedia, \"Tech Aero TR 200\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q17145701",
+      "url": "https://www.wikidata.org/wiki/Q17145701",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tech Aero TR 200",
+      "url": "https://en.wikipedia.org/wiki/Tech_Aero_TR_200",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

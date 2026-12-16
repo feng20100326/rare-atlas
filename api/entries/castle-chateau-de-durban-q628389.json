@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q628389",
+  "qid": "Q628389",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château de Durban",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Château de Durban is a ruined castle in the village of Durban-Corbières in the Aude département of southwestern France.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from July 2015",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Aude",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruined castles in Occitania (administrative region)",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Durban-Corbières"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 8,
+  "articleChars": 4142,
+  "articleTitle": "Château de Durban",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Durban",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Castle_Durban_Corbieres.JPG/330px-Castle_Durban_Corbieres.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-de-durban-q628389",
+  "collectedAt": "2026-12-16T08:05:34.736Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-durban-q628389.html",
+  "cite": "Rare Atlas. \"Château de Durban.\" Entry Q628389, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-durban-q628389.html. Sources: Wikidata Q628389; Wikipedia, \"Château de Durban\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q628389",
+      "url": "https://www.wikidata.org/wiki/Q628389",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château de Durban",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Durban",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

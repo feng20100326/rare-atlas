@@ -1,0 +1,64 @@
+{
+  "id": "church/Q375297",
+  "qid": "Q375297",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Mission of Full Gospel – Christian Open Door",
+  "titleZh": null,
+  "description": "church located in Haut-Rhin, in France",
+  "descriptionZh": null,
+  "extract": "The Christian Open Door Church is a charismatic evangelical multi-site megachurch whose main place of worship is located in Mulhouse. It is the second largest Evangelical church in France, with over 2,200 people. The church is a member of the Federation of Full Gospel Churches in Francophonie and the National Council of Evangelicals of France. The senior pastor is Samuel Peterschmitt.",
+  "categories": [
+    "1966 establishments in France",
+    "Articles with short description",
+    "COVID-19 pandemic in France",
+    "CS1: unfit URL",
+    "CS1 French-language sources (fr)",
+    "CS1 errors: missing periodical",
+    "Charismatic churches in France",
+    "Charismatic evangelical multisite churches",
+    "Christian organizations established in 1966",
+    "Coordinates on Wikidata",
+    "Evangelical megachurches in France",
+    "Organizations associated with the COVID-19 pandemic"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mulhouse"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 20,
+  "articleChars": 18523,
+  "articleTitle": "Christian Open Door Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Christian_Open_Door_Church",
+  "thumbnail": null,
+  "slug": "church-mission-of-full-gospel-christian-open-door-q375297",
+  "collectedAt": "2026-12-16T08:05:52.303Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-mission-of-full-gospel-christian-open-door-q375297.html",
+  "cite": "Rare Atlas. \"Mission of Full Gospel – Christian Open Door.\" Entry Q375297, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/church-mission-of-full-gospel-christian-open-door-q375297.html. Sources: Wikidata Q375297; Wikipedia, \"Christian Open Door Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q375297",
+      "url": "https://www.wikidata.org/wiki/Q375297",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Christian Open Door Church",
+      "url": "https://en.wikipedia.org/wiki/Christian_Open_Door_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

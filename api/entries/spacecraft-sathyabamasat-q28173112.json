@@ -1,0 +1,52 @@
+{
+  "id": "spacecraft/Q28173112",
+  "qid": "Q28173112",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "SathyabamaSat",
+  "titleZh": null,
+  "description": "41600",
+  "descriptionZh": null,
+  "extract": "SathyabamaSat is a micro experimental weather satellite developed by students and faculty of Sathyabama University, Chennai to collect data on greenhouse gases. It was launched along with the Cartosat-2C satellite atop PSLV-C34. It was launched June 22, 2016.",
+  "categories": [
+    "Articles with short description",
+    "Mini satellites of India",
+    "Short description is different from Wikidata",
+    "Spacecraft launched in 2016",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 230,
+  "articleChars": 4693,
+  "articleTitle": "SathyabamaSat",
+  "wikipedia": "https://en.wikipedia.org/wiki/SathyabamaSat",
+  "thumbnail": null,
+  "slug": "spacecraft-sathyabamasat-q28173112",
+  "collectedAt": "2026-12-16T08:04:50.204Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-sathyabamasat-q28173112.html",
+  "cite": "Rare Atlas. \"SathyabamaSat.\" Entry Q28173112, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/spacecraft-sathyabamasat-q28173112.html. Sources: Wikidata Q28173112; Wikipedia, \"SathyabamaSat\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q28173112",
+      "url": "https://www.wikidata.org/wiki/Q28173112",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SathyabamaSat",
+      "url": "https://en.wikipedia.org/wiki/SathyabamaSat",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

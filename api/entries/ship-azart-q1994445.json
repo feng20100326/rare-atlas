@@ -1,0 +1,52 @@
+{
+  "id": "ship/Q1994445",
+  "qid": "Q1994445",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Azart",
+  "titleZh": null,
+  "description": "theater ship",
+  "descriptionZh": null,
+  "extract": "Azart is a Dutch ship that from 1992 to 2021 operated as a touring theatre on worldwide voyages. It was later beached in Ecuador and established there as a local cultural centre. Azart is also the name for the theatre company connected to the boat, led by August Dirks.",
+  "categories": [
+    "1916 ships",
+    "CS1 Dutch-language sources (nl)",
+    "Commons category link is locally defined",
+    "Maritime call sign",
+    "Touring theatre"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 0,
+  "articleChars": 4507,
+  "articleTitle": "Azart",
+  "wikipedia": "https://en.wikipedia.org/wiki/Azart",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Azart_20110806_3.jpg/330px-Azart_20110806_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-azart-q1994445",
+  "collectedAt": "2026-12-16T08:05:44.471Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-azart-q1994445.html",
+  "cite": "Rare Atlas. \"Azart.\" Entry Q1994445, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/ship-azart-q1994445.html. Sources: Wikidata Q1994445; Wikipedia, \"Azart\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1994445",
+      "url": "https://www.wikidata.org/wiki/Q1994445",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Azart",
+      "url": "https://en.wikipedia.org/wiki/Azart",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q542693",
+  "qid": "Q542693",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château de Tiregand",
+  "titleZh": null,
+  "description": "château in Nouvelle-Aquitaine, France",
+  "descriptionZh": null,
+  "extract": "The Château de Tiregand is a French château located in the commune of Creysse, in the Dordogne department of the Nouvelle-Aquitaine region. It was built during the 18th and 19th centuries.",
+  "categories": [
+    "All stub articles",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Châteaux in Dordogne",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Dordogne",
+    "Nouvelle-Aquitaine castle stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Creysse"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 3,
+  "articleChars": 4701,
+  "articleTitle": "Château de Tiregand",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Tiregand",
+  "thumbnail": null,
+  "slug": "castle-chateau-de-tiregand-q542693",
+  "collectedAt": "2026-12-16T08:06:05.040Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-tiregand-q542693.html",
+  "cite": "Rare Atlas. \"Château de Tiregand.\" Entry Q542693, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-tiregand-q542693.html. Sources: Wikidata Q542693; Wikipedia, \"Château de Tiregand\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q542693",
+      "url": "https://www.wikidata.org/wiki/Q542693",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château de Tiregand",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Tiregand",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

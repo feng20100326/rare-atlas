@@ -1,0 +1,63 @@
+{
+  "id": "building/Q2219115",
+  "qid": "Q2219115",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Exportbank Plaza",
+  "titleZh": null,
+  "description": "skyscraper in Makati, Philippines",
+  "descriptionZh": null,
+  "extract": "Exportbank Plaza, formerly known as Urban Bank Plaza, is an office skyscraper located in Makati, Philippines. It stands at 155.1 meters (509 ft), and is one of the tallest buildings in the country. The building has 36 floors above ground and 1 basement level for parking.",
+  "categories": [
+    "Articles with short description",
+    "Bank headquarters in the Philippines",
+    "Coordinates on Wikidata",
+    "Office buildings completed in 1998",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Skyscraper office buildings in Metro Manila",
+    "Skyscrapers in Makati",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Philippines"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "马卡蒂"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 135,
+  "articleChars": 4721,
+  "articleTitle": "Exportbank Plaza",
+  "wikipedia": "https://en.wikipedia.org/wiki/Exportbank_Plaza",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a5/Exportbank_Plaza.jpg/330px-Exportbank_Plaza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-exportbank-plaza-q2219115",
+  "collectedAt": "2026-12-16T08:05:43.427Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-exportbank-plaza-q2219115.html",
+  "cite": "Rare Atlas. \"Exportbank Plaza.\" Entry Q2219115, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/building-exportbank-plaza-q2219115.html. Sources: Wikidata Q2219115; Wikipedia, \"Exportbank Plaza\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2219115",
+      "url": "https://www.wikidata.org/wiki/Q2219115",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Exportbank Plaza",
+      "url": "https://en.wikipedia.org/wiki/Exportbank_Plaza",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

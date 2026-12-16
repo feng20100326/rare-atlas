@@ -1,0 +1,54 @@
+{
+  "id": "ship/Q2027770",
+  "qid": "Q2027770",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HNLMS Eilerts de Haan",
+  "titleZh": null,
+  "description": "Royal Netherlands Navy Auxiliary",
+  "descriptionZh": null,
+  "extract": "HNLMS Eilerts de Haan was a hydrographic survey vessel created for service with the Royal Netherlands Navy in waters of the Netherlands. The ship was named after Johan Eilerts de Haan, a famous Dutch naval commander that died during the exploration of Surinam, known for his achievements during earlier explorations.",
+  "categories": [
+    "1921 ships",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "CS1 Dutch-language sources (nl)",
+    "Short description matches Wikidata",
+    "Use dmy dates from July 2025",
+    "World War II naval ships of the Netherlands"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 107,
+  "articleChars": 3549,
+  "articleTitle": "HNLMS Eilerts de Haan",
+  "wikipedia": "https://en.wikipedia.org/wiki/HNLMS_Eilerts_de_Haan",
+  "thumbnail": null,
+  "slug": "ship-hnlms-eilerts-de-haan-q2027770",
+  "collectedAt": "2026-12-16T08:04:53.089Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hnlms-eilerts-de-haan-q2027770.html",
+  "cite": "Rare Atlas. \"HNLMS Eilerts de Haan.\" Entry Q2027770, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/ship-hnlms-eilerts-de-haan-q2027770.html. Sources: Wikidata Q2027770; Wikipedia, \"HNLMS Eilerts de Haan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2027770",
+      "url": "https://www.wikidata.org/wiki/Q2027770",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HNLMS Eilerts de Haan",
+      "url": "https://en.wikipedia.org/wiki/HNLMS_Eilerts_de_Haan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

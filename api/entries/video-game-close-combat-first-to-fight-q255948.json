@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q255948",
+  "qid": "Q255948",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Close Combat: First to Fight",
+  "titleZh": null,
+  "description": "2005 video game",
+  "descriptionZh": null,
+  "extract": "Close Combat: First to Fight is a squad-based military first person tactical shooter video game created by Destineer Studios for Microsoft Windows, Mac OS X and Xbox. It was released in April 2005. The player commands a fireteam of three U.S. Marines in a realistic, fictional scenario where the United Nations sends marines into Lebanon when their prime minister falls ill and Syria and Iran send forces to bolster certain factions.",
+  "categories": [
+    "2005 video games",
+    "2K games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in multiple platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Cooperative video games",
+    "Culture articles needing translation from Italian Wikipedia",
+    "MacOS games",
+    "MacSoft games",
+    "Multiplayer and single-player video games",
+    "Multiplayer online games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Destineer"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2005-04-06"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "macOS"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "first-person shooter"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 37,
+  "articleChars": 14101,
+  "articleTitle": "Close Combat: First to Fight",
+  "wikipedia": "https://en.wikipedia.org/wiki/Close_Combat:_First_to_Fight",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/8a/Close_Combat_-_First_to_Fight_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-close-combat-first-to-fight-q255948",
+  "collectedAt": "2026-12-16T08:05:58.706Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-close-combat-first-to-fight-q255948.html",
+  "cite": "Rare Atlas. \"Close Combat: First to Fight.\" Entry Q255948, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/video-game-close-combat-first-to-fight-q255948.html. Sources: Wikidata Q255948; Wikipedia, \"Close Combat: First to Fight\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q255948",
+      "url": "https://www.wikidata.org/wiki/Q255948",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Close Combat: First to Fight",
+      "url": "https://en.wikipedia.org/wiki/Close_Combat:_First_to_Fight",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

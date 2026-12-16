@@ -1,0 +1,79 @@
+{
+  "id": "film/Q24910",
+  "qid": "Q24910",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Aftermath",
+  "titleZh": null,
+  "description": "2004 Danish drama film directed by Paprika Steen",
+  "descriptionZh": null,
+  "extract": "Aftermath is a 2004 Danish drama film directed by Paprika Steen.",
+  "categories": [
+    "2000s Danish film stubs",
+    "2004 Danish-language films",
+    "2004 Danish films",
+    "2004 directorial debut films",
+    "2004 drama films",
+    "2004 films",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles containing Danish-language text",
+    "Articles needing additional references from May 2019",
+    "Articles with short description",
+    "Danish-language drama films"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "帕普丽卡·斯汀"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2004-03-26"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Q934395"
+    },
+    {
+      "prop": "P272",
+      "label": "production company",
+      "value": "Nordisk Film"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "104"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 42,
+  "articleChars": 1640,
+  "articleTitle": "Aftermath (2004 film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aftermath_(2004_film)",
+  "thumbnail": null,
+  "slug": "film-aftermath-q24910",
+  "collectedAt": "2026-12-16T08:05:20.123Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-aftermath-q24910.html",
+  "cite": "Rare Atlas. \"Aftermath.\" Entry Q24910, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/film-aftermath-q24910.html. Sources: Wikidata Q24910; Wikipedia, \"Aftermath (2004 film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q24910",
+      "url": "https://www.wikidata.org/wiki/Q24910",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aftermath (2004 film)",
+      "url": "https://en.wikipedia.org/wiki/Aftermath_(2004_film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

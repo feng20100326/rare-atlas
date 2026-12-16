@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q883935",
+  "qid": "Q883935",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Neue Juristische Wochenschrift",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "The Neue Juristische Wochenschrift (NJW) is a German legal magazine. It is published weekly by C. H. Beck in a run of 42.836 copies. It was founded in 1946 and counts as one of the two most important German legal magazines.",
+  "categories": [
+    "1946 establishments in Germany",
+    "All stub articles",
+    "Articles needing translation from German Wikipedia",
+    "C. H. Beck publications",
+    "German-language magazines",
+    "German law journals",
+    "Legal magazine stubs",
+    "Legal magazines",
+    "Magazines established in 1946",
+    "Magazines published in Germany stubs",
+    "Mass media in Frankfurt",
+    "Weekly magazines published in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "C.H. Beck"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0341-1915"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 27,
+  "articleChars": 2048,
+  "articleTitle": "Neue Juristische Wochenschrift",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neue_Juristische_Wochenschrift",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/4b/NJW_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-neue-juristische-wochenschrift-q883935",
+  "collectedAt": "2026-12-16T08:05:53.692Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-neue-juristische-wochenschrift-q883935.html",
+  "cite": "Rare Atlas. \"Neue Juristische Wochenschrift.\" Entry Q883935, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/journal-neue-juristische-wochenschrift-q883935.html. Sources: Wikidata Q883935; Wikipedia, \"Neue Juristische Wochenschrift\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q883935",
+      "url": "https://www.wikidata.org/wiki/Q883935",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Neue Juristische Wochenschrift",
+      "url": "https://en.wikipedia.org/wiki/Neue_Juristische_Wochenschrift",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

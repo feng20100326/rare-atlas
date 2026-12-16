@@ -1,0 +1,69 @@
+{
+  "id": "church/Q422237",
+  "qid": "Q422237",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Sainte Marie Church",
+  "titleZh": null,
+  "description": "church building in Church Point, Nova Scotia",
+  "descriptionZh": null,
+  "extract": "Église Sainte-Marie is a former Catholic church in Church Point, Nova Scotia, Canada. It is one of the largest and tallest wooden buildings in North America. Built in the form of a cross, the church nave measures 58 metres in length, with transepts that are 41 m (135 ft) across. The church spire rises 56 m (184 ft) from floor to steeple, with its cross adding another 1.67 m. Originally 4.6 m (15 ft) taller, the church steeple was struck by lightning in 1914, requiring part of the spire to be rebuilt. The church was officially deconsecrated on November 24, 2023.",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures in Digby County",
+    "Churches in Nova Scotia",
+    "Coordinates on Wikidata",
+    "Historic buildings and structures in Nova Scotia",
+    "Museums in Digby County",
+    "Pages using gadget WikiMiniAtlas",
+    "Religious museums in Canada",
+    "Roman Catholic church buildings in Nova Scotia",
+    "Short description is different from Wikidata",
+    "Tourist attractions in Digby County",
+    "Wooden churches in Canada"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Municipality of the District of Clare"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1905-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 94,
+  "articleChars": 8571,
+  "articleTitle": "Église Sainte-Marie, Church Point, Nova Scotia",
+  "wikipedia": "https://en.wikipedia.org/wiki/%C3%89glise_Sainte-Marie,_Church_Point,_Nova_Scotia",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/St_Marys_Church_Church_Point_Nova_Scotia.jpg/330px-St_Marys_Church_Church_Point_Nova_Scotia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-sainte-marie-church-q422237",
+  "collectedAt": "2026-12-16T08:05:54.429Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-sainte-marie-church-q422237.html",
+  "cite": "Rare Atlas. \"Sainte Marie Church.\" Entry Q422237, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/church-sainte-marie-church-q422237.html. Sources: Wikidata Q422237; Wikipedia, \"Église Sainte-Marie, Church Point, Nova Scotia\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q422237",
+      "url": "https://www.wikidata.org/wiki/Q422237",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Église Sainte-Marie, Church Point, Nova Scotia",
+      "url": "https://en.wikipedia.org/wiki/%C3%89glise_Sainte-Marie,_Church_Point,_Nova_Scotia",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

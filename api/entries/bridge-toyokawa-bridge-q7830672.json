@@ -1,0 +1,62 @@
+{
+  "id": "bridge/Q7830672",
+  "qid": "Q7830672",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Toyokawa Bridge",
+  "titleZh": "豐川橋",
+  "description": "bridge in Japan",
+  "descriptionZh": null,
+  "extract": "The Toyokawa Bridge  is a bridge over the Toyo River (Toyo-gawa) in Japan. It connects the cities of Toyohashi and Toyokawa in Aichi Prefecture. The bridge carries Route 23 across the river.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles containing Japanese-language text",
+    "Articles needing additional references from April 2019",
+    "Bridges in Aichi Prefecture",
+    "Buildings and structures in Toyohashi",
+    "Coordinates on Wikidata",
+    "Japan bridge (structure) stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Transport in Toyohashi"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Japan"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "34.7762°, 137.3330°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 1535,
+  "articleTitle": "Toyokawa Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Toyokawa_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Toyokawa_Bridge1.jpg/330px-Toyokawa_Bridge1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-toyokawa-bridge-q7830672",
+  "collectedAt": "2026-12-16T08:05:25.196Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-toyokawa-bridge-q7830672.html",
+  "cite": "Rare Atlas. \"Toyokawa Bridge.\" Entry Q7830672, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/bridge-toyokawa-bridge-q7830672.html. Sources: Wikidata Q7830672; Wikipedia, \"Toyokawa Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7830672",
+      "url": "https://www.wikidata.org/wiki/Q7830672",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Toyokawa Bridge",
+      "url": "https://en.wikipedia.org/wiki/Toyokawa_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "building/Q2270024",
+  "qid": "Q2270024",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Eiðar longwave transmitter",
+  "titleZh": null,
+  "description": "building in Iceland",
+  "descriptionZh": null,
+  "extract": "The Eiðar longwave transmitter was a facility previously used by RÚV for longwave radio broadcasting on 207 kHz with a power of 100 kW. The transmitter was situated at Eiðar near Egilsstaðir in East Iceland. It was demolished in March 2023. At the time of its closure, it used an omnidirectional aerial in the form of a 221-metre (725 ft) tall steel lattice mast radiator insulated against the ground. The transmission site was in use from 1938 until its closure in 2023.",
+  "categories": [
+    "Articles with short description",
+    "Broadcast transmitters",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Buildings and structures demolished in 2023",
+    "CS1 Icelandic-language sources (is)",
+    "Coordinates on Wikidata",
+    "Demolished buildings and structures in Iceland",
+    "Former radio masts and towers",
+    "Pages using gadget WikiMiniAtlas",
+    "Radio masts and towers in Europe",
+    "Short description is different from Wikidata",
+    "Towers in Iceland"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iceland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Egilsstaðir"
+    },
+    {
+      "prop": "P2048",
+      "label": "height",
+      "value": "221"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 14,
+  "articleChars": 4627,
+  "articleTitle": "Eiðar longwave transmitter",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ei%C3%B0ar_longwave_transmitter",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/RelaystationEi%C3%B0ar.jpg/330px-RelaystationEi%C3%B0ar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-ei-ar-longwave-transmitter-q2270024",
+  "collectedAt": "2026-12-16T08:05:58.009Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-ei-ar-longwave-transmitter-q2270024.html",
+  "cite": "Rare Atlas. \"Eiðar longwave transmitter.\" Entry Q2270024, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/building-ei-ar-longwave-transmitter-q2270024.html. Sources: Wikidata Q2270024; Wikipedia, \"Eiðar longwave transmitter\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2270024",
+      "url": "https://www.wikidata.org/wiki/Q2270024",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Eiðar longwave transmitter",
+      "url": "https://en.wikipedia.org/wiki/Ei%C3%B0ar_longwave_transmitter",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

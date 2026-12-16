@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q584950",
+  "qid": "Q584950",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château de Corcelle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Château de Corcelle is a castle located in the commune of Bourgvilain in Saône-et-Loire département of France, on a small plateau dominating the valley of the Valouze.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from July 2015",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Castles in Bourgogne-Franche-Comté",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Saône-et-Loire",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bourgvilain"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 4,
+  "articleChars": 3906,
+  "articleTitle": "Château de Corcelle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Corcelle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Ch%C3%A2teau_de_Corcelle_%2871%29_-_1.JPG/330px-Ch%C3%A2teau_de_Corcelle_%2871%29_-_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-de-corcelle-q584950",
+  "collectedAt": "2026-12-16T08:05:55.158Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-corcelle-q584950.html",
+  "cite": "Rare Atlas. \"Château de Corcelle.\" Entry Q584950, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-corcelle-q584950.html. Sources: Wikidata Q584950; Wikipedia, \"Château de Corcelle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q584950",
+      "url": "https://www.wikidata.org/wiki/Q584950",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château de Corcelle",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Corcelle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

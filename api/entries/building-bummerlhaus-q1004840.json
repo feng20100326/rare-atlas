@@ -1,0 +1,62 @@
+{
+  "id": "building/Q1004840",
+  "qid": "Q1004840",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Bummerlhaus",
+  "titleZh": null,
+  "description": "building",
+  "descriptionZh": null,
+  "extract": "The Bummerlhaus is a gothic building in Steyr, Austria. It is the best preserved late Gothic mansion in Steyr, and is one of the finest medieval secular buildings in Austria. The oldest part of the building dates from the thirteenth century, and it is first mentioned in documents dating from 1450.",
+  "categories": [
+    "13th century in Austria",
+    "All stub articles",
+    "Austrian building and structure stubs",
+    "Buildings and structures in Upper Austria",
+    "Coordinates on Wikidata",
+    "Gothic architecture in Austria",
+    "Houses completed in the 13th century",
+    "Houses in Austria",
+    "Pages using gadget WikiMiniAtlas",
+    "Tourist attractions in Upper Austria"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Steyr"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 3044,
+  "articleTitle": "Bummerlhaus",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bummerlhaus",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Steyr_Bummerlhaus.jpg/330px-Steyr_Bummerlhaus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-bummerlhaus-q1004840",
+  "collectedAt": "2026-12-16T08:05:16.692Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-bummerlhaus-q1004840.html",
+  "cite": "Rare Atlas. \"Bummerlhaus.\" Entry Q1004840, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/building-bummerlhaus-q1004840.html. Sources: Wikidata Q1004840; Wikipedia, \"Bummerlhaus\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1004840",
+      "url": "https://www.wikidata.org/wiki/Q1004840",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bummerlhaus",
+      "url": "https://en.wikipedia.org/wiki/Bummerlhaus",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

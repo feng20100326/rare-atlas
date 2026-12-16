@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q1161969",
+  "qid": "Q1161969",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Magyar Hírmondó",
+  "titleZh": null,
+  "description": "Hungarian newspaper",
+  "descriptionZh": null,
+  "extract": "Magyar Hírmondó is the first newspaper to be published in the Hungarian language in Pressburg, Kingdom of Hungary. The first issue appeared on 1 January 1780. Its founders were Mátyás Rát, a Lutheran pastor and Ferenc Ágoston Patzkó, a publisher from Pressburg. The latter was also the publisher. The paper was published in octavo format twice a week, on Wednesdays and Saturdays. Mátyás Rát was the editor of the paper from its foundation in 1780 to 1782. Magyar Hírmondó folded in 1788.",
+  "categories": [
+    "1780 establishments in the Habsburg monarchy",
+    "18th-century establishments in Hungary",
+    "All stub articles",
+    "Articles needing translation from Hungarian Wikipedia",
+    "Articles with short description",
+    "Defunct weekly newspapers",
+    "Hungarian-language newspapers",
+    "Mass media in Bratislava",
+    "Mass media in Hungary stubs",
+    "Newspapers established in 1780",
+    "Newspapers published in Europe stubs",
+    "Publications disestablished in 1788"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1780-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Hungarian"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 3273,
+  "articleTitle": "Magyar Hírmondó",
+  "wikipedia": "https://en.wikipedia.org/wiki/Magyar_H%C3%ADrmond%C3%B3",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Magyar_H%C3%ADrmond%C3%B3-1780.jpg/330px-Magyar_H%C3%ADrmond%C3%B3-1780.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-magyar-hirmondo-q1161969",
+  "collectedAt": "2026-12-16T08:05:38.556Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-magyar-hirmondo-q1161969.html",
+  "cite": "Rare Atlas. \"Magyar Hírmondó.\" Entry Q1161969, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/newspaper-magyar-hirmondo-q1161969.html. Sources: Wikidata Q1161969; Wikipedia, \"Magyar Hírmondó\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1161969",
+      "url": "https://www.wikidata.org/wiki/Q1161969",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Magyar Hírmondó",
+      "url": "https://en.wikipedia.org/wiki/Magyar_H%C3%ADrmond%C3%B3",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

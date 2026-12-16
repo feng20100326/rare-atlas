@@ -1,0 +1,65 @@
+{
+  "id": "bridge/Q10351444",
+  "qid": "Q10351444",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte de Santa Clara",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "The Ponte de Santa Clara is a t-section and haunched girder bridge completed and opened on 30 October 1954, crossing the Mondego River leading to the town square of Coimbra. It was inaugurated on the same date it opened by prime minister António de Oliveira Salazar for a total cost of 15,000 contos.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from June 2021",
+    "Articles with short description",
+    "Buildings and structures in Coimbra",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Coimbra"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.2062°, -8.4305°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 1431,
+  "articleTitle": "Ponte de Santa Clara",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_de_Santa_Clara",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ponte_Santa_Clara_-_panoramio.jpg/330px-Ponte_Santa_Clara_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-de-santa-clara-q10351444",
+  "collectedAt": "2026-12-16T08:06:06.472Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-santa-clara-q10351444.html",
+  "cite": "Rare Atlas. \"Ponte de Santa Clara.\" Entry Q10351444, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-santa-clara-q10351444.html. Sources: Wikidata Q10351444; Wikipedia, \"Ponte de Santa Clara\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q10351444",
+      "url": "https://www.wikidata.org/wiki/Q10351444",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte de Santa Clara",
+      "url": "https://en.wikipedia.org/wiki/Ponte_de_Santa_Clara",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

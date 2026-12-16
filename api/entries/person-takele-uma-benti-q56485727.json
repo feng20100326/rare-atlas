@@ -1,0 +1,69 @@
+{
+  "id": "person/Q56485727",
+  "qid": "Q56485727",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Takele Uma Benti",
+  "titleZh": null,
+  "description": "Ethiopian politician",
+  "descriptionZh": null,
+  "extract": "Takele Uma Banti is an Ethiopian politician who is the CEO of Ethio-Djibouti Railways since 2024. He was the Minister of Mines and Petroleum from 2020 to 2023. He was Mayor of Addis Ababa from 2018 to 2020.",
+  "categories": [
+    "1981 births",
+    "21st-century Ethiopian politicians",
+    "Addis Ababa University alumni",
+    "Articles containing Amharic-language text",
+    "Articles containing Oromo-language text",
+    "Articles with short description",
+    "Harvard Kennedy School alumni",
+    "Living people",
+    "Mayors of Addis Ababa",
+    "Ministers of mines and petroleum",
+    "Place of birth missing (living people)",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1981-01-01"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Ethiopia"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 33,
+  "articleChars": 8505,
+  "articleTitle": "Takele Uma Banti",
+  "wikipedia": "https://en.wikipedia.org/wiki/Takele_Uma_Banti",
+  "thumbnail": null,
+  "slug": "person-takele-uma-benti-q56485727",
+  "collectedAt": "2026-12-16T08:05:21.413Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-takele-uma-benti-q56485727.html",
+  "cite": "Rare Atlas. \"Takele Uma Benti.\" Entry Q56485727, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/person-takele-uma-benti-q56485727.html. Sources: Wikidata Q56485727; Wikipedia, \"Takele Uma Banti\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q56485727",
+      "url": "https://www.wikidata.org/wiki/Q56485727",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Takele Uma Banti",
+      "url": "https://en.wikipedia.org/wiki/Takele_Uma_Banti",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

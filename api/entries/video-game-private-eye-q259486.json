@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q259486",
+  "qid": "Q259486",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Private Eye",
+  "titleZh": null,
+  "description": "1983 video game",
+  "descriptionZh": null,
+  "extract": "Private Eye is an action video game developed and published by Activision and released in 1984 for the Atari 2600 video game system. Designed by Bob Whitehead, who also wrote Chopper Command, Private Eye requires players to track down clues and recover items stolen by a master criminal, ultimately leading to his capture and arrest.",
+  "categories": [
+    "1984 video games",
+    "Activision games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Atari 2600-only games",
+    "Atari 2600 games",
+    "Detective video games",
+    "North America-exclusive video games",
+    "Short description is different from Wikidata",
+    "Short description matches Wikidata",
+    "Single-player video games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "动视"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1983-09-19"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Atari 2600"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "action game"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 19,
+  "articleChars": 4457,
+  "articleTitle": "Private Eye (1984 video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Private_Eye_(1984_video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/38/PrivateEyeUSBoxShotAtari2600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-private-eye-q259486",
+  "collectedAt": "2026-12-16T08:05:50.847Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-private-eye-q259486.html",
+  "cite": "Rare Atlas. \"Private Eye.\" Entry Q259486, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/video-game-private-eye-q259486.html. Sources: Wikidata Q259486; Wikipedia, \"Private Eye (1984 video game)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q259486",
+      "url": "https://www.wikidata.org/wiki/Q259486",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Private Eye (1984 video game)",
+      "url": "https://en.wikipedia.org/wiki/Private_Eye_(1984_video_game)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

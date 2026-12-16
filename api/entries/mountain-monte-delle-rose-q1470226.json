@@ -1,0 +1,73 @@
+{
+  "id": "mountain/Q1470226",
+  "qid": "Q1470226",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Monte delle Rose",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Monte delle Rose is a mountain in the Monti Sicani, in Sicily, southern Italy. It has an elevation of 1,426 metres (4,678 ft).",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from May 2023",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Coordinates on Wikidata",
+    "Mountains of Sicily",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Sicily geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1436"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "37.6530°, 13.4178°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Monti Sicani"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 13,
+  "articleChars": 2689,
+  "articleTitle": "Monte delle Rose",
+  "wikipedia": "https://en.wikipedia.org/wiki/Monte_delle_Rose",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Monterosebivona1.jpg/330px-Monterosebivona1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-monte-delle-rose-q1470226",
+  "collectedAt": "2026-12-16T08:06:01.497Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-monte-delle-rose-q1470226.html",
+  "cite": "Rare Atlas. \"Monte delle Rose.\" Entry Q1470226, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/mountain-monte-delle-rose-q1470226.html. Sources: Wikidata Q1470226; Wikipedia, \"Monte delle Rose\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1470226",
+      "url": "https://www.wikidata.org/wiki/Q1470226",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Monte delle Rose",
+      "url": "https://en.wikipedia.org/wiki/Monte_delle_Rose",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

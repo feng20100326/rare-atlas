@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q152041",
+  "qid": "Q152041",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Mount Yahiko",
+  "titleZh": "彌彥山",
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Mount Yahiko  is a mountain located in Niigata Prefecture, Japan.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles containing Japanese-language text",
+    "Articles needing additional references from February 2024",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Mountains of Niigata Prefecture",
+    "Niigata Prefecture geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Japan"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nagaoka"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "634"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "37.7047°, 138.8089°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 10,
+  "articleChars": 1797,
+  "articleTitle": "Mount Yahiko",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mount_Yahiko",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mt.Yahiko_from_Sakae_PA.jpg/330px-Mt.Yahiko_from_Sakae_PA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-mount-yahiko-q152041",
+  "collectedAt": "2026-12-16T08:06:21.392Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-mount-yahiko-q152041.html",
+  "cite": "Rare Atlas. \"Mount Yahiko.\" Entry Q152041, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/mountain-mount-yahiko-q152041.html. Sources: Wikidata Q152041; Wikipedia, \"Mount Yahiko\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q152041",
+      "url": "https://www.wikidata.org/wiki/Q152041",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mount Yahiko",
+      "url": "https://en.wikipedia.org/wiki/Mount_Yahiko",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

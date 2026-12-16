@@ -1,0 +1,48 @@
+{
+  "id": "book/Q107040943",
+  "qid": "Q107040943",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Buffalo Declaration",
+  "titleZh": null,
+  "description": "Political manifesto in Alberta, Canada",
+  "descriptionZh": null,
+  "extract": "The Buffalo Declaration is a Canadian political manifesto published on February 20, 2020. The publication was written by four Albertan Conservative MPs: Michelle Rempel Garner, Blake Richards, Glen Motz and Arnold Viersen. They denounce the underappreciated place that Alberta holds within the Canadian confederation as well as the lack of consideration with regard to its policies, its economy and its culture. The authors declared that it was a \"final attempt to make [Alberta] an equal partner in Confederation,\" and the alternative will be that \"a referendum on Alberta’s independence is an inevitability.\"",
+  "categories": [
+    "2020 documents",
+    "Alberta separatism",
+    "Articles with short description",
+    "Conservatism in Canada",
+    "Politics of Alberta",
+    "Proposed autonomous regions",
+    "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 3,
+  "articleChars": 11140,
+  "articleTitle": "Buffalo Declaration",
+  "wikipedia": "https://en.wikipedia.org/wiki/Buffalo_Declaration",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e2/Buffalo_Declaration.png/330px-Buffalo_Declaration.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-buffalo-declaration-q107040943",
+  "collectedAt": "2026-12-16T08:05:16.009Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-buffalo-declaration-q107040943.html",
+  "cite": "Rare Atlas. \"Buffalo Declaration.\" Entry Q107040943, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/book-buffalo-declaration-q107040943.html. Sources: Wikidata Q107040943; Wikipedia, \"Buffalo Declaration\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q107040943",
+      "url": "https://www.wikidata.org/wiki/Q107040943",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Buffalo Declaration",
+      "url": "https://en.wikipedia.org/wiki/Buffalo_Declaration",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

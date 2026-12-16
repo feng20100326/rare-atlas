@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q1009418",
+  "qid": "Q1009418",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MT Bunga Kelana 3",
+  "titleZh": null,
+  "description": "ship built in 1998",
+  "descriptionZh": null,
+  "extract": "MT Bunga Kelana 3 is an Aframax tanker built in 1998, owned and operated by AET Tanker Holdings, a subsidiary of Malaysian International Shipping Corporation (MISC) to transport crude oil from Bintulu, Sarawak.",
+  "categories": [
+    "1998 ships",
+    "2010 in the environment",
+    "All articles with dead external links",
+    "Articles with dead external links from April 2023",
+    "IMO numbers",
+    "Maritime incidents in 2010",
+    "Oil spills in international waters",
+    "Oil tankers",
+    "Ship infoboxes without an image",
+    "Ships built by Hyundai Heavy Industries Group"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "HD Hyundai Heavy Industries"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 15,
+  "articleChars": 4929,
+  "articleTitle": "MT Bunga Kelana 3",
+  "wikipedia": "https://en.wikipedia.org/wiki/MT_Bunga_Kelana_3",
+  "thumbnail": null,
+  "slug": "ship-mt-bunga-kelana-3-q1009418",
+  "collectedAt": "2026-12-16T08:06:00.811Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mt-bunga-kelana-3-q1009418.html",
+  "cite": "Rare Atlas. \"MT Bunga Kelana 3.\" Entry Q1009418, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/ship-mt-bunga-kelana-3-q1009418.html. Sources: Wikidata Q1009418; Wikipedia, \"MT Bunga Kelana 3\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1009418",
+      "url": "https://www.wikidata.org/wiki/Q1009418",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MT Bunga Kelana 3",
+      "url": "https://en.wikipedia.org/wiki/MT_Bunga_Kelana_3",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

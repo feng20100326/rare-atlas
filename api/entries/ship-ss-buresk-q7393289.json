@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q7393289",
+  "qid": "Q7393289",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Buresk",
+  "titleZh": null,
+  "description": "British steamship",
+  "descriptionZh": null,
+  "extract": "SS Buresk was a 4,337-ton steamship built by Richardson, Duck and Company in Thornaby-on-Tees, Yorkshire, England for Burdick and Cook Ltd, London in 1914. The vessel was launched in March 1914 and completed in May 1914 before entering service. It was captured by the Imperial German Navy during World War I and used as a supply vessel for the light cruiser SMS Emden.",
+  "categories": [
+    "1914 ships",
+    "All Wikipedia articles written in British English",
+    "All articles needing coordinates",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Australia articles missing geocoordinate data",
+    "Maritime incidents in November 1914",
+    "Ship infoboxes without an image",
+    "Ships built on the River Tees",
+    "Shipwrecks of the Cocos (Keeling) Islands",
+    "Short description matches Wikidata",
+    "Use British English from December 2016"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Richardson, Duck and Company"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 30,
+  "articleChars": 4949,
+  "articleTitle": "SS Buresk (sunk 1914)",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Buresk_(sunk_1914)",
+  "thumbnail": null,
+  "slug": "ship-ss-buresk-q7393289",
+  "collectedAt": "2026-12-16T08:04:51.603Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-buresk-q7393289.html",
+  "cite": "Rare Atlas. \"SS Buresk.\" Entry Q7393289, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/ship-ss-buresk-q7393289.html. Sources: Wikidata Q7393289; Wikipedia, \"SS Buresk (sunk 1914)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7393289",
+      "url": "https://www.wikidata.org/wiki/Q7393289",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Buresk (sunk 1914)",
+      "url": "https://en.wikipedia.org/wiki/SS_Buresk_(sunk_1914)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

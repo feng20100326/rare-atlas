@@ -1,0 +1,60 @@
+{
+  "id": "organisation/Q29770",
+  "qid": "Q29770",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Dior Homme",
+  "titleZh": "迪奥男装",
+  "description": "menswear division of Christian Dior SA, the French clothing retailer",
+  "descriptionZh": null,
+  "extract": "Dior Homme is the menswear division of Christian Dior SA, the French clothing retailer. As of 2025, the artistic director of Dior Men is former Loewe director Jonathan Anderson.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from May 2015",
+    "Articles with short description",
+    "Clothing companies of France",
+    "Dior",
+    "Haute couture",
+    "High fashion brands",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "France"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 70,
+  "articleChars": 10830,
+  "articleTitle": "Dior Homme",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dior_Homme",
+  "thumbnail": null,
+  "slug": "organisation-dior-homme-q29770",
+  "collectedAt": "2026-12-16T08:06:14.410Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-dior-homme-q29770.html",
+  "cite": "Rare Atlas. \"Dior Homme.\" Entry Q29770, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/organisation-dior-homme-q29770.html. Sources: Wikidata Q29770; Wikipedia, \"Dior Homme\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q29770",
+      "url": "https://www.wikidata.org/wiki/Q29770",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dior Homme",
+      "url": "https://en.wikipedia.org/wiki/Dior_Homme",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

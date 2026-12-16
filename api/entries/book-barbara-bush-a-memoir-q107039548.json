@@ -1,0 +1,55 @@
+{
+  "id": "book/Q107039548",
+  "qid": "Q107039548",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Barbara Bush: A Memoir",
+  "titleZh": null,
+  "description": "memoir by First Lady of the US",
+  "descriptionZh": null,
+  "extract": "Barbara Bush: A Memoir is a 1994 memoir by Barbara Bush, the wife of U.S. President George H. W. Bush. It was published as a Lisa Drew book by Charles Scribner's Sons.",
+  "categories": [
+    "1990s memoirs",
+    "1994 English-language non-fiction books",
+    "1994 non-fiction books",
+    "American memoirs",
+    "Articles with short description",
+    "Books by Barbara Bush",
+    "Charles Scribner's Sons books",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Barbara Bush"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 11,
+  "articleChars": 2234,
+  "articleTitle": "Barbara Bush: A Memoir",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barbara_Bush:_A_Memoir",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/06/Barbara_Bush%2C_A_Memoir.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-barbara-bush-a-memoir-q107039548",
+  "collectedAt": "2026-12-16T08:05:22.339Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-barbara-bush-a-memoir-q107039548.html",
+  "cite": "Rare Atlas. \"Barbara Bush: A Memoir.\" Entry Q107039548, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/book-barbara-bush-a-memoir-q107039548.html. Sources: Wikidata Q107039548; Wikipedia, \"Barbara Bush: A Memoir\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q107039548",
+      "url": "https://www.wikidata.org/wiki/Q107039548",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barbara Bush: A Memoir",
+      "url": "https://en.wikipedia.org/wiki/Barbara_Bush:_A_Memoir",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "journal/Q877379",
+  "qid": "Q877379",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Sternenbote",
+  "titleZh": null,
+  "description": "monthly scientific journal on astronomy",
+  "descriptionZh": null,
+  "extract": "The Sternenbote is a monthly scientific journal on astronomy published by the Astronomisches Büro (Vienna). It was established in 1958, and contents include ephemerides of comets and other Solar System objects and observation reports. It is abstracted and indexed in the Astrophysics Data System.",
+  "categories": [
+    "Academic journals established in 1958",
+    "All stub articles",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Astronomy journal stubs",
+    "German-language journals",
+    "Monthly journals",
+    "Monthly journals (infobox)",
+    "Planetary science journals",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0039-1271"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Austria"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 12,
+  "articleChars": 1484,
+  "articleTitle": "Sternenbote",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sternenbote",
+  "thumbnail": null,
+  "slug": "journal-sternenbote-q877379",
+  "collectedAt": "2026-12-16T08:06:15.858Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-sternenbote-q877379.html",
+  "cite": "Rare Atlas. \"Sternenbote.\" Entry Q877379, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/journal-sternenbote-q877379.html. Sources: Wikidata Q877379; Wikipedia, \"Sternenbote\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q877379",
+      "url": "https://www.wikidata.org/wiki/Q877379",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sternenbote",
+      "url": "https://en.wikipedia.org/wiki/Sternenbote",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

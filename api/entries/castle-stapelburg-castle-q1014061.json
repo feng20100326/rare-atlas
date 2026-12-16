@@ -1,0 +1,60 @@
+{
+  "id": "castle/Q1014061",
+  "qid": "Q1014061",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Stapelburg Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Stapelburg is a ruined medieval castle built to guard the road on the northern edge of the Harz mountains at Stapelburg in the district of Harz in the German state of Saxony-Anhalt.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with German-language sources (de)",
+    "Castles in Saxony-Anhalt",
+    "Castles in the Harz",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nordharz"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 3999,
+  "articleTitle": "Stapelburg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stapelburg_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Stapelburg.jpg/330px-Stapelburg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-stapelburg-castle-q1014061",
+  "collectedAt": "2026-12-16T08:05:35.952Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-stapelburg-castle-q1014061.html",
+  "cite": "Rare Atlas. \"Stapelburg Castle.\" Entry Q1014061, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/castle-stapelburg-castle-q1014061.html. Sources: Wikidata Q1014061; Wikipedia, \"Stapelburg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014061",
+      "url": "https://www.wikidata.org/wiki/Q1014061",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Stapelburg Castle",
+      "url": "https://en.wikipedia.org/wiki/Stapelburg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "book/Q107121715",
+  "qid": "Q107121715",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Little Book of Cannabis",
+  "titleZh": null,
+  "description": "2018 nonfiction book",
+  "descriptionZh": null,
+  "extract": "The Little Book of Cannabis: How Marijuana Can Improve Your Life is a 2018 nonfiction book about cannabis by Canadian journalist Amanda Siebert, published by Greystone Books. It was the bestselling nonfiction book about cannabis in Canada as of early 2019. A Winnipeg Free Press review stated that the book \"avoid[s] being preachy\" and \"compassionately guides readers through ten areas where cannabis could have therapeutic benefits\".",
+  "categories": [
+    "2018 non-fiction books",
+    "Articles with short description",
+    "Canadian books about cannabis",
+    "Canadian non-fiction books",
+    "Greystone Books books",
+    "Non-fiction books about cannabis",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Amanda Siebert"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 4687,
+  "articleTitle": "The Little Book of Cannabis",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Little_Book_of_Cannabis",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/68/Little_Book_of_Cannabis_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-little-book-of-cannabis-q107121715",
+  "collectedAt": "2026-12-16T08:05:07.264Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-little-book-of-cannabis-q107121715.html",
+  "cite": "Rare Atlas. \"The Little Book of Cannabis.\" Entry Q107121715, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/book-the-little-book-of-cannabis-q107121715.html. Sources: Wikidata Q107121715; Wikipedia, \"The Little Book of Cannabis\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q107121715",
+      "url": "https://www.wikidata.org/wiki/Q107121715",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Little Book of Cannabis",
+      "url": "https://en.wikipedia.org/wiki/The_Little_Book_of_Cannabis",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

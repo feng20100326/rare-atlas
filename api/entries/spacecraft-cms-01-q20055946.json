@@ -1,0 +1,56 @@
+{
+  "id": "spacecraft/Q20055946",
+  "qid": "Q20055946",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "CMS-01",
+  "titleZh": null,
+  "description": "Indian communication satellite",
+  "descriptionZh": null,
+  "extract": "CMS-01 is a communication satellite designed and developed by the Indian Space Research Organisation (ISRO). This satellite is a replacement of the aging GSAT-12 at 83.0° E. This satellite was successfully launched by PSLV-C50 launch vehicle on 17 December 2020 at 10:11 UTC.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "CS1 Hindi-language sources (hi)",
+    "GSAT satellites",
+    "Short description matches Wikidata",
+    "Spacecraft launched by India in 2020",
+    "Spacecraft launched in 2020",
+    "Use British English from December 2020",
+    "Use dmy dates from December 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 270,
+  "articleChars": 6036,
+  "articleTitle": "CMS-01",
+  "wikipedia": "https://en.wikipedia.org/wiki/CMS-01",
+  "thumbnail": null,
+  "slug": "spacecraft-cms-01-q20055946",
+  "collectedAt": "2026-12-16T08:05:40.996Z",
+  "day": "2026-12-16",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-cms-01-q20055946.html",
+  "cite": "Rare Atlas. \"CMS-01.\" Entry Q20055946, published 2026-12-16. https://feng20100326.github.io/rare-atlas/entries/spacecraft-cms-01-q20055946.html. Sources: Wikidata Q20055946; Wikipedia, \"CMS-01\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q20055946",
+      "url": "https://www.wikidata.org/wiki/Q20055946",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CMS-01",
+      "url": "https://en.wikipedia.org/wiki/CMS-01",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
