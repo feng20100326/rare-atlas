@@ -1,0 +1,66 @@
+{
+  "id": "protected-area/Q283855",
+  "qid": "Q283855",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Praslin National Park",
+  "titleZh": null,
+  "description": "national park",
+  "descriptionZh": null,
+  "extract": "The Praslin National Park and surrounding areas Important Bird Area lies in the southern part of the island of Praslin in the Seychelles archipelago of the western Indian Ocean.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Important Bird Areas of Seychelles",
+    "National parks of Seychelles",
+    "Pages using gadget WikiMiniAtlas",
+    "Praslin, Seychelles",
+    "Seychelles geography stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Seychelles"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Baie Sainte Anne"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-4.3333°, 55.7333°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 12,
+  "articleChars": 2340,
+  "articleTitle": "Praslin National Park and surrounding areas Important Bird Area",
+  "wikipedia": "https://en.wikipedia.org/wiki/Praslin_National_Park_and_surrounding_areas_Important_Bird_Area",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Praslin_Vall%C3%A9e_de_Mai_asv2024-10_img19.jpg/330px-Praslin_Vall%C3%A9e_de_Mai_asv2024-10_img19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-praslin-national-park-q283855",
+  "collectedAt": "2026-12-17T08:07:29.019Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-praslin-national-park-q283855.html",
+  "cite": "Rare Atlas. \"Praslin National Park.\" Entry Q283855, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/protected-area-praslin-national-park-q283855.html. Sources: Wikidata Q283855; Wikipedia, \"Praslin National Park and surrounding areas Important Bird Area\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q283855",
+      "url": "https://www.wikidata.org/wiki/Q283855",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Praslin National Park and surrounding areas Important Bird Area",
+      "url": "https://en.wikipedia.org/wiki/Praslin_National_Park_and_surrounding_areas_Important_Bird_Area",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

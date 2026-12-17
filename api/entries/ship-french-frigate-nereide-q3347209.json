@@ -1,0 +1,63 @@
+{
+  "id": "ship/Q3347209",
+  "qid": "Q3347209",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French frigate Néréide",
+  "titleZh": null,
+  "description": "French navy frigate",
+  "descriptionZh": null,
+  "extract": "Néréide was a Sibylle-class, 32-gun, copper-hulled frigate of the French Navy. On 22 December 1797 HMS Phoebe captured her and she was taken into British service as HMS Nereide. The French recaptured her at the Battle of Grand Port, only to lose her again when the British captured Isle de France in 1810. She was in such a poor condition that the British laid her up before selling her to be broken up in 1816.",
+  "categories": [
+    "1779 ships",
+    "Age of Sail frigates of France",
+    "Articles with short description",
+    "CS1: long volume value",
+    "Captured ships",
+    "Commons category link is on Wikidata",
+    "Ships built in Saint-Malo",
+    "Short description matches Wikidata",
+    "Sibylle-class frigates",
+    "Webarchive template wayback links",
+    "Wikipedia articles incorporating a citation from the RNB (1823) with Wikisource reference"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1779-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 70,
+  "articleChars": 15556,
+  "articleTitle": "French frigate Néréide (1779)",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_frigate_N%C3%A9r%C3%A9ide_(1779)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Capture_of_La_Nereide_Decr_21st._1797_%28cropped%29.jpg/330px-Capture_of_La_Nereide_Decr_21st._1797_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-french-frigate-nereide-q3347209",
+  "collectedAt": "2026-12-17T08:06:45.892Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-nereide-q3347209.html",
+  "cite": "Rare Atlas. \"French frigate Néréide.\" Entry Q3347209, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/ship-french-frigate-nereide-q3347209.html. Sources: Wikidata Q3347209; Wikipedia, \"French frigate Néréide (1779)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3347209",
+      "url": "https://www.wikidata.org/wiki/Q3347209",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French frigate Néréide (1779)",
+      "url": "https://en.wikipedia.org/wiki/French_frigate_N%C3%A9r%C3%A9ide_(1779)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "instrument/Q3623050",
+  "qid": "Q3623050",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Sakara drum",
+  "titleZh": "萨卡拉鼓",
+  "description": "type of drum in Nigeria",
+  "descriptionZh": null,
+  "extract": "The Sakara drum is a shallow membranophone with a circular body made of baked clay. It is one of the four major families of Yoruba drums of Nigeria, alongside the Dundun/Gangan, the Batá drum, and the Gbedu drum. The Sakara is also crafted and used by the Hausa people of northern Nigeria.",
+  "categories": [
+    "Hand drums",
+    "Hausa musical instruments",
+    "Nigerian musical instruments",
+    "Yoruba musical instruments"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "drum"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "percussion instrument"
+    },
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Yoruba people"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Nigeria"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 56,
+  "articleChars": 4923,
+  "articleTitle": "Sakara drum",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sakara_drum",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%C3%8Cl%C3%B9_Sakara_%2822454758987%29.jpg/330px-%C3%8Cl%C3%B9_Sakara_%2822454758987%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-sakara-drum-q3623050",
+  "collectedAt": "2026-12-17T08:07:46.266Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-sakara-drum-q3623050.html",
+  "cite": "Rare Atlas. \"Sakara drum.\" Entry Q3623050, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/instrument-sakara-drum-q3623050.html. Sources: Wikidata Q3623050; Wikipedia, \"Sakara drum\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3623050",
+      "url": "https://www.wikidata.org/wiki/Q3623050",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sakara drum",
+      "url": "https://en.wikipedia.org/wiki/Sakara_drum",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

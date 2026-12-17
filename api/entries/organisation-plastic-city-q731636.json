@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q731636",
+  "qid": "Q731636",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Plastic City",
+  "titleZh": null,
+  "description": "German record label located in Mannheim",
+  "descriptionZh": null,
+  "extract": "Plastic City is a German record label located in Mannheim, founded in 1993. It has issued releases from various artists and DJs in tech house, including The Timewriter and Terry Lee Brown Junior, Marshall Jefferson, AWeX, Steve Poindexter, Kriss Dior aka Bassface Sascha, David Alvarado, Andry Nalin, Alexi Delano and G-Pal. Until 2003 the label was owned by UCMG. For a short time Holophon adopted the label, and since 2004 Plastic City has belonged to Daredo. Between 1995 and 2002 Plastic City was also located in London and New York City with several individual single releases and its own repertoire (tribe) of artists. As a consequence of the September 11th terror attacks in 2001 and the fact that the New York location was in the neighbourhood of Ground Zero, label activities were stopped. At the time, Plastic City UK didn’t release any new albums either for a short period. Many artists from both sister labels affected at that time are now releasing directly on the mother label in Germany.",
+  "categories": [
+    "All articles lacking reliable references",
+    "Articles lacking reliable references from February 2017",
+    "Articles with short description",
+    "Companies based in Mannheim",
+    "German record labels",
+    "Record labels established in 1993",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1993-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 8,
+  "articleChars": 3464,
+  "articleTitle": "Plastic City",
+  "wikipedia": "https://en.wikipedia.org/wiki/Plastic_City",
+  "thumbnail": null,
+  "slug": "organisation-plastic-city-q731636",
+  "collectedAt": "2026-12-17T08:03:55.847Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-plastic-city-q731636.html",
+  "cite": "Rare Atlas. \"Plastic City.\" Entry Q731636, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/organisation-plastic-city-q731636.html. Sources: Wikidata Q731636; Wikipedia, \"Plastic City\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q731636",
+      "url": "https://www.wikidata.org/wiki/Q731636",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Plastic City",
+      "url": "https://en.wikipedia.org/wiki/Plastic_City",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

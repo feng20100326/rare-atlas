@@ -1,0 +1,73 @@
+{
+  "id": "journal/Q59752",
+  "qid": "Q59752",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Developmental Dynamics",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": "英语期刊",
+  "extract": "Developmental Dynamics is a peer-reviewed scientific journal of developmental biology that was established in 1901 as the American Journal of Anatomy. It obtained its current name in 1992 and is one of three official journals of the American Association of Anatomists. The journal is published monthly by John Wiley & Sons.",
+  "categories": [
+    "Academic journals associated with learned and professional societies",
+    "Academic journals established in 1901",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "Delayed open access journals (infobox)",
+    "Developmental biology journals",
+    "English-language journals",
+    "Monthly journals",
+    "Monthly journals (infobox)",
+    "Short description is different from Wikidata",
+    "Wiley (publisher) academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "American Association for Anatomy"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1097-0177"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 39,
+  "articleChars": 3589,
+  "articleTitle": "Developmental Dynamics",
+  "wikipedia": "https://en.wikipedia.org/wiki/Developmental_Dynamics",
+  "thumbnail": null,
+  "slug": "journal-developmental-dynamics-q59752",
+  "collectedAt": "2026-12-17T08:06:51.489Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-developmental-dynamics-q59752.html",
+  "cite": "Rare Atlas. \"Developmental Dynamics.\" Entry Q59752, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/journal-developmental-dynamics-q59752.html. Sources: Wikidata Q59752; Wikipedia, \"Developmental Dynamics\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q59752",
+      "url": "https://www.wikidata.org/wiki/Q59752",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Developmental Dynamics",
+      "url": "https://en.wikipedia.org/wiki/Developmental_Dynamics",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

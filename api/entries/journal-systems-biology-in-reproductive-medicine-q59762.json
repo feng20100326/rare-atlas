@@ -1,0 +1,73 @@
+{
+  "id": "journal/Q59762",
+  "qid": "Q59762",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Systems Biology in Reproductive Medicine",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "Systems Biology in Reproductive Medicine is a peer-reviewed medical journal that covers the use of systems approaches including genomic, cellular, proteomic, metabolomic, bioinformatic, molecular, and biochemical, to address fundamental questions in reproductive biology, reproductive medicine, and translational research. The journal publishes research involving human and animal gametes, stem cells, developmental biology, toxicology, and clinical care in reproductive medicine. The editor-in-chief is S. A. Krawetz. According to the Journal Citation Reports, the journal has a 2024 impact factor of 2.2.",
+  "categories": [
+    "Academic journals established in 1978",
+    "Articles with outdated impact factors from 2024",
+    "Articles with short description",
+    "Bioinformatics and computational biology journals",
+    "Continuous journals",
+    "Continuous journals (infobox)",
+    "English-language journals",
+    "Obstetrics and gynaecology journals",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata",
+    "Taylor & Francis academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Q680946"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1939-6368"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 19,
+  "articleChars": 1970,
+  "articleTitle": "Systems Biology in Reproductive Medicine",
+  "wikipedia": "https://en.wikipedia.org/wiki/Systems_Biology_in_Reproductive_Medicine",
+  "thumbnail": null,
+  "slug": "journal-systems-biology-in-reproductive-medicine-q59762",
+  "collectedAt": "2026-12-17T08:07:01.321Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-systems-biology-in-reproductive-medicine-q59762.html",
+  "cite": "Rare Atlas. \"Systems Biology in Reproductive Medicine.\" Entry Q59762, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/journal-systems-biology-in-reproductive-medicine-q59762.html. Sources: Wikidata Q59762; Wikipedia, \"Systems Biology in Reproductive Medicine\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q59762",
+      "url": "https://www.wikidata.org/wiki/Q59762",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Systems Biology in Reproductive Medicine",
+      "url": "https://en.wikipedia.org/wiki/Systems_Biology_in_Reproductive_Medicine",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "film/Q24618",
+  "qid": "Q24618",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Jaded",
+  "titleZh": "激情的控訴",
+  "description": "1998 film by Caryn Krooth",
+  "descriptionZh": null,
+  "extract": "Jaded is a 1997 American drama film directed by Caryn Krooth, and co-written with Wendy Olinger. It stars Carla Gugino, Rya Kihlstedt, Christopher McDonald, and Anna Thomson.",
+  "categories": [
+    "1990s courtroom films",
+    "1997 American films",
+    "1997 English-language films",
+    "1997 LGBTQ-related films",
+    "1997 films",
+    "1997 independent films",
+    "American courtroom films",
+    "American independent films",
+    "American lesbian-related films",
+    "Articles with short description",
+    "English-language independent films",
+    "Films about rape"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Caryn Krooth"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1997-05-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Aida Turturro"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "91"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 33,
+  "articleChars": 14251,
+  "articleTitle": "Jaded (film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jaded_(film)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/0c/Jaded_film.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-jaded-q24618",
+  "collectedAt": "2026-12-17T08:07:38.903Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-jaded-q24618.html",
+  "cite": "Rare Atlas. \"Jaded.\" Entry Q24618, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/film-jaded-q24618.html. Sources: Wikidata Q24618; Wikipedia, \"Jaded (film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q24618",
+      "url": "https://www.wikidata.org/wiki/Q24618",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jaded (film)",
+      "url": "https://en.wikipedia.org/wiki/Jaded_(film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

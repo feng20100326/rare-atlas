@@ -1,0 +1,79 @@
+{
+  "id": "person/Q18508415",
+  "qid": "Q18508415",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "John Woodhouse Audubon",
+  "titleZh": null,
+  "description": "American painter, draftsman and illustrator (1812–1862)",
+  "descriptionZh": null,
+  "extract": "John Woodhouse Audubon was an American painter who was the second son of the ornithologist and painter John James Audubon. Like his father, he was primarily a painter of wildlife, but he also did some portraits and genre scenes of the westward migration.",
+  "categories": [
+    "1812 births",
+    "1862 deaths",
+    "19th-century American illustrators",
+    "19th-century American male painters",
+    "19th-century American naturalists",
+    "19th-century American painters",
+    "American painters of animals",
+    "American watercolorists",
+    "Articles with short description",
+    "Audubon family",
+    "Commons category link is on Wikidata",
+    "Painters from Kentucky"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1812-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Henderson"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "naturalist"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "New York City"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 20,
+  "articleChars": 5242,
+  "articleTitle": "John Woodhouse Audubon",
+  "wikipedia": "https://en.wikipedia.org/wiki/John_Woodhouse_Audubon",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/John_Woodhouse_Audubon.jpg/330px-John_Woodhouse_Audubon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-john-woodhouse-audubon-q18508415",
+  "collectedAt": "2026-12-17T08:08:09.102Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-john-woodhouse-audubon-q18508415.html",
+  "cite": "Rare Atlas. \"John Woodhouse Audubon.\" Entry Q18508415, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/person-john-woodhouse-audubon-q18508415.html. Sources: Wikidata Q18508415; Wikipedia, \"John Woodhouse Audubon\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q18508415",
+      "url": "https://www.wikidata.org/wiki/Q18508415",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "John Woodhouse Audubon",
+      "url": "https://en.wikipedia.org/wiki/John_Woodhouse_Audubon",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

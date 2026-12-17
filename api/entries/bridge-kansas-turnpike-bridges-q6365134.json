@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q6365134",
+  "qid": "Q6365134",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Kansas Turnpike Bridges",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Kansas Turnpike Bridges are a pair of multi-beam girder bridge that carry the Kansas Turnpike and Interstate 70 over the Kansas River at Lawrence, Kansas.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles with short description",
+    "Articles with unsourced statements from May 2024",
+    "Bridges on the Interstate Highway System",
+    "Bridges over the Kansas River",
+    "Coordinates on Wikidata",
+    "Girder bridges in the United States",
+    "Interstate 70",
+    "Kansas building and structure stubs",
+    "Kansas transportation stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kansas"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "38.9920°, -95.2393°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 4438,
+  "articleTitle": "Kansas Turnpike Bridges",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kansas_Turnpike_Bridges",
+  "thumbnail": null,
+  "slug": "bridge-kansas-turnpike-bridges-q6365134",
+  "collectedAt": "2026-12-17T08:05:06.776Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-kansas-turnpike-bridges-q6365134.html",
+  "cite": "Rare Atlas. \"Kansas Turnpike Bridges.\" Entry Q6365134, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/bridge-kansas-turnpike-bridges-q6365134.html. Sources: Wikidata Q6365134; Wikipedia, \"Kansas Turnpike Bridges\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6365134",
+      "url": "https://www.wikidata.org/wiki/Q6365134",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kansas Turnpike Bridges",
+      "url": "https://en.wikipedia.org/wiki/Kansas_Turnpike_Bridges",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

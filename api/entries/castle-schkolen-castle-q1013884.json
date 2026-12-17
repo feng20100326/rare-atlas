@@ -1,0 +1,65 @@
+{
+  "id": "castle/Q1013884",
+  "qid": "Q1013884",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Schkölen Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Schkölen Castle is a partially preserved water castle stand at a height of 210 metres above sea level (NN) in the centre of the town of Schkölen in the county of Saale-Holzland-Kreis in the German state of Thuringia. Until 1977 the ruins of the water castle lay almost forgotten and overgrown with briars in the middle of the little town.",
+  "categories": [
+    "Articles containing German-language text",
+    "CS1 German-language sources (de)",
+    "Castles in Thuringia",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Saale-Holzland-Kreis"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Schkölen"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "0900-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 2689,
+  "articleTitle": "Schkölen Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Schk%C3%B6len_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wasserburg_Schk%C3%B6len2.JPG/330px-Wasserburg_Schk%C3%B6len2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-schkolen-castle-q1013884",
+  "collectedAt": "2026-12-17T08:05:41.615Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-schkolen-castle-q1013884.html",
+  "cite": "Rare Atlas. \"Schkölen Castle.\" Entry Q1013884, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/castle-schkolen-castle-q1013884.html. Sources: Wikidata Q1013884; Wikipedia, \"Schkölen Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013884",
+      "url": "https://www.wikidata.org/wiki/Q1013884",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Schkölen Castle",
+      "url": "https://en.wikipedia.org/wiki/Schk%C3%B6len_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

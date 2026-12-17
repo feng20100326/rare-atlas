@@ -1,0 +1,69 @@
+{
+  "id": "church/Q1254586",
+  "qid": "Q1254586",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St. Georg, Aplerbeck",
+  "titleZh": null,
+  "description": "Protestant Romanesque church",
+  "descriptionZh": null,
+  "extract": "St. Georg is a church and Protestant parish in Aplerbeck, now part of Dortmund, North Rhine-Westphalia, Germany. It is a Romanesque cross basilica (Kreuzbasilika) from the 12th century. The only building in Dortmund of its kind, it is a listed monument.",
+  "categories": [
+    "8th-century churches in Germany",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protestant churches in Dortmund",
+    "Romanesque architecture in Germany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dortmund"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 19,
+  "articleChars": 5452,
+  "articleTitle": "St. Georg, Aplerbeck",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Georg,_Aplerbeck",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Aplerbeck_Kirche_St_Georg.jpg/330px-Aplerbeck_Kirche_St_Georg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-georg-aplerbeck-q1254586",
+  "collectedAt": "2026-12-17T08:07:27.625Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-georg-aplerbeck-q1254586.html",
+  "cite": "Rare Atlas. \"St. Georg, Aplerbeck.\" Entry Q1254586, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/church-st-georg-aplerbeck-q1254586.html. Sources: Wikidata Q1254586; Wikipedia, \"St. Georg, Aplerbeck\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1254586",
+      "url": "https://www.wikidata.org/wiki/Q1254586",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Georg, Aplerbeck",
+      "url": "https://en.wikipedia.org/wiki/St._Georg,_Aplerbeck",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

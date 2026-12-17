@@ -1,0 +1,56 @@
+{
+  "id": "newspaper/Q492439",
+  "qid": "Q492439",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Jeju Ilbo",
+  "titleZh": "济州日报",
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Jeju Ilbo is a Korean-language daily regional newspaper for Jeju Province, South Korea. It is Jeju's oldest active newspaper.",
+  "categories": [
+    "1945 establishments in Korea",
+    "Articles containing Japanese-language text",
+    "Articles containing Korean-language text",
+    "Articles with short description",
+    "CS1 Korean-language sources (ko)",
+    "Culture of Jeju Province",
+    "Korean-language newspapers",
+    "Newspapers established in 1945",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Korean"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 65,
+  "articleChars": 4185,
+  "articleTitle": "Jeju Ilbo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jeju_Ilbo",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%EC%A0%9C%EC%A3%BC%EC%9D%BC%EB%B3%B4_1964.jpg/330px-%EC%A0%9C%EC%A3%BC%EC%9D%BC%EB%B3%B4_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-jeju-ilbo-q492439",
+  "collectedAt": "2026-12-17T08:07:15.872Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-jeju-ilbo-q492439.html",
+  "cite": "Rare Atlas. \"Jeju Ilbo.\" Entry Q492439, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/newspaper-jeju-ilbo-q492439.html. Sources: Wikidata Q492439; Wikipedia, \"Jeju Ilbo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q492439",
+      "url": "https://www.wikidata.org/wiki/Q492439",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jeju Ilbo",
+      "url": "https://en.wikipedia.org/wiki/Jeju_Ilbo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

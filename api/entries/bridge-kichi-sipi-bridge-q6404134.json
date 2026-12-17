@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q6404134",
+  "qid": "Q6404134",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Kichi Sipi Bridge",
+  "titleZh": null,
+  "description": "bridge in Canada",
+  "descriptionZh": null,
+  "extract": "The Kichi Sipi Bridge is a 260-metre (850 ft) long, four-span bridge that crosses a deep channel of the Nelson River south of Cross Lake in Manitoba, providing the only all-weather road link between north-eastern Manitoba and the rest of Canada.",
+  "categories": [
+    "2002 establishments in Manitoba",
+    "All articles with dead external links",
+    "Articles with dead external links from February 2020",
+    "Articles with dead external links from June 2025",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Bridges completed in 2002",
+    "Buildings and structures in Northern Region, Manitoba",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Manitoba"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.5611°, -97.7445°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 8,
+  "articleChars": 8668,
+  "articleTitle": "Kichi Sipi Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kichi_Sipi_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Kichi_Sipi_Bridge.JPG/330px-Kichi_Sipi_Bridge.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-kichi-sipi-bridge-q6404134",
+  "collectedAt": "2026-12-17T08:04:21.669Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-kichi-sipi-bridge-q6404134.html",
+  "cite": "Rare Atlas. \"Kichi Sipi Bridge.\" Entry Q6404134, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/bridge-kichi-sipi-bridge-q6404134.html. Sources: Wikidata Q6404134; Wikipedia, \"Kichi Sipi Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6404134",
+      "url": "https://www.wikidata.org/wiki/Q6404134",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kichi Sipi Bridge",
+      "url": "https://en.wikipedia.org/wiki/Kichi_Sipi_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

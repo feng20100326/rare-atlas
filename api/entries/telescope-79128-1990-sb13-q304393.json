@@ -1,0 +1,65 @@
+{
+  "id": "telescope/Q304393",
+  "qid": "Q304393",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "(79128) 1990 SB13",
+  "titleZh": "小行星79128",
+  "description": "minor planet",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1990",
+    "Background asteroids",
+    "Discoveries by Henri Debehogne",
+    "Minor planet object redirects (numbered)",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Henri Debehogne"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "La Silla Observatory"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 6,
+  "articleChars": 249,
+  "articleTitle": "(79128) 1990 SB13",
+  "wikipedia": "https://en.wikipedia.org/wiki/(79128)_1990_SB13",
+  "thumbnail": null,
+  "slug": "telescope-79128-1990-sb13-q304393",
+  "collectedAt": "2026-12-17T08:07:49.635Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-79128-1990-sb13-q304393.html",
+  "cite": "Rare Atlas. \"(79128) 1990 SB13.\" Entry Q304393, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/telescope-79128-1990-sb13-q304393.html. Sources: Wikidata Q304393; Wikipedia, \"(79128) 1990 SB13\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q304393",
+      "url": "https://www.wikidata.org/wiki/Q304393",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "(79128) 1990 SB13",
+      "url": "https://en.wikipedia.org/wiki/(79128)_1990_SB13",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

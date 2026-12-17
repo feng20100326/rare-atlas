@@ -1,0 +1,55 @@
+{
+  "id": "newspaper/Q202814",
+  "qid": "Q202814",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "The Public Advertiser",
+  "titleZh": null,
+  "description": "periodical literature",
+  "descriptionZh": null,
+  "extract": "\n\nThe Public Advertiser was a London newspaper in the 18th century.",
+  "categories": [
+    "18th century in London",
+    "All stub articles",
+    "Articles incorporating Cite DNB template",
+    "CS1 maint: publisher location",
+    "Letters of Junius",
+    "London newspapers",
+    "Newspapers published in England stubs",
+    "Use dmy dates from August 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 117,
+  "articleChars": 2200,
+  "articleTitle": "Public Advertiser",
+  "wikipedia": "https://en.wikipedia.org/wiki/Public_Advertiser",
+  "thumbnail": null,
+  "slug": "newspaper-the-public-advertiser-q202814",
+  "collectedAt": "2026-12-17T08:07:37.496Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-the-public-advertiser-q202814.html",
+  "cite": "Rare Atlas. \"The Public Advertiser.\" Entry Q202814, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/newspaper-the-public-advertiser-q202814.html. Sources: Wikidata Q202814; Wikipedia, \"Public Advertiser\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q202814",
+      "url": "https://www.wikidata.org/wiki/Q202814",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Public Advertiser",
+      "url": "https://en.wikipedia.org/wiki/Public_Advertiser",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

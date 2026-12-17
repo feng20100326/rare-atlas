@@ -1,0 +1,59 @@
+{
+  "id": "book/Q114152956",
+  "qid": "Q114152956",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Red at the Bone",
+  "titleZh": null,
+  "description": "bildungsroman by Jacqueline Woodson",
+  "descriptionZh": null,
+  "extract": "Red at the Bone is a coming-of-age novel by American writer Jacqueline Woodson originally published by Riverhead Books in 2019.",
+  "categories": [
+    "2019 American novels",
+    "2019 English-language novels",
+    "African-American lesbian literature",
+    "African-American novels",
+    "American bildungsromans",
+    "American historical novels",
+    "American lesbian-related novels",
+    "Articles with short description",
+    "English-language non-fiction books",
+    "Incomplete lists from November 2024",
+    "Novels about anti-black racism in the United States",
+    "Novels about families"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Jacqueline Woodson"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 10,
+  "articleChars": 11781,
+  "articleTitle": "Red at the Bone",
+  "wikipedia": "https://en.wikipedia.org/wiki/Red_at_the_Bone",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/23/Red_at_the_Bone_by_Jaqueline_Woodson.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-red-at-the-bone-q114152956",
+  "collectedAt": "2026-12-17T08:03:09.385Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-red-at-the-bone-q114152956.html",
+  "cite": "Rare Atlas. \"Red at the Bone.\" Entry Q114152956, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/book-red-at-the-bone-q114152956.html. Sources: Wikidata Q114152956; Wikipedia, \"Red at the Bone\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q114152956",
+      "url": "https://www.wikidata.org/wiki/Q114152956",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Red at the Bone",
+      "url": "https://en.wikipedia.org/wiki/Red_at_the_Bone",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

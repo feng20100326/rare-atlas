@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1277201",
+  "qid": "Q1277201",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Earl of Abergavenny",
+  "titleZh": null,
+  "description": "1796 British East India Company ship",
+  "descriptionZh": null,
+  "extract": "Earl of Abergavenny was an East Indiaman launched in 1796 that was wrecked in Weymouth Bay, England in 1805. She was one of the largest East Indiamen ever built. John Wordsworth was her captain during her last two successful voyages to China. He was also her captain on her fifth voyage and lost his life when she wrecked. Earl of Abergavenny was built in Northfleet, Kent to carry cargo for the British East India Company (EIC). In 1804 she was one of the vessels at the Battle of Pulo Aura, though she did not participate in the action. She sank, with great loss of life, within days of leaving Portsmouth on the outward leg of her fifth voyage.",
+  "categories": [
+    "1796 ships",
+    "18th-century sailing vessels",
+    "Age of Sail merchant ships",
+    "All Wikipedia articles written in British English",
+    "All articles needing coordinates",
+    "Archaeology of shipwrecks",
+    "Articles missing coordinates with coordinates on Wikidata",
+    "Articles with short description",
+    "Atlantic Ocean articles missing geocoordinate data",
+    "CS1 maint: location missing publisher",
+    "Commons category link is on Wikidata",
+    "Disasters in Dorset"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1796-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 80,
+  "articleChars": 14262,
+  "articleTitle": "Earl of Abergavenny (1796 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Earl_of_Abergavenny_(1796_ship)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_%27Earl_of_Abergavenny%27_East_Indiaman%2C_off_Southsea.jpg/330px-The_%27Earl_of_Abergavenny%27_East_Indiaman%2C_off_Southsea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-earl-of-abergavenny-q1277201",
+  "collectedAt": "2026-12-17T08:06:50.093Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-earl-of-abergavenny-q1277201.html",
+  "cite": "Rare Atlas. \"Earl of Abergavenny.\" Entry Q1277201, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/ship-earl-of-abergavenny-q1277201.html. Sources: Wikidata Q1277201; Wikipedia, \"Earl of Abergavenny (1796 ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1277201",
+      "url": "https://www.wikidata.org/wiki/Q1277201",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Earl of Abergavenny (1796 ship)",
+      "url": "https://en.wikipedia.org/wiki/Earl_of_Abergavenny_(1796_ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "building/Q2391858",
+  "qid": "Q2391858",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Sint-Lodewijkscollege",
+  "titleZh": null,
+  "description": "catholic high school in Lokeren, Belgium",
+  "descriptionZh": null,
+  "extract": "The Sint-Lodewijkscollege is a Catholic high school in the centre of Lokeren, Belgium.",
+  "categories": [
+    "1850 establishments in Belgium",
+    "Catholic schools in Belgium",
+    "Coordinates on Wikidata",
+    "Educational institutions established in 1850",
+    "Houses completed in 1714",
+    "Lokeren",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Belgium"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 12,
+  "articleChars": 2161,
+  "articleTitle": "Sint-Lodewijkscollege (Lokeren)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sint-Lodewijkscollege_(Lokeren)",
+  "thumbnail": null,
+  "slug": "building-sint-lodewijkscollege-q2391858",
+  "collectedAt": "2026-12-17T08:05:23.442Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-sint-lodewijkscollege-q2391858.html",
+  "cite": "Rare Atlas. \"Sint-Lodewijkscollege.\" Entry Q2391858, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/building-sint-lodewijkscollege-q2391858.html. Sources: Wikidata Q2391858; Wikipedia, \"Sint-Lodewijkscollege (Lokeren)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2391858",
+      "url": "https://www.wikidata.org/wiki/Q2391858",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sint-Lodewijkscollege (Lokeren)",
+      "url": "https://en.wikipedia.org/wiki/Sint-Lodewijkscollege_(Lokeren)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

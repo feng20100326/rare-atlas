@@ -1,0 +1,69 @@
+{
+  "id": "village/Q3982",
+  "qid": "Q3982",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Strathdon",
+  "titleZh": "斯特拉斯登",
+  "description": "area in Aberdeenshire, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "Strathdon is an area in Aberdeenshire, Scotland. It is situated in the strath of the River Don, 45 miles west of Aberdeen in the Highlands. The main village in the strath is Bellabeg, although it was originally called Invernochty due to its location at the confluence of the River Don and the Water of Nochty. Bellabeg has many of the local community's main facilities.",
+  "categories": [
+    "Aberdeenshire geography stubs",
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Use British English from March 2025",
+    "Use dmy dates from April 2022",
+    "Villages in Aberdeenshire"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Aberdeenshire"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "57.1996°, -3.0757°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 277,
+  "articleChars": 2432,
+  "articleTitle": "Strathdon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Strathdon",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Approach_to_Strathdon_-_geograph.org.uk_-_879996.jpg/330px-Approach_to_Strathdon_-_geograph.org.uk_-_879996.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-strathdon-q3982",
+  "collectedAt": "2026-12-17T08:08:17.165Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-strathdon-q3982.html",
+  "cite": "Rare Atlas. \"Strathdon.\" Entry Q3982, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/village-strathdon-q3982.html. Sources: Wikidata Q3982; Wikipedia, \"Strathdon\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3982",
+      "url": "https://www.wikidata.org/wiki/Q3982",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Strathdon",
+      "url": "https://en.wikipedia.org/wiki/Strathdon",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

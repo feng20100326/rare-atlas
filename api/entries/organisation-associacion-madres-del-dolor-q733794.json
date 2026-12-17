@@ -1,0 +1,58 @@
+{
+  "id": "organisation/Q733794",
+  "qid": "Q733794",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Associación Madres del Dolor",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Asociación Madres del Dolor was founded by a group of Argentine women who lost their children due to violent acts. Since 2004, they have been advocates of a civil organization which is located in the city of Buenos Aires, Argentina.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from January 2025",
+    "Human rights organisations based in Argentina",
+    "Official website different in Wikidata and Wikipedia",
+    "Organizations established in 2004",
+    "Women's organisations based in Argentina"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2004-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Buenos Aires"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 8181,
+  "articleTitle": "Asociación Madres del Dolor",
+  "wikipedia": "https://en.wikipedia.org/wiki/Asociaci%C3%B3n_Madres_del_Dolor",
+  "thumbnail": null,
+  "slug": "organisation-associacion-madres-del-dolor-q733794",
+  "collectedAt": "2026-12-17T08:07:54.195Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-associacion-madres-del-dolor-q733794.html",
+  "cite": "Rare Atlas. \"Associación Madres del Dolor.\" Entry Q733794, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/organisation-associacion-madres-del-dolor-q733794.html. Sources: Wikidata Q733794; Wikipedia, \"Asociación Madres del Dolor\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q733794",
+      "url": "https://www.wikidata.org/wiki/Q733794",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Asociación Madres del Dolor",
+      "url": "https://en.wikipedia.org/wiki/Asociaci%C3%B3n_Madres_del_Dolor",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

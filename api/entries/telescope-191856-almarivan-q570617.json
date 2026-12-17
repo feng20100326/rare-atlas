@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q570617",
+  "qid": "Q570617",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "191856 Almáriván",
+  "titleZh": "小行星191856",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 2004",
+    "Discoveries by Krisztián Sárneczky",
+    "Merxia asteroids",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Krisztián Sárneczky"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Piszkéstető Station"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 11,
+  "articleChars": 285,
+  "articleTitle": "191856 Almáriván",
+  "wikipedia": "https://en.wikipedia.org/wiki/191856_Alm%C3%A1riv%C3%A1n",
+  "thumbnail": null,
+  "slug": "telescope-191856-almarivan-q570617",
+  "collectedAt": "2026-12-17T08:07:44.859Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-191856-almarivan-q570617.html",
+  "cite": "Rare Atlas. \"191856 Almáriván.\" Entry Q570617, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/telescope-191856-almarivan-q570617.html. Sources: Wikidata Q570617; Wikipedia, \"191856 Almáriván\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q570617",
+      "url": "https://www.wikidata.org/wiki/Q570617",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "191856 Almáriván",
+      "url": "https://en.wikipedia.org/wiki/191856_Alm%C3%A1riv%C3%A1n",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

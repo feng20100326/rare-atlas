@@ -1,0 +1,67 @@
+{
+  "id": "organisation/Q1117424",
+  "qid": "Q1117424",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Communauté de communes Sauldre et Sologne",
+  "titleZh": "索尔德和索洛涅市镇公共社区",
+  "description": "community of communes",
+  "descriptionZh": null,
+  "extract": "The communauté de communes Sauldre et Sologne  was created on December 29, 2005 and is located in the Cher  département  of the Centre-Val de Loire region of France. In January 2021 Nançay left the communauté de communes Vierzon-Sologne-Berry and joined Sauldre et Sologne. Its area is 970.8 km2, and its population was 14,597 in 2018.",
+  "categories": [
+    "2005 establishments in France",
+    "All stub articles",
+    "Articles with short description",
+    "Cher (department) geography stubs",
+    "Commune communities in France",
+    "Intercommunalities of Cher",
+    "Pages using infobox mapframe with missing coordinates",
+    "Pages using infobox settlement with no coordinates",
+    "Pages using infobox settlement with no map",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2005-12-29"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Argent-sur-Sauldre"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 18,
+  "articleChars": 2390,
+  "articleTitle": "Communauté de communes Sauldre et Sologne",
+  "wikipedia": "https://en.wikipedia.org/wiki/Communaut%C3%A9_de_communes_Sauldre_et_Sologne",
+  "thumbnail": null,
+  "slug": "organisation-communaute-de-communes-sauldre-et-sologne-q1117424",
+  "collectedAt": "2026-12-17T08:08:00.456Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-communaute-de-communes-sauldre-et-sologne-q1117424.html",
+  "cite": "Rare Atlas. \"Communauté de communes Sauldre et Sologne.\" Entry Q1117424, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/organisation-communaute-de-communes-sauldre-et-sologne-q1117424.html. Sources: Wikidata Q1117424; Wikipedia, \"Communauté de communes Sauldre et Sologne\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1117424",
+      "url": "https://www.wikidata.org/wiki/Q1117424",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Communauté de communes Sauldre et Sologne",
+      "url": "https://en.wikipedia.org/wiki/Communaut%C3%A9_de_communes_Sauldre_et_Sologne",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

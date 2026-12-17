@@ -1,0 +1,74 @@
+{
+  "id": "person/Q4707026",
+  "qid": "Q4707026",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Alan Keele",
+  "titleZh": null,
+  "description": "American Mormon bishop",
+  "descriptionZh": null,
+  "extract": "Alan Frank Keele is an American writer and languages and humanities professor. Keele teaches at Brigham Young University (BYU) where he is the Ludwig-Weber-Siebach Chair of German and Humanities and has previously served as chair of the Department of Germanic and Slavic Languages and associate dean of Honors and General Education. Keele has written a number of works on postwar German literature and on topics related to Mormonism. His book on Helmuth Hübener was made into a PBS documentary.",
+  "categories": [
+    "1942 births",
+    "20th-century Mormon missionaries",
+    "All articles lacking in-text citations",
+    "American Mormon missionaries in Germany",
+    "American leaders of the Church of Jesus Christ of Latter-day Saints",
+    "Articles lacking in-text citations from September 2016",
+    "Articles with short description",
+    "Brigham Young University alumni",
+    "Brigham Young University faculty",
+    "CS1: abbreviated year range",
+    "Latter Day Saints from Utah",
+    "Latter Day Saints from Wyoming"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1942-11-17"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Provo"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "Germanist"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 18,
+  "articleChars": 12061,
+  "articleTitle": "Alan Keele",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alan_Keele",
+  "thumbnail": null,
+  "slug": "person-alan-keele-q4707026",
+  "collectedAt": "2026-12-17T08:05:49.816Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-alan-keele-q4707026.html",
+  "cite": "Rare Atlas. \"Alan Keele.\" Entry Q4707026, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/person-alan-keele-q4707026.html. Sources: Wikidata Q4707026; Wikipedia, \"Alan Keele\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4707026",
+      "url": "https://www.wikidata.org/wiki/Q4707026",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alan Keele",
+      "url": "https://en.wikipedia.org/wiki/Alan_Keele",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

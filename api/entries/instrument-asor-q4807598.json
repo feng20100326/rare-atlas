@@ -1,0 +1,59 @@
+{
+  "id": "instrument/Q4807598",
+  "qid": "Q4807598",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Asor",
+  "titleZh": null,
+  "description": "Asor was an ancient musical instrument. Some identify it with the harp.",
+  "descriptionZh": null,
+  "extract": "The asor was a musical instrument \"of ten strings\" mentioned in the Bible. There is little agreement on what sort of instrument it was or to what instruments it had similarities.",
+  "categories": [
+    "All stub articles",
+    "Ancient Hebrew musical instruments",
+    "Ancient Israel and Judah",
+    "Articles containing Hebrew-language text",
+    "Articles with short description",
+    "Israeli musical instruments",
+    "Judaism stubs",
+    "Lost and extinct musical instruments",
+    "Short description is different from Wikidata",
+    "String instrument stubs",
+    "String instruments",
+    "Wikipedia articles incorporating a citation from the 1911 Encyclopaedia Britannica with Wikisource reference"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 16,
+  "articleChars": 2723,
+  "articleTitle": "Asor",
+  "wikipedia": "https://en.wikipedia.org/wiki/Asor",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Lavoix_-_Histoire_de_la_musique%2C_1884_%28page_29-1_crop%29.jpg/330px-Lavoix_-_Histoire_de_la_musique%2C_1884_%28page_29-1_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-asor-q4807598",
+  "collectedAt": "2026-12-17T08:07:17.290Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-asor-q4807598.html",
+  "cite": "Rare Atlas. \"Asor.\" Entry Q4807598, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/instrument-asor-q4807598.html. Sources: Wikidata Q4807598; Wikipedia, \"Asor\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4807598",
+      "url": "https://www.wikidata.org/wiki/Q4807598",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Asor",
+      "url": "https://en.wikipedia.org/wiki/Asor",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

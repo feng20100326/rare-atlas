@@ -1,0 +1,74 @@
+{
+  "id": "newspaper/Q304369",
+  "qid": "Q304369",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "168 Óra",
+  "titleZh": null,
+  "description": "magazine",
+  "descriptionZh": null,
+  "extract": "168 Óra was a weekly political news magazine published in Budapest, Hungary. It was in circulation between 1989 and August 2022. The website is still updated as of October 2022.",
+  "categories": [
+    "1989 establishments in Hungary",
+    "2022 disestablishments in Hungary",
+    "Articles with short description",
+    "CS1 Hungarian-language sources (hu)",
+    "Commons category link from Wikidata",
+    "Defunct magazines published in Hungary",
+    "Hungarian-language magazines",
+    "Magazines disestablished in 2022",
+    "Magazines established in 1989",
+    "Magazines published in Budapest",
+    "News magazines published in Hungary",
+    "Political magazines published in Hungary"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1989-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Telegráf Kft."
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Hungarian"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 26,
+  "articleChars": 6580,
+  "articleTitle": "168 Óra",
+  "wikipedia": "https://en.wikipedia.org/wiki/168_%C3%93ra",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/68/168_%C3%93ra_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-168-ora-q304369",
+  "collectedAt": "2026-12-17T08:07:13.718Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-168-ora-q304369.html",
+  "cite": "Rare Atlas. \"168 Óra.\" Entry Q304369, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/newspaper-168-ora-q304369.html. Sources: Wikidata Q304369; Wikipedia, \"168 Óra\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q304369",
+      "url": "https://www.wikidata.org/wiki/Q304369",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "168 Óra",
+      "url": "https://en.wikipedia.org/wiki/168_%C3%93ra",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

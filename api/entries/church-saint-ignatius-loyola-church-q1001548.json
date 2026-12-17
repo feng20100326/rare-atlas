@@ -1,0 +1,74 @@
+{
+  "id": "church/Q1001548",
+  "qid": "Q1001548",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Saint Ignatius Loyola Church",
+  "titleZh": null,
+  "description": "NRHP-listed church in Michigan",
+  "descriptionZh": null,
+  "extract": "St. Ignatius Loyola Church is a church located at 703 East Houghton Avenue in Houghton, Michigan. The church was designated a Michigan State Historic Site in 1977 and listed on the National Register of Historic Places in 1987.",
+  "categories": [
+    "1859 establishments in Michigan",
+    "19th-century Roman Catholic church buildings in the United States",
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Buildings and structures in Houghton, Michigan",
+    "Churches in Houghton County, Michigan",
+    "Churches in the Roman Catholic Diocese of Marquette",
+    "Churches on the National Register of Historic Places in Michigan",
+    "Coordinates on Wikidata",
+    "Gothic Revival church buildings in Michigan",
+    "Michigan State Historic Sites in Houghton County"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Houghton"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic Revival"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1898-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 77,
+  "articleChars": 6047,
+  "articleTitle": "St. Ignatius Loyola Church (Houghton, Michigan)",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Ignatius_Loyola_Church_(Houghton,_Michigan)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Saint_Ignatius_Loyola_Church_Houghton_MI.jpg/330px-Saint_Ignatius_Loyola_Church_Houghton_MI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-saint-ignatius-loyola-church-q1001548",
+  "collectedAt": "2026-12-17T08:06:24.947Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-saint-ignatius-loyola-church-q1001548.html",
+  "cite": "Rare Atlas. \"Saint Ignatius Loyola Church.\" Entry Q1001548, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/church-saint-ignatius-loyola-church-q1001548.html. Sources: Wikidata Q1001548; Wikipedia, \"St. Ignatius Loyola Church (Houghton, Michigan)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1001548",
+      "url": "https://www.wikidata.org/wiki/Q1001548",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Ignatius Loyola Church (Houghton, Michigan)",
+      "url": "https://en.wikipedia.org/wiki/St._Ignatius_Loyola_Church_(Houghton,_Michigan)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

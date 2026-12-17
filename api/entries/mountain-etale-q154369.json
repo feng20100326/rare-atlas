@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q154369",
+  "qid": "Q154369",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Étale",
+  "titleZh": "埃塔勒山",
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Étale is a mountain of Savoie and Haute-Savoie, France. It lies in the Aravis Range of the French Prealps and has an elevation of 2,484 metres above sea level.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Haute-Savoie geography stubs",
+    "Mountains of Haute-Savoie",
+    "Mountains of Savoie",
+    "Mountains of the Alps",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Savoie geography stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Manigod"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2483"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "45.8500°, 6.4475°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Aravis Range"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 8,
+  "articleChars": 1124,
+  "articleTitle": "Étale (mountain)",
+  "wikipedia": "https://en.wikipedia.org/wiki/%C3%89tale_(mountain)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/L%27%C3%89tale_%282484m%29.JPG/330px-L%27%C3%89tale_%282484m%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-etale-q154369",
+  "collectedAt": "2026-12-17T08:08:03.266Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-etale-q154369.html",
+  "cite": "Rare Atlas. \"Étale.\" Entry Q154369, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/mountain-etale-q154369.html. Sources: Wikidata Q154369; Wikipedia, \"Étale (mountain)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q154369",
+      "url": "https://www.wikidata.org/wiki/Q154369",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Étale (mountain)",
+      "url": "https://en.wikipedia.org/wiki/%C3%89tale_(mountain)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

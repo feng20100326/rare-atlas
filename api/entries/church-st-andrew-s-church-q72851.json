@@ -1,0 +1,64 @@
+{
+  "id": "church/Q72851",
+  "qid": "Q72851",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St Andrew's Church",
+  "titleZh": null,
+  "description": "church in Ixelles, Belgium",
+  "descriptionZh": null,
+  "extract": "St Andrew's Church in Brussels (Ixelles) is a congregation in membership of both the Church of Scotland and the United Protestant Church in Belgium (EPUB/VPKB) Services are conducted in English.",
+  "categories": [
+    "20th-century Presbyterian churches",
+    "20th-century churches in Belgium",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Church of Scotland churches",
+    "Churches in Brussels",
+    "Coordinates on Wikidata",
+    "Gothic Revival church buildings in Belgium",
+    "Ixelles",
+    "Pages using gadget WikiMiniAtlas",
+    "Presbyterian churches in Europe",
+    "Protestant churches in Belgium"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Belgium"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Elsene/Ixelles"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 7,
+  "articleChars": 5496,
+  "articleTitle": "St Andrew's Church, Brussels",
+  "wikipedia": "https://en.wikipedia.org/wiki/St_Andrew%27s_Church,_Brussels",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/3555cofsVleurgat.jpg/330px-3555cofsVleurgat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-andrew-s-church-q72851",
+  "collectedAt": "2026-12-17T08:07:20.300Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-andrew-s-church-q72851.html",
+  "cite": "Rare Atlas. \"St Andrew's Church.\" Entry Q72851, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/church-st-andrew-s-church-q72851.html. Sources: Wikidata Q72851; Wikipedia, \"St Andrew's Church, Brussels\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q72851",
+      "url": "https://www.wikidata.org/wiki/Q72851",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St Andrew's Church, Brussels",
+      "url": "https://en.wikipedia.org/wiki/St_Andrew%27s_Church,_Brussels",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

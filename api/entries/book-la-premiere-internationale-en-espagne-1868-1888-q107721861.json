@@ -1,0 +1,63 @@
+{
+  "id": "book/Q107721861",
+  "qid": "Q107721861",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "La Première Internationale en Espagne (1868–1888)",
+  "titleZh": null,
+  "description": "1969 book",
+  "descriptionZh": null,
+  "extract": "La Première Internationale en Espagne (1868–1888) is a history book on the Spanish First International. Written by historian Max Nettlau in French, Renée Lamberet edited and verified the posthumous manuscript for publication by D. Reidel in 1969.",
+  "categories": [
+    "1969 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Anarchism book stubs",
+    "Articles with short description",
+    "French-language non-fiction books",
+    "History books about anarchism",
+    "International Workingmen's Association",
+    "Short description is different from Wikidata",
+    "Use American English from July 2021",
+    "Use mdy dates from July 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Max Nettlau"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 2978,
+  "articleTitle": "La Première Internationale en Espagne (1868–1888)",
+  "wikipedia": "https://en.wikipedia.org/wiki/La_Premi%C3%A8re_Internationale_en_Espagne_(1868%E2%80%931888)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/bf/La_Premi%C3%A8re_Internationale_en_Espagne_%281868%E2%80%931888%29_%28Book_Cover%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-la-premiere-internationale-en-espagne-1868-1888-q107721861",
+  "collectedAt": "2026-12-17T08:02:47.248Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-la-premiere-internationale-en-espagne-1868-1888-q107721861.html",
+  "cite": "Rare Atlas. \"La Première Internationale en Espagne (1868–1888).\" Entry Q107721861, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/book-la-premiere-internationale-en-espagne-1868-1888-q107721861.html. Sources: Wikidata Q107721861; Wikipedia, \"La Première Internationale en Espagne (1868–1888)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q107721861",
+      "url": "https://www.wikidata.org/wiki/Q107721861",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "La Première Internationale en Espagne (1868–1888)",
+      "url": "https://en.wikipedia.org/wiki/La_Premi%C3%A8re_Internationale_en_Espagne_(1868%E2%80%931888)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

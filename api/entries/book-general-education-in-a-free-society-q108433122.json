@@ -1,0 +1,52 @@
+{
+  "id": "book/Q108433122",
+  "qid": "Q108433122",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "General Education in a Free Society",
+  "titleZh": null,
+  "description": "1945 Harvard report on the role of general education in American secondary schools",
+  "descriptionZh": null,
+  "extract": "General Education in a Free Society, also known as the Harvard Redbook, is a 1945 Harvard University report on the importance of general education in American secondary and post-secondary schools. It is among the most important works in curriculum studies.",
+  "categories": [
+    "1946 English-language non-fiction books",
+    "1946 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Books about education in the United States",
+    "Education book stubs",
+    "Harvard University Press books",
+    "Short description is different from Wikidata",
+    "Use American English from September 2021",
+    "Use mdy dates from September 2021"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 7868,
+  "articleTitle": "General Education in a Free Society",
+  "wikipedia": "https://en.wikipedia.org/wiki/General_Education_in_a_Free_Society",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/78/General_Education_in_a_Free_Society.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-general-education-in-a-free-society-q108433122",
+  "collectedAt": "2026-12-17T08:04:43.592Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-general-education-in-a-free-society-q108433122.html",
+  "cite": "Rare Atlas. \"General Education in a Free Society.\" Entry Q108433122, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/book-general-education-in-a-free-society-q108433122.html. Sources: Wikidata Q108433122; Wikipedia, \"General Education in a Free Society\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108433122",
+      "url": "https://www.wikidata.org/wiki/Q108433122",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "General Education in a Free Society",
+      "url": "https://en.wikipedia.org/wiki/General_Education_in_a_Free_Society",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

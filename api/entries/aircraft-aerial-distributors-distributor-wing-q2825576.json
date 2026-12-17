@@ -1,0 +1,61 @@
+{
+  "id": "aircraft/Q2825576",
+  "qid": "Q2825576",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Aerial Distributors Distributor Wing",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Distributor Wing DW-1 was a prototype agricultural aircraft of unorthodox design, designed by Ken Razak in the United States and marketed by Aerial Distributors in the 1960s.",
+  "categories": [
+    "1960s United States agricultural aircraft",
+    "Abandoned civil aircraft projects of the United States",
+    "Aerial Distributors aircraft",
+    "Aircraft first flown in 1965",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Low-wing aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Aerial Distributors"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 12,
+  "articleChars": 4061,
+  "articleTitle": "Aerial Distributors Distributor Wing",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aerial_Distributors_Distributor_Wing",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Distributor_Wing_DW-1_N361DW_at_University_Airport_in_1970.jpg/330px-Distributor_Wing_DW-1_N361DW_at_University_Airport_in_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-aerial-distributors-distributor-wing-q2825576",
+  "collectedAt": "2026-12-17T08:07:09.114Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-aerial-distributors-distributor-wing-q2825576.html",
+  "cite": "Rare Atlas. \"Aerial Distributors Distributor Wing.\" Entry Q2825576, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/aircraft-aerial-distributors-distributor-wing-q2825576.html. Sources: Wikidata Q2825576; Wikipedia, \"Aerial Distributors Distributor Wing\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2825576",
+      "url": "https://www.wikidata.org/wiki/Q2825576",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aerial Distributors Distributor Wing",
+      "url": "https://en.wikipedia.org/wiki/Aerial_Distributors_Distributor_Wing",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

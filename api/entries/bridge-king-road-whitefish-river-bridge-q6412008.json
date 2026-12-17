@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q6412008",
+  "qid": "Q6412008",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "King Road–Whitefish River Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The King Road–Whitefish River Bridge is a bridge located on King Road over the Whitefish River in Limestone Township, Michigan. It was listed on the National Register of Historic Places in 1999.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1919",
+    "Buildings and structures in Alger County, Michigan",
+    "Commons category link is on Wikidata",
+    "Concrete bridges in the United States",
+    "Coordinates on Wikidata",
+    "Girder bridges in the United States",
+    "National Register of Historic Places in Alger County, Michigan",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Michigan"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.2636°, -87.0928°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 26,
+  "articleChars": 4531,
+  "articleTitle": "King Road–Whitefish River Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/King_Road%E2%80%93Whitefish_River_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/King_Road_Whitefish_River_Bridge_A.jpg/330px-King_Road_Whitefish_River_Bridge_A.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-king-road-whitefish-river-bridge-q6412008",
+  "collectedAt": "2026-12-17T08:06:34.284Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-king-road-whitefish-river-bridge-q6412008.html",
+  "cite": "Rare Atlas. \"King Road–Whitefish River Bridge.\" Entry Q6412008, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/bridge-king-road-whitefish-river-bridge-q6412008.html. Sources: Wikidata Q6412008; Wikipedia, \"King Road–Whitefish River Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6412008",
+      "url": "https://www.wikidata.org/wiki/Q6412008",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "King Road–Whitefish River Bridge",
+      "url": "https://en.wikipedia.org/wiki/King_Road%E2%80%93Whitefish_River_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

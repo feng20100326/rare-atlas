@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q2824128",
+  "qid": "Q2824128",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Adcox Cloud Buster",
+  "titleZh": null,
+  "description": "sport biplane built in Portland, Oregon in 1929",
+  "descriptionZh": null,
+  "extract": "The Adcox A-100, also known as the Adcox Cloud Buster, was a two-seat enclosed sporting biplane built by the students of the US Adcox Aviation Trade School, Portland, Oregon in 1931. Identified in some publications as Adcox Cloud Buster or Bidwell Cloud Buster Junior, it was originally powered by a Salmson AD-9 engine of 40 hp (30 kW), however in 1936 it was repowered with a more powerful, but heavier, 65 hp LeBlond 60-5D and later dismantled in 1938 after several other owners.",
+  "categories": [
+    "1930s United States sport aircraft",
+    "Adcox aircraft",
+    "Articles with short description",
+    "Biplanes",
+    "CS1 French-language sources (fr)",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1931-01-01"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Adcox Aviation Trade School"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 16,
+  "articleChars": 2433,
+  "articleTitle": "Adcox Cloud Buster",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adcox_Cloud_Buster",
+  "thumbnail": null,
+  "slug": "aircraft-adcox-cloud-buster-q2824128",
+  "collectedAt": "2026-12-17T08:07:04.498Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-adcox-cloud-buster-q2824128.html",
+  "cite": "Rare Atlas. \"Adcox Cloud Buster.\" Entry Q2824128, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/aircraft-adcox-cloud-buster-q2824128.html. Sources: Wikidata Q2824128; Wikipedia, \"Adcox Cloud Buster\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2824128",
+      "url": "https://www.wikidata.org/wiki/Q2824128",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Adcox Cloud Buster",
+      "url": "https://en.wikipedia.org/wiki/Adcox_Cloud_Buster",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

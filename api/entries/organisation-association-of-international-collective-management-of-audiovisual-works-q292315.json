@@ -1,0 +1,62 @@
+{
+  "id": "organisation/Q292315",
+  "qid": "Q292315",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Association of International Collective Management of Audiovisual Works",
+  "titleZh": "国际视听作品集体管理协会",
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Association of International Collective Management of Audiovisual Works (AGICOA) is a non-profit organization that negotiates, collects, and distributes royalties from the use of audiovisual works, whether via cable, satellite, mobile or any other similar means.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "All articles with a promotional tone",
+    "Articles containing French-language text",
+    "Articles lacking in-text citations from January 2023",
+    "Articles with a promotional tone from January 2023",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Copyright collection societies",
+    "Organisations based in Geneva",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1981-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Geneva"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 10,
+  "articleChars": 3506,
+  "articleTitle": "Association of International Collective Management of Audiovisual Works",
+  "wikipedia": "https://en.wikipedia.org/wiki/Association_of_International_Collective_Management_of_Audiovisual_Works",
+  "thumbnail": null,
+  "slug": "organisation-association-of-international-collective-management-of-audiovisual-works-q292315",
+  "collectedAt": "2026-12-17T08:06:26.384Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-association-of-international-collective-management-of-audiovisual-works-q292315.html",
+  "cite": "Rare Atlas. \"Association of International Collective Management of Audiovisual Works.\" Entry Q292315, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/organisation-association-of-international-collective-management-of-audiovisual-works-q292315.html. Sources: Wikidata Q292315; Wikipedia, \"Association of International Collective Management of Audiovisual Works\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q292315",
+      "url": "https://www.wikidata.org/wiki/Q292315",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Association of International Collective Management of Audiovisual Works",
+      "url": "https://en.wikipedia.org/wiki/Association_of_International_Collective_Management_of_Audiovisual_Works",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

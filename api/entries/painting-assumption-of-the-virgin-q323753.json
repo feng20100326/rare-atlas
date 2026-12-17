@@ -1,0 +1,79 @@
+{
+  "id": "painting/Q323753",
+  "qid": "Q323753",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Assumption of the Virgin",
+  "titleZh": "聖母升天 (波提契尼)",
+  "description": "painting by Botticini",
+  "descriptionZh": null,
+  "extract": "\nThe Assumption of the Virgin, 1475–1476, is a large painting in tempera on wood panel by Francesco Botticini. It portrays Mary's assumption and was commissioned as the altarpiece for a church in Florence and is now in the National Gallery, London.",
+  "categories": [
+    "1476 paintings",
+    "15th-century painting stubs",
+    "All articles needing additional references",
+    "All stub articles",
+    "Angels in art",
+    "Articles needing additional references from April 2024",
+    "Articles with short description",
+    "Italian paintings",
+    "Paintings in the National Gallery, London",
+    "Paintings of Jesus",
+    "Paintings of the Assumption of the Virgin",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Francesco Botticini"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1475-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Jesus Christ"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "San Pier Maggiore, Florence"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "NG1126"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 12,
+  "articleChars": 2375,
+  "articleTitle": "Assumption of the Virgin (Botticini)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Assumption_of_the_Virgin_(Botticini)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Francesco_Botticini_-_The_Assumption_of_the_Virgin.jpg/330px-Francesco_Botticini_-_The_Assumption_of_the_Virgin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-assumption-of-the-virgin-q323753",
+  "collectedAt": "2026-12-17T08:07:47.669Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-assumption-of-the-virgin-q323753.html",
+  "cite": "Rare Atlas. \"Assumption of the Virgin.\" Entry Q323753, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/painting-assumption-of-the-virgin-q323753.html. Sources: Wikidata Q323753; Wikipedia, \"Assumption of the Virgin (Botticini)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q323753",
+      "url": "https://www.wikidata.org/wiki/Q323753",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Assumption of the Virgin (Botticini)",
+      "url": "https://en.wikipedia.org/wiki/Assumption_of_the_Virgin_(Botticini)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q41205",
+  "qid": "Q41205",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Beinn Luibhean",
+  "titleZh": null,
+  "description": "mountain in Argyll and Bute, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "Beinn Luibhean is one of the Arrochar Alps in the Argyll Highlands of Scotland, located to the northern side of Glen Croe between Loch Long in Dunbartonshire to the East and Loch Fyne in the Remote Highlands of Argyll to the West. The landscape to the West of Loch Long changes as the shoreline provides the gateway to Argyll, the district in the Western Highlands of Scotland that form the first ingredients to a wilderness and has a real sense of remoteness and isolation from the Lowlands and populated parts of the Central Belt. The Arrochar Alps are a Mountain Range which Run from the Loch Goil in the South and West towards Tyndrum in the North. Beinn Luibhean stands at a height of 2821 ft, 859.7 m. The Nearest Mountains to Beinn Luibhean include The Cobbler, Beinn Ime and Beinn Narnain.",
+  "categories": [
+    "All stub articles",
+    "Argyll and Bute geography stubs",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Corbetts",
+    "Marilyns of Scotland",
+    "Mountains and hills of Argyll and Bute",
+    "Mountains and hills of the Southern Highlands",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Argyll and Bute"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "858"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "56.2310°, -4.8360°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 31,
+  "articleChars": 2130,
+  "articleTitle": "Beinn Luibhean",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beinn_Luibhean",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/View_towards_Beinn_Luibhean_-_geograph.org.uk_-_1657454.jpg/330px-View_towards_Beinn_Luibhean_-_geograph.org.uk_-_1657454.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-beinn-luibhean-q41205",
+  "collectedAt": "2026-12-17T08:08:06.240Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-beinn-luibhean-q41205.html",
+  "cite": "Rare Atlas. \"Beinn Luibhean.\" Entry Q41205, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/mountain-beinn-luibhean-q41205.html. Sources: Wikidata Q41205; Wikipedia, \"Beinn Luibhean\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q41205",
+      "url": "https://www.wikidata.org/wiki/Q41205",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Beinn Luibhean",
+      "url": "https://en.wikipedia.org/wiki/Beinn_Luibhean",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

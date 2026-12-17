@@ -1,0 +1,55 @@
+{
+  "id": "aircraft/Q2831869",
+  "qid": "Q2831869",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Albessard Triavion",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Albessard Triavion, sometimes known as the Peyret-Albessard Triavion, was a three surface aircraft, combining a tandem wing and conventional tailplane.",
+  "categories": [
+    "1920s French sport aircraft",
+    "Aircraft first flown in 1926",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft",
+    "Tandem-wing aircraft",
+    "Three-surface aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 12665,
+  "articleTitle": "Albessard Triavion",
+  "wikipedia": "https://en.wikipedia.org/wiki/Albessard_Triavion",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Albessard_Triavion_right_side_photo_NACA_Aircraft_Circular_No.89.jpg/330px-Albessard_Triavion_right_side_photo_NACA_Aircraft_Circular_No.89.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-albessard-triavion-q2831869",
+  "collectedAt": "2026-12-17T08:06:55.666Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-albessard-triavion-q2831869.html",
+  "cite": "Rare Atlas. \"Albessard Triavion.\" Entry Q2831869, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/aircraft-albessard-triavion-q2831869.html. Sources: Wikidata Q2831869; Wikipedia, \"Albessard Triavion\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2831869",
+      "url": "https://www.wikidata.org/wiki/Q2831869",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Albessard Triavion",
+      "url": "https://en.wikipedia.org/wiki/Albessard_Triavion",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

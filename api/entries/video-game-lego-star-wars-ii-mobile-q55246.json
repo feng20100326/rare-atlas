@@ -1,0 +1,64 @@
+{
+  "id": "video-game/Q55246",
+  "qid": "Q55246",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Lego Star Wars II Mobile",
+  "titleZh": null,
+  "description": "2007 mobile video game",
+  "descriptionZh": null,
+  "extract": "Lego Star Wars II: The Original Trilogy is a 2006 Lego-themed action-adventure game developed by Traveller's Tales and published by LucasArts and TT Games Publishing, and is the sequel to Lego Star Wars: The Video Game (2005). Part of the Lego Star Wars series, it is based on George Lucas' movie franchise of the same name and The Lego Group's Lego Star Wars construction toy line. In contrast to how the original game was based on the prequel trilogy, Lego Star Wars II follows the events of the first three original Star Wars films: A New Hope (1977), The Empire Strikes Back (1980), and Return of the Jedi (1983). The game allows players to assume the roles of over 50 Lego versions of characters from the film series; customized characters can also be created. Camera movement was improved from its predecessor, and the concept of \"vehicle levels\" was explored more thoroughly. The game was revealed at American International Toy Fair. Promotions for the game were set up at chain stores across the United States.",
+  "categories": [
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Universomo"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2006-12-19"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "mobile phone"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "action-adventure game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 0,
+  "articleChars": 62,
+  "articleTitle": "Lego Star Wars II Mobile",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lego_Star_Wars_II_Mobile",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/79/Lego_star_wars_II-box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-lego-star-wars-ii-mobile-q55246",
+  "collectedAt": "2026-12-17T08:07:23.169Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-lego-star-wars-ii-mobile-q55246.html",
+  "cite": "Rare Atlas. \"Lego Star Wars II Mobile.\" Entry Q55246, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/video-game-lego-star-wars-ii-mobile-q55246.html. Sources: Wikidata Q55246; Wikipedia, \"Lego Star Wars II Mobile\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55246",
+      "url": "https://www.wikidata.org/wiki/Q55246",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lego Star Wars II Mobile",
+      "url": "https://en.wikipedia.org/wiki/Lego_Star_Wars_II_Mobile",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

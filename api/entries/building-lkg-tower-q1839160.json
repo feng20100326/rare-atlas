@@ -1,0 +1,63 @@
+{
+  "id": "building/Q1839160",
+  "qid": "Q1839160",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "LKG Tower",
+  "titleZh": null,
+  "description": "office in Makati, Philippines",
+  "descriptionZh": null,
+  "extract": "The LKG Tower is an office skyscraper located in Makati, Philippines, and is one of the tallest in the city. Standing at 180.1 metres, the building has 38 floors above ground, and 5 basement levels for parking.",
+  "categories": [
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Kohn Pedersen Fox buildings",
+    "Office buildings completed in 2000",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Skyscraper office buildings in Metro Manila",
+    "Skyscrapers in Makati",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Philippines"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "马卡蒂"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 133,
+  "articleChars": 3513,
+  "articleTitle": "LKG Tower",
+  "wikipedia": "https://en.wikipedia.org/wiki/LKG_Tower",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/16/LKG_Tower_in_2022.jpg/330px-LKG_Tower_in_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-lkg-tower-q1839160",
+  "collectedAt": "2026-12-17T08:06:10.480Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-lkg-tower-q1839160.html",
+  "cite": "Rare Atlas. \"LKG Tower.\" Entry Q1839160, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/building-lkg-tower-q1839160.html. Sources: Wikidata Q1839160; Wikipedia, \"LKG Tower\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1839160",
+      "url": "https://www.wikidata.org/wiki/Q1839160",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "LKG Tower",
+      "url": "https://en.wikipedia.org/wiki/LKG_Tower",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

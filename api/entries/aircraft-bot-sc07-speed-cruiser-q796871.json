@@ -1,0 +1,57 @@
+{
+  "id": "aircraft/Q796871",
+  "qid": "Q796871",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "BOT SC07 Speed Cruiser",
+  "titleZh": null,
+  "description": "Light-sport aircraft",
+  "descriptionZh": null,
+  "extract": "The BOT SC07 Speed Cruiser is a German ultralight and light-sport aircraft, designed produced by BOT Aircraft of Oerlinghausen and introduced in 2009. The aircraft is supplied as a complete ready-to-fly-aircraft.",
+  "categories": [
+    "2000s German ultralight aircraft",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Homebuilt aircraft",
+    "Light-sport aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft",
+    "Use British English from January 2022",
+    "Use dmy dates from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 14,
+  "articleChars": 7327,
+  "articleTitle": "BOT SC07 Speed Cruiser",
+  "wikipedia": "https://en.wikipedia.org/wiki/BOT_SC07_Speed_Cruiser",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/BOT_SC07_Speed_Cruiser_N911DV.jpg/330px-BOT_SC07_Speed_Cruiser_N911DV.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-bot-sc07-speed-cruiser-q796871",
+  "collectedAt": "2026-12-17T08:07:07.719Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-bot-sc07-speed-cruiser-q796871.html",
+  "cite": "Rare Atlas. \"BOT SC07 Speed Cruiser.\" Entry Q796871, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/aircraft-bot-sc07-speed-cruiser-q796871.html. Sources: Wikidata Q796871; Wikipedia, \"BOT SC07 Speed Cruiser\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q796871",
+      "url": "https://www.wikidata.org/wiki/Q796871",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "BOT SC07 Speed Cruiser",
+      "url": "https://en.wikipedia.org/wiki/BOT_SC07_Speed_Cruiser",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

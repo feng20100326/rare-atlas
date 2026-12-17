@@ -1,0 +1,50 @@
+{
+  "id": "spacecraft/Q2773010",
+  "qid": "Q2773010",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "ERS 27",
+  "titleZh": null,
+  "description": "US Air Force satellite",
+  "descriptionZh": null,
+  "extract": "Orbiting Vehicle 5-1, was an X-ray measuring microsatellite launched in support of the United States Air Force's space weather prediction program. Launched on 28 April 1967, it was the first satellite in the OV5 series of the United States Air Force's Orbiting Vehicle program. Data was collected until November 1967, and the satellite turned itself off in June 1967. OV5-1 is still in orbit as of 11 February 2023.",
+  "categories": [
+    "Articles with short description",
+    "Short description matches Wikidata",
+    "Spacecraft launched in 1967"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 8,
+  "articleChars": 8853,
+  "articleTitle": "OV5-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/OV5-1",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ov5-1.jpg/330px-Ov5-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-ers-27-q2773010",
+  "collectedAt": "2026-12-17T08:05:30.000Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-ers-27-q2773010.html",
+  "cite": "Rare Atlas. \"ERS 27.\" Entry Q2773010, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/spacecraft-ers-27-q2773010.html. Sources: Wikidata Q2773010; Wikipedia, \"OV5-1\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2773010",
+      "url": "https://www.wikidata.org/wiki/Q2773010",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "OV5-1",
+      "url": "https://en.wikipedia.org/wiki/OV5-1",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

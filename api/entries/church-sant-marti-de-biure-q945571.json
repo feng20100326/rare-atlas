@@ -1,0 +1,65 @@
+{
+  "id": "church/Q945571",
+  "qid": "Q945571",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Sant Martí de Biure",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "Sant Martí de Biure is a tenth-century Romanesque church located in the municipality of Sagàs, Catalonia, northern Spain.",
+  "categories": [
+    "Articles with Catalan-language sources (ca)",
+    "Articles with short description",
+    "CS1 maint: location missing publisher",
+    "Churches in Catalonia",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Romanesque architecture in Catalonia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Sagàs"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 3,
+  "articleChars": 2937,
+  "articleTitle": "Sant Martí, Biure",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sant_Mart%C3%AD,_Biure",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sant_Marti_de_Biure_Church.jpg/330px-Sant_Marti_de_Biure_Church.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-sant-marti-de-biure-q945571",
+  "collectedAt": "2026-12-17T08:07:33.227Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-sant-marti-de-biure-q945571.html",
+  "cite": "Rare Atlas. \"Sant Martí de Biure.\" Entry Q945571, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/church-sant-marti-de-biure-q945571.html. Sources: Wikidata Q945571; Wikipedia, \"Sant Martí, Biure\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q945571",
+      "url": "https://www.wikidata.org/wiki/Q945571",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sant Martí, Biure",
+      "url": "https://en.wikipedia.org/wiki/Sant_Mart%C3%AD,_Biure",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

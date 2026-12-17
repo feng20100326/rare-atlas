@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q651179",
+  "qid": "Q651179",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Magyar Narancs",
+  "titleZh": "匈牙利橘子报",
+  "description": "Hungarian newspaper",
+  "descriptionZh": null,
+  "extract": "Magyar Narancs is a weekly liberal magazine with a strong satirical tone appearing on Thursdays in Hungary. It is informally referred to as Mancs which is a joking abbreviation of the name. The magazine was first published in October 1989. Its headquarters are in Budapest. It includes articles mainly on politics, culture and sociology.",
+  "categories": [
+    "1989 establishments in Hungary",
+    "Articles with short description",
+    "Biweekly magazines",
+    "Commons link is the pagename",
+    "Hungarian-language magazines",
+    "Magazines established in 1989",
+    "Magazines published in Budapest",
+    "News magazines published in Europe",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages with Hungarian IPA",
+    "Political magazines published in Hungary",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1989-10-24"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Hungarian"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 65,
+  "articleChars": 2431,
+  "articleTitle": "Magyar Narancs",
+  "wikipedia": "https://en.wikipedia.org/wiki/Magyar_Narancs",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Magyar_Narancs_logo.jpg/330px-Magyar_Narancs_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-magyar-narancs-q651179",
+  "collectedAt": "2026-12-17T08:07:36.069Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-magyar-narancs-q651179.html",
+  "cite": "Rare Atlas. \"Magyar Narancs.\" Entry Q651179, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/newspaper-magyar-narancs-q651179.html. Sources: Wikidata Q651179; Wikipedia, \"Magyar Narancs\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q651179",
+      "url": "https://www.wikidata.org/wiki/Q651179",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Magyar Narancs",
+      "url": "https://en.wikipedia.org/wiki/Magyar_Narancs",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

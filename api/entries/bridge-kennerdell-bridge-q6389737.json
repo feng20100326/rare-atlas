@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q6389737",
+  "qid": "Q6389737",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Kennerdell Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Kennerdell Bridge is a girder bridge connecting Rockland Township and Clinton Township in Venango County, Pennsylvania that serves the tiny village of Kennerdell. Originally, a 1907 truss bridge stood on this site. It was rehabilitated in 1981, but ultimately replaced in 2000. Only about 250 cars use the bridge each day",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All articles with dead external links",
+    "Articles with dead external links from November 2025",
+    "Articles with short description",
+    "Bridges completed in 2000",
+    "Bridges in Venango County, Pennsylvania",
+    "Bridges over the Allegheny River",
+    "Coordinates on Wikidata",
+    "Girder bridges in the United States",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pennsylvania"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2000-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.2631°, -79.8418°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 2087,
+  "articleTitle": "Kennerdell Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kennerdell_Bridge",
+  "thumbnail": null,
+  "slug": "bridge-kennerdell-bridge-q6389737",
+  "collectedAt": "2026-12-17T08:05:03.728Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-kennerdell-bridge-q6389737.html",
+  "cite": "Rare Atlas. \"Kennerdell Bridge.\" Entry Q6389737, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/bridge-kennerdell-bridge-q6389737.html. Sources: Wikidata Q6389737; Wikipedia, \"Kennerdell Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6389737",
+      "url": "https://www.wikidata.org/wiki/Q6389737",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kennerdell Bridge",
+      "url": "https://en.wikipedia.org/wiki/Kennerdell_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

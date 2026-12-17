@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q279171",
+  "qid": "Q279171",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Skela Castle",
+  "titleZh": null,
+  "description": "cultural heritage monument of Albania",
+  "descriptionZh": null,
+  "extract": "Vlorë Castle was a castle in Vlorë, Albania. It was built in 1537 during the reign of Suleiman the Magnificent and existed until 1906. It was one of the biggest military structures of the Ottoman Empire in the Balkans and had an especially strategic importance for the Ottomans.",
+  "categories": [
+    "Albanian building and structure stubs",
+    "All stub articles",
+    "Archaeological sites in Albania",
+    "Articles containing Albanian-language text",
+    "Buildings and structures in Vlorë",
+    "CS1 German-language sources (de)",
+    "Castles in Albania",
+    "European castle stubs",
+    "Military career of Suleiman the Magnificent",
+    "Mimar Sinan buildings",
+    "Ottoman architecture in Albania",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Albania"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Vlorë municipality"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 9588,
+  "articleTitle": "Vlorë Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vlor%C3%AB_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kanina_Castle_and_Vlora_Square.jpg/330px-Kanina_Castle_and_Vlora_Square.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-skela-castle-q279171",
+  "collectedAt": "2026-12-17T08:06:01.063Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-skela-castle-q279171.html",
+  "cite": "Rare Atlas. \"Skela Castle.\" Entry Q279171, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/castle-skela-castle-q279171.html. Sources: Wikidata Q279171; Wikipedia, \"Vlorë Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q279171",
+      "url": "https://www.wikidata.org/wiki/Q279171",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Vlorë Castle",
+      "url": "https://en.wikipedia.org/wiki/Vlor%C3%AB_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

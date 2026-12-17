@@ -1,0 +1,64 @@
+{
+  "id": "building/Q610333",
+  "qid": "Q610333",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Lied Library",
+  "titleZh": null,
+  "description": "main library on the campus of University of Nevada Las Vegas",
+  "descriptionZh": null,
+  "extract": "The Lied Library is the main library of the University of Nevada, Las Vegas (UNLV), located on the university’s campus in Paradise, Nevada. It opened on January 8, 2001, and contains more than one million volumes across five floors.",
+  "categories": [
+    "2001 establishments in Nevada",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Buildings and structures in Paradise, Nevada",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Libraries in Nevada",
+    "Library buildings completed in 2001",
+    "Official website not in Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nevada"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 59,
+  "articleChars": 4585,
+  "articleTitle": "Lied Library",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lied_Library",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Liedlibrary1.JPG/330px-Liedlibrary1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-lied-library-q610333",
+  "collectedAt": "2026-12-17T08:07:51.031Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-lied-library-q610333.html",
+  "cite": "Rare Atlas. \"Lied Library.\" Entry Q610333, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/building-lied-library-q610333.html. Sources: Wikidata Q610333; Wikipedia, \"Lied Library\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q610333",
+      "url": "https://www.wikidata.org/wiki/Q610333",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lied Library",
+      "url": "https://en.wikipedia.org/wiki/Lied_Library",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q59829",
+  "qid": "Q59829",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Acta Anaesthesiologica Scandinavica",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "Acta Anaesthesiologica Scandinavica is a peer-reviewed medical journal covering research in the field of anaesthesia, intensive care, pain, and emergency medicine. The editor-in-chief is Michael Haney.",
+  "categories": [
+    "10 times per year journals",
+    "10 times per year journals (infobox)",
+    "Academic journals established in 1957",
+    "All stub articles",
+    "Anesthesiology and palliative medicine journals",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "English-language journals",
+    "Hybrid open access journals (infobox)",
+    "Medical journal stubs",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Wiley"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1399-6576"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 30,
+  "articleChars": 2520,
+  "articleTitle": "Acta Anaesthesiologica Scandinavica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Acta_Anaesthesiologica_Scandinavica",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d9/Acta_Anaesthesiologica_Scandinavica_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-acta-anaesthesiologica-scandinavica-q59829",
+  "collectedAt": "2026-12-17T08:06:04.127Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-acta-anaesthesiologica-scandinavica-q59829.html",
+  "cite": "Rare Atlas. \"Acta Anaesthesiologica Scandinavica.\" Entry Q59829, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/journal-acta-anaesthesiologica-scandinavica-q59829.html. Sources: Wikidata Q59829; Wikipedia, \"Acta Anaesthesiologica Scandinavica\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q59829",
+      "url": "https://www.wikidata.org/wiki/Q59829",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Acta Anaesthesiologica Scandinavica",
+      "url": "https://en.wikipedia.org/wiki/Acta_Anaesthesiologica_Scandinavica",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

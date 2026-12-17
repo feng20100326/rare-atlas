@@ -1,0 +1,78 @@
+{
+  "id": "mountain/Q4052",
+  "qid": "Q4052",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Dlouhé stráně",
+  "titleZh": null,
+  "description": "mountain in the Czech Republic",
+  "descriptionZh": null,
+  "extract": "Dlouhé stráně is a mountain in the Hrubý Jeseník mountain range in the Czech Republic. It has an elevation of 1,354 m (4,442 ft) above sea level. It is located in the municipality of Loučná nad Desnou. Its summit was cut off to build the upper reservoir for the Dlouhé stráně Hydro Power Plant. The mountain is easily recognizable from a distance due to the leveled shape of its summit plateau.",
+  "categories": [
+    "Articles containing Czech-language text",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "CS1 Czech-language sources (cs)",
+    "CS1 Polish-language sources (pl)",
+    "Coordinates on Wikidata",
+    "Mountains and hills of the Czech Republic",
+    "One-thousanders of the Czech Republic",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Czech Republic"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Loučná nad Desnou"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1354"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "50.0712°, 17.1567°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Hrubý Jeseník"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 29,
+  "articleChars": 24877,
+  "articleTitle": "Dlouhé stráně",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dlouh%C3%A9_str%C3%A1n%C4%9B",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/DlouheStranePeak.jpg/330px-DlouheStranePeak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-dlouhe-strane-q4052",
+  "collectedAt": "2026-12-17T08:08:04.687Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-dlouhe-strane-q4052.html",
+  "cite": "Rare Atlas. \"Dlouhé stráně.\" Entry Q4052, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/mountain-dlouhe-strane-q4052.html. Sources: Wikidata Q4052; Wikipedia, \"Dlouhé stráně\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4052",
+      "url": "https://www.wikidata.org/wiki/Q4052",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dlouhé stráně",
+      "url": "https://en.wikipedia.org/wiki/Dlouh%C3%A9_str%C3%A1n%C4%9B",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

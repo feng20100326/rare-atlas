@@ -1,0 +1,68 @@
+{
+  "id": "castle/Q1013835",
+  "qid": "Q1013835",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Schadeck Castle",
+  "titleZh": null,
+  "description": "Castle in Hesse, Germany",
+  "descriptionZh": null,
+  "extract": "Schadeck Castle is a counter-castle which was built in opposition to the nearby Runkel Castle. It stands above the River Lahn in the eponymous parish in the county of Limburg-Weilburg in the German state of Hesse.",
+  "categories": [
+    "13th-century architecture",
+    "Articles containing German-language text",
+    "Buildings and structures in Limburg-Weilburg",
+    "Castles in Hesse",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in Hesse",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages with non-numeric formatnum arguments"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Schadeck"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1288-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 4818,
+  "articleTitle": "Schadeck Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Schadeck_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Biurg_Schadeck-1.jpg/330px-Biurg_Schadeck-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-schadeck-castle-q1013835",
+  "collectedAt": "2026-12-17T08:06:38.478Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-schadeck-castle-q1013835.html",
+  "cite": "Rare Atlas. \"Schadeck Castle.\" Entry Q1013835, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/castle-schadeck-castle-q1013835.html. Sources: Wikidata Q1013835; Wikipedia, \"Schadeck Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013835",
+      "url": "https://www.wikidata.org/wiki/Q1013835",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Schadeck Castle",
+      "url": "https://en.wikipedia.org/wiki/Schadeck_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

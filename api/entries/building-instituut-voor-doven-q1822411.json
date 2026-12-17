@@ -1,0 +1,69 @@
+{
+  "id": "building/Q1822411",
+  "qid": "Q1822411",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Instituut voor Doven",
+  "titleZh": null,
+  "description": "school in Sint-Michielsgestel, Noord-Brabant, Netherlands",
+  "descriptionZh": null,
+  "extract": "The Instituut voor Doven (IvD) was a deaf school, based in the south of the Netherlands for children who are deaf, hard-of-hearing and deaf-blind. It is referred by the deaf community as \"gestel\" when signed in Dutch Sign Language. The School was founded in 1840 by Father Martinus van Beek, a Roman Catholic priest. It was one of the five big deaf schools in the Netherlands.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from May 2017",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Educational institutions in Europe",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using infobox school with a linked country",
+    "Pages using the Kartographer extension",
+    "Renaissance Revival architecture in the Netherlands",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Sint-Michielsgestel"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Sint-Michielsgestel"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 6361,
+  "articleTitle": "Instituut voor Doven",
+  "wikipedia": "https://en.wikipedia.org/wiki/Instituut_voor_Doven",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Sint_Michielsgestel_-_Theerestraat_42_-_Doveninstituut_%281%29.jpg/330px-Sint_Michielsgestel_-_Theerestraat_42_-_Doveninstituut_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-instituut-voor-doven-q1822411",
+  "collectedAt": "2026-12-17T08:07:58.144Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-instituut-voor-doven-q1822411.html",
+  "cite": "Rare Atlas. \"Instituut voor Doven.\" Entry Q1822411, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/building-instituut-voor-doven-q1822411.html. Sources: Wikidata Q1822411; Wikipedia, \"Instituut voor Doven\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1822411",
+      "url": "https://www.wikidata.org/wiki/Q1822411",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Instituut voor Doven",
+      "url": "https://en.wikipedia.org/wiki/Instituut_voor_Doven",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

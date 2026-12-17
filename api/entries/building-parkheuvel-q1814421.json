@@ -1,0 +1,73 @@
+{
+  "id": "building/Q1814421",
+  "qid": "Q1814421",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Parkheuvel",
+  "titleZh": "Parkheuvel",
+  "description": "restaurant in Rotterdam, the Netherlands",
+  "descriptionZh": null,
+  "extract": "Parkheuvel is a restaurant in Rotterdam, Netherlands. It is a fine dining restaurant that has been awarded one or more Michelin stars from 1990 to present. At its top it had three Michelin stars. GaultMillau awarded the restaurant 18.0 points.",
+  "categories": [
+    "Articles with Dutch-language sources (nl)",
+    "Articles with short description",
+    "CS1 Dutch-language sources (nl)",
+    "Coordinates on Wikidata",
+    "Michelin-starred restaurants in the Netherlands",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Restaurants in Rotterdam",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Rotterdam"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Art Deco architecture"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Het Park"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 26,
+  "articleChars": 9091,
+  "articleTitle": "Parkheuvel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Parkheuvel",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Rotterdam_parkheuvel.jpg/330px-Rotterdam_parkheuvel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-parkheuvel-q1814421",
+  "collectedAt": "2026-12-17T08:07:56.767Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-parkheuvel-q1814421.html",
+  "cite": "Rare Atlas. \"Parkheuvel.\" Entry Q1814421, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/building-parkheuvel-q1814421.html. Sources: Wikidata Q1814421; Wikipedia, \"Parkheuvel\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1814421",
+      "url": "https://www.wikidata.org/wiki/Q1814421",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Parkheuvel",
+      "url": "https://en.wikipedia.org/wiki/Parkheuvel",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

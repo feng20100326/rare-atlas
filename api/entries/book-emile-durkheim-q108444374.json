@@ -1,0 +1,53 @@
+{
+  "id": "book/Q108444374",
+  "qid": "Q108444374",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Émile Durkheim",
+  "titleZh": null,
+  "description": "1972 biography by Stephen Lukes",
+  "descriptionZh": null,
+  "extract": "Émile Durkheim: His Life and Work is a 1972 biography of the sociologist Emile Durkheim written by Steven Lukes.",
+  "categories": [
+    "1972 English-language non-fiction books",
+    "1972 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Biographical book stubs",
+    "Biographical books",
+    "Harper & Row books",
+    "History of science book stubs",
+    "Short description matches Wikidata",
+    "Use American English from September 2021",
+    "Use mdy dates from September 2021"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 5180,
+  "articleTitle": "Émile Durkheim (Lukes biography)",
+  "wikipedia": "https://en.wikipedia.org/wiki/%C3%89mile_Durkheim_(Lukes_biography)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/00/%C3%89mile_Durkheim_%28Lukes_biography%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-emile-durkheim-q108444374",
+  "collectedAt": "2026-12-17T08:05:57.281Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-emile-durkheim-q108444374.html",
+  "cite": "Rare Atlas. \"Émile Durkheim.\" Entry Q108444374, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/book-emile-durkheim-q108444374.html. Sources: Wikidata Q108444374; Wikipedia, \"Émile Durkheim (Lukes biography)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108444374",
+      "url": "https://www.wikidata.org/wiki/Q108444374",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Émile Durkheim (Lukes biography)",
+      "url": "https://en.wikipedia.org/wiki/%C3%89mile_Durkheim_(Lukes_biography)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

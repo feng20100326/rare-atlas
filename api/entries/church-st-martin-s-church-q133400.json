@@ -1,0 +1,74 @@
+{
+  "id": "church/Q133400",
+  "qid": "Q133400",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St Martin's Church",
+  "titleZh": null,
+  "description": "church in Waithe, Lincolnshire, England, UK",
+  "descriptionZh": null,
+  "extract": "St Martin's Church is a redundant Anglican church in the village of Waithe, Lincolnshire, England. It is recorded in the National Heritage List for England as a designated Grade I listed building, and is under the care of the Churches Conservation Trust. It stands in open countryside near the A16 road between Grimsby and Louth.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Church of England church buildings in Lincolnshire",
+    "Churches preserved by the Churches Conservation Trust",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Former Church of England church buildings",
+    "Gothic Revival architecture in Lincolnshire",
+    "Grade I listed buildings in East Lindsey",
+    "Grade I listed churches in Lincolnshire",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Waithe"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Anglo-Saxon architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "0950-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 81,
+  "articleChars": 7532,
+  "articleTitle": "St Martin's Church, Waithe",
+  "wikipedia": "https://en.wikipedia.org/wiki/St_Martin%27s_Church,_Waithe",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/St._Martin%27s_Church%2C_Waithe_-_Post_Restoration.jpg/330px-St._Martin%27s_Church%2C_Waithe_-_Post_Restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-martin-s-church-q133400",
+  "collectedAt": "2026-12-17T08:06:23.501Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-martin-s-church-q133400.html",
+  "cite": "Rare Atlas. \"St Martin's Church.\" Entry Q133400, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/church-st-martin-s-church-q133400.html. Sources: Wikidata Q133400; Wikipedia, \"St Martin's Church, Waithe\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q133400",
+      "url": "https://www.wikidata.org/wiki/Q133400",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St Martin's Church, Waithe",
+      "url": "https://en.wikipedia.org/wiki/St_Martin%27s_Church,_Waithe",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

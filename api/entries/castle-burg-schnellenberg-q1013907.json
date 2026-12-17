@@ -1,0 +1,59 @@
+{
+  "id": "castle/Q1013907",
+  "qid": "Q1013907",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Schnellenberg",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Schnellenberg Castle is a hilltop fortress in the Olpe district between the Biggesee and Attendorn in the district of North Rhine-Westphalia, Germany. It is a prominent high-altitude castle overlooking the Biggetal valley. The castle is said to be the largest hilltop castle in the Sauerland area and has been in the ownership of the family of the Baron of Fürstenberg-Herdringen since 1594. This castle is a notable Westphalian architectural monument and a popular destination in southern Sauerland, currently housing a hotel and restaurant with views across the landscape between the Ebbe and Rothaar mountain ranges.",
+  "categories": [
+    "All articles to be expanded",
+    "Articles to be expanded from October 2024",
+    "Building and structure articles needing translation from German Wikipedia",
+    "CS1 German-language sources (de)",
+    "Castles in North Rhine-Westphalia",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Attendorn"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 1,
+  "articleChars": 15717,
+  "articleTitle": "Schnellenberg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Schnellenberg_Castle",
+  "thumbnail": null,
+  "slug": "castle-burg-schnellenberg-q1013907",
+  "collectedAt": "2026-12-17T08:07:21.694Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-schnellenberg-q1013907.html",
+  "cite": "Rare Atlas. \"Burg Schnellenberg.\" Entry Q1013907, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/castle-burg-schnellenberg-q1013907.html. Sources: Wikidata Q1013907; Wikipedia, \"Schnellenberg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013907",
+      "url": "https://www.wikidata.org/wiki/Q1013907",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Schnellenberg Castle",
+      "url": "https://en.wikipedia.org/wiki/Schnellenberg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

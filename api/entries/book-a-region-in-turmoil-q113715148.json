@@ -1,0 +1,53 @@
+{
+  "id": "book/Q113715148",
+  "qid": "Q113715148",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "A Region in Turmoil",
+  "titleZh": null,
+  "description": "South Asian conflicts book article",
+  "descriptionZh": null,
+  "extract": "A Region in Turmoil: South Asian Conflicts since 1947 is a scholarly nonfiction book written by Rob Johnson and published by Reaktion Books, London, in 2005.",
+  "categories": [
+    "2005 English-language non-fiction books",
+    "2005 non-fiction books",
+    "Articles with short description",
+    "Books about Afghanistan",
+    "Books about Asia",
+    "Books about Bangladesh",
+    "Books about India",
+    "Books about Myanmar",
+    "Books about Nepal",
+    "Books about Pakistan",
+    "Books about Sri Lanka",
+    "Books about terrorism"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 6947,
+  "articleTitle": "A Region in Turmoil",
+  "wikipedia": "https://en.wikipedia.org/wiki/A_Region_in_Turmoil",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/cc/A_Region_in_Turmoil_-_South_Asian_Conflicts_since_1947.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-a-region-in-turmoil-q113715148",
+  "collectedAt": "2026-12-17T08:03:36.128Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-a-region-in-turmoil-q113715148.html",
+  "cite": "Rare Atlas. \"A Region in Turmoil.\" Entry Q113715148, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/book-a-region-in-turmoil-q113715148.html. Sources: Wikidata Q113715148; Wikipedia, \"A Region in Turmoil\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q113715148",
+      "url": "https://www.wikidata.org/wiki/Q113715148",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "A Region in Turmoil",
+      "url": "https://en.wikipedia.org/wiki/A_Region_in_Turmoil",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

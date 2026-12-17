@@ -1,0 +1,71 @@
+{
+  "id": "village/Q38854",
+  "qid": "Q38854",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Primorsky",
+  "titleZh": null,
+  "description": "village in Dagestan",
+  "descriptionZh": null,
+  "extract": "Primorsky is a rural locality in Bilbilsky Selsoviet, Magaramkentsky District, Republic of Dagestan, Russia. The population was 519 as of 2010. There are 18 streets.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Lezgian-language text",
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "Dagestan geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Rural localities in Magaramkentsky District",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bilbilsky selsoviet"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "495"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.8469°, 48.5828°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 31,
+  "articleChars": 3211,
+  "articleTitle": "Primorsky, Republic of Dagestan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Primorsky,_Republic_of_Dagestan",
+  "thumbnail": null,
+  "slug": "village-primorsky-q38854",
+  "collectedAt": "2026-12-17T08:08:12.637Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-primorsky-q38854.html",
+  "cite": "Rare Atlas. \"Primorsky.\" Entry Q38854, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/village-primorsky-q38854.html. Sources: Wikidata Q38854; Wikipedia, \"Primorsky, Republic of Dagestan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q38854",
+      "url": "https://www.wikidata.org/wiki/Q38854",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Primorsky, Republic of Dagestan",
+      "url": "https://en.wikipedia.org/wiki/Primorsky,_Republic_of_Dagestan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

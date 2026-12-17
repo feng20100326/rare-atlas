@@ -1,0 +1,57 @@
+{
+  "id": "ship/Q1274547",
+  "qid": "Q1274547",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Maloja",
+  "titleZh": null,
+  "description": "Swiss merchant ship",
+  "descriptionZh": null,
+  "extract": "SS Maloja was a Swiss cargo ship that was mistakenly sunk by aircraft in the Mediterranean Sea off Cap Revellata, Corsica on 7 September 1943 while she was travelling from Lisbon, Portugal to Genoa, Italy while carrying a cargo of 1800 tons of copra oil and 220 tons of bagged copra.",
+  "categories": [
+    "1906 ships",
+    "Articles with short description",
+    "Cargo ships of Greece",
+    "Maritime incidents in September 1943",
+    "Pages using gadget WikiMiniAtlas",
+    "Ships built on the River Wear",
+    "Ships sunk by British aircraft",
+    "Short description is different from Wikidata",
+    "Steamships of Switzerland",
+    "World War II shipwrecks in the Mediterranean Sea"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 82,
+  "articleChars": 4529,
+  "articleTitle": "SS Maloja (1906)",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Maloja_(1906)",
+  "thumbnail": null,
+  "slug": "ship-ss-maloja-q1274547",
+  "collectedAt": "2026-12-17T08:06:47.281Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-maloja-q1274547.html",
+  "cite": "Rare Atlas. \"SS Maloja.\" Entry Q1274547, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/ship-ss-maloja-q1274547.html. Sources: Wikidata Q1274547; Wikipedia, \"SS Maloja (1906)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1274547",
+      "url": "https://www.wikidata.org/wiki/Q1274547",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Maloja (1906)",
+      "url": "https://en.wikipedia.org/wiki/SS_Maloja_(1906)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

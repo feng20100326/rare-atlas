@@ -1,0 +1,61 @@
+{
+  "id": "organisation/Q292300",
+  "qid": "Q292300",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Equmenia",
+  "titleZh": null,
+  "description": "Swedish Christian youth organization",
+  "descriptionZh": null,
+  "extract": "Equmenia, officially written equmenia, is a Swedish Christian youth organization founded in 2007 as a merger of the three previous organization Mission Covenant Youth of Sweden (SMU), Baptist Union Youth of Sweden (SBUF), and United Methodist Church Youth of Sweden (MKU). Equmenia has approximately 39,000 members, which makes it one of the largest youth organizations in the country. 18,000 of these are members of Svenska Missionskyrkans Ungdom Scout (SMU-scout), the second largest Guide and Scout organization in Sweden, outnumbered only by the Swedish Guide and Scout Association. Equmenia is, through SMU-scout, one of five members of the umbrella organization Svenska Scoutrådet, which is a member of World Organization of the Scout Movement and World Association of Girl Guides and Girl Scouts.",
+  "categories": [
+    "2007 establishments in Sweden",
+    "Articles containing Swedish-language text",
+    "Articles with short description",
+    "Christian organizations established in 2007",
+    "Christian youth organizations",
+    "Scouting and Guiding in Sweden",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links",
+    "Youth organisations based in Sweden"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Sweden"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2007-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 36,
+  "articleChars": 2996,
+  "articleTitle": "Equmenia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Equmenia",
+  "thumbnail": null,
+  "slug": "organisation-equmenia-q292300",
+  "collectedAt": "2026-12-17T08:06:37.099Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-equmenia-q292300.html",
+  "cite": "Rare Atlas. \"Equmenia.\" Entry Q292300, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/organisation-equmenia-q292300.html. Sources: Wikidata Q292300; Wikipedia, \"Equmenia\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q292300",
+      "url": "https://www.wikidata.org/wiki/Q292300",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Equmenia",
+      "url": "https://en.wikipedia.org/wiki/Equmenia",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

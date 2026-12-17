@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q91084",
+  "qid": "Q91084",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Captain Dynamo",
+  "titleZh": null,
+  "description": "1992 video game",
+  "descriptionZh": null,
+  "extract": "Captain Dynamo is a vertically scrolling platform game developed by Codemasters and released in 1992. Captain Dynamo, an aging superhero, is brought out of retirement to recover a haul of stolen diamonds from the trap-infested rocket-ship of the villainous Austen Von Flyswatter. It was published for the Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, and MS-DOS. Versions for Game Gear and Mega Drive were planned but never released.",
+  "categories": [
+    "1992 video games",
+    "All stub articles",
+    "Amiga games",
+    "Amstrad CPC games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Atari ST games",
+    "Cancelled Game Gear games",
+    "Cancelled Sega Genesis games",
+    "Commodore 64 games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Codemasters"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1992-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Amstrad CPC"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "platform game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 19,
+  "articleChars": 3656,
+  "articleTitle": "Captain Dynamo (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Captain_Dynamo_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f4/Captain_Dynamo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-captain-dynamo-q91084",
+  "collectedAt": "2026-12-17T08:06:35.682Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-captain-dynamo-q91084.html",
+  "cite": "Rare Atlas. \"Captain Dynamo.\" Entry Q91084, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/video-game-captain-dynamo-q91084.html. Sources: Wikidata Q91084; Wikipedia, \"Captain Dynamo (video game)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q91084",
+      "url": "https://www.wikidata.org/wiki/Q91084",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Captain Dynamo (video game)",
+      "url": "https://en.wikipedia.org/wiki/Captain_Dynamo_(video_game)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

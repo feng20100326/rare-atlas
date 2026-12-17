@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q1267704",
+  "qid": "Q1267704",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Loreley",
+  "titleZh": null,
+  "description": "Maltese ship",
+  "descriptionZh": null,
+  "extract": "MS RheinVision is a tourist boat built in 1996 for the Köln-Düsseldorfer Deutsche Rheinschiffahrt GmbH. From 2014 she is primarily used for charters and special occasions, as well as for cruises near Cologne. She is also used occasionally in schedule between Cologne and Linz am Rhein. RheinVision is the identical twin of Asbach, (ex-Marksburg).",
+  "categories": [
+    "1996 ships",
+    "All articles with dead external links",
+    "Articles with dead external links from July 2025",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "CS1 maint: bot: original URL status unknown",
+    "Commons link is locally defined",
+    "Passenger ships of Germany",
+    "River cruise ships",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Shipyard De Hoop"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 7248,
+  "articleTitle": "MS Loreley (1996)",
+  "wikipedia": "https://en.wikipedia.org/wiki/MS_Loreley_(1996)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Loreley_%28ship%2C_1996%29_039.JPG/330px-Loreley_%28ship%2C_1996%29_039.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-loreley-q1267704",
+  "collectedAt": "2026-12-17T08:07:02.712Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-loreley-q1267704.html",
+  "cite": "Rare Atlas. \"Loreley.\" Entry Q1267704, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/ship-loreley-q1267704.html. Sources: Wikidata Q1267704; Wikipedia, \"MS Loreley (1996)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1267704",
+      "url": "https://www.wikidata.org/wiki/Q1267704",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MS Loreley (1996)",
+      "url": "https://en.wikipedia.org/wiki/MS_Loreley_(1996)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

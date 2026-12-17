@@ -1,0 +1,55 @@
+{
+  "id": "building/Q1811516",
+  "qid": "Q1811516",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Ledenhof",
+  "titleZh": null,
+  "description": "historic building in the city of Osnabrück, Lower Saxony, Germany",
+  "descriptionZh": null,
+  "extract": "The Ledenhof is a historic building in the city of Osnabrück, Lower Saxony, Germany. During the medieval period it was the city residence of the noble von Leden family. Having initially been an extensive courtly building complex, today only the seven-storey Steinwerk building and the great hall with stair tower remain. Since 2002 the Ledenhof has been the main office of the Deutsche Stiftung Friedensforschung.",
+  "categories": [
+    "Buildings and structures in Osnabrück",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Osnabrück"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 1,
+  "articleChars": 6180,
+  "articleTitle": "Ledenhof",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ledenhof",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Osnabr%C3%BCckLedenhof.jpg/330px-Osnabr%C3%BCckLedenhof.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-ledenhof-q1811516",
+  "collectedAt": "2026-12-17T08:06:40.112Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-ledenhof-q1811516.html",
+  "cite": "Rare Atlas. \"Ledenhof.\" Entry Q1811516, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/building-ledenhof-q1811516.html. Sources: Wikidata Q1811516; Wikipedia, \"Ledenhof\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1811516",
+      "url": "https://www.wikidata.org/wiki/Q1811516",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ledenhof",
+      "url": "https://en.wikipedia.org/wiki/Ledenhof",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

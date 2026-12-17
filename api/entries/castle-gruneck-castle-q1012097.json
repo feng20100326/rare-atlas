@@ -1,0 +1,61 @@
+{
+  "id": "castle/Q1012097",
+  "qid": "Q1012097",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Grüneck Castle",
+  "titleZh": null,
+  "description": "Swiss Castle",
+  "descriptionZh": null,
+  "extract": "Grüneck Castle is a ruined castle in the municipality of Ilanz of the Canton of Graubünden in Switzerland.",
+  "categories": [
+    "Articles with short description",
+    "Castles in the Grisons",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Ilanz/Glion",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Switzerland",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of the Grisons"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 80,
+  "articleChars": 3958,
+  "articleTitle": "Grüneck Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gr%C3%BCneck_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Gr%C3%BCneck_Winter_2015a.jpg/330px-Gr%C3%BCneck_Winter_2015a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-gruneck-castle-q1012097",
+  "collectedAt": "2026-12-17T08:07:31.827Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-gruneck-castle-q1012097.html",
+  "cite": "Rare Atlas. \"Grüneck Castle.\" Entry Q1012097, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/castle-gruneck-castle-q1012097.html. Sources: Wikidata Q1012097; Wikipedia, \"Grüneck Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012097",
+      "url": "https://www.wikidata.org/wiki/Q1012097",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Grüneck Castle",
+      "url": "https://en.wikipedia.org/wiki/Gr%C3%BCneck_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

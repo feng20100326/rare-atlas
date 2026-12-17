@@ -1,0 +1,69 @@
+{
+  "id": "village/Q482373",
+  "qid": "Q482373",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Derrynaflaw",
+  "titleZh": null,
+  "description": "village in County Londonderry, Northern Ireland, UK",
+  "descriptionZh": null,
+  "extract": "Derrynaflaw, also known as Dernaflaw, is a small village and townland in County Londonderry, Northern Ireland. It is about 2 kilometres west of Dungiven on the Foreglen Road. It is designated as a Hamlet and in the 2001 Census it had a population of 168 people. It lies within Causeway Coast and Glens district.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles containing Irish-language text",
+    "Articles with short description",
+    "Causeway Coast and Glens district",
+    "Coordinates on Wikidata",
+    "County Londonderry geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Townlands of County Londonderry",
+    "Use British English from March 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Northern Ireland"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.9270°, -6.9650°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 169,
+  "articleChars": 2294,
+  "articleTitle": "Derrynaflaw",
+  "wikipedia": "https://en.wikipedia.org/wiki/Derrynaflaw",
+  "thumbnail": null,
+  "slug": "village-derrynaflaw-q482373",
+  "collectedAt": "2026-12-17T08:08:07.694Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-derrynaflaw-q482373.html",
+  "cite": "Rare Atlas. \"Derrynaflaw.\" Entry Q482373, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/village-derrynaflaw-q482373.html. Sources: Wikidata Q482373; Wikipedia, \"Derrynaflaw\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q482373",
+      "url": "https://www.wikidata.org/wiki/Q482373",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Derrynaflaw",
+      "url": "https://en.wikipedia.org/wiki/Derrynaflaw",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

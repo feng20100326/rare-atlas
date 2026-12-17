@@ -1,0 +1,52 @@
+{
+  "id": "spacecraft/Q4467962",
+  "qid": "Q4467962",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Tianhui 1B",
+  "titleZh": null,
+  "description": "Chinese Earth observation satellite",
+  "descriptionZh": null,
+  "extract": "Tian Hui-1 is a Chinese Earth observation satellite built by Dong Feng Hong, a China Aerospace Science and Technology Corporation (CASC).\nTian Hui-1 was launched on 6 May 2012 at 9:10 UTC on a Long March 2D rocket into a Sun-synchronous, polar orbit with an perigee of 490 km (300 mi) and apogee of 505 km (314 mi).",
+  "categories": [
+    "Articles with short description",
+    "Earth observation satellites of China",
+    "Short description matches Wikidata",
+    "Spacecraft launched by Long March rockets",
+    "Spacecraft launched in 2012"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 171,
+  "articleChars": 3822,
+  "articleTitle": "Tianhui 1B",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tianhui_1B",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8d/Tianhui_1B.jpg/330px-Tianhui_1B.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-tianhui-1b-q4467962",
+  "collectedAt": "2026-12-17T08:06:19.712Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-tianhui-1b-q4467962.html",
+  "cite": "Rare Atlas. \"Tianhui 1B.\" Entry Q4467962, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/spacecraft-tianhui-1b-q4467962.html. Sources: Wikidata Q4467962; Wikipedia, \"Tianhui 1B\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4467962",
+      "url": "https://www.wikidata.org/wiki/Q4467962",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tianhui 1B",
+      "url": "https://en.wikipedia.org/wiki/Tianhui_1B",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

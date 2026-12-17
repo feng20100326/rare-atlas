@@ -1,0 +1,74 @@
+{
+  "id": "church/Q977104",
+  "qid": "Q977104",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Sacro Cuore, Florence",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "The Chiesa del Sacro Cuore is a church located in Via Capo di Mondo in Florence, Italy.",
+  "categories": [
+    "19th-century Roman Catholic church buildings in Italy",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Modernist architecture in Italy",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pier Luigi Nervi buildings",
+    "Roman Catholic church buildings in Florence",
+    "Roman Catholic churches completed in the 1960s",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Florence"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Neues Bauen"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1962-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 6,
+  "articleChars": 3509,
+  "articleTitle": "Sacro Cuore, Florence",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sacro_Cuore,_Florence",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Chiesa_del_Sacro_cuore_1.JPG/330px-Chiesa_del_Sacro_cuore_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-sacro-cuore-florence-q977104",
+  "collectedAt": "2026-12-17T08:06:22.058Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-sacro-cuore-florence-q977104.html",
+  "cite": "Rare Atlas. \"Sacro Cuore, Florence.\" Entry Q977104, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/church-sacro-cuore-florence-q977104.html. Sources: Wikidata Q977104; Wikipedia, \"Sacro Cuore, Florence\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q977104",
+      "url": "https://www.wikidata.org/wiki/Q977104",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sacro Cuore, Florence",
+      "url": "https://en.wikipedia.org/wiki/Sacro_Cuore,_Florence",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

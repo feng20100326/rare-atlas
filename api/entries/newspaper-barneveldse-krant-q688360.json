@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q688360",
+  "qid": "Q688360",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Barneveldse Krant",
+  "titleZh": null,
+  "description": "Dutch newspaper",
+  "descriptionZh": null,
+  "extract": "The Barneveldse Krant is a local daily newspaper in the Netherlands. It is printed, published, and distributed by Royal BDU in Barneveld. The newspaper is printed six times per week, with a focus on advertisements on Thursday and special weekend pages on Saturday. The Thursday edition is free of charge. It became a daily only in 1967, with 5 issues a week at that time.",
+  "categories": [
+    "1871 establishments in the Netherlands",
+    "Articles with Dutch-language sources (nl)",
+    "Articles with short description",
+    "CS1 Dutch-language sources (nl)",
+    "CS1 maint: archived copy as title",
+    "CS1 maint: deprecated archival service",
+    "Daily newspapers published in the Netherlands",
+    "Dutch-language newspapers",
+    "Mass media in Barneveld",
+    "Newspapers established in 1871",
+    "Short description matches Wikidata",
+    "Use dmy dates from May 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1871-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 40,
+  "articleChars": 8473,
+  "articleTitle": "Barneveldse Krant",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barneveldse_Krant",
+  "thumbnail": null,
+  "slug": "newspaper-barneveldse-krant-q688360",
+  "collectedAt": "2026-12-17T08:07:30.415Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-barneveldse-krant-q688360.html",
+  "cite": "Rare Atlas. \"Barneveldse Krant.\" Entry Q688360, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/newspaper-barneveldse-krant-q688360.html. Sources: Wikidata Q688360; Wikipedia, \"Barneveldse Krant\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q688360",
+      "url": "https://www.wikidata.org/wiki/Q688360",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barneveldse Krant",
+      "url": "https://en.wikipedia.org/wiki/Barneveldse_Krant",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

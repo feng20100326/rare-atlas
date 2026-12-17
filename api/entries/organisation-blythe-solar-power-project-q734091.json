@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q734091",
+  "qid": "Q734091",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Blythe Solar Power Project",
+  "titleZh": "布莱斯太阳能发电项目",
+  "description": "Linux solar power",
+  "descriptionZh": null,
+  "extract": "The Blythe Mesa Solar Power Project, also known as the Blythe Solar Energy Center, is a 235 megawatt (MWAC) photovoltaic power plant near the city of Blythe in Riverside County, California. It occupies about 2,000 acres (810 ha) of public land managed by the Bureau of Land Management in the Mojave Desert. The construction uses CdTe thin film panels from the U.S. firm First Solar. The majority of the output is being sold to Kaiser Permanente and Southern California Edison under 20-year power purchase agreements.",
+  "categories": [
+    "2016 establishments in California",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Buildings and structures in Riverside County, California",
+    "CS1 maint: deprecated archival service",
+    "Coordinates on Wikidata",
+    "Energy infrastructure completed in 2016",
+    "NextEra Energy",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Photovoltaic power stations in the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 187,
+  "articleChars": 17792,
+  "articleTitle": "Blythe Mesa Solar Power Project",
+  "wikipedia": "https://en.wikipedia.org/wiki/Blythe_Mesa_Solar_Power_Project",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Blythe_Solar_Project_%2852357952013%29.jpg/330px-Blythe_Solar_Project_%2852357952013%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-blythe-solar-power-project-q734091",
+  "collectedAt": "2026-12-17T08:05:20.370Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-blythe-solar-power-project-q734091.html",
+  "cite": "Rare Atlas. \"Blythe Solar Power Project.\" Entry Q734091, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/organisation-blythe-solar-power-project-q734091.html. Sources: Wikidata Q734091; Wikipedia, \"Blythe Mesa Solar Power Project\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q734091",
+      "url": "https://www.wikidata.org/wiki/Q734091",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Blythe Mesa Solar Power Project",
+      "url": "https://en.wikipedia.org/wiki/Blythe_Mesa_Solar_Power_Project",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "spacecraft/Q5977509",
+  "qid": "Q5977509",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "SDS-4",
+  "titleZh": "小型實驗衛星4號",
+  "description": "Japanese small satellite",
+  "descriptionZh": null,
+  "extract": "SDS-4 is a small satellite developed by JAXA. It was launched as a secondary payload on the Shizuku mission on 17 May 2012 UTC. SDS-4 was the second satellite of JAXA's Small Demonstration Satellite programme, after SDS-1, and it aimed to demonstrate microsatellite bus components as well as its four main experiments. These included the on-board computer (OBC), power control unit (PCU), transceiver (TRX), a small MEMS rate sensor and QPSK communication technology. Its first-flight results were reported by JAXA engineers in 2012. In 2019, its ownership was transferred to the SKY Perfect JSAT Corporation (JSAT). Operation was terminated by the end of June 2021.",
+  "categories": [
+    "Articles with short description",
+    "CS1 Japanese-language sources (ja)",
+    "CS1 uses Japanese-language script (ja)",
+    "Satellites of Japan",
+    "Secondary payloads",
+    "Short description is different from Wikidata",
+    "Spacecraft launched by H-II rockets",
+    "Spacecraft launched in 2012",
+    "Technology demonstration satellites"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 264,
+  "articleChars": 4493,
+  "articleTitle": "SDS-4",
+  "wikipedia": "https://en.wikipedia.org/wiki/SDS-4",
+  "thumbnail": null,
+  "slug": "spacecraft-sds-4-q5977509",
+  "collectedAt": "2026-12-17T08:05:38.500Z",
+  "day": "2026-12-17",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-sds-4-q5977509.html",
+  "cite": "Rare Atlas. \"SDS-4.\" Entry Q5977509, published 2026-12-17. https://feng20100326.github.io/rare-atlas/entries/spacecraft-sds-4-q5977509.html. Sources: Wikidata Q5977509; Wikipedia, \"SDS-4\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5977509",
+      "url": "https://www.wikidata.org/wiki/Q5977509",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SDS-4",
+      "url": "https://en.wikipedia.org/wiki/SDS-4",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
