@@ -1,0 +1,59 @@
+{
+  "id": "castle/Q1014617",
+  "qid": "Q1014617",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Windeck Castle",
+  "titleZh": null,
+  "description": "castle in Bühl",
+  "descriptionZh": null,
+  "extract": "Windeck Castle, also Old Windeck Castle, is a ruined Black Forest spur castle which stands on a 378-metre-high spur in the Bühl district of Kappelwindeck, in the county of Rastatt in the German state of Baden-Württemberg.",
+  "categories": [
+    "Articles containing German-language text",
+    "Castles in Rastatt (district)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Germany",
+    "Wikisource templates with missing id"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bühl"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 18,
+  "articleChars": 6164,
+  "articleTitle": "Windeck Castle (Bühl)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Windeck_Castle_(B%C3%BChl)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Burg_Windeck-_B%C3%BChl_01.jpg/330px-Burg_Windeck-_B%C3%BChl_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-windeck-castle-q1014617",
+  "collectedAt": "2026-12-18T08:05:19.774Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-windeck-castle-q1014617.html",
+  "cite": "Rare Atlas. \"Windeck Castle.\" Entry Q1014617, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/castle-windeck-castle-q1014617.html. Sources: Wikidata Q1014617; Wikipedia, \"Windeck Castle (Bühl)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014617",
+      "url": "https://www.wikidata.org/wiki/Q1014617",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Windeck Castle (Bühl)",
+      "url": "https://en.wikipedia.org/wiki/Windeck_Castle_(B%C3%BChl)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

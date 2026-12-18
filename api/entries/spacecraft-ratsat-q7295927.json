@@ -1,0 +1,54 @@
+{
+  "id": "spacecraft/Q7295927",
+  "qid": "Q7295927",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Ratsat",
+  "titleZh": null,
+  "description": "mass simulator on 2008 Falcon 1 flight",
+  "descriptionZh": null,
+  "extract": "RatSat or DemoSat\nis an aluminum mass simulator on the fourth flight of the Falcon 1 rocket, launched on 28 September 2008. Ratsat remained bolted to the second stage of the carrier rocket after reaching low Earth orbit. It is an aluminium alloy chamber in hexagonal prism shape with 1.5 m (5 ft) length.",
+  "categories": [
+    "2008 in the Marshall Islands",
+    "Articles with short description",
+    "Derelict satellites orbiting Earth",
+    "Short description is different from Wikidata",
+    "Spacecraft launched by Falcon 1 rockets",
+    "Spacecraft launched in 2008",
+    "Test spaceflights"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 11,
+  "articleChars": 18684,
+  "articleTitle": "RatSat",
+  "wikipedia": "https://en.wikipedia.org/wiki/RatSat",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/ae/RatSat_Falcon_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "spacecraft-ratsat-q7295927",
+  "collectedAt": "2026-12-18T08:04:32.206Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-ratsat-q7295927.html",
+  "cite": "Rare Atlas. \"Ratsat.\" Entry Q7295927, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/spacecraft-ratsat-q7295927.html. Sources: Wikidata Q7295927; Wikipedia, \"RatSat\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7295927",
+      "url": "https://www.wikidata.org/wiki/Q7295927",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "RatSat",
+      "url": "https://en.wikipedia.org/wiki/RatSat",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

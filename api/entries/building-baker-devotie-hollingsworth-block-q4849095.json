@@ -1,0 +1,69 @@
+{
+  "id": "building/Q4849095",
+  "qid": "Q4849095",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Baker-Devotie-Hollingsworth Block",
+  "titleZh": null,
+  "description": "building in Iowa, United States of America",
+  "descriptionZh": null,
+  "extract": "The Baker–DeVotie–Hollingsworth Block is a historic trio of buildings in the East Village of Des Moines, Iowa, United States. The eastern two-thirds of the block was listed on the National Register of Historic Places in 1978 as the Studio Building. The western one-third was added to the National Register in 2008, and its name was changed at that time. In 2019 the entire building was included as a contributing property in the East Des Moines Commercial Historic District.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All articles with unsourced statements",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2023",
+    "Buildings and structures in Des Moines, Iowa",
+    "Commercial buildings completed in 1883",
+    "Commercial buildings on the National Register of Historic Places in Iowa",
+    "Coordinates on Wikidata",
+    "Individually listed contributing properties to historic districts on the National Register in Iowa",
+    "Italianate architecture in Iowa",
+    "NRHP infobox with nocat"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Iowa"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Renaissance Revival architecture"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 4120,
+  "articleTitle": "Baker–DeVotie–Hollingsworth Block",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baker%E2%80%93DeVotie%E2%80%93Hollingsworth_Block",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Baker%E2%80%93DeVotie%E2%80%93Hollingsworth_Block.jpg/330px-Baker%E2%80%93DeVotie%E2%80%93Hollingsworth_Block.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-baker-devotie-hollingsworth-block-q4849095",
+  "collectedAt": "2026-12-18T08:04:07.998Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-baker-devotie-hollingsworth-block-q4849095.html",
+  "cite": "Rare Atlas. \"Baker-Devotie-Hollingsworth Block.\" Entry Q4849095, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/building-baker-devotie-hollingsworth-block-q4849095.html. Sources: Wikidata Q4849095; Wikipedia, \"Baker–DeVotie–Hollingsworth Block\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4849095",
+      "url": "https://www.wikidata.org/wiki/Q4849095",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Baker–DeVotie–Hollingsworth Block",
+      "url": "https://en.wikipedia.org/wiki/Baker%E2%80%93DeVotie%E2%80%93Hollingsworth_Block",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

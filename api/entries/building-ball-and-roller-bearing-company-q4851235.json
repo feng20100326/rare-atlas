@@ -1,0 +1,64 @@
+{
+  "id": "building/Q4851235",
+  "qid": "Q4851235",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Ball and Roller Bearing Company",
+  "titleZh": null,
+  "description": "building in Danbury, United States of America",
+  "descriptionZh": null,
+  "extract": "The Ball and Roller Bearing Company, also known as American Family Crafts and the Joseph Nutt House and Machine Shop, is a historic industrial complex at 20-22 Maple Avenue in Danbury, Connecticut. Developed mainly in the early 20th century, the factory is most notable as the location where Lewis Heim invented the modern grinding machine, which revolutionized the manufacture of machine parts. The complex was listed on the National Register of Historic Places on August 25, 1989. It now houses a church and social service agencies.",
+  "categories": [
+    "1917 establishments in Connecticut",
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bearing manufacturers",
+    "Buildings and structures in Danbury, Connecticut",
+    "Companies based in Danbury, Connecticut",
+    "Coordinates on Wikidata",
+    "Defunct manufacturing companies based in Connecticut",
+    "Industrial buildings and structures on the National Register of Historic Places in Connecticut",
+    "Industrial buildings completed in 1917",
+    "Machine shops"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Danbury"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 318,
+  "articleChars": 4505,
+  "articleTitle": "Ball and Roller Bearing Company",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ball_and_Roller_Bearing_Company",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/BallAndRollerBearingCompanyDanburyCT.jpg/330px-BallAndRollerBearingCompanyDanburyCT.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-ball-and-roller-bearing-company-q4851235",
+  "collectedAt": "2026-12-18T08:04:02.822Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-ball-and-roller-bearing-company-q4851235.html",
+  "cite": "Rare Atlas. \"Ball and Roller Bearing Company.\" Entry Q4851235, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/building-ball-and-roller-bearing-company-q4851235.html. Sources: Wikidata Q4851235; Wikipedia, \"Ball and Roller Bearing Company\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4851235",
+      "url": "https://www.wikidata.org/wiki/Q4851235",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ball and Roller Bearing Company",
+      "url": "https://en.wikipedia.org/wiki/Ball_and_Roller_Bearing_Company",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

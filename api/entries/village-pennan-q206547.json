@@ -1,0 +1,69 @@
+{
+  "id": "village/Q206547",
+  "qid": "Q206547",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Pennan",
+  "titleZh": null,
+  "description": "village in Aberdeenshire, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "Pennan is a small village in Aberdeenshire, Scotland, consisting of a small harbour and a single row of homes, including a hotel. It is on the north-facing coast and is about one hour's drive from Aberdeen. It was formerly known as St Magnus Haven or Auchmedden.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles with unsourced statements",
+    "Articles containing Scots-language text",
+    "Articles containing Scottish Gaelic-language text",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Articles with unsourced statements from March 2026",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using multiple image with auto scaled images",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Aberdeenshire"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "57.6790°, -2.2610°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 56,
+  "articleChars": 7336,
+  "articleTitle": "Pennan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pennan",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Pennan.JPG/330px-Pennan.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-pennan-q206547",
+  "collectedAt": "2026-12-18T08:06:38.804Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-pennan-q206547.html",
+  "cite": "Rare Atlas. \"Pennan.\" Entry Q206547, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/village-pennan-q206547.html. Sources: Wikidata Q206547; Wikipedia, \"Pennan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q206547",
+      "url": "https://www.wikidata.org/wiki/Q206547",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pennan",
+      "url": "https://en.wikipedia.org/wiki/Pennan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

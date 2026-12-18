@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q15950123",
+  "qid": "Q15950123",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Glashagarriff Bridge, Carhue",
+  "titleZh": null,
+  "description": "bridge in Ireland",
+  "descriptionZh": null,
+  "extract": "Glashagarriff River is a tributary of the River Lee in County Cork, Ireland.",
+  "categories": [
+    "All Wikipedia articles written in Hiberno-English",
+    "Articles containing Irish-language text",
+    "Articles with short description",
+    "CS1 maint: location",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using infobox river with mapframe",
+    "Pages using the Kartographer extension",
+    "Rivers of County Cork",
+    "Short description is different from Wikidata",
+    "Use Hiberno-English from June 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Republic of Ireland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "County Cork"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.9157°, -8.8250°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 4246,
+  "articleTitle": "Glashagarriff River",
+  "wikipedia": "https://en.wikipedia.org/wiki/Glashagarriff_River",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Aghavrin_Clapper_Bridge.jpg/330px-Aghavrin_Clapper_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-glashagarriff-bridge-carhue-q15950123",
+  "collectedAt": "2026-12-18T08:04:41.359Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-glashagarriff-bridge-carhue-q15950123.html",
+  "cite": "Rare Atlas. \"Glashagarriff Bridge, Carhue.\" Entry Q15950123, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/bridge-glashagarriff-bridge-carhue-q15950123.html. Sources: Wikidata Q15950123; Wikipedia, \"Glashagarriff River\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q15950123",
+      "url": "https://www.wikidata.org/wiki/Q15950123",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Glashagarriff River",
+      "url": "https://en.wikipedia.org/wiki/Glashagarriff_River",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

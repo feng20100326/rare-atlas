@@ -1,0 +1,67 @@
+{
+  "id": "newspaper/Q4018755",
+  "qid": "Q4018755",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Weekly Arizonian",
+  "titleZh": null,
+  "description": "newspaper in Tucson, Arizona",
+  "descriptionZh": null,
+  "extract": "The Weekly Arizonian was a newspaper published in Arizona Territory with a checkered existence from 1859 to 1871. It was the first printed work, first newspaper and first political organ in the state.",
+  "categories": [
+    "1859 establishments in New Mexico Territory",
+    "1871 disestablishments in Arizona Territory",
+    "Arizona in the American Civil War",
+    "Articles with short description",
+    "Defunct newspapers published in Arizona",
+    "Mass media in Tucson, Arizona",
+    "Newspapers established in 1859",
+    "Pre-statehood history of Arizona",
+    "Publications disestablished in 1871",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1859-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 25,
+  "articleChars": 13098,
+  "articleTitle": "Weekly Arizonian",
+  "wikipedia": "https://en.wikipedia.org/wiki/Weekly_Arizonian",
+  "thumbnail": null,
+  "slug": "newspaper-weekly-arizonian-q4018755",
+  "collectedAt": "2026-12-18T08:06:11.507Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-weekly-arizonian-q4018755.html",
+  "cite": "Rare Atlas. \"Weekly Arizonian.\" Entry Q4018755, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/newspaper-weekly-arizonian-q4018755.html. Sources: Wikidata Q4018755; Wikipedia, \"Weekly Arizonian\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4018755",
+      "url": "https://www.wikidata.org/wiki/Q4018755",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Weekly Arizonian",
+      "url": "https://en.wikipedia.org/wiki/Weekly_Arizonian",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "person/Q4670223",
+  "qid": "Q4670223",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Abu Ibrahim",
+  "titleZh": null,
+  "description": "Senator of Nigeria",
+  "descriptionZh": null,
+  "extract": "Abu Ibrahim is a Nigerian politician who was elected Senator for the Katsina South (Funtua) Senatorial district in April 2003 on the All Nigeria Peoples Party (ANPP) platform, serving for one term until May 2007.\nHe was re-elected to the same seat in April 2011.",
+  "categories": [
+    "Ahmadu Bello University alumni",
+    "All Wikipedia articles written in Nigerian English",
+    "Alumni of the University of Wales",
+    "Articles with short description",
+    "Living people",
+    "People from Katsina State",
+    "Politicians from Katsina State",
+    "Senators of the 5th National Assembly (Nigeria)",
+    "Senators of the 7th National Assembly (Nigeria)",
+    "Senators of the 8th National Assembly (Nigeria)",
+    "Short description is different from Wikidata",
+    "Use Nigerian English from January 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Katsina State"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Nigeria"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 233,
+  "articleChars": 8030,
+  "articleTitle": "Abu Ibrahim (Nigerian politician)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Abu_Ibrahim_(Nigerian_politician)",
+  "thumbnail": null,
+  "slug": "person-abu-ibrahim-q4670223",
+  "collectedAt": "2026-12-18T08:05:52.206Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-abu-ibrahim-q4670223.html",
+  "cite": "Rare Atlas. \"Abu Ibrahim.\" Entry Q4670223, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/person-abu-ibrahim-q4670223.html. Sources: Wikidata Q4670223; Wikipedia, \"Abu Ibrahim (Nigerian politician)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4670223",
+      "url": "https://www.wikidata.org/wiki/Q4670223",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Abu Ibrahim (Nigerian politician)",
+      "url": "https://en.wikipedia.org/wiki/Abu_Ibrahim_(Nigerian_politician)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

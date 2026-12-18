@@ -1,0 +1,58 @@
+{
+  "id": "book/Q117360678",
+  "qid": "Q117360678",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Memoirs of a Revolutionist",
+  "titleZh": null,
+  "description": "Autobiography by Vera Figner",
+  "descriptionZh": null,
+  "extract": "Memoirs of a Revolutionist is the memoir of Vera Figner, a member of the Narodnaya Volya who helped plan the assassination of Alexander II in 1881. The Russian version was published in 1921. It was first translated into English in an abridged 1927 edition by International Publishers.",
+  "categories": [
+    "Alexander II of Russia",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "English-language non-fiction books",
+    "European history book stubs",
+    "Russian history stubs",
+    "Russian non-fiction books",
+    "Short description matches Wikidata",
+    "Use American English from April 2023",
+    "Use mdy dates from April 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Vera Figner"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 3,
+  "articleChars": 3107,
+  "articleTitle": "Memoirs of a Revolutionist (Figner)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Memoirs_of_a_Revolutionist_(Figner)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Memoirs_of_a_Revolutionist_%28Figner%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-memoirs-of-a-revolutionist-q117360678",
+  "collectedAt": "2026-12-18T08:03:52.973Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-memoirs-of-a-revolutionist-q117360678.html",
+  "cite": "Rare Atlas. \"Memoirs of a Revolutionist.\" Entry Q117360678, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/book-memoirs-of-a-revolutionist-q117360678.html. Sources: Wikidata Q117360678; Wikipedia, \"Memoirs of a Revolutionist (Figner)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q117360678",
+      "url": "https://www.wikidata.org/wiki/Q117360678",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Memoirs of a Revolutionist (Figner)",
+      "url": "https://en.wikipedia.org/wiki/Memoirs_of_a_Revolutionist_(Figner)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

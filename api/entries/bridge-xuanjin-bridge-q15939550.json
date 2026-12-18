@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q15939550",
+  "qid": "Q15939550",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Xuanjin Bridge",
+  "titleZh": "玄津桥",
+  "description": "bridge in Jiangsu, China",
+  "descriptionZh": null,
+  "extract": "The Xuanjin Bridge is a historic stone arch bridge over the moat of the Ming Palace in Qinhuai District, Nanjing, Jiangsu, China.",
+  "categories": [
+    "14th-century establishments in China",
+    "Arch bridges in China",
+    "Articles containing Chinese-language text",
+    "Articles containing simplified Chinese-language text",
+    "Articles containing traditional Chinese-language text",
+    "Articles with short description",
+    "Bridges completed in the 14th century",
+    "Bridges in Jiangsu",
+    "Buildings and structures completed in the 14th century",
+    "CS1 Chinese-language sources (zh)",
+    "CS1 uses Chinese-language script (zh)",
+    "Coordinates on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "People's Republic of China"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nanjing"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "32.0418°, 118.7984°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 3383,
+  "articleTitle": "Xuanjin Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Xuanjin_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Xuanjin_Bridge_in_Nanjing_2012-01.JPG/330px-Xuanjin_Bridge_in_Nanjing_2012-01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-xuanjin-bridge-q15939550",
+  "collectedAt": "2026-12-18T08:05:22.858Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-xuanjin-bridge-q15939550.html",
+  "cite": "Rare Atlas. \"Xuanjin Bridge.\" Entry Q15939550, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/bridge-xuanjin-bridge-q15939550.html. Sources: Wikidata Q15939550; Wikipedia, \"Xuanjin Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q15939550",
+      "url": "https://www.wikidata.org/wiki/Q15939550",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Xuanjin Bridge",
+      "url": "https://en.wikipedia.org/wiki/Xuanjin_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

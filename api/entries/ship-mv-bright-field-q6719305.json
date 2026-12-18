@@ -1,0 +1,55 @@
+{
+  "id": "ship/Q6719305",
+  "qid": "Q6719305",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MV Bright Field",
+  "titleZh": null,
+  "description": "bulk cargo ship famed for its collision with the Riverwalk Marketplace at New Orleans",
+  "descriptionZh": null,
+  "extract": "MV Bright Field was a bulk cargo ship that collided with the Riverwalk Marketplace shopping complex in New Orleans, Louisiana, on the afternoon of Saturday, December 14, 1996, after losing engine power. The vessel was fully loaded with grain at the time of the incident. The United States Coast Guard investigated the incident and published its findings on December 8, 1997, citing the cause of the engine failure as a poorly maintained oil filter. A secondary, but contributory, cause was determined to be a main-engine automation system that produced warnings and alarms that were not consistently relayed to the ship's master. The National Transportation Safety Board published its final report on January 13, 1998, which concurred with the Coast Guard's determinations and appeared to charge the ship's operating company with the responsibility for the casualty.",
+  "categories": [
+    "1988 ships",
+    "1996 in Louisiana",
+    "1996 in the United States",
+    "20th century in New Orleans",
+    "Articles with short description",
+    "Maritime incidents in 1996",
+    "Ship infoboxes without an image",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 34,
+  "articleChars": 4963,
+  "articleTitle": "MV Bright Field",
+  "wikipedia": "https://en.wikipedia.org/wiki/MV_Bright_Field",
+  "thumbnail": null,
+  "slug": "ship-mv-bright-field-q6719305",
+  "collectedAt": "2026-12-18T08:04:44.423Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mv-bright-field-q6719305.html",
+  "cite": "Rare Atlas. \"MV Bright Field.\" Entry Q6719305, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/ship-mv-bright-field-q6719305.html. Sources: Wikidata Q6719305; Wikipedia, \"MV Bright Field\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6719305",
+      "url": "https://www.wikidata.org/wiki/Q6719305",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MV Bright Field",
+      "url": "https://en.wikipedia.org/wiki/MV_Bright_Field",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

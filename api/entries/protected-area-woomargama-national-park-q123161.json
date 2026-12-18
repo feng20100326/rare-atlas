@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q123161",
+  "qid": "Q123161",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Woomargama National Park",
+  "titleZh": null,
+  "description": "National Park in New South Wales, Australia",
+  "descriptionZh": null,
+  "extract": "Woomargama National Park is a national park situated 20 kilometres (12 mi) south east of Holbrook and 30 kilometres (19 mi) north east of Albury, in the South West Slopes region of southern New South Wales. Southern extremities of the park are within one kilometre of Lake Hume which is formed on the Murray River. The park extends over approximately 30 km from eastern to western boundaries and 15 km in a north to south direction. In 2006, the park covered an area of 23,577 hectares and at the same time an area of associated reserve covered 7,120 hectares. In 2010 the park alone covered 24,185 ha.",
+  "categories": [
+    "2001 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 errors: periodical ignored",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of New South Wales",
+    "New South Wales protected area stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 2001"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New South Wales"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2015-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-35.8714°, 147.4850°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "242.1934765625"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 473,
+  "articleChars": 3790,
+  "articleTitle": "Woomargama National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Woomargama_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Waterfall%2C_Woomargama_National_Park.jpg/330px-Waterfall%2C_Woomargama_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-woomargama-national-park-q123161",
+  "collectedAt": "2026-12-18T08:05:57.164Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-woomargama-national-park-q123161.html",
+  "cite": "Rare Atlas. \"Woomargama National Park.\" Entry Q123161, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/protected-area-woomargama-national-park-q123161.html. Sources: Wikidata Q123161; Wikipedia, \"Woomargama National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q123161",
+      "url": "https://www.wikidata.org/wiki/Q123161",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Woomargama National Park",
+      "url": "https://en.wikipedia.org/wiki/Woomargama_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

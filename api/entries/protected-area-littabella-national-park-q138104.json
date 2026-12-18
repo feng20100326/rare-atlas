@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q138104",
+  "qid": "Q138104",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Littabella National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Littabella is a national park in Central Queensland, Australia, 336 km north of Brisbane.",
+  "categories": [
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Central Queensland",
+    "Official website not in Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1980",
+    "Queensland protected area stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2009-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-24.5792°, 152.0481°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "83.8"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 313,
+  "articleChars": 2287,
+  "articleTitle": "Littabella National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Littabella_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-littabella-national-park-q138104",
+  "collectedAt": "2026-12-18T08:06:28.123Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-littabella-national-park-q138104.html",
+  "cite": "Rare Atlas. \"Littabella National Park.\" Entry Q138104, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/protected-area-littabella-national-park-q138104.html. Sources: Wikidata Q138104; Wikipedia, \"Littabella National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q138104",
+      "url": "https://www.wikidata.org/wiki/Q138104",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Littabella National Park",
+      "url": "https://en.wikipedia.org/wiki/Littabella_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

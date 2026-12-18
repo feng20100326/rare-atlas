@@ -1,0 +1,69 @@
+{
+  "id": "village/Q25714",
+  "qid": "Q25714",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Navala",
+  "titleZh": "納瓦拉",
+  "description": "village in the Nausori Highlands, Fiji",
+  "descriptionZh": "斐濟瑙索里高地的村",
+  "extract": "Navala is a village in the Ba Highlands of northern-central, Fiji. It is noted for its thatched buildings, amounting to over 200. It is one of the few settlements in Fiji which remains fully traditional architecturally.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from July 2025",
+    "Articles with short description",
+    "Ba Province",
+    "Pages including recorded pronunciations",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages using the Phonos extension",
+    "Pages with Fijian IPA",
+    "Populated places in Fiji",
+    "Short description is different from Wikidata",
+    "Viti Levu"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Fiji"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ba"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-17.6667°, 177.8167°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 13,
+  "articleChars": 5226,
+  "articleTitle": "Navala",
+  "wikipedia": "https://en.wikipedia.org/wiki/Navala",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/BureNavala2.jpg/330px-BureNavala2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-navala-q25714",
+  "collectedAt": "2026-12-18T08:06:47.650Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-navala-q25714.html",
+  "cite": "Rare Atlas. \"Navala.\" Entry Q25714, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/village-navala-q25714.html. Sources: Wikidata Q25714; Wikipedia, \"Navala\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25714",
+      "url": "https://www.wikidata.org/wiki/Q25714",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Navala",
+      "url": "https://en.wikipedia.org/wiki/Navala",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

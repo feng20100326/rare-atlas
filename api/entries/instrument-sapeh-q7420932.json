@@ -1,0 +1,60 @@
+{
+  "id": "instrument/Q7420932",
+  "qid": "Q7420932",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Sapeh",
+  "titleZh": "直排",
+  "description": "Dayak instrument of Borneo origin",
+  "descriptionZh": "源自婆罗洲的传统乐器",
+  "extract": "Sapeh is a traditional string instrument indigenous to the interior of Borneo. It is a \"boat lute\" traditionally crafted from a single block of wood by the Orang Ulu communities, particularly the Kayan and Kenyah who reside across the modern political borders of Sarawak (Malaysia) and Kalimantan (Indonesia).",
+  "categories": [
+    "Articles containing suspected AI-generated texts from April 2026",
+    "Articles with short description",
+    "CS1 errors: ISBN",
+    "Indonesian musical instruments",
+    "Malaysian musical instruments",
+    "Short description is different from Wikidata",
+    "String instruments",
+    "Use dmy dates from March 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Indonesia"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 157,
+  "articleChars": 8676,
+  "articleTitle": "Sapeh",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sapeh",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/COLLECTIE_TROPENMUSEUM_Langhalsluit_met_twee_snaren_TMnr_1384-1.jpg/330px-COLLECTIE_TROPENMUSEUM_Langhalsluit_met_twee_snaren_TMnr_1384-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-sapeh-q7420932",
+  "collectedAt": "2026-12-18T08:06:46.044Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-sapeh-q7420932.html",
+  "cite": "Rare Atlas. \"Sapeh.\" Entry Q7420932, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/instrument-sapeh-q7420932.html. Sources: Wikidata Q7420932; Wikipedia, \"Sapeh\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7420932",
+      "url": "https://www.wikidata.org/wiki/Q7420932",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sapeh",
+      "url": "https://en.wikipedia.org/wiki/Sapeh",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

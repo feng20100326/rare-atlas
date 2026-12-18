@@ -1,0 +1,55 @@
+{
+  "id": "aircraft/Q1094470",
+  "qid": "Q1094470",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Aerauto PL.5C",
+  "titleZh": null,
+  "description": "Italian roadable aircraft",
+  "descriptionZh": null,
+  "extract": "The Aerauto PL.5C was a roadable aircraft developed in Italy in the early 1950s. It was a high-wing two-seat monoplane whose wings could be folded to quickly transform it into an automobile. It was different from many such projects in that it used its pusher propeller for propulsion not only in the air, but on the road as well. Development was abandoned in 1953.",
+  "categories": [
+    "1950s Italian civil utility aircraft",
+    "Aircraft first flown in 1949",
+    "Aircraft manufactured in Italy",
+    "Articles with short description",
+    "High-wing aircraft",
+    "Roadable aircraft",
+    "Short description matches Wikidata",
+    "Single-engined pusher aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 62,
+  "articleChars": 3611,
+  "articleTitle": "Aerauto PL.5C",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aerauto_PL.5C",
+  "thumbnail": null,
+  "slug": "aircraft-aerauto-pl-5c-q1094470",
+  "collectedAt": "2026-12-18T08:06:33.974Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-aerauto-pl-5c-q1094470.html",
+  "cite": "Rare Atlas. \"Aerauto PL.5C.\" Entry Q1094470, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/aircraft-aerauto-pl-5c-q1094470.html. Sources: Wikidata Q1094470; Wikipedia, \"Aerauto PL.5C\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1094470",
+      "url": "https://www.wikidata.org/wiki/Q1094470",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aerauto PL.5C",
+      "url": "https://en.wikipedia.org/wiki/Aerauto_PL.5C",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

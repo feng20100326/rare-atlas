@@ -1,0 +1,67 @@
+{
+  "id": "castle/Q1012872",
+  "qid": "Q1012872",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Lauenstein Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Lauenstein Castle is a former hill castle that is now in ruins. It lies above the Salzhemmendorf village of Lauenstein in the German state of Lower Saxony. The castle was built in the 13th century by the barons of Homburg. From the 16th century it became militarily insignificant and was demolished in the 19th century due to its increasing state of dilapidation.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles containing Middle Low German-language text",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Castles in Lower Saxony",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages with timeline metadata",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Salzhemmendorf"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1247-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 55,
+  "articleChars": 7103,
+  "articleTitle": "Lauenstein Castle (Ith)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lauenstein_Castle_(Ith)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Lauenstein-Burgberg-Merian-Stich-1654.jpg/330px-Lauenstein-Burgberg-Merian-Stich-1654.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-lauenstein-castle-q1012872",
+  "collectedAt": "2026-12-18T08:06:18.090Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-lauenstein-castle-q1012872.html",
+  "cite": "Rare Atlas. \"Lauenstein Castle.\" Entry Q1012872, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/castle-lauenstein-castle-q1012872.html. Sources: Wikidata Q1012872; Wikipedia, \"Lauenstein Castle (Ith)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012872",
+      "url": "https://www.wikidata.org/wiki/Q1012872",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lauenstein Castle (Ith)",
+      "url": "https://en.wikipedia.org/wiki/Lauenstein_Castle_(Ith)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

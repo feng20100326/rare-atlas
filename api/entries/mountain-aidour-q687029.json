@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q687029",
+  "qid": "Q687029",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Aïdour",
+  "titleZh": null,
+  "description": "mountain in Algeria",
+  "descriptionZh": null,
+  "extract": "The Aïdour, or Murdjajo, is a mountain reaching an altitude of 429.3 m, overlooking the city of Oran. Several buildings were constructed there, including the fort and the chapel of Santa Cruz.",
+  "categories": [
+    "Articles needing translation from French Wikipedia",
+    "Articles with short description",
+    "CS1: long volume value",
+    "CS1 French-language sources (fr)",
+    "CS1 maint: location missing publisher",
+    "Coordinates on Wikidata",
+    "Mountains of Algeria",
+    "Oran",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Algeria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Oran District"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "429.3"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "35.7019°, -0.6828°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 7,
+  "articleChars": 2851,
+  "articleTitle": "Aïdour",
+  "wikipedia": "https://en.wikipedia.org/wiki/A%C3%AFdour",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Oran_Santa_Cruz.JPG/330px-Oran_Santa_Cruz.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-aidour-q687029",
+  "collectedAt": "2026-12-18T08:06:49.205Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-aidour-q687029.html",
+  "cite": "Rare Atlas. \"Aïdour.\" Entry Q687029, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/mountain-aidour-q687029.html. Sources: Wikidata Q687029; Wikipedia, \"Aïdour\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q687029",
+      "url": "https://www.wikidata.org/wiki/Q687029",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aïdour",
+      "url": "https://en.wikipedia.org/wiki/A%C3%AFdour",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

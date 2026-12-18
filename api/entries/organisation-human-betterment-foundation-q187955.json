@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q187955",
+  "qid": "Q187955",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Human Betterment Foundation",
+  "titleZh": null,
+  "description": "US eugenics organization",
+  "descriptionZh": null,
+  "extract": "The Human Betterment Foundation (HBF) was an American eugenics organization established in Pasadena, California in 1928 by E. S. Gosney and Rufus B. von KleinSmid, President of the University of Southern California, with the aim \"to foster and aid constructive and educational forces for the protection and betterment of the human family in body, mind, character, and citizenship\". It primarily served to compile and distribute information about compulsory sterilization legislation in the United States, for the purposes of eugenics.",
+  "categories": [
+    "1928 establishments in California",
+    "1943 disestablishments in California",
+    "All articles lacking in-text citations",
+    "American organizations established in 1928",
+    "Articles lacking in-text citations from April 2018",
+    "Articles with short description",
+    "Eugenics in the United States",
+    "Eugenics organizations",
+    "Organizations based in Calgary",
+    "Organizations based in Pasadena, California",
+    "Pages using sidebar with the child parameter",
+    "Political organizations established in 1928"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1928-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Pasadena"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 264,
+  "articleChars": 3881,
+  "articleTitle": "Human Betterment Foundation",
+  "wikipedia": "https://en.wikipedia.org/wiki/Human_Betterment_Foundation",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Human_Sterilization_Today.jpg/330px-Human_Sterilization_Today.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-human-betterment-foundation-q187955",
+  "collectedAt": "2026-12-18T08:06:35.793Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-human-betterment-foundation-q187955.html",
+  "cite": "Rare Atlas. \"Human Betterment Foundation.\" Entry Q187955, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/organisation-human-betterment-foundation-q187955.html. Sources: Wikidata Q187955; Wikipedia, \"Human Betterment Foundation\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q187955",
+      "url": "https://www.wikidata.org/wiki/Q187955",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Human Betterment Foundation",
+      "url": "https://en.wikipedia.org/wiki/Human_Betterment_Foundation",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

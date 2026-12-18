@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q3207745",
+  "qid": "Q3207745",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Rainbow Bridge",
+  "titleZh": null,
+  "description": "bridge in Skagit County, Washington, United States",
+  "descriptionZh": null,
+  "extract": "Rainbow Bridge connects Fidalgo Island and La Conner, crossing Swinomish Channel in Skagit County, Washington.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Arch bridges in the United States",
+    "Articles with short description",
+    "Bridges completed in 1957",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges in Washington (state)",
+    "Short description is different from Wikidata",
+    "Steel bridges in the United States",
+    "Transportation buildings and structures in Skagit County, Washington"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Skagit County"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "48.3868°, -122.5020°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 1658,
+  "articleTitle": "Rainbow Bridge (La Conner, Washington)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rainbow_Bridge_(La_Conner,_Washington)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/La_Conner_32328.JPG/330px-La_Conner_32328.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-rainbow-bridge-q3207745",
+  "collectedAt": "2026-12-18T08:05:36.110Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-rainbow-bridge-q3207745.html",
+  "cite": "Rare Atlas. \"Rainbow Bridge.\" Entry Q3207745, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/bridge-rainbow-bridge-q3207745.html. Sources: Wikidata Q3207745; Wikipedia, \"Rainbow Bridge (La Conner, Washington)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3207745",
+      "url": "https://www.wikidata.org/wiki/Q3207745",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rainbow Bridge (La Conner, Washington)",
+      "url": "https://en.wikipedia.org/wiki/Rainbow_Bridge_(La_Conner,_Washington)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

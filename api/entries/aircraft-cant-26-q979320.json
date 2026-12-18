@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q979320",
+  "qid": "Q979320",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "CANT 26",
+  "titleZh": null,
+  "description": "aircraft",
+  "descriptionZh": null,
+  "extract": "The CANT 26 was an Italian two-seat biplane trainer built by CANT.",
+  "categories": [
+    "1920s Italian civil trainer aircraft",
+    "Aircraft first flown in 1928",
+    "Biplanes",
+    "CANT aircraft",
+    "Commons category link is on Wikidata",
+    "Single-engined piston aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Cantieri Aeronautici e Navali Triestini"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 47,
+  "articleChars": 4124,
+  "articleTitle": "CANT 26",
+  "wikipedia": "https://en.wikipedia.org/wiki/CANT_26",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/CANT_26_Aero_Digest_June%2C1930.jpg/330px-CANT_26_Aero_Digest_June%2C1930.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-cant-26-q979320",
+  "collectedAt": "2026-12-18T08:06:08.430Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-cant-26-q979320.html",
+  "cite": "Rare Atlas. \"CANT 26.\" Entry Q979320, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/aircraft-cant-26-q979320.html. Sources: Wikidata Q979320; Wikipedia, \"CANT 26\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q979320",
+      "url": "https://www.wikidata.org/wiki/Q979320",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CANT 26",
+      "url": "https://en.wikipedia.org/wiki/CANT_26",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

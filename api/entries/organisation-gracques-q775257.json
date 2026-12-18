@@ -1,0 +1,51 @@
+{
+  "id": "organisation/Q775257",
+  "qid": "Q775257",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Gracques",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Gracques, named after the Gracchi brothers, are a French Social liberal think-tank.",
+  "categories": [
+    "Articles with short description",
+    "Short description is different from Wikidata",
+    "Think tanks based in France",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2007-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 2715,
+  "articleTitle": "Gracques",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gracques",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c5/Logo_gracques.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-gracques-q775257",
+  "collectedAt": "2026-12-18T08:04:28.934Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-gracques-q775257.html",
+  "cite": "Rare Atlas. \"Gracques.\" Entry Q775257, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/organisation-gracques-q775257.html. Sources: Wikidata Q775257; Wikipedia, \"Gracques\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q775257",
+      "url": "https://www.wikidata.org/wiki/Q775257",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gracques",
+      "url": "https://en.wikipedia.org/wiki/Gracques",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

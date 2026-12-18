@@ -1,0 +1,47 @@
+{
+  "id": "book/Q130044807",
+  "qid": "Q130044807",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Polynesian Mythology",
+  "titleZh": null,
+  "description": "1855 collection of Māori mythology",
+  "descriptionZh": null,
+  "extract": "Polynesian Mythology and Ancient Traditional History of the New Zealand Race as Furnished by Their Priests and Chiefs is an 1855 collection of Māori mythology compiled and translated by Sir George Grey, then Governor-General of New Zealand, with significant assistance from Te Rangikāheke. The English edition is a translation of Ko ngā mahinga a ngā tūpuna Māori, published in 1854, which was an expanded version of a manuscript entitled Ko ngā mōteatea, me ngā hakirara o ngā Māori originally published in New Zealand in 1853.",
+  "categories": [
+    "Articles with short description",
+    "Creation myths",
+    "Māori literature",
+    "Māori mythology",
+    "Māori religion",
+    "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 11,
+  "articleChars": 34763,
+  "articleTitle": "Polynesian Mythology (book)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Polynesian_Mythology_(book)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Polynesian_Mythology_%281855%29_title_page.png/330px-Polynesian_Mythology_%281855%29_title_page.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-polynesian-mythology-q130044807",
+  "collectedAt": "2026-12-18T08:04:39.851Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-polynesian-mythology-q130044807.html",
+  "cite": "Rare Atlas. \"Polynesian Mythology.\" Entry Q130044807, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/book-polynesian-mythology-q130044807.html. Sources: Wikidata Q130044807; Wikipedia, \"Polynesian Mythology (book)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q130044807",
+      "url": "https://www.wikidata.org/wiki/Q130044807",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Polynesian Mythology (book)",
+      "url": "https://en.wikipedia.org/wiki/Polynesian_Mythology_(book)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q980555",
+  "qid": "Q980555",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Journal of Development Economics",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": "英语期刊",
+  "extract": "The Journal of Development Economics is a bimonthly peer-reviewed academic journal published by Elsevier. It was established in 1974 and is considered the top field journal in development economics.",
+  "categories": [
+    "Academic journals established in 1974",
+    "All stub articles",
+    "Articles with outdated impact factors from 2026",
+    "Articles with short description",
+    "Bimonthly journals",
+    "Bimonthly journals (infobox)",
+    "Development studies journals",
+    "Economics journal stubs",
+    "Economics journals",
+    "Elsevier academic journals",
+    "English-language journals",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Elsevier"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0304-3878"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Netherlands"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 117,
+  "articleChars": 3250,
+  "articleTitle": "Journal of Development Economics",
+  "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Development_Economics",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/0b/Journal_of_Development_Economics.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-journal-of-development-economics-q980555",
+  "collectedAt": "2026-12-18T08:04:14.784Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-development-economics-q980555.html",
+  "cite": "Rare Atlas. \"Journal of Development Economics.\" Entry Q980555, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-development-economics-q980555.html. Sources: Wikidata Q980555; Wikipedia, \"Journal of Development Economics\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q980555",
+      "url": "https://www.wikidata.org/wiki/Q980555",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Journal of Development Economics",
+      "url": "https://en.wikipedia.org/wiki/Journal_of_Development_Economics",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

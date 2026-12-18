@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q6719196",
+  "qid": "Q6719196",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MV Adolphus Busch",
+  "titleZh": null,
+  "description": "Ship sunk off of Looe Key, Florida, as an artificial reef and dive site",
+  "descriptionZh": null,
+  "extract": "MV Adolphus Busch was a cargo ship that was sunk off Looe Key, Florida, as an artificial reef and dive site.",
+  "categories": [
+    "1950 ships",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IMO numbers",
+    "Maritime incidents in 1998",
+    "Pages using gadget WikiMiniAtlas",
+    "Ship infoboxes without an image",
+    "Ships built in Scotland",
+    "Ships sunk as artificial reefs",
+    "Ships sunk as dive sites",
+    "Shipwrecks of the Florida Keys",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Burntisland Shipbuilding Company"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 500,
+  "articleChars": 4649,
+  "articleTitle": "MV Adolphus Busch",
+  "wikipedia": "https://en.wikipedia.org/wiki/MV_Adolphus_Busch",
+  "thumbnail": null,
+  "slug": "ship-mv-adolphus-busch-q6719196",
+  "collectedAt": "2026-12-18T08:04:53.601Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mv-adolphus-busch-q6719196.html",
+  "cite": "Rare Atlas. \"MV Adolphus Busch.\" Entry Q6719196, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/ship-mv-adolphus-busch-q6719196.html. Sources: Wikidata Q6719196; Wikipedia, \"MV Adolphus Busch\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6719196",
+      "url": "https://www.wikidata.org/wiki/Q6719196",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MV Adolphus Busch",
+      "url": "https://en.wikipedia.org/wiki/MV_Adolphus_Busch",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

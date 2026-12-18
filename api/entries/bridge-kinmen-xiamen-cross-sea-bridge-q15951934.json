@@ -1,0 +1,59 @@
+{
+  "id": "bridge/Q15951934",
+  "qid": "Q15951934",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Kinmen–Xiamen Cross Sea Bridge",
+  "titleZh": "金厦跨海大桥",
+  "description": "planned bridge that connects Xiamen of Fujian, China and Kinmen of Taiwan",
+  "descriptionZh": "規劃跨越廈門灣，連結金門與廈門的跨海大橋",
+  "extract": "The Kinmen–Xiamen Bridge is an under construction cross-sea fixed link that would connect Kinmen to the mainland Chinese city of Xiamen. It will be designated as G1534 on the National Trunk Highway System. It is constructed in two sections, the Xiamen section connecting between Xiamen Island and the Xiamen Xiang'an International Airport, and the Kinmen–Xiamen section that will be a bridge. If completed, it would create the first direct land connection between territory administered by Taiwan and mainland China.",
+  "categories": [
+    "All articles needing coordinates",
+    "All articles with unsourced statements",
+    "Articles containing Chinese-language text",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Articles with unsourced statements from February 2026",
+    "Bridges in China",
+    "Bridges in Taiwan",
+    "Bridges under construction",
+    "Pages using infobox mapframe with missing coordinates",
+    "Short description is different from Wikidata",
+    "Taiwan articles missing geocoordinate data"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "People's Republic of China"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 7353,
+  "articleTitle": "Kinmen–Xiamen Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kinmen%E2%80%93Xiamen_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Kinmen%E2%80%93Xiamen_Bridge.jpg/330px-The_Kinmen%E2%80%93Xiamen_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-kinmen-xiamen-cross-sea-bridge-q15951934",
+  "collectedAt": "2026-12-18T08:05:40.442Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-kinmen-xiamen-cross-sea-bridge-q15951934.html",
+  "cite": "Rare Atlas. \"Kinmen–Xiamen Cross Sea Bridge.\" Entry Q15951934, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/bridge-kinmen-xiamen-cross-sea-bridge-q15951934.html. Sources: Wikidata Q15951934; Wikipedia, \"Kinmen–Xiamen Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q15951934",
+      "url": "https://www.wikidata.org/wiki/Q15951934",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kinmen–Xiamen Bridge",
+      "url": "https://en.wikipedia.org/wiki/Kinmen%E2%80%93Xiamen_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

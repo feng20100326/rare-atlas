@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q1014546",
+  "qid": "Q1014546",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Werdenfels Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The ruins of Werdenfels Castle stand about 80 metres above the Loisach valley between Garmisch and Farchant in the county of Garmisch-Partenkirchen in Upper Bavaria. The spur castle was used until 1632 as the administrative centre of the County of Werdenfels, but began to fall into disrepair thereafter.",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Garmisch-Partenkirchen (district)",
+    "CS1 German-language sources (de)",
+    "CS1 maint: location missing publisher",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in Bavaria",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Garmisch-Partenkirchen"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 8602,
+  "articleTitle": "Werdenfels Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Werdenfels_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Burg_Werdenfels_2.jpg/330px-Burg_Werdenfels_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-werdenfels-castle-q1014546",
+  "collectedAt": "2026-12-18T08:05:38.089Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-werdenfels-castle-q1014546.html",
+  "cite": "Rare Atlas. \"Werdenfels Castle.\" Entry Q1014546, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/castle-werdenfels-castle-q1014546.html. Sources: Wikidata Q1014546; Wikipedia, \"Werdenfels Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014546",
+      "url": "https://www.wikidata.org/wiki/Q1014546",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Werdenfels Castle",
+      "url": "https://en.wikipedia.org/wiki/Werdenfels_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "building/Q4849142",
+  "qid": "Q4849142",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Baker Farm",
+  "titleZh": null,
+  "description": "building in Maryland, United States",
+  "descriptionZh": null,
+  "extract": "Baker Farm is a historic home and farm located at Keedysville, Washington County, Maryland, United States. The house is a two-story, four-bay limestone structure with a two-story, four-bay limestone addition.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Houses in Washington County, Maryland",
+    "Houses on the National Register of Historic Places in Maryland",
+    "National Register of Historic Places in Washington County, Maryland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use American English from July 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Maryland"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 1901,
+  "articleTitle": "Baker Farm (Keedysville, Maryland)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baker_Farm_(Keedysville,_Maryland)",
+  "thumbnail": null,
+  "slug": "building-baker-farm-q4849142",
+  "collectedAt": "2026-12-18T08:04:10.829Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-baker-farm-q4849142.html",
+  "cite": "Rare Atlas. \"Baker Farm.\" Entry Q4849142, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/building-baker-farm-q4849142.html. Sources: Wikidata Q4849142; Wikipedia, \"Baker Farm (Keedysville, Maryland)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4849142",
+      "url": "https://www.wikidata.org/wiki/Q4849142",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Baker Farm (Keedysville, Maryland)",
+      "url": "https://en.wikipedia.org/wiki/Baker_Farm_(Keedysville,_Maryland)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

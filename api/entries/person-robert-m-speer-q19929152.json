@@ -1,0 +1,64 @@
+{
+  "id": "person/Q19929152",
+  "qid": "Q19929152",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Robert M. Speer",
+  "titleZh": "羅伯特·M·斯皮爾",
+  "description": "Acting Secretary of the US Army",
+  "descriptionZh": null,
+  "extract": "Robert M. Speer is a retired military officer and American businessman who manages a consulting practice. In addition, he serves on several boards, including as chairman of the Code of Support Foundation, a military services organization. Formerly, he served as Acting United States Secretary of the Army from January 20, 2017 to August 2, 2017.",
+  "categories": [
+    "1956 births",
+    "All Wikipedia articles written in American English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from November 2017",
+    "Articles with unsourced statements from October 2018",
+    "Commons category link from Wikidata",
+    "Dwight D. Eisenhower School for National Security and Resource Strategy alumni",
+    "Indiana University Bloomington alumni",
+    "Living people",
+    "People from Monterey County, California",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1956-02-10"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Fort Ord"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 18,
+  "articleChars": 5355,
+  "articleTitle": "Robert M. Speer",
+  "wikipedia": "https://en.wikipedia.org/wiki/Robert_M._Speer",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Robert_M._Speer.jpg/330px-Robert_M._Speer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-robert-m-speer-q19929152",
+  "collectedAt": "2026-12-18T08:06:02.333Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-robert-m-speer-q19929152.html",
+  "cite": "Rare Atlas. \"Robert M. Speer.\" Entry Q19929152, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/person-robert-m-speer-q19929152.html. Sources: Wikidata Q19929152; Wikipedia, \"Robert M. Speer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q19929152",
+      "url": "https://www.wikidata.org/wiki/Q19929152",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Robert M. Speer",
+      "url": "https://en.wikipedia.org/wiki/Robert_M._Speer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

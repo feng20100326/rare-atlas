@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q3804150",
+  "qid": "Q3804150",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Italia Oggi",
+  "titleZh": "意大利今日报",
+  "description": "Italian Newspaper",
+  "descriptionZh": "意大利報紙",
+  "extract": "Italia Oggi is an Italian political, financial, legal and fiscal daily newspaper, started in 1991. The paper is owned by the financial publishing company Class Editori. The paper was formerly part of the Ferruzzi Group. Italia Oggi Editore is the publisher of the paper, which has its headquarters in Milan.",
+  "categories": [
+    "1991 establishments in Italy",
+    "All articles with dead external links",
+    "All stub articles",
+    "Articles containing Italian-language text",
+    "Articles with Italian-language sources (it)",
+    "Articles with dead external links from September 2024",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Business newspapers published in Italy",
+    "CS1 Italian-language sources (it)",
+    "Class Editori",
+    "Daily newspapers published in Italy"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1991-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Italian"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 151,
+  "articleChars": 6457,
+  "articleTitle": "Italia Oggi",
+  "wikipedia": "https://en.wikipedia.org/wiki/Italia_Oggi",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/ba/Frontpage_italia_oggi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-italia-oggi-q3804150",
+  "collectedAt": "2026-12-18T08:05:21.308Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-italia-oggi-q3804150.html",
+  "cite": "Rare Atlas. \"Italia Oggi.\" Entry Q3804150, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/newspaper-italia-oggi-q3804150.html. Sources: Wikidata Q3804150; Wikipedia, \"Italia Oggi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3804150",
+      "url": "https://www.wikidata.org/wiki/Q3804150",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Italia Oggi",
+      "url": "https://en.wikipedia.org/wiki/Italia_Oggi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q202249",
+  "qid": "Q202249",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château Rocher",
+  "titleZh": null,
+  "description": "French castle",
+  "descriptionZh": null,
+  "extract": "The Château Rocher is a French castle overlooking the Sioule river valley. It is located in the commune of Saint-Rémy-de-Blot in the Puy-de-Dôme département of the Auvergne-Rhône-Alpes région.",
+  "categories": [
+    "All stub articles",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Auvergne-Rhône-Alpes castle stubs",
+    "Buildings and structures in Puy-de-Dôme",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Puy-de-Dôme",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruined castles in Auvergne-Rhône-Alpes",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Saint-Rémy-de-Blot"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 2249,
+  "articleTitle": "Château Rocher",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Rocher",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sioule_Rocher_Chateau_2.jpg/330px-Sioule_Rocher_Chateau_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-rocher-q202249",
+  "collectedAt": "2026-12-18T08:05:27.924Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-rocher-q202249.html",
+  "cite": "Rare Atlas. \"Château Rocher.\" Entry Q202249, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-rocher-q202249.html. Sources: Wikidata Q202249; Wikipedia, \"Château Rocher\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q202249",
+      "url": "https://www.wikidata.org/wiki/Q202249",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château Rocher",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Rocher",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

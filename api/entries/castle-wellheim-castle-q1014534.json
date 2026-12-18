@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q1014534",
+  "qid": "Q1014534",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Wellheim Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Wellheim Castle is a former fortification in Upper Bavaria. The ruins of the old rock castle stand dominantly on Jurassic rocks above the market town of Wellheim in the ancient Danube valley. It was abandoned in the 18th century and partially demolished.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Eichstätt (district)",
+    "CS1 German-language sources (de)",
+    "Castles in Bavaria",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Wellheim"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 4416,
+  "articleTitle": "Wellheim Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wellheim_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Burg_Wellheim_2.jpg/330px-Burg_Wellheim_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-wellheim-castle-q1014534",
+  "collectedAt": "2026-12-18T08:06:24.678Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-wellheim-castle-q1014534.html",
+  "cite": "Rare Atlas. \"Wellheim Castle.\" Entry Q1014534, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/castle-wellheim-castle-q1014534.html. Sources: Wikidata Q1014534; Wikipedia, \"Wellheim Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014534",
+      "url": "https://www.wikidata.org/wiki/Q1014534",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wellheim Castle",
+      "url": "https://en.wikipedia.org/wiki/Wellheim_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

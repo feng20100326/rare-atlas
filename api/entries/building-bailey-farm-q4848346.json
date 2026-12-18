@@ -1,0 +1,69 @@
+{
+  "id": "building/Q4848346",
+  "qid": "Q4848346",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Bailey Farm",
+  "titleZh": null,
+  "description": "building in Rhode Island, United States",
+  "descriptionZh": null,
+  "extract": "The Bailey Farm is an historic farm at 373 Wyatt Road in Middletown, Rhode Island. Now reduced from more than 100 acres (40 ha) to about 45 acres (18 ha), the farm is a well-preserved example of a 19th-century island farm. It was owned by members of the Bailey family, possibly as early as the late 17th century, into the 19th century. The original main house appears to be a mid-18th-century structure that was given a significant Greek Revival treatment in the 19th century. It is a 1+1⁄2-story Cape style house, three bays wide, with a central chimney. The main entrance is centered on the northern facade, and is flanked by sidelight windows and pilasters, with an entablature above. The corners of the building are pilastered. A series of outbuildings stand nearby. There is a second complex of buildings on the northwest part of the property, built in the 1930s near the location of the Bailey family cemetery.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Buildings and structures in Middletown, Rhode Island",
+    "Coordinates on Wikidata",
+    "Farms on the National Register of Historic Places in Rhode Island",
+    "Greek Revival houses in Rhode Island",
+    "Houses completed in 1838",
+    "Houses in Newport County, Rhode Island",
+    "National Register of Historic Places in Newport County, Rhode Island",
+    "Newport County, Rhode Island Registered Historic Place stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Rhode Island"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Greek Revival architecture"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 137,
+  "articleChars": 2497,
+  "articleTitle": "Bailey Farm",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bailey_Farm",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/BAILEY_FARM%2C_MIDDLETOWN%2C_NEWPORT_COUNTY%2C_RI.jpg/330px-BAILEY_FARM%2C_MIDDLETOWN%2C_NEWPORT_COUNTY%2C_RI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-bailey-farm-q4848346",
+  "collectedAt": "2026-12-18T08:04:13.260Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-bailey-farm-q4848346.html",
+  "cite": "Rare Atlas. \"Bailey Farm.\" Entry Q4848346, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/building-bailey-farm-q4848346.html. Sources: Wikidata Q4848346; Wikipedia, \"Bailey Farm\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4848346",
+      "url": "https://www.wikidata.org/wiki/Q4848346",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bailey Farm",
+      "url": "https://en.wikipedia.org/wiki/Bailey_Farm",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

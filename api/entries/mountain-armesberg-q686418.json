@@ -1,0 +1,72 @@
+{
+  "id": "mountain/Q686418",
+  "qid": "Q686418",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Armesberg",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Armesberg is a basalt mountain in the Steinwald, near Kulmain in northeastern Bavaria, Germany. It stands at 732 m (2,402 ft). There is a pilgrimage church on its summit.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bavaria mountain stubs",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Mountains of Bavaria",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kulmain"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "731"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "49.8903°, 11.9459°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 8,
+  "articleChars": 1088,
+  "articleTitle": "Armesberg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Armesberg",
+  "thumbnail": null,
+  "slug": "mountain-armesberg-q686418",
+  "collectedAt": "2026-12-18T08:06:32.410Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-armesberg-q686418.html",
+  "cite": "Rare Atlas. \"Armesberg.\" Entry Q686418, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/mountain-armesberg-q686418.html. Sources: Wikidata Q686418; Wikipedia, \"Armesberg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q686418",
+      "url": "https://www.wikidata.org/wiki/Q686418",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Armesberg",
+      "url": "https://en.wikipedia.org/wiki/Armesberg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

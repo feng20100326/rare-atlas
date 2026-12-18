@@ -1,0 +1,54 @@
+{
+  "id": "organisation/Q186844",
+  "qid": "Q186844",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "German Union Catalogue of Serials",
+  "titleZh": "德国期刊数据库",
+  "description": "Central bibliographical database in Germany and Austria",
+  "descriptionZh": null,
+  "extract": "\n\nThe Zeitschriftendatenbank, or ZDB, is the central bibliographical database for title and ownership records of ongoing collections in Germany and Austria, for example, from trade journals, magazines and newspapers. The ZDB holds records of almost all German scientific libraries and many other public libraries and is freely available on the Internet. The journal database is managed by the Staatsbibliothek zu Berlin (SBB) in cooperation with the Deutsche Nationalbibliothek (DNB), the German National Library, which is responsible for the technical system support and further development.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Creative Commons-licensed databases",
+    "Digital libraries",
+    "Short description matches Wikidata",
+    "Use dmy dates from July 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 24,
+  "articleChars": 5374,
+  "articleTitle": "Zeitschriftendatenbank",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zeitschriftendatenbank",
+  "thumbnail": null,
+  "slug": "organisation-german-union-catalogue-of-serials-q186844",
+  "collectedAt": "2026-12-18T08:04:23.203Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-german-union-catalogue-of-serials-q186844.html",
+  "cite": "Rare Atlas. \"German Union Catalogue of Serials.\" Entry Q186844, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/organisation-german-union-catalogue-of-serials-q186844.html. Sources: Wikidata Q186844; Wikipedia, \"Zeitschriftendatenbank\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q186844",
+      "url": "https://www.wikidata.org/wiki/Q186844",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zeitschriftendatenbank",
+      "url": "https://en.wikipedia.org/wiki/Zeitschriftendatenbank",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

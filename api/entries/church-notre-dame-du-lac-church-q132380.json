@@ -1,0 +1,67 @@
+{
+  "id": "church/Q132380",
+  "qid": "Q132380",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Notre-Dame-du-Lac Church",
+  "titleZh": null,
+  "description": "church located in Vaucluse, in France",
+  "descriptionZh": null,
+  "extract": "Notre-Dame-du-Lac is a Roman Catholic church in the town of Le Thor in Provence, France. It was built in the 12th-century in the Romanesque architectural tradition.",
+  "categories": [
+    "All stub articles",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Churches in Vaucluse",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "France Roman Catholic church building stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Roman Catholic church buildings in France",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Le Thor"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 3,
+  "articleChars": 900,
+  "articleTitle": "Notre-Dame-du-Lac Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Notre-Dame-du-Lac_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Notre-Dame-du-Lac%2C_Le_Thor_%28Vaucluse%2C_Fr%29.JPG/330px-Notre-Dame-du-Lac%2C_Le_Thor_%28Vaucluse%2C_Fr%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-notre-dame-du-lac-church-q132380",
+  "collectedAt": "2026-12-18T08:06:00.238Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-notre-dame-du-lac-church-q132380.html",
+  "cite": "Rare Atlas. \"Notre-Dame-du-Lac Church.\" Entry Q132380, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/church-notre-dame-du-lac-church-q132380.html. Sources: Wikidata Q132380; Wikipedia, \"Notre-Dame-du-Lac Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q132380",
+      "url": "https://www.wikidata.org/wiki/Q132380",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Notre-Dame-du-Lac Church",
+      "url": "https://en.wikipedia.org/wiki/Notre-Dame-du-Lac_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

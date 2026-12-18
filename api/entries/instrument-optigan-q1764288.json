@@ -1,0 +1,56 @@
+{
+  "id": "instrument/Q1764288",
+  "qid": "Q1764288",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Optigan",
+  "titleZh": "奧普提根",
+  "description": "electronic keyboard instrument",
+  "descriptionZh": null,
+  "extract": "The Optigan is an electronic keyboard instrument designed for the consumer market. The name stems from the instrument's reliance on pre-recorded optical soundtracks to reproduce sound. Later versions were sold under the name Orchestron.",
+  "categories": [
+    "All articles needing additional references",
+    "Analogue samplers",
+    "Articles needing additional references from January 2009",
+    "Articles needing additional references from November 2017",
+    "Articles with short description",
+    "Electric and electronic keyboard instruments",
+    "Mattel",
+    "Products introduced in 1971",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 118,
+  "articleChars": 17077,
+  "articleTitle": "Optigan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Optigan",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Optigan_keyboard.jpg/330px-Optigan_keyboard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-optigan-q1764288",
+  "collectedAt": "2026-12-18T08:06:50.730Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-optigan-q1764288.html",
+  "cite": "Rare Atlas. \"Optigan.\" Entry Q1764288, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/instrument-optigan-q1764288.html. Sources: Wikidata Q1764288; Wikipedia, \"Optigan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1764288",
+      "url": "https://www.wikidata.org/wiki/Q1764288",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Optigan",
+      "url": "https://en.wikipedia.org/wiki/Optigan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

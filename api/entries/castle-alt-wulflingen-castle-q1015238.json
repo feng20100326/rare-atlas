@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q1015238",
+  "qid": "Q1015238",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Alt-Wülflingen Castle",
+  "titleZh": null,
+  "description": "cultural heritage of the canton Zürich in Winterthur",
+  "descriptionZh": null,
+  "extract": "Alt-Wülflingen Castle is a castle in the city of Winterthur of the canton of Zurich in Switzerland. It is a Swiss heritage site of national significance.",
+  "categories": [
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Canton of Zurich geography stubs",
+    "Castles in the canton of Zurich",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Cultural property of national significance in the canton of Zurich",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Swiss castle stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Wülflingen"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 27,
+  "articleChars": 1371,
+  "articleTitle": "Alt-Wülflingen Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alt-W%C3%BClflingen_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Burgruine_Alt-W%C3%BClflingen_2018.jpg/330px-Burgruine_Alt-W%C3%BClflingen_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-alt-wulflingen-castle-q1015238",
+  "collectedAt": "2026-12-18T08:05:13.813Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-alt-wulflingen-castle-q1015238.html",
+  "cite": "Rare Atlas. \"Alt-Wülflingen Castle.\" Entry Q1015238, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/castle-alt-wulflingen-castle-q1015238.html. Sources: Wikidata Q1015238; Wikipedia, \"Alt-Wülflingen Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1015238",
+      "url": "https://www.wikidata.org/wiki/Q1015238",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alt-Wülflingen Castle",
+      "url": "https://en.wikipedia.org/wiki/Alt-W%C3%BClflingen_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

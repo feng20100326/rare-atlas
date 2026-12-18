@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q957634",
+  "qid": "Q957634",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Harlow PC-5",
+  "titleZh": "哈洛PC-5A",
+  "description": "aircraft",
+  "descriptionZh": null,
+  "extract": "The Harlow PC-5 was a 1930s American military trainer version of the PJC-2, and was designed and built by the Harlow Aircraft Company and license-produced by Hindustan Aeronautics Limited in India.",
+  "categories": [
+    "1930s United States military trainer aircraft",
+    "Aircraft first flown in 1939",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from April 2020",
+    "Articles with short description",
+    "Articles with unsourced statements from February 2014",
+    "Commons category link is on Wikidata",
+    "Harlow aircraft",
+    "Low-wing aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Harlow Aircraft Company"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 60,
+  "articleChars": 6051,
+  "articleTitle": "Harlow PC-5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harlow_PC-5",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Harlow_PC-5A.jpg/330px-Harlow_PC-5A.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-harlow-pc-5-q957634",
+  "collectedAt": "2026-12-18T08:05:08.816Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-harlow-pc-5-q957634.html",
+  "cite": "Rare Atlas. \"Harlow PC-5.\" Entry Q957634, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/aircraft-harlow-pc-5-q957634.html. Sources: Wikidata Q957634; Wikipedia, \"Harlow PC-5\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q957634",
+      "url": "https://www.wikidata.org/wiki/Q957634",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Harlow PC-5",
+      "url": "https://en.wikipedia.org/wiki/Harlow_PC-5",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

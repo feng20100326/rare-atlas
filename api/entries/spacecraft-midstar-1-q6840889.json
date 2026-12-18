@@ -1,0 +1,58 @@
+{
+  "id": "spacecraft/Q6840889",
+  "qid": "Q6840889",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "MidSTAR-1",
+  "titleZh": null,
+  "description": "military satellite",
+  "descriptionZh": null,
+  "extract": "MidSTAR-1 is an artificial satellite produced by the United States Naval Academy Small Satellite Program. It was sponsored by the United States Department of Defense (DoD) Space Test Program (STP), and was launched on March 9, 2007 at 03:10 UTC, aboard an Atlas V expendable launch vehicle from Cape Canaveral Air Force Station. MidSTAR-1 flew along with FalconSat 3, STPSat 1, and CFESat as secondary payloads; the primary payload was Orbital Express.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from August 2011",
+    "Articles needing additional references from August 2023",
+    "Articles with short description",
+    "Articles with unsourced statements from August 2011",
+    "Satellite Internet access",
+    "Satellites orbiting Earth",
+    "Short description is different from Wikidata",
+    "Spacecraft launched in 2007",
+    "United States Naval Academy"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 87,
+  "articleChars": 14181,
+  "articleTitle": "MidSTAR-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/MidSTAR-1",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/MidSTAR-1.jpg/330px-MidSTAR-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-midstar-1-q6840889",
+  "collectedAt": "2026-12-18T08:05:05.822Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-midstar-1-q6840889.html",
+  "cite": "Rare Atlas. \"MidSTAR-1.\" Entry Q6840889, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/spacecraft-midstar-1-q6840889.html. Sources: Wikidata Q6840889; Wikipedia, \"MidSTAR-1\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6840889",
+      "url": "https://www.wikidata.org/wiki/Q6840889",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MidSTAR-1",
+      "url": "https://en.wikipedia.org/wiki/MidSTAR-1",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

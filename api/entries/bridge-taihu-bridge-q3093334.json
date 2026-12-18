@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q3093334",
+  "qid": "Q3093334",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Taihu Bridge",
+  "titleZh": "太湖大桥",
+  "description": "bridge in People's Republic of China",
+  "descriptionZh": "中国太湖上的一座跨湖大桥",
+  "extract": "Taihu Bridge is a bridge located in Suzhou, Jiangsu, linking Xukou and Xishan Island in the Lake Tai, with a total length of 4,308 meters. The construction began on October 27, 1992 and finished on October 25, 1994. The total cost of this bridge is over 100 million yuan at that time, raised by Wu County. Due to rapid development of tourism, the bridge has been increasingly overcrowded. The municipal government of Suzhou has decided to build a new bridge parallel to this one.",
+  "categories": [
+    "1994 establishments in China",
+    "1994 in Suzhou",
+    "All Wikipedia articles in need of updating",
+    "All stub articles",
+    "Articles containing simplified Chinese-language text",
+    "Articles containing traditional Chinese-language text",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Bridges completed in 1994",
+    "Bridges in Suzhou",
+    "Building and structure articles needing translation from Chinese Wikipedia",
+    "CS1 Chinese-language sources (zh)"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "People's Republic of China"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Wuzhong District"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1994-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "31.2040°, 120.3638°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 98,
+  "articleChars": 1524,
+  "articleTitle": "Taihu Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Taihu_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/%E5%A4%AA%E6%B9%96%E5%A4%A7%E6%A1%A5_Taihu_Bridge_-_panoramio.jpg/330px-%E5%A4%AA%E6%B9%96%E5%A4%A7%E6%A1%A5_Taihu_Bridge_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-taihu-bridge-q3093334",
+  "collectedAt": "2026-12-18T08:05:30.991Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-taihu-bridge-q3093334.html",
+  "cite": "Rare Atlas. \"Taihu Bridge.\" Entry Q3093334, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/bridge-taihu-bridge-q3093334.html. Sources: Wikidata Q3093334; Wikipedia, \"Taihu Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3093334",
+      "url": "https://www.wikidata.org/wiki/Q3093334",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Taihu Bridge",
+      "url": "https://en.wikipedia.org/wiki/Taihu_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

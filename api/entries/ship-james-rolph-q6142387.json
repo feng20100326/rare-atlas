@@ -1,0 +1,63 @@
+{
+  "id": "ship/Q6142387",
+  "qid": "Q6142387",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "James Rolph",
+  "titleZh": null,
+  "description": "American schooner",
+  "descriptionZh": null,
+  "extract": "The James Rolph was a schooner that transported cargo around the United States West Coast and Hawaii. Built near Eureka, California in 1899, the ship was based in San Francisco and owned by its namesake, shipping executive and future Governor of California, James Rolph.",
+  "categories": [
+    "1899 ships",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Individual ship or boat stubs",
+    "Maritime incidents in 1910",
+    "Pages using gadget WikiMiniAtlas",
+    "Schooners of the United States",
+    "Ships built in California",
+    "Shipwrecks of the California coast",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Hans Ditlev Bendixsen"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 47,
+  "articleChars": 3337,
+  "articleTitle": "James Rolph (ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_Rolph_(ship)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/71/MBNMSjrolph.jpg/330px-MBNMSjrolph.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-james-rolph-q6142387",
+  "collectedAt": "2026-12-18T08:04:58.181Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-james-rolph-q6142387.html",
+  "cite": "Rare Atlas. \"James Rolph.\" Entry Q6142387, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/ship-james-rolph-q6142387.html. Sources: Wikidata Q6142387; Wikipedia, \"James Rolph (ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6142387",
+      "url": "https://www.wikidata.org/wiki/Q6142387",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "James Rolph (ship)",
+      "url": "https://en.wikipedia.org/wiki/James_Rolph_(ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

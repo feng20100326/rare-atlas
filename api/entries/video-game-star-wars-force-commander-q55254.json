@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q55254",
+  "qid": "Q55254",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Star Wars: Force Commander",
+  "titleZh": "星際大戰：星戰指揮官",
+  "description": "2000 video game",
+  "descriptionZh": null,
+  "extract": "Star Wars: Force Commander is a 2000 real-time strategy video game co-developed by LucasArts and Ronin Entertainment and published by LucasArts for Microsoft Windows. The game's plot interweaves between Star Wars: A New Hope and Return of the Jedi, taking place in key battles. Peter McConnell created remixed tracks of John Williams's original score with influences from hard rock and techno music.",
+  "categories": [
+    "2000 video games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "CS1 maint: numeric names: authors list",
+    "LucasArts games",
+    "Multiplayer and single-player video games",
+    "Official website different in Wikidata and Wikipedia",
+    "Real-time strategy video games",
+    "Return of the Jedi video games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Lucasfilm Games"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2000-03-21"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Microsoft Windows"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "real-time strategy"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 195,
+  "articleChars": 23969,
+  "articleTitle": "Star Wars: Force Commander",
+  "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars:_Force_Commander",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/8f/StarWarsForceCommander_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-star-wars-force-commander-q55254",
+  "collectedAt": "2026-12-18T08:05:17.696Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-force-commander-q55254.html",
+  "cite": "Rare Atlas. \"Star Wars: Force Commander.\" Entry Q55254, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-force-commander-q55254.html. Sources: Wikidata Q55254; Wikipedia, \"Star Wars: Force Commander\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55254",
+      "url": "https://www.wikidata.org/wiki/Q55254",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Star Wars: Force Commander",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars:_Force_Commander",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

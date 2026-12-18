@@ -1,0 +1,71 @@
+{
+  "id": "person/Q6524502",
+  "qid": "Q6524502",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Leon Bass",
+  "titleZh": null,
+  "description": "African-American educator, U.S. Army soldier during WWII, liberator of Buchenwald concentration camp (1925-2015)",
+  "descriptionZh": null,
+  "extract": "Leon Bass was an educator from Philadelphia. He is noted as an African-American soldier in World War II who witnessed the Buchenwald concentration camp.",
+  "categories": [
+    "1925 births",
+    "2015 deaths",
+    "Articles with short description",
+    "Educators from Philadelphia",
+    "Short description is different from Wikidata",
+    "Temple University alumni",
+    "United States Army personnel of World War II",
+    "United States Army soldiers",
+    "West Chester University alumni"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1925-01-23"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Philadelphia"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "military personnel"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 21,
+  "articleChars": 6252,
+  "articleTitle": "Leon Bass",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leon_Bass",
+  "thumbnail": null,
+  "slug": "person-leon-bass-q6524502",
+  "collectedAt": "2026-12-18T08:05:53.771Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-leon-bass-q6524502.html",
+  "cite": "Rare Atlas. \"Leon Bass.\" Entry Q6524502, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/person-leon-bass-q6524502.html. Sources: Wikidata Q6524502; Wikipedia, \"Leon Bass\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6524502",
+      "url": "https://www.wikidata.org/wiki/Q6524502",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Leon Bass",
+      "url": "https://en.wikipedia.org/wiki/Leon_Bass",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

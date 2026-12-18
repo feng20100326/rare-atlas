@@ -1,0 +1,64 @@
+{
+  "id": "building/Q4848494",
+  "qid": "Q4848494",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Baily Farm",
+  "titleZh": null,
+  "description": "historic home and barn located in West Bradford Township, Chester County, Pennsylvania",
+  "descriptionZh": null,
+  "extract": "Baily Farm is a historic home and barn located in West Bradford Township, Chester County, Pennsylvania. The house was built about 1795, and is a two-story, five-bay, stuccoed stone dwelling in a vernacular Federal style. It has a gable roof with gable end chimneys. Also on the property is a frame bank barn on a stone foundation. It is believed to date to the 18th century.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Barns on the National Register of Historic Places in Pennsylvania",
+    "Coordinates on Wikidata",
+    "Federal architecture in Pennsylvania",
+    "Houses completed in 1795",
+    "Houses in Chester County, Pennsylvania",
+    "Houses on the National Register of Historic Places in Pennsylvania",
+    "National Register of Historic Places in Chester County, Pennsylvania",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pennsylvania"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 2112,
+  "articleTitle": "Baily Farm",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baily_Farm",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Baily_Farm_Back.JPG/330px-Baily_Farm_Back.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-baily-farm-q4848494",
+  "collectedAt": "2026-12-18T08:04:05.617Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-baily-farm-q4848494.html",
+  "cite": "Rare Atlas. \"Baily Farm.\" Entry Q4848494, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/building-baily-farm-q4848494.html. Sources: Wikidata Q4848494; Wikipedia, \"Baily Farm\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4848494",
+      "url": "https://www.wikidata.org/wiki/Q4848494",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Baily Farm",
+      "url": "https://en.wikipedia.org/wiki/Baily_Farm",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

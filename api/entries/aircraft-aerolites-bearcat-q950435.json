@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q950435",
+  "qid": "Q950435",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "AeroLites Bearcat",
+  "titleZh": null,
+  "description": "American homebuilt aircraft",
+  "descriptionZh": null,
+  "extract": "The AeroLites Bearcat is an American amateur-built aircraft, designed and produced by AeroLites, of Welsh, Louisiana and introduced in 1984. The aircraft is supplied as a kit for amateur construction.",
+  "categories": [
+    "1980s United States sport aircraft",
+    "AeroLites aircraft",
+    "Aircraft first flown in 1984",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Homebuilt aircraft",
+    "Parasol-wing aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft",
+    "Use American English from January 2022",
+    "Use mdy dates from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "AeroLites"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 16,
+  "articleChars": 7112,
+  "articleTitle": "AeroLites Bearcat",
+  "wikipedia": "https://en.wikipedia.org/wiki/AeroLites_Bearcat",
+  "thumbnail": null,
+  "slug": "aircraft-aerolites-bearcat-q950435",
+  "collectedAt": "2026-12-18T08:05:29.485Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-aerolites-bearcat-q950435.html",
+  "cite": "Rare Atlas. \"AeroLites Bearcat.\" Entry Q950435, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/aircraft-aerolites-bearcat-q950435.html. Sources: Wikidata Q950435; Wikipedia, \"AeroLites Bearcat\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q950435",
+      "url": "https://www.wikidata.org/wiki/Q950435",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "AeroLites Bearcat",
+      "url": "https://en.wikipedia.org/wiki/AeroLites_Bearcat",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

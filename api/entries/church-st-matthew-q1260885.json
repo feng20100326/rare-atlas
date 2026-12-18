@@ -1,0 +1,74 @@
+{
+  "id": "church/Q1260885",
+  "qid": "Q1260885",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St. Matthew",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "St. Matthew was a church in the old town of Leipzig. During its history it had several names and functions. As a church of the Franciscan order, built in 1488, it was known as Barfüßerkirche and Heiliggeistkirche. It served as a Lutheran church, known as Neukirche, from 1699. A new congregation formed in 1876 and named the church Matthäikirche. The building was destroyed in a bombing in 1943.",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures completed in 1488",
+    "Buildings and structures demolished in 1943",
+    "Buildings and structures in Germany destroyed during World War II",
+    "CS1 German-language sources (de)",
+    "Churches completed in the 1480s",
+    "Churches in Leipzig",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Former churches in Germany",
+    "Franciscan monasteries in Germany",
+    "Lutheran churches converted from Roman Catholicism"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Leipzig"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1494-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 54,
+  "articleChars": 7013,
+  "articleTitle": "St. Matthew, Leipzig",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Matthew,_Leipzig",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Matth%C3%A4ikirche_Leipzig_1749_Foto_H.-P.Haack.JPG/330px-Matth%C3%A4ikirche_Leipzig_1749_Foto_H.-P.Haack.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-matthew-q1260885",
+  "collectedAt": "2026-12-18T08:06:05.353Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-matthew-q1260885.html",
+  "cite": "Rare Atlas. \"St. Matthew.\" Entry Q1260885, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/church-st-matthew-q1260885.html. Sources: Wikidata Q1260885; Wikipedia, \"St. Matthew, Leipzig\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1260885",
+      "url": "https://www.wikidata.org/wiki/Q1260885",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Matthew, Leipzig",
+      "url": "https://en.wikipedia.org/wiki/St._Matthew,_Leipzig",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

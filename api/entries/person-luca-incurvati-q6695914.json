@@ -1,0 +1,63 @@
+{
+  "id": "person/Q6695914",
+  "qid": "Q6695914",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Luca Incurvati",
+  "titleZh": null,
+  "description": "British philosopher",
+  "descriptionZh": null,
+  "extract": "Luca Incurvati is a logician and philosopher, currently an associate professor at the Institute for Logic, Language and Computation, University of Amsterdam. Incurvati's research areas include set theory, philosophy of mathematics, philosophy of language, and metaethics. In set theory and philosophy of maths, Incurvati has argued for the iterative conception of sets, based on a methodology he terms inference to the best conception. Incurvati is currently the principal investigator in the Amsterdam-based project From the Expression of Disagreement to New Foundations for Expressivist Semantics, for which he was awarded a prestigious ERC Starting Grant of 1.5 million euros. This project proposes a inferentialist expressivist treatment of disagreement, in particular arguing that the speech act of rejection is not reducible to negated assertion. For a paper produced as part of this project, Incurvati and coauthor Julian Schlöder received the 2019 Marc Sanders Prize in Metaethics.",
+  "categories": [
+    "21st-century philosophers",
+    "Alumni of St John's College, Cambridge",
+    "Articles with short description",
+    "Fellows of Fitzwilliam College, Cambridge",
+    "Fellows of Magdalene College, Cambridge",
+    "Living people",
+    "Logicians",
+    "Philosophers of language",
+    "Philosophers of mathematics",
+    "Short description is different from Wikidata",
+    "Year of birth missing (living people)"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1981-01-01"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "philosopher"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 13,
+  "articleChars": 3108,
+  "articleTitle": "Luca Incurvati",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luca_Incurvati",
+  "thumbnail": null,
+  "slug": "person-luca-incurvati-q6695914",
+  "collectedAt": "2026-12-18T08:04:35.333Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-luca-incurvati-q6695914.html",
+  "cite": "Rare Atlas. \"Luca Incurvati.\" Entry Q6695914, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/person-luca-incurvati-q6695914.html. Sources: Wikidata Q6695914; Wikipedia, \"Luca Incurvati\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6695914",
+      "url": "https://www.wikidata.org/wiki/Q6695914",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Luca Incurvati",
+      "url": "https://en.wikipedia.org/wiki/Luca_Incurvati",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

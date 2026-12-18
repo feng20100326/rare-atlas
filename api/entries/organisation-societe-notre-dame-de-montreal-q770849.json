@@ -1,0 +1,71 @@
+{
+  "id": "organisation/Q770849",
+  "qid": "Q770849",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Société Notre-Dame de Montréal",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Société Notre-Dame de Montréal, otherwise known as the Société de Notre-Dame de Montréal pour la conversion des Sauvages de la Nouvelle-France, was a religious organization responsible for founding Ville-Marie, the original name for the settlement that would later become Montreal. The original founders of the organization were Jérôme le Royer de la Dauversière, Jean-Jacques Olier and Pierre Chevrier. They were later joined by Paul de Chomedey, Sieur de Maisonneuve, and by Jeanne Mance. The organization's mission was to convert the Indigenous population to Christianity and found a Christian settlement, which would be known as Ville-Marie.",
+  "categories": [
+    "1640s in Canada",
+    "1641 establishments in the French colonial empire",
+    "1641 in New France",
+    "1663 disestablishments",
+    "History of Montreal",
+    "History of Paris",
+    "Organisations based in Paris",
+    "Pages with French IPA",
+    "Société Notre-Dame de Montréal"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1641-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Paris"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Jérôme le Royer de la Dauversière"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 100,
+  "articleChars": 19444,
+  "articleTitle": "Société Notre-Dame de Montréal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_Notre-Dame_de_Montr%C3%A9al",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Notre-Dame_de_Montreal.jpg/330px-Notre-Dame_de_Montreal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-societe-notre-dame-de-montreal-q770849",
+  "collectedAt": "2026-12-18T08:04:21.709Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-societe-notre-dame-de-montreal-q770849.html",
+  "cite": "Rare Atlas. \"Société Notre-Dame de Montréal.\" Entry Q770849, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/organisation-societe-notre-dame-de-montreal-q770849.html. Sources: Wikidata Q770849; Wikipedia, \"Société Notre-Dame de Montréal\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q770849",
+      "url": "https://www.wikidata.org/wiki/Q770849",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Société Notre-Dame de Montréal",
+      "url": "https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_Notre-Dame_de_Montr%C3%A9al",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

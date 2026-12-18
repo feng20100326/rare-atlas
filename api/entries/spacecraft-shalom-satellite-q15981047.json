@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q15981047",
+  "qid": "Q15981047",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "SHALOM (satellite)",
+  "titleZh": null,
+  "description": "joint mission by the Israeli Space Agency and the Italian Space Agency to develop hyperspectral satellite",
+  "descriptionZh": null,
+  "extract": "Spaceborne Hyperspectral Applicative Land and Ocean Mission (SHALOM) is a joint mission by the Israeli Space Agency and the Italian Space Agency to develop a hyperspectral satellite.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Earth observation satellites of Israel",
+    "Satellites of Italy",
+    "Short description is different from Wikidata",
+    "Spacecraft stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "proposed entity"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Leonardo"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 52,
+  "articleChars": 7249,
+  "articleTitle": "SHALOM (satellite)",
+  "wikipedia": "https://en.wikipedia.org/wiki/SHALOM_(satellite)",
+  "thumbnail": null,
+  "slug": "spacecraft-shalom-satellite-q15981047",
+  "collectedAt": "2026-12-18T08:04:30.432Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-shalom-satellite-q15981047.html",
+  "cite": "Rare Atlas. \"SHALOM (satellite).\" Entry Q15981047, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/spacecraft-shalom-satellite-q15981047.html. Sources: Wikidata Q15981047; Wikipedia, \"SHALOM (satellite)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q15981047",
+      "url": "https://www.wikidata.org/wiki/Q15981047",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SHALOM (satellite)",
+      "url": "https://en.wikipedia.org/wiki/SHALOM_(satellite)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

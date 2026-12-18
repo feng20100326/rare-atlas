@@ -1,0 +1,58 @@
+{
+  "id": "aircraft/Q1822438",
+  "qid": "Q1822438",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Lockwood Aircam",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Lockwood Aircam is a high-wing, twin engine pusher configuration aircraft with conventional landing gear, based on the single engine Lockwood Drifter and sold in kit form by Lockwood Aircraft. The open-cockpit aircraft seats two in tandem. As of 2019, 250 Aircams were licensed and flying. In 2019, a complete kit with Rotax 912ULS engines, less instruments, paint, shipping and crating was priced at US$128,990.",
+  "categories": [
+    "1990s United States civil utility aircraft",
+    "Aircraft first flown in 1995",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Official website different in Wikidata and Wikipedia",
+    "Parasol-wing aircraft",
+    "Short description is different from Wikidata",
+    "Twin-engined pusher aircraft",
+    "Use American English from July 2023",
+    "Use mdy dates from July 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 17,
+  "articleChars": 9983,
+  "articleTitle": "Lockwood Aircam",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lockwood_Aircam",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/AircamAircamN3251E.jpg/330px-AircamAircamN3251E.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-lockwood-aircam-q1822438",
+  "collectedAt": "2026-12-18T08:06:06.913Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-lockwood-aircam-q1822438.html",
+  "cite": "Rare Atlas. \"Lockwood Aircam.\" Entry Q1822438, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/aircraft-lockwood-aircam-q1822438.html. Sources: Wikidata Q1822438; Wikipedia, \"Lockwood Aircam\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1822438",
+      "url": "https://www.wikidata.org/wiki/Q1822438",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lockwood Aircam",
+      "url": "https://en.wikipedia.org/wiki/Lockwood_Aircam",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q930083",
+  "qid": "Q930083",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Earth Surface Processes and Landforms",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "Earth Surface Processes and Landforms is a peer-reviewed scientific journal published by John Wiley & Sons on behalf of the British Society for Geomorphology. It covers geomorphology and more in general all aspects of Earth sciences dealing with the Earth surface. The journal was established in 1976 as Earth Surface Processes, obtaining its current name in 1981. The journal primarily publishes original research papers. It also publishes Earth Surface Exchanges which include commentaries on issues of particular geomorphological interest, discussions of published papers, shorter journal articles suitable for rapid publication, and commissioned reviews on key aspects of geomorphological science. Foci include the physical geography of rivers, valleys, glaciers, mountains, hills, slopes, coasts, deserts, and estuary environments, along with research into Holocene, Pleistocene, or Quaternary science. The editor-in-chief is Stuart Lane.",
+  "categories": [
+    "15 times per year journals (infobox)",
+    "Academic journals established in 1976",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Earth and atmospheric sciences journals",
+    "English-language journals",
+    "Geomorphology journals",
+    "Journals published between 13 and 25 times per year",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata",
+    "Wiley (publisher) academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Wiley-Blackwell"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0197-9337"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 118,
+  "articleChars": 5177,
+  "articleTitle": "Earth Surface Processes and Landforms",
+  "wikipedia": "https://en.wikipedia.org/wiki/Earth_Surface_Processes_and_Landforms",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/6a/2018_cover_ESPL.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-earth-surface-processes-and-landforms-q930083",
+  "collectedAt": "2026-12-18T08:04:59.741Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-earth-surface-processes-and-landforms-q930083.html",
+  "cite": "Rare Atlas. \"Earth Surface Processes and Landforms.\" Entry Q930083, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/journal-earth-surface-processes-and-landforms-q930083.html. Sources: Wikidata Q930083; Wikipedia, \"Earth Surface Processes and Landforms\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q930083",
+      "url": "https://www.wikidata.org/wiki/Q930083",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Earth Surface Processes and Landforms",
+      "url": "https://en.wikipedia.org/wiki/Earth_Surface_Processes_and_Landforms",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

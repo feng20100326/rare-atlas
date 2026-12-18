@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q3792806",
+  "qid": "Q3792806",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Il Mondo",
+  "titleZh": null,
+  "description": "Italian daily newspaper about politics",
+  "descriptionZh": null,
+  "extract": "Il Mondo was an Italian afternoon political newspaper with headquarters in Rome. Founded in 1922, it was one of the last independent newspapers to be suppressed by the Fascist Regime in October 1926.",
+  "categories": [
+    "1922 establishments in Italy",
+    "1926 disestablishments in Italy",
+    "Anti-fascism in Italy",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Daily newspapers published in Italy",
+    "Defunct daily newspapers",
+    "Defunct newspapers published in Italy",
+    "Hatnote templates using unusual parameters",
+    "Italian-language newspapers",
+    "Newspapers established in 1922",
+    "Newspapers published in Rome"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Kingdom of Italy"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1922-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Italian"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 41,
+  "articleChars": 4186,
+  "articleTitle": "Il Mondo (newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Il_Mondo_(newspaper)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8a/Il_Mondo_%28newspaper%29.jpg/330px-Il_Mondo_%28newspaper%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-il-mondo-q3792806",
+  "collectedAt": "2026-12-18T08:06:26.198Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-il-mondo-q3792806.html",
+  "cite": "Rare Atlas. \"Il Mondo.\" Entry Q3792806, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/newspaper-il-mondo-q3792806.html. Sources: Wikidata Q3792806; Wikipedia, \"Il Mondo (newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3792806",
+      "url": "https://www.wikidata.org/wiki/Q3792806",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Il Mondo (newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Il_Mondo_(newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q6719319",
+  "qid": "Q6719319",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MV British Prudence",
+  "titleZh": null,
+  "description": "British tanker",
+  "descriptionZh": null,
+  "extract": "MV British Prudence was a tanker built by Sir James Laing & Sons Ltd. of Sunderland in 1939 and operated by the British Tanker Company. A U-boat sank her in 1942 off the coast of Newfoundland. She was a victim of the Second Happy Time: the Kriegsmarine's Operation Drumbeat to sink Allied merchant shipping in the Western Atlantic",
+  "categories": [
+    "1939 ships",
+    "Anglo-Persian Oil Company",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Maritime incidents in March 1942",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ship fires",
+    "Ship infoboxes without an image",
+    "Ships built on the River Wear",
+    "Ships of BP Shipping",
+    "Ships sunk by German submarines in World War II"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P607",
+      "label": "P607",
+      "value": "World War II"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 119,
+  "articleChars": 8479,
+  "articleTitle": "MV British Prudence",
+  "wikipedia": "https://en.wikipedia.org/wiki/MV_British_Prudence",
+  "thumbnail": null,
+  "slug": "ship-mv-british-prudence-q6719319",
+  "collectedAt": "2026-12-18T08:04:55.137Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mv-british-prudence-q6719319.html",
+  "cite": "Rare Atlas. \"MV British Prudence.\" Entry Q6719319, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/ship-mv-british-prudence-q6719319.html. Sources: Wikidata Q6719319; Wikipedia, \"MV British Prudence\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6719319",
+      "url": "https://www.wikidata.org/wiki/Q6719319",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MV British Prudence",
+      "url": "https://en.wikipedia.org/wiki/MV_British_Prudence",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

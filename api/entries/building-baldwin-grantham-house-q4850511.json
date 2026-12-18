@@ -1,0 +1,69 @@
+{
+  "id": "building/Q4850511",
+  "qid": "Q4850511",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Baldwin-Grantham House",
+  "titleZh": null,
+  "description": "building in West Virginia, United States",
+  "descriptionZh": null,
+  "extract": "The Baldwin-Grantham House, also known as Locust Grove and Shanghai House, was built in 1749 in Shanghai, West Virginia, in the Back Creek district of Berkeley County. The earliest portion of the house is a log cabin built in 1749 by Frances Baldwin. Frances and his wife Sarah lived there until 1790, when they sold the property to Joseph Grantham and Jacob Fry. William Grantham inherited the land from his father and circa 1820 built a brick kitchen addition onto the cabin, which now forms the middle part of the house.",
+  "categories": [
+    "1749 establishments in the Colony of Virginia",
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Federal architecture in West Virginia",
+    "Greek Revival houses in West Virginia",
+    "Houses completed in 1749",
+    "Houses in Berkeley County, West Virginia",
+    "Houses on the National Register of Historic Places in West Virginia",
+    "Log buildings and structures on the National Register of Historic Places in West Virginia",
+    "National Register of Historic Places in Berkeley County, West Virginia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "West Virginia"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Greek Revival architecture"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 21,
+  "articleChars": 3753,
+  "articleTitle": "Baldwin-Grantham House",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baldwin-Grantham_House",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/BALDWIN-GRANTHAM_HOUSE%2C_SHANGHAI%2C_BERKELEY_COUNTY%2C_WV.jpg/330px-BALDWIN-GRANTHAM_HOUSE%2C_SHANGHAI%2C_BERKELEY_COUNTY%2C_WV.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-baldwin-grantham-house-q4850511",
+  "collectedAt": "2026-12-18T08:04:16.356Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-baldwin-grantham-house-q4850511.html",
+  "cite": "Rare Atlas. \"Baldwin-Grantham House.\" Entry Q4850511, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/building-baldwin-grantham-house-q4850511.html. Sources: Wikidata Q4850511; Wikipedia, \"Baldwin-Grantham House\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4850511",
+      "url": "https://www.wikidata.org/wiki/Q4850511",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Baldwin-Grantham House",
+      "url": "https://en.wikipedia.org/wiki/Baldwin-Grantham_House",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "painting/Q31605",
+  "qid": "Q31605",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Altar frontal from Cardet",
+  "titleZh": null,
+  "description": "altar conserved at the Museu Nacional d'Art de Catalunya, Barcelona, Spain",
+  "descriptionZh": null,
+  "extract": "The Altar frontal from Cardet is an altar conserved at the Museu Nacional d'Art de Catalunya, in Barcelona.",
+  "categories": [
+    "13th-century paintings",
+    "Altar frontal",
+    "Anonymous paintings",
+    "Articles with short description",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings in the Museu Nacional d'Art de Catalunya",
+    "Paintings of the Madonna and Child",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "http://www.wikidata.org/.well-known/genid/bfdd043cb31b3a4c1e28ee28c263651f"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1250-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Annunciation"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Museu Nacional d'Art de Catalunya"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "003903-000"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 4,
+  "articleChars": 4069,
+  "articleTitle": "Altar frontal from Cardet",
+  "wikipedia": "https://en.wikipedia.org/wiki/Altar_frontal_from_Cardet",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/%28Barcelona%29_Altar_frontal_from_Cardet_-_Museu_Nacional_d%27Art_de_Catalunya.jpg/330px-%28Barcelona%29_Altar_frontal_from_Cardet_-_Museu_Nacional_d%27Art_de_Catalunya.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-altar-frontal-from-cardet-q31605",
+  "collectedAt": "2026-12-18T08:04:38.359Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-altar-frontal-from-cardet-q31605.html",
+  "cite": "Rare Atlas. \"Altar frontal from Cardet.\" Entry Q31605, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/painting-altar-frontal-from-cardet-q31605.html. Sources: Wikidata Q31605; Wikipedia, \"Altar frontal from Cardet\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q31605",
+      "url": "https://www.wikidata.org/wiki/Q31605",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Altar frontal from Cardet",
+      "url": "https://en.wikipedia.org/wiki/Altar_frontal_from_Cardet",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "book/Q116983921",
+  "qid": "Q116983921",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Cambridge Companion to Chomsky",
+  "titleZh": null,
+  "description": "2005 survey edited by James McGilvray",
+  "descriptionZh": null,
+  "extract": "The Cambridge Companion to Chomsky is a 2005 book that surveys the thought and influence of Noam Chomsky. Edited by James McGilvray and published by Cambridge University Press in their Cambridge Companions series, the book received a second edition in 2017.",
+  "categories": [
+    "2005 English-language non-fiction books",
+    "2005 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 maint: DOI inactive as of July 2025",
+    "Cambridge University Press books",
+    "Essay collections",
+    "Linguistics book stubs",
+    "Short description matches Wikidata",
+    "Use American English from March 2023",
+    "Use mdy dates from March 2023"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 62,
+  "articleChars": 2736,
+  "articleTitle": "The Cambridge Companion to Chomsky",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Cambridge_Companion_to_Chomsky",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/31/Cambridge_Companion_to_Chomsky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-cambridge-companion-to-chomsky-q116983921",
+  "collectedAt": "2026-12-18T08:03:56.557Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-cambridge-companion-to-chomsky-q116983921.html",
+  "cite": "Rare Atlas. \"The Cambridge Companion to Chomsky.\" Entry Q116983921, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/book-the-cambridge-companion-to-chomsky-q116983921.html. Sources: Wikidata Q116983921; Wikipedia, \"The Cambridge Companion to Chomsky\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q116983921",
+      "url": "https://www.wikidata.org/wiki/Q116983921",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Cambridge Companion to Chomsky",
+      "url": "https://en.wikipedia.org/wiki/The_Cambridge_Companion_to_Chomsky",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

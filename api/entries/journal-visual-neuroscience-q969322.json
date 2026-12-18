@@ -1,0 +1,73 @@
+{
+  "id": "journal/Q969322",
+  "qid": "Q969322",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Visual neuroscience",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": "英语期刊",
+  "extract": "Visual Neuroscience is a peer-reviewed scientific journal covering experimental and theoretical research in basic visual neuroscience. The editor-in-chief is Paul R Martin of the University of Sydney.",
+  "categories": [
+    "All stub articles",
+    "Articles with outdated impact factors from 2019",
+    "Articles with short description",
+    "Cambridge University Press academic journals",
+    "Neuroscience journal stubs",
+    "Neuroscience journals",
+    "Open access journals (infobox)",
+    "Perception journals",
+    "Short description is different from Wikidata",
+    "Use dmy dates from April 2022",
+    "Vision"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Cambridge University Press"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0952-5238"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 23,
+  "articleChars": 1315,
+  "articleTitle": "Visual Neuroscience (journal)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Visual_Neuroscience_(journal)",
+  "thumbnail": null,
+  "slug": "journal-visual-neuroscience-q969322",
+  "collectedAt": "2026-12-18T08:04:20.152Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-visual-neuroscience-q969322.html",
+  "cite": "Rare Atlas. \"Visual neuroscience.\" Entry Q969322, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/journal-visual-neuroscience-q969322.html. Sources: Wikidata Q969322; Wikipedia, \"Visual Neuroscience (journal)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q969322",
+      "url": "https://www.wikidata.org/wiki/Q969322",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Visual Neuroscience (journal)",
+      "url": "https://en.wikipedia.org/wiki/Visual_Neuroscience_(journal)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "aircraft/Q2107640",
+  "qid": "Q2107640",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Payen Pa 49",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Payen Pa 49 Katy was a small experimental French turbojet powered tailless aircraft, designed by Nicolas Roland Payen, and first flown in 1954. It was the first French aircraft of this kind and the smallest jet aircraft of its day.",
+  "categories": [
+    "1950s French experimental aircraft",
+    "Aircraft first flown in 1954",
+    "CS1 French-language sources (fr)",
+    "Commons category link from Wikidata",
+    "Microjets",
+    "Payen aircraft",
+    "Single-engined jet aircraft",
+    "Tailless aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 26,
+  "articleChars": 9463,
+  "articleTitle": "Payen Pa 49",
+  "wikipedia": "https://en.wikipedia.org/wiki/Payen_Pa_49",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Payen_PA49_Katy_F-WGVA_Le_Bourget_29.05.57_edited-2.jpg/330px-Payen_PA49_Katy_F-WGVA_Le_Bourget_29.05.57_edited-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-payen-pa-49-q2107640",
+  "collectedAt": "2026-12-18T08:05:25.861Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-payen-pa-49-q2107640.html",
+  "cite": "Rare Atlas. \"Payen Pa 49.\" Entry Q2107640, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/aircraft-payen-pa-49-q2107640.html. Sources: Wikidata Q2107640; Wikipedia, \"Payen Pa 49\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2107640",
+      "url": "https://www.wikidata.org/wiki/Q2107640",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Payen Pa 49",
+      "url": "https://en.wikipedia.org/wiki/Payen_Pa_49",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

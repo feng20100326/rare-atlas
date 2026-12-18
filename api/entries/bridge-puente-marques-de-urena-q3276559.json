@@ -1,0 +1,73 @@
+{
+  "id": "bridge/Q3276559",
+  "qid": "Q3276559",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Puente Marqués de Ureña",
+  "titleZh": null,
+  "description": "bridge in Spain",
+  "descriptionZh": null,
+  "extract": "Puente Marqués de Ureña is a bridge located in San Fernando in the Province of Cádiz, Andalusia, Spain. It was built in the 18th century in honour of the Marqués de Ureña.",
+  "categories": [
+    "All stub articles",
+    "Andalusia stubs",
+    "Bridges in Andalusia",
+    "Building and structure articles needing translation from Spanish Wikipedia",
+    "Buildings and structures in San Fernando, Cádiz",
+    "Coordinates on Wikidata",
+    "European bridge (structure) stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Province of Cádiz building and structure stubs",
+    "Spain transport stubs",
+    "Spanish building and structure stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "San Fernando"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1792-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "36.4856°, -6.1915°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 799,
+  "articleTitle": "Puente Marqués de Ureña",
+  "wikipedia": "https://en.wikipedia.org/wiki/Puente_Marqu%C3%A9s_de_Ure%C3%B1a",
+  "thumbnail": null,
+  "slug": "bridge-puente-marques-de-urena-q3276559",
+  "collectedAt": "2026-12-18T08:06:23.132Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-puente-marques-de-urena-q3276559.html",
+  "cite": "Rare Atlas. \"Puente Marqués de Ureña.\" Entry Q3276559, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/bridge-puente-marques-de-urena-q3276559.html. Sources: Wikidata Q3276559; Wikipedia, \"Puente Marqués de Ureña\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3276559",
+      "url": "https://www.wikidata.org/wiki/Q3276559",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Puente Marqués de Ureña",
+      "url": "https://en.wikipedia.org/wiki/Puente_Marqu%C3%A9s_de_Ure%C3%B1a",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

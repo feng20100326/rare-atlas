@@ -1,0 +1,74 @@
+{
+  "id": "church/Q1244404",
+  "qid": "Q1244404",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Jesus Church",
+  "titleZh": null,
+  "description": "15th-century building in Kaulsdorf, Germany",
+  "descriptionZh": null,
+  "extract": "Jesus Church (Kaulsdorf) (German: Jesuskirche, colloquially also Dorfkirche, village church) is the church of the Evangelical Berlin-Kaulsdorf Congregation, a member of today's Protestant umbrella organisation Evangelical Church of Berlin-Brandenburg-Silesian Upper Lusatia (under this name since 2004). The church building is located in Berlin, borough Marzahn-Hellersdorf, in the locality of Kaulsdorf. The church was named after Jesus of Nazareth. The congregation's parish comprises the area of the historical village of Kaulsdorf, which had been incorporated into Berlin by the Prussian Greater Berlin Act in 1920.",
+  "categories": [
+    "14th-century churches in Germany",
+    "15th-century churches in Germany",
+    "Articles containing German-language text",
+    "Articles with German-language sources (de)",
+    "Buildings and structures in Marzahn-Hellersdorf",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in Berlin",
+    "Infobox religious building with unknown affiliation",
+    "Lutheran churches converted from Roman Catholicism",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Marzahn-Hellersdorf"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic Revival"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1401-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 4,
+  "articleChars": 37774,
+  "articleTitle": "Jesus Church, Berlin-Kaulsdorf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jesus_Church,_Berlin-Kaulsdorf",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Dorfkirche_Kaulsdorf_05.jpg/330px-Dorfkirche_Kaulsdorf_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-jesus-church-q1244404",
+  "collectedAt": "2026-12-18T08:05:32.972Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-jesus-church-q1244404.html",
+  "cite": "Rare Atlas. \"Jesus Church.\" Entry Q1244404, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/church-jesus-church-q1244404.html. Sources: Wikidata Q1244404; Wikipedia, \"Jesus Church, Berlin-Kaulsdorf\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1244404",
+      "url": "https://www.wikidata.org/wiki/Q1244404",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jesus Church, Berlin-Kaulsdorf",
+      "url": "https://en.wikipedia.org/wiki/Jesus_Church,_Berlin-Kaulsdorf",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

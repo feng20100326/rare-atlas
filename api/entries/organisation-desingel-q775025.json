@@ -1,0 +1,61 @@
+{
+  "id": "organisation/Q775025",
+  "qid": "Q775025",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "deSingel",
+  "titleZh": null,
+  "description": "arts center in Antwerp",
+  "descriptionZh": null,
+  "extract": "deSingel is a Belgian arts center. It is located on the Desguinlei in Antwerp. Its various stages, concert halls and exhibition spaces offer a manifold program of music, dance, theater and architecture. It is also home to the Royal Conservatory of Antwerp, the Flemish Architecture Institute (VAI), the Study Center for Flemish Music (SVM), the VDAB employment initiative for theatre technicians Sabbattini, the Eastman dance company, ChampdAction, I Solisti, detheatermaker and the Spiegel String Quartet.",
+  "categories": [
+    "Articles with short description",
+    "Arts centres",
+    "Buildings and structures in Antwerp",
+    "CS1 Dutch-language sources (nl)",
+    "CS1 Netherlands Dutch-language sources (nl-nl)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Performing arts centres",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Belgium"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1975-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 43,
+  "articleChars": 10870,
+  "articleTitle": "DeSingel",
+  "wikipedia": "https://en.wikipedia.org/wiki/DeSingel",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Antwerpen_DeSingel_1.JPG/330px-Antwerpen_DeSingel_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-desingel-q775025",
+  "collectedAt": "2026-12-18T08:05:55.328Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-desingel-q775025.html",
+  "cite": "Rare Atlas. \"deSingel.\" Entry Q775025, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/organisation-desingel-q775025.html. Sources: Wikidata Q775025; Wikipedia, \"DeSingel\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q775025",
+      "url": "https://www.wikidata.org/wiki/Q775025",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "DeSingel",
+      "url": "https://en.wikipedia.org/wiki/DeSingel",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

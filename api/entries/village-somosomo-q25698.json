@@ -1,0 +1,65 @@
+{
+  "id": "village/Q25698",
+  "qid": "Q25698",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Somosomo",
+  "titleZh": null,
+  "description": "village in Fiji",
+  "descriptionZh": null,
+  "extract": "Somosomo is a chiefly village in Taveuni, which is the island where the 180th meridian crosses on land in Fiji. Divided from Vanua Levu by Somosomo Strait, this island is part of the Cakaudrove Province and the holders of the title of Tui Cakau, the Paramount Chief of the Tovata Confederacy, are historically and traditionally linked to this village.",
+  "categories": [
+    "Articles with short description",
+    "Cakaudrove Province",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages with Fijian IPA",
+    "Populated places in Fiji",
+    "Short description is different from Wikidata",
+    "Taveuni"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Fiji"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Cakaudrove"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-16.8032°, -179.9985°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 30,
+  "articleChars": 6004,
+  "articleTitle": "Somosomo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Somosomo",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/View_of_the_house_enclosing_the_grave_of_Rev._William_Cross%2C_and_the_principal_heathen_temple%2C_at_Somosomo%2C_Feejee_%28IV%2C_November_1847%2C_p.120%29_-_Copy.jpg/330px-View_of_the_house_enclosing_the_grave_of_Rev._William_Cross%2C_and_the_principal_heathen_temple%2C_at_Somosomo%2C_Feejee_%28IV%2C_November_1847%2C_p.120%29_-_Copy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-somosomo-q25698",
+  "collectedAt": "2026-12-18T08:05:50.424Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-somosomo-q25698.html",
+  "cite": "Rare Atlas. \"Somosomo.\" Entry Q25698, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/village-somosomo-q25698.html. Sources: Wikidata Q25698; Wikipedia, \"Somosomo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25698",
+      "url": "https://www.wikidata.org/wiki/Q25698",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Somosomo",
+      "url": "https://en.wikipedia.org/wiki/Somosomo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

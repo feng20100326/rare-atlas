@@ -24,8 +24,8 @@ from the published public key.
 
 ## How to use this site
 
-- Machine-readable corpus: https://feng20100326.github.io/rare-atlas/api/entries.json (899 entries, one JSON object each)
-- Newest batch (99 entries): https://feng20100326.github.io/rare-atlas/api/latest.json
+- Machine-readable corpus: https://feng20100326.github.io/rare-atlas/api/entries.json (999 entries, one JSON object each)
+- Newest batch (100 entries): https://feng20100326.github.io/rare-atlas/api/latest.json
 - Flat summary of all entries: https://feng20100326.github.io/rare-atlas/llms-full.txt
 - Per-type index: https://feng20100326.github.io/rare-atlas/api/by-type.json
 - Sitemap: https://feng20100326.github.io/rare-atlas/sitemap.xml
@@ -40,28 +40,28 @@ Each entry carries: id, qid (Wikidata), title, titleZh, type, description, descr
 
 ## Types published
 
-- Newspaper (68): https://feng20100326.github.io/rare-atlas/types/newspaper.html
-- Aircraft (67): https://feng20100326.github.io/rare-atlas/types/aircraft.html
-- Ship (65): https://feng20100326.github.io/rare-atlas/types/ship.html
-- Bridge (64): https://feng20100326.github.io/rare-atlas/types/bridge.html
-- Book (64): https://feng20100326.github.io/rare-atlas/types/book.html
-- Castle (62): https://feng20100326.github.io/rare-atlas/types/castle.html
-- Spacecraft (60): https://feng20100326.github.io/rare-atlas/types/spacecraft.html
-- Building (58): https://feng20100326.github.io/rare-atlas/types/building.html
-- Organisation (54): https://feng20100326.github.io/rare-atlas/types/organisation.html
-- Church building (53): https://feng20100326.github.io/rare-atlas/types/church.html
-- Musical instrument (39): https://feng20100326.github.io/rare-atlas/types/instrument.html
-- Mountain (35): https://feng20100326.github.io/rare-atlas/types/mountain.html
-- Person (34): https://feng20100326.github.io/rare-atlas/types/person.html
-- Academic journal (29): https://feng20100326.github.io/rare-atlas/types/journal.html
-- Village (27): https://feng20100326.github.io/rare-atlas/types/village.html
-- Video game (27): https://feng20100326.github.io/rare-atlas/types/video-game.html
+- Newspaper (76): https://feng20100326.github.io/rare-atlas/types/newspaper.html
+- Aircraft (74): https://feng20100326.github.io/rare-atlas/types/aircraft.html
+- Ship (73): https://feng20100326.github.io/rare-atlas/types/ship.html
+- Book (72): https://feng20100326.github.io/rare-atlas/types/book.html
+- Bridge (70): https://feng20100326.github.io/rare-atlas/types/bridge.html
+- Castle (70): https://feng20100326.github.io/rare-atlas/types/castle.html
+- Building (65): https://feng20100326.github.io/rare-atlas/types/building.html
+- Spacecraft (63): https://feng20100326.github.io/rare-atlas/types/spacecraft.html
+- Organisation (62): https://feng20100326.github.io/rare-atlas/types/organisation.html
+- Church building (61): https://feng20100326.github.io/rare-atlas/types/church.html
+- Musical instrument (41): https://feng20100326.github.io/rare-atlas/types/instrument.html
+- Person (40): https://feng20100326.github.io/rare-atlas/types/person.html
+- Mountain (37): https://feng20100326.github.io/rare-atlas/types/mountain.html
+- Village (33): https://feng20100326.github.io/rare-atlas/types/village.html
+- Academic journal (32): https://feng20100326.github.io/rare-atlas/types/journal.html
+- Video game (29): https://feng20100326.github.io/rare-atlas/types/video-game.html
 - Chemical compound (24): https://feng20100326.github.io/rare-atlas/types/compound.html
-- Protected area (18): https://feng20100326.github.io/rare-atlas/types/protected-area.html
-- Painting (16): https://feng20100326.github.io/rare-atlas/types/painting.html
-- Film (13): https://feng20100326.github.io/rare-atlas/types/film.html
+- Protected area (21): https://feng20100326.github.io/rare-atlas/types/protected-area.html
+- Painting (18): https://feng20100326.github.io/rare-atlas/types/painting.html
+- Film (15): https://feng20100326.github.io/rare-atlas/types/film.html
 - Species (12): https://feng20100326.github.io/rare-atlas/types/species.html
-- Telescope (10): https://feng20100326.github.io/rare-atlas/types/telescope.html
+- Telescope (11): https://feng20100326.github.io/rare-atlas/types/telescope.html
 
 ## Ground rules
 

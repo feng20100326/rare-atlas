@@ -1,0 +1,69 @@
+{
+  "id": "church/Q152439",
+  "qid": "Q152439",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Oberkirche",
+  "titleZh": null,
+  "description": "church building in Thuringia, Germany",
+  "descriptionZh": null,
+  "extract": "The Oberkirche, also Kirche Unserer Lieben Frauen am Berge or Bergkirche, in Bad Frankenhausen, Thuringia, Germany, is a Gothic church building. Its 56-metre-high (184 ft) leaning tower has the largest overhang of all German towers at 4.6 m (15 ft) to north-east and is a landmark of the town.",
+  "categories": [
+    "14th-century churches in Germany",
+    "All Wikipedia articles written in British English",
+    "Articles containing German-language text",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Buildings and structures in Kyffhäuserkreis",
+    "CS1 German-language sources (de)",
+    "Church ruins in Germany",
+    "Churches completed in the 1380s",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Gothic architecture in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bad Frankenhausen"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 7,
+  "articleChars": 4453,
+  "articleTitle": "Oberkirche, Bad Frankenhausen",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oberkirche,_Bad_Frankenhausen",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Bad_Frankenhausen_Oberkirche_2010.jpg/330px-Bad_Frankenhausen_Oberkirche_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-oberkirche-q152439",
+  "collectedAt": "2026-12-18T08:05:58.658Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-oberkirche-q152439.html",
+  "cite": "Rare Atlas. \"Oberkirche.\" Entry Q152439, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/church-oberkirche-q152439.html. Sources: Wikidata Q152439; Wikipedia, \"Oberkirche, Bad Frankenhausen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q152439",
+      "url": "https://www.wikidata.org/wiki/Q152439",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Oberkirche, Bad Frankenhausen",
+      "url": "https://en.wikipedia.org/wiki/Oberkirche,_Bad_Frankenhausen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

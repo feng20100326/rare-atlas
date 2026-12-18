@@ -1,0 +1,74 @@
+{
+  "id": "person/Q5984495",
+  "qid": "Q5984495",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Ibrahim Bio",
+  "titleZh": null,
+  "description": "Nigerian politician",
+  "descriptionZh": "奈及利亞政治人物",
+  "extract": "Ibrahim Isa Bio was appointed by President Umaru Yar'Adua as Nigeria's Minister of Transportation on 17 December 2008.\nAfter Vice-President Goodluck Jonathan became acting President in February 2010, he dissolved the cabinet on 17 March 2010, and swore in a new cabinet on 6 April 2010 with Ibrahim Bio as Minister for the National Sports Commission.",
+  "categories": [
+    "1957 births",
+    "Ahmadu Bello University alumni",
+    "All People's Party (Nigeria) politicians",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "CS1 maint: deprecated archival service",
+    "Living people",
+    "Olabisi Onabanjo University alumni",
+    "Pages using the Phonos extension",
+    "Pages where birth or death is being automatically determined",
+    "People from Kwara State",
+    "Peoples Democratic Party (Nigeria) politicians"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1957-04-24"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Baruten"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "minister"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Nigeria"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 80,
+  "articleChars": 4826,
+  "articleTitle": "Ibrahim Bio",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ibrahim_Bio",
+  "thumbnail": null,
+  "slug": "person-ibrahim-bio-q5984495",
+  "collectedAt": "2026-12-18T08:05:02.795Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-ibrahim-bio-q5984495.html",
+  "cite": "Rare Atlas. \"Ibrahim Bio.\" Entry Q5984495, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/person-ibrahim-bio-q5984495.html. Sources: Wikidata Q5984495; Wikipedia, \"Ibrahim Bio\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5984495",
+      "url": "https://www.wikidata.org/wiki/Q5984495",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ibrahim Bio",
+      "url": "https://en.wikipedia.org/wiki/Ibrahim_Bio",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

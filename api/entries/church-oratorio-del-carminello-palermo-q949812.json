@@ -1,0 +1,67 @@
+{
+  "id": "church/Q949812",
+  "qid": "Q949812",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Oratorio del Carminello, Palermo",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "The Oratorio del Carminello is a Baroque prayer room or oratory located on Via Porta San Agata in the quarter of the Albergaria, within the historic centre of Palermo, region of Sicily, Italy.",
+  "categories": [
+    "17th-century Roman Catholic church buildings in Italy",
+    "All articles needing additional references",
+    "Articles needing additional references from May 2016",
+    "Articles with short description",
+    "Baroque architecture in Palermo",
+    "Coordinates on Wikidata",
+    "Oratories in Palermo",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Palermo"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1690-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 2,
+  "articleChars": 2812,
+  "articleTitle": "Oratorio del Carminello, Palermo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oratorio_del_Carminello,_Palermo",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Carminello_interno.jpg/330px-Carminello_interno.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-oratorio-del-carminello-palermo-q949812",
+  "collectedAt": "2026-12-18T08:06:03.861Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-oratorio-del-carminello-palermo-q949812.html",
+  "cite": "Rare Atlas. \"Oratorio del Carminello, Palermo.\" Entry Q949812, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/church-oratorio-del-carminello-palermo-q949812.html. Sources: Wikidata Q949812; Wikipedia, \"Oratorio del Carminello, Palermo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q949812",
+      "url": "https://www.wikidata.org/wiki/Q949812",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Oratorio del Carminello, Palermo",
+      "url": "https://en.wikipedia.org/wiki/Oratorio_del_Carminello,_Palermo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

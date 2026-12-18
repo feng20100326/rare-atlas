@@ -1,0 +1,62 @@
+{
+  "id": "newspaper/Q4011340",
+  "qid": "Q4011340",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Video Business",
+  "titleZh": null,
+  "description": "periodical",
+  "descriptionZh": null,
+  "extract": "Video Business was a trade magazine and website that covered the home video business. It was a sister publication to Daily Variety.",
+  "categories": [
+    "Articles with short description",
+    "Entertainment trade magazines",
+    "Magazines established in 1981",
+    "Official website not in Wikidata",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1981-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Reed Business Information"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 155,
+  "articleChars": 5726,
+  "articleTitle": "Video Business",
+  "wikipedia": "https://en.wikipedia.org/wiki/Video_Business",
+  "thumbnail": null,
+  "slug": "newspaper-video-business-q4011340",
+  "collectedAt": "2026-12-18T08:05:10.323Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-video-business-q4011340.html",
+  "cite": "Rare Atlas. \"Video Business.\" Entry Q4011340, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/newspaper-video-business-q4011340.html. Sources: Wikidata Q4011340; Wikipedia, \"Video Business\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4011340",
+      "url": "https://www.wikidata.org/wiki/Q4011340",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Video Business",
+      "url": "https://en.wikipedia.org/wiki/Video_Business",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

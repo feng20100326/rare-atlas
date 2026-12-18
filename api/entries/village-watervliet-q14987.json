@@ -1,0 +1,69 @@
+{
+  "id": "village/Q14987",
+  "qid": "Q14987",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Watervliet",
+  "titleZh": null,
+  "description": "section of Sint-Laureins, Belgium",
+  "descriptionZh": null,
+  "extract": "Watervliet is a village in the Belgian province of East Flanders and suburb of the town of Sint-Laureins. Watervliet is part of the Meetjesland, and is adjacent to the Dutch border. It was a separate municipality until 1977.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Dutch-language sources (nl)",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "East Flanders geography stubs",
+    "Former municipalities of East Flanders",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in East Flanders",
+    "Short description is different from Wikidata",
+    "Sint-Laureins"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Belgium"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Sint-Laureins"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.2758°, 3.6272°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 11,
+  "articleChars": 5790,
+  "articleTitle": "Watervliet, Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Watervliet,_Belgium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Watervliet_675.jpg/330px-Watervliet_675.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-watervliet-q14987",
+  "collectedAt": "2026-12-18T08:05:43.477Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-watervliet-q14987.html",
+  "cite": "Rare Atlas. \"Watervliet.\" Entry Q14987, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/village-watervliet-q14987.html. Sources: Wikidata Q14987; Wikipedia, \"Watervliet, Belgium\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q14987",
+      "url": "https://www.wikidata.org/wiki/Q14987",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Watervliet, Belgium",
+      "url": "https://en.wikipedia.org/wiki/Watervliet,_Belgium",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

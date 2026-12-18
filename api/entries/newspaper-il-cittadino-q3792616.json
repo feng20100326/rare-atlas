@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q3792616",
+  "qid": "Q3792616",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Il Cittadino",
+  "titleZh": null,
+  "description": "Italian newspaper",
+  "descriptionZh": null,
+  "extract": "Il Cittadino di Monza e Brianza is an Italian local semi-weekly newspaper based in Monza, serving the Province of Monza and Brianza in Lombardy. Founded in 1899, it is one of the oldest continuously published local newspapers in the Brianza area.",
+  "categories": [
+    "1899 establishments in Italy",
+    "Articles with Italian-language sources (it)",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Commons category link is on Wikidata",
+    "Italian-language newspapers",
+    "Monza",
+    "Newspapers established in 1899",
+    "Newspapers published in Italy",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata",
+    "Use dmy dates from November 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1899-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Italian"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 107,
+  "articleChars": 8951,
+  "articleTitle": "Il Cittadino di Monza e Brianza",
+  "wikipedia": "https://en.wikipedia.org/wiki/Il_Cittadino_di_Monza_e_Brianza",
+  "thumbnail": null,
+  "slug": "newspaper-il-cittadino-q3792616",
+  "collectedAt": "2026-12-18T08:06:14.568Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-il-cittadino-q3792616.html",
+  "cite": "Rare Atlas. \"Il Cittadino.\" Entry Q3792616, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/newspaper-il-cittadino-q3792616.html. Sources: Wikidata Q3792616; Wikipedia, \"Il Cittadino di Monza e Brianza\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3792616",
+      "url": "https://www.wikidata.org/wiki/Q3792616",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Il Cittadino di Monza e Brianza",
+      "url": "https://en.wikipedia.org/wiki/Il_Cittadino_di_Monza_e_Brianza",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

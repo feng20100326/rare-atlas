@@ -1,0 +1,69 @@
+{
+  "id": "ship/Q6719317",
+  "qid": "Q6719317",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MV British Motorist",
+  "titleZh": null,
+  "description": "MV British Motorist Was a 440 ft 3 in (134.19 m) Oil tanker, Manufactured by Swan Hunter & Wigham Richardson, Newcastle upon Tyne, The Oil Tanker Sunk on February 19, 1942",
+  "descriptionZh": null,
+  "extract": "MV British Motorist was a 6,891 ton tanker, built by Swan Hunter & Wigham Richardson, Newcastle upon Tyne in 1924 for the British Tanker Company.",
+  "categories": [
+    "1924 ships",
+    "All Wikipedia articles written in British English",
+    "Coordinates on Wikidata",
+    "Merchant ships sunk by aircraft",
+    "Pages using gadget WikiMiniAtlas",
+    "Ships built by Swan Hunter",
+    "Ships of BP Shipping",
+    "Ships sunk in the Bombing of Darwin",
+    "Shipwrecks of the Northern Territory",
+    "Use British English from July 2014",
+    "Use dmy dates from April 2026",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Swan Hunter"
+    },
+    {
+      "prop": "P607",
+      "label": "P607",
+      "value": "World War II"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 90,
+  "articleChars": 5367,
+  "articleTitle": "MV British Motorist",
+  "wikipedia": "https://en.wikipedia.org/wiki/MV_British_Motorist",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/MV_British_Motorist_being_salvaged_in_Darwin_Harbour.jpg/330px-MV_British_Motorist_being_salvaged_in_Darwin_Harbour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-mv-british-motorist-q6719317",
+  "collectedAt": "2026-12-18T08:05:11.848Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mv-british-motorist-q6719317.html",
+  "cite": "Rare Atlas. \"MV British Motorist.\" Entry Q6719317, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/ship-mv-british-motorist-q6719317.html. Sources: Wikidata Q6719317; Wikipedia, \"MV British Motorist\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6719317",
+      "url": "https://www.wikidata.org/wiki/Q6719317",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MV British Motorist",
+      "url": "https://en.wikipedia.org/wiki/MV_British_Motorist",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

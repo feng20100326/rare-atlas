@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q138096",
+  "qid": "Q138096",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Lindeman Islands National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Lindeman Islands National Park is a national park covering the Lindeman Islands in Queensland, Australia, 885 km northwest of Brisbane.",
+  "categories": [
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Queensland",
+    "North Queensland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Queensland protected area stubs",
+    "Short description matches Wikidata",
+    "Use Australian English from September 2014"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1941-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-20.4750°, 149.0869°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "28.063544921875"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 280,
+  "articleChars": 2067,
+  "articleTitle": "Lindeman Islands National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lindeman_Islands_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-lindeman-islands-national-park-q138096",
+  "collectedAt": "2026-12-18T08:05:48.919Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-lindeman-islands-national-park-q138096.html",
+  "cite": "Rare Atlas. \"Lindeman Islands National Park.\" Entry Q138096, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/protected-area-lindeman-islands-national-park-q138096.html. Sources: Wikidata Q138096; Wikipedia, \"Lindeman Islands National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q138096",
+      "url": "https://www.wikidata.org/wiki/Q138096",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lindeman Islands National Park",
+      "url": "https://en.wikipedia.org/wiki/Lindeman_Islands_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

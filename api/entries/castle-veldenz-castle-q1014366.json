@@ -1,0 +1,61 @@
+{
+  "id": "castle/Q1014366",
+  "qid": "Q1014366",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Veldenz Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Veldenz Castle was built on a spur above the village of Nohfelden in Landkreis Sankt Wendel in the northeast of Saarland, Germany.",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures in Sankt Wendel (district)",
+    "CS1 German-language sources (de)",
+    "Castles in Saarland",
+    "Commons category link from Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Germany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nohfelden"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 7643,
+  "articleTitle": "Veldenz Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Veldenz_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Burg_Veldenz_01.jpg/330px-Burg_Veldenz_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-veldenz-castle-q1014366",
+  "collectedAt": "2026-12-18T08:05:24.362Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-veldenz-castle-q1014366.html",
+  "cite": "Rare Atlas. \"Veldenz Castle.\" Entry Q1014366, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/castle-veldenz-castle-q1014366.html. Sources: Wikidata Q1014366; Wikipedia, \"Veldenz Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014366",
+      "url": "https://www.wikidata.org/wiki/Q1014366",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Veldenz Castle",
+      "url": "https://en.wikipedia.org/wiki/Veldenz_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

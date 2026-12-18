@@ -1,0 +1,66 @@
+{
+  "id": "village/Q46438",
+  "qid": "Q46438",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Posht-e Tang",
+  "titleZh": null,
+  "description": "village in Iran",
+  "descriptionZh": null,
+  "extract": "Posht-e Tang is a village in Taheri Rural District, in the Central District of Kangan County, Bushehr Province, Iran. At the 2006 census, its population was 70, in 13 families.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Bushehr province geography stubs",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Kangan County",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Taheri Rural District"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "34.3406°, 47.5392°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 24,
+  "articleChars": 1778,
+  "articleTitle": "Posht-e Tang, Bushehr",
+  "wikipedia": "https://en.wikipedia.org/wiki/Posht-e_Tang,_Bushehr",
+  "thumbnail": null,
+  "slug": "village-posht-e-tang-q46438",
+  "collectedAt": "2026-12-18T08:06:44.110Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-posht-e-tang-q46438.html",
+  "cite": "Rare Atlas. \"Posht-e Tang.\" Entry Q46438, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/village-posht-e-tang-q46438.html. Sources: Wikidata Q46438; Wikipedia, \"Posht-e Tang, Bushehr\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q46438",
+      "url": "https://www.wikidata.org/wiki/Q46438",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Posht-e Tang, Bushehr",
+      "url": "https://en.wikipedia.org/wiki/Posht-e_Tang,_Bushehr",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

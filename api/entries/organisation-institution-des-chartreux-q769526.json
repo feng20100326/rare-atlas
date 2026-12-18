@@ -1,0 +1,67 @@
+{
+  "id": "organisation/Q769526",
+  "qid": "Q769526",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Institution des Chartreux",
+  "titleZh": "加尔都西学院",
+  "description": "private Roman Catholic school in Lyon, France",
+  "descriptionZh": null,
+  "extract": "The Institution des Chartreux or more commonly Les Chartreux is a private Roman Catholic Carthusian educational establishment under a \"contract of association\" to the French state school system. The main site of the school is located in the 1st arrondissement of Lyon, on the hill of La Croix-Rousse.",
+  "categories": [
+    "1st arrondissement of Lyon",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from August 2008",
+    "Buildings and structures in Lyon",
+    "Coordinates not on Wikidata",
+    "Education in Lyon",
+    "Educational institutions established in 1825",
+    "French school stubs",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1825-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Lyon"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 44,
+  "articleChars": 1900,
+  "articleTitle": "Institution des Chartreux",
+  "wikipedia": "https://en.wikipedia.org/wiki/Institution_des_Chartreux",
+  "thumbnail": null,
+  "slug": "organisation-institution-des-chartreux-q769526",
+  "collectedAt": "2026-12-18T08:04:26.749Z",
+  "day": "2026-12-18",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-institution-des-chartreux-q769526.html",
+  "cite": "Rare Atlas. \"Institution des Chartreux.\" Entry Q769526, published 2026-12-18. https://feng20100326.github.io/rare-atlas/entries/organisation-institution-des-chartreux-q769526.html. Sources: Wikidata Q769526; Wikipedia, \"Institution des Chartreux\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q769526",
+      "url": "https://www.wikidata.org/wiki/Q769526",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Institution des Chartreux",
+      "url": "https://en.wikipedia.org/wiki/Institution_des_Chartreux",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
