@@ -1,0 +1,44 @@
+{
+  "id": "book/Q110722844",
+  "qid": "Q110722844",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Interrogating the evidence base on humanitarian localisation",
+  "titleZh": null,
+  "description": "2021 publication about humanitarian aid",
+  "descriptionZh": null,
+  "extract": "Localisation is the practice, in humanitarian aid, to give more decision making power and funding to organizations and people that are based in countries affected by humanitarian emergencies.",
+  "categories": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects to sections"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 12,
+  "articleChars": 145,
+  "articleTitle": "Interrogating the evidence base on humanitarian localisation",
+  "wikipedia": "https://en.wikipedia.org/wiki/Interrogating_the_evidence_base_on_humanitarian_localisation",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/US_Navy_100125-N-6266K-238_A_Red_Cross_worker_picks_up_a_humanitarian_box_to_give_to_an_earthquake_survivor_in_Port-au-Prince.jpg/330px-US_Navy_100125-N-6266K-238_A_Red_Cross_worker_picks_up_a_humanitarian_box_to_give_to_an_earthquake_survivor_in_Port-au-Prince.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-interrogating-the-evidence-base-on-humanitarian-localisation-q110722844",
+  "collectedAt": "2026-12-19T08:04:18.515Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-interrogating-the-evidence-base-on-humanitarian-localisation-q110722844.html",
+  "cite": "Rare Atlas. \"Interrogating the evidence base on humanitarian localisation.\" Entry Q110722844, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/book-interrogating-the-evidence-base-on-humanitarian-localisation-q110722844.html. Sources: Wikidata Q110722844; Wikipedia, \"Interrogating the evidence base on humanitarian localisation\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q110722844",
+      "url": "https://www.wikidata.org/wiki/Q110722844",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Interrogating the evidence base on humanitarian localisation",
+      "url": "https://en.wikipedia.org/wiki/Interrogating_the_evidence_base_on_humanitarian_localisation",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "village/Q383766",
+  "qid": "Q383766",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Mrčići",
+  "titleZh": null,
+  "description": "village in Montenegro",
+  "descriptionZh": null,
+  "extract": "Mrčići is a small hamlet in the municipality of Pljevlja, Montenegro. It is located at the Bosnian border.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Serbian-language text",
+    "Articles with short description",
+    "CS1 foreign language sources (ISO 639-2)",
+    "Pages using Lang-xx templates",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pljevlja Municipality geography stubs",
+    "Populated places in Pljevlja Municipality",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Montenegro"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pljevlja Municipality"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "6"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.4656°, 18.9836°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 158,
+  "articleChars": 3059,
+  "articleTitle": "Mrčići, Montenegro",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mr%C4%8Di%C4%87i,_Montenegro",
+  "thumbnail": null,
+  "slug": "village-mrcici-q383766",
+  "collectedAt": "2026-12-19T08:07:04.013Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-mrcici-q383766.html",
+  "cite": "Rare Atlas. \"Mrčići.\" Entry Q383766, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/village-mrcici-q383766.html. Sources: Wikidata Q383766; Wikipedia, \"Mrčići, Montenegro\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q383766",
+      "url": "https://www.wikidata.org/wiki/Q383766",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mrčići, Montenegro",
+      "url": "https://en.wikipedia.org/wiki/Mr%C4%8Di%C4%87i,_Montenegro",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

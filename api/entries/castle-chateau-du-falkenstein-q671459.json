@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q671459",
+  "qid": "Q671459",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château du Falkenstein",
+  "titleZh": "法尔肯施泰因城堡",
+  "description": "castle in Moselle, France",
+  "descriptionZh": null,
+  "extract": "The château du Falkenstein or Falkenstein Castle is a ruined castle in the commune of Philippsbourg in the Moselle département of France, at the heart of the Parc naturel régional des Vosges du Nord. This semi-troglodyte castle dominates the Zinsel valley.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles containing German-language text",
+    "Articles needing additional references from July 2015",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Châteaux in Moselle (department)",
+    "Coordinates on Wikidata",
+    "Military history of Moselle (department)",
+    "Monuments historiques of Moselle (department)",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruined castles in Grand Est",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Philippsbourg"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 13,
+  "articleChars": 4436,
+  "articleTitle": "Château du Falkenstein",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_du_Falkenstein",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Falkenstein.JPG/330px-Falkenstein.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-du-falkenstein-q671459",
+  "collectedAt": "2026-12-19T08:05:31.428Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-du-falkenstein-q671459.html",
+  "cite": "Rare Atlas. \"Château du Falkenstein.\" Entry Q671459, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-du-falkenstein-q671459.html. Sources: Wikidata Q671459; Wikipedia, \"Château du Falkenstein\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q671459",
+      "url": "https://www.wikidata.org/wiki/Q671459",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château du Falkenstein",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_du_Falkenstein",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "castle/Q1012799",
+  "qid": "Q1012799",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Laach Castle",
+  "titleZh": null,
+  "description": "German castle",
+  "descriptionZh": null,
+  "extract": "Laach Castle, also called the Pfalzgrafen Castle, is a levelled Salian spur castle by the Laacher See opposite the Abbey of Maria Laach. The castle site lies on the territory of Kruft in the county of Mayen-Koblenz in the German state of Rhineland-Palatinate.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles containing Latin-language text",
+    "Castles in Rhineland-Palatinate",
+    "Castles in the Eifel",
+    "Coordinates on Wikidata",
+    "Mayen-Koblenz",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kruft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 9,
+  "articleChars": 4190,
+  "articleTitle": "Laach Castle (Kruft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Laach_Castle_(Kruft)",
+  "thumbnail": null,
+  "slug": "castle-laach-castle-q1012799",
+  "collectedAt": "2026-12-19T08:05:06.851Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-laach-castle-q1012799.html",
+  "cite": "Rare Atlas. \"Laach Castle.\" Entry Q1012799, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/castle-laach-castle-q1012799.html. Sources: Wikidata Q1012799; Wikipedia, \"Laach Castle (Kruft)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012799",
+      "url": "https://www.wikidata.org/wiki/Q1012799",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Laach Castle (Kruft)",
+      "url": "https://en.wikipedia.org/wiki/Laach_Castle_(Kruft)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

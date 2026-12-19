@@ -1,0 +1,69 @@
+{
+  "id": "video-game/Q938360",
+  "qid": "Q938360",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Commander Keen",
+  "titleZh": null,
+  "description": "2001 video game",
+  "descriptionZh": null,
+  "extract": "Commander Keen is a 2001 platform video game developed by David A. Palmer Productions and published by Activision for the Game Boy Color. Part of the Commander Keen series, it was released ten years after the first seven episodes in 1990–91. The game follows the titular Commander Keen, an eight-year-old child genius, as he journeys through three alien worlds to collect three plasma crystals to prevent the weapon they power, built by several enemies from previous games, from destroying the universe. The game features Keen running, jumping, and shooting through various levels while opposed by aliens, robots, and other hazards.",
+  "categories": [
+    "2001 video games",
+    "Activision games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Commander Keen",
+    "David A. Palmer Productions games",
+    "Game Boy Color-only games",
+    "Game Boy Color games",
+    "Good articles",
+    "Id Software games"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2001-05-30"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Game Boy Color"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "platform game"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 29,
+  "articleChars": 18250,
+  "articleTitle": "Commander Keen (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Commander_Keen_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b1/Commander_Keen_2001_Game_Boy_Color_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-commander-keen-q938360",
+  "collectedAt": "2026-12-19T08:04:52.108Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-commander-keen-q938360.html",
+  "cite": "Rare Atlas. \"Commander Keen.\" Entry Q938360, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/video-game-commander-keen-q938360.html. Sources: Wikidata Q938360; Wikipedia, \"Commander Keen (video game)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q938360",
+      "url": "https://www.wikidata.org/wiki/Q938360",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Commander Keen (video game)",
+      "url": "https://en.wikipedia.org/wiki/Commander_Keen_(video_game)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

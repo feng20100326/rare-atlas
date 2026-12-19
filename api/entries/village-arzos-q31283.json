@@ -1,0 +1,76 @@
+{
+  "id": "village/Q31283",
+  "qid": "Q31283",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Arzos",
+  "titleZh": null,
+  "description": "village in East Macedonia and Thrace and Trigono, Greece",
+  "descriptionZh": null,
+  "extract": "Arzos is a village in the northern part of the Evros regional unit in Greece. It is situated on the left bank of the river Ardas, about 20 km northwest of Orestiada. Arzos is part of the municipal unit of Trigono. In 2021 its population was 259 for the municipal community, which includes the village Kanadas.",
+  "categories": [
+    "Articles containing Greek-language text",
+    "Articles with short description",
+    "CS1 Greek-language sources (el)",
+    "Coordinates on Wikidata",
+    "Orestiada",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Evros (regional unit)",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Greece"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Orestiada Municipality"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "210"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.6333°, 26.3667°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "23.135"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 43,
+  "articleChars": 1771,
+  "articleTitle": "Arzos",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arzos",
+  "thumbnail": null,
+  "slug": "village-arzos-q31283",
+  "collectedAt": "2026-12-19T08:07:05.456Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-arzos-q31283.html",
+  "cite": "Rare Atlas. \"Arzos.\" Entry Q31283, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/village-arzos-q31283.html. Sources: Wikidata Q31283; Wikipedia, \"Arzos\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q31283",
+      "url": "https://www.wikidata.org/wiki/Q31283",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Arzos",
+      "url": "https://en.wikipedia.org/wiki/Arzos",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

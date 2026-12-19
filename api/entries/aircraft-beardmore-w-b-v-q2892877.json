@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q2892877",
+  "qid": "Q2892877",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Beardmore W.B.V",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Beardmore W.B.V was a prototype British single-engine shipborne biplane fighter of World War I developed by Beardmore. It was not successful, only two being completed.",
+  "categories": [
+    "1910s British fighter aircraft",
+    "Aircraft first flown in 1917",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Beardmore aircraft",
+    "Biplanes",
+    "Carrier-based aircraft",
+    "Commons category link from Wikidata",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft",
+    "Use British English from January 2017",
+    "Use dmy dates from January 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 30,
+  "articleChars": 6228,
+  "articleTitle": "Beardmore W.B.V",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beardmore_W.B.V",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Beardmore5-2.jpg/330px-Beardmore5-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-beardmore-w-b-v-q2892877",
+  "collectedAt": "2026-12-19T08:05:38.617Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-beardmore-w-b-v-q2892877.html",
+  "cite": "Rare Atlas. \"Beardmore W.B.V.\" Entry Q2892877, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/aircraft-beardmore-w-b-v-q2892877.html. Sources: Wikidata Q2892877; Wikipedia, \"Beardmore W.B.V\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2892877",
+      "url": "https://www.wikidata.org/wiki/Q2892877",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Beardmore W.B.V",
+      "url": "https://en.wikipedia.org/wiki/Beardmore_W.B.V",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

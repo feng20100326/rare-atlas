@@ -1,0 +1,63 @@
+{
+  "id": "organisation/Q1151181",
+  "qid": "Q1151181",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Centre de Technologia Aerospacial",
+  "titleZh": null,
+  "description": "Aerospace Research and Technology Centre based in Barcelona, Spain",
+  "descriptionZh": null,
+  "extract": "The Centre Tecnològic per a la Indústria Aeronàutica i de l’Espai, was founded in March 2005 as a non-profit private foundation by academia, government and industry in the region of Catalonia, Spain.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles with topics of unclear notability",
+    "All stub articles",
+    "Articles needing additional references from March 2021",
+    "Articles with multiple maintenance issues",
+    "Articles with topics of unclear notability from March 2021",
+    "Non-profit organisations based in Spain",
+    "Non-profit organization stubs",
+    "Organization articles with topics of unclear notability",
+    "Organizations established in 2005",
+    "Science and technology in Catalonia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2005-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 1416,
+  "articleTitle": "Centre de Technologia Aerospacial",
+  "wikipedia": "https://en.wikipedia.org/wiki/Centre_de_Technologia_Aerospacial",
+  "thumbnail": null,
+  "slug": "organisation-centre-de-technologia-aerospacial-q1151181",
+  "collectedAt": "2026-12-19T08:06:34.023Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-centre-de-technologia-aerospacial-q1151181.html",
+  "cite": "Rare Atlas. \"Centre de Technologia Aerospacial.\" Entry Q1151181, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/organisation-centre-de-technologia-aerospacial-q1151181.html. Sources: Wikidata Q1151181; Wikipedia, \"Centre de Technologia Aerospacial\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1151181",
+      "url": "https://www.wikidata.org/wiki/Q1151181",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Centre de Technologia Aerospacial",
+      "url": "https://en.wikipedia.org/wiki/Centre_de_Technologia_Aerospacial",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

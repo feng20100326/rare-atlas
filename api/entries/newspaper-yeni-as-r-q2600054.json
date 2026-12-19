@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q2600054",
+  "qid": "Q2600054",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Yeni Asır",
+  "titleZh": null,
+  "description": "Turkish daily newspaper",
+  "descriptionZh": null,
+  "extract": "Yeni Asır is a daily newspaper that began publication in Thessaloniki on 19 August 1895. Its slogan is \"Turkey's oldest newspaper\". The newspaper started to be published on the Internet in December 1998. It was published in the national press on March 1, 2017. It is the oldest newspaper in Turkey.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles lacking in-text citations from September 2022",
+    "Articles needing additional references from September 2022",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Daily newspapers published in Turkey",
+    "Newspapers established in 1895",
+    "Newspapers published in Istanbul",
+    "Newspapers published in Turkey stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Turkey"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1895-08-19"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Turkish"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 64,
+  "articleChars": 2217,
+  "articleTitle": "Yeni Asır",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yeni_As%C4%B1r",
+  "thumbnail": null,
+  "slug": "newspaper-yeni-as-r-q2600054",
+  "collectedAt": "2026-12-19T08:05:54.669Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-yeni-as-r-q2600054.html",
+  "cite": "Rare Atlas. \"Yeni Asır.\" Entry Q2600054, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/newspaper-yeni-as-r-q2600054.html. Sources: Wikidata Q2600054; Wikipedia, \"Yeni Asır\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2600054",
+      "url": "https://www.wikidata.org/wiki/Q2600054",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Yeni Asır",
+      "url": "https://en.wikipedia.org/wiki/Yeni_As%C4%B1r",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

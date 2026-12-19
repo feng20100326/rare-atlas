@@ -1,0 +1,57 @@
+{
+  "id": "book/Q109285252",
+  "qid": "Q109285252",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "B.Shivakumar",
+  "titleZh": null,
+  "description": "Director",
+  "descriptionZh": null,
+  "extract": "The Mass Strike, the Political Party and the Trade Unions is a 1906 booklet by Rosa Luxemburg that evaluates the events of the 1905 Revolution in the Russian Empire, poses them as an analogy for German socialists to learn from, and argues for a political 'mass strike'. It was translated into English by Patrick Lavin and published by The Marxist Educational Society in Detroit in 1925.",
+  "categories": [
+    "1906 non-fiction books",
+    "Articles with short description",
+    "Books about the Russian Revolution",
+    "CS1 maint: location missing publisher",
+    "German-language non-fiction books",
+    "German pamphlets",
+    "Marxist books",
+    "Short description is different from Wikidata",
+    "Use dmy dates from May 2026",
+    "Works by Rosa Luxemburg"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 29,
+  "articleChars": 11479,
+  "articleTitle": "The Mass Strike, the Political Party and the Trade Unions",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Mass_Strike,_the_Political_Party_and_the_Trade_Unions",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/The_Mass_Strike%2C_the_Political_Party_and_the_Trade_Unions.jpg/330px-The_Mass_Strike%2C_the_Political_Party_and_the_Trade_Unions.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-b-shivakumar-q109285252",
+  "collectedAt": "2026-12-19T08:04:27.972Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-b-shivakumar-q109285252.html",
+  "cite": "Rare Atlas. \"B.Shivakumar.\" Entry Q109285252, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/book-b-shivakumar-q109285252.html. Sources: Wikidata Q109285252; Wikipedia, \"The Mass Strike, the Political Party and the Trade Unions\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109285252",
+      "url": "https://www.wikidata.org/wiki/Q109285252",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Mass Strike, the Political Party and the Trade Unions",
+      "url": "https://en.wikipedia.org/wiki/The_Mass_Strike,_the_Political_Party_and_the_Trade_Unions",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

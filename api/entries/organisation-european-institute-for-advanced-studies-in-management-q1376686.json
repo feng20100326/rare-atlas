@@ -1,0 +1,57 @@
+{
+  "id": "organisation/Q1376686",
+  "qid": "Q1376686",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "European Institute for Advanced Studies in Management",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The European Institute for Advanced Studies in Management (EIASM) is an international institute, network and society for organization and management studies located in Brussels, Belgium.",
+  "categories": [
+    "Articles with short description",
+    "Official website different in Wikidata and Wikipedia",
+    "Pan-European scientific organizations",
+    "Research institutes established in 1971",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Belgium"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1971-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 21,
+  "articleChars": 3156,
+  "articleTitle": "European Institute for Advanced Studies in Management",
+  "wikipedia": "https://en.wikipedia.org/wiki/European_Institute_for_Advanced_Studies_in_Management",
+  "thumbnail": null,
+  "slug": "organisation-european-institute-for-advanced-studies-in-management-q1376686",
+  "collectedAt": "2026-12-19T08:06:36.175Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-european-institute-for-advanced-studies-in-management-q1376686.html",
+  "cite": "Rare Atlas. \"European Institute for Advanced Studies in Management.\" Entry Q1376686, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/organisation-european-institute-for-advanced-studies-in-management-q1376686.html. Sources: Wikidata Q1376686; Wikipedia, \"European Institute for Advanced Studies in Management\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1376686",
+      "url": "https://www.wikidata.org/wiki/Q1376686",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "European Institute for Advanced Studies in Management",
+      "url": "https://en.wikipedia.org/wiki/European_Institute_for_Advanced_Studies_in_Management",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

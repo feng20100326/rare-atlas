@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q4552118",
+  "qid": "Q4552118",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "16th Avenue Bailey Bridge",
+  "titleZh": "老贝利桥 (第十六大道)",
+  "description": "bridge in Canada",
+  "descriptionZh": null,
+  "extract": "Old Bailey Bridge is a Bailey bridge located below 16th Avenue east of Reesor Road within Rouge Park in Markham, Ontario, Canada. The bridge crossed the Little Rouge Creek, a tributary of the Rouge River. A new bridge was built above this bridge to provide two way access for 16th Avenue east of Ressor Road. The old bridge is in situ with ends fenced off to prevent trespassing.",
+  "categories": [
+    "1945 establishments in Ontario",
+    "2014 disestablishments in Ontario",
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "Articles with dead external links from February 2012",
+    "Articles with short description",
+    "Articles with unsourced statements from November 2011",
+    "Bridges completed in 1945",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges in Ontario"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ontario"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.9024°, -79.2142°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 6590,
+  "articleTitle": "16th Avenue Bailey Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/16th_Avenue_Bailey_Bridge",
+  "thumbnail": null,
+  "slug": "bridge-16th-avenue-bailey-bridge-q4552118",
+  "collectedAt": "2026-12-19T08:05:08.300Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-16th-avenue-bailey-bridge-q4552118.html",
+  "cite": "Rare Atlas. \"16th Avenue Bailey Bridge.\" Entry Q4552118, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/bridge-16th-avenue-bailey-bridge-q4552118.html. Sources: Wikidata Q4552118; Wikipedia, \"16th Avenue Bailey Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4552118",
+      "url": "https://www.wikidata.org/wiki/Q4552118",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "16th Avenue Bailey Bridge",
+      "url": "https://en.wikipedia.org/wiki/16th_Avenue_Bailey_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

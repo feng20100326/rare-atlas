@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q672970",
+  "qid": "Q672970",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Storkow Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Storkow Castle is a medieval castle in the small town of Storkow in the district of Oder-Spree in the German state of Brandenburg.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "Articles containing German-language text",
+    "Articles lacking in-text citations from April 2020",
+    "Articles with short description",
+    "Buildings and structures in Oder-Spree",
+    "CS1 German-language sources (de)",
+    "Castles in Brandenburg",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in Brandenburg",
+    "Marsh castles",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Storkow (Mark)"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 4257,
+  "articleTitle": "Storkow Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Storkow_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/LOS_08-13_img09_Storkow.jpg/330px-LOS_08-13_img09_Storkow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-storkow-castle-q672970",
+  "collectedAt": "2026-12-19T08:05:57.585Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-storkow-castle-q672970.html",
+  "cite": "Rare Atlas. \"Storkow Castle.\" Entry Q672970, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/castle-storkow-castle-q672970.html. Sources: Wikidata Q672970; Wikipedia, \"Storkow Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q672970",
+      "url": "https://www.wikidata.org/wiki/Q672970",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Storkow Castle",
+      "url": "https://en.wikipedia.org/wiki/Storkow_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

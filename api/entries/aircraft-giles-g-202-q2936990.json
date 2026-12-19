@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q2936990",
+  "qid": "Q2936990",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Giles G-202",
+  "titleZh": null,
+  "description": "aerobatic plane designed by Richard Giles",
+  "descriptionZh": null,
+  "extract": "The Giles G-202 is an unlimited-level aerobatic airplane designed by Richard Giles.",
+  "categories": [
+    "1990s United States sport aircraft",
+    "Aerobatic aircraft",
+    "Aircraft first flown in 1995",
+    "Aircraft specs templates using more performance parameter",
+    "Aircraft with fixed conventional landing gear",
+    "AkroTech Aviation aircraft",
+    "All articles with dead external links",
+    "Articles with dead external links from July 2026",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Commons category link is on Wikidata",
+    "Homebuilt aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "AkroTech Aviation"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 25,
+  "articleChars": 7801,
+  "articleTitle": "Giles G-202",
+  "wikipedia": "https://en.wikipedia.org/wiki/Giles_G-202",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Giles_G-202.jpg/330px-Giles_G-202.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-giles-g-202-q2936990",
+  "collectedAt": "2026-12-19T08:05:41.531Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-giles-g-202-q2936990.html",
+  "cite": "Rare Atlas. \"Giles G-202.\" Entry Q2936990, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/aircraft-giles-g-202-q2936990.html. Sources: Wikidata Q2936990; Wikipedia, \"Giles G-202\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2936990",
+      "url": "https://www.wikidata.org/wiki/Q2936990",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Giles G-202",
+      "url": "https://en.wikipedia.org/wiki/Giles_G-202",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

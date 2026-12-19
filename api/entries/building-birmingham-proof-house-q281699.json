@@ -1,0 +1,63 @@
+{
+  "id": "building/Q281699",
+  "qid": "Q281699",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Birmingham Proof House",
+  "titleZh": null,
+  "description": "military museum",
+  "descriptionZh": null,
+  "extract": "The Birmingham Gun Barrel Proof House is a weapons proving establishment in Banbury Street, Birmingham, UK. The building was designed by John Horton and consists of a centre bay, emphasised by a segmental parapet, which contains trophies by William Hollins. A Jacobean-style gateway was added in 1883. It is a grade II* listed building.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Grade II* listed buildings in Birmingham",
+    "Military and war museums in England",
+    "Museums in Birmingham, West Midlands",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Use British English from August 2015",
+    "Use dmy dates from July 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Birmingham"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 280,
+  "articleChars": 7419,
+  "articleTitle": "Birmingham Proof House",
+  "wikipedia": "https://en.wikipedia.org/wiki/Birmingham_Proof_House",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Proofhouse_Birmingham.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "building-birmingham-proof-house-q281699",
+  "collectedAt": "2026-12-19T08:06:22.937Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-birmingham-proof-house-q281699.html",
+  "cite": "Rare Atlas. \"Birmingham Proof House.\" Entry Q281699, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/building-birmingham-proof-house-q281699.html. Sources: Wikidata Q281699; Wikipedia, \"Birmingham Proof House\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q281699",
+      "url": "https://www.wikidata.org/wiki/Q281699",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Birmingham Proof House",
+      "url": "https://en.wikipedia.org/wiki/Birmingham_Proof_House",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "book/Q110682344",
+  "qid": "Q110682344",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Shrew of Destiny",
+  "titleZh": null,
+  "description": "Polish comic book",
+  "descriptionZh": null,
+  "extract": "The Shrew of Destiny is a Polish graphic novel that tells the story of Dobrzyk the shrew who along with his animal friends from the Białowieża Forest set out to stop an unfriendly human whose environmental unawareness may end up destroying the forest. It was written and illustrated by Tomasz Samojlik... It is the first book in the Shrew Saga series about the adventures of animals from the Białowieża Forest, Poland. The book was published in the year 2014 by Kultura Gniewu and is one of his most famous comics. There are, as of 2021, three sequels to the book. It is a book from the fantasy genre that mostly keeps in line with natural facts about its setting and characters.",
+  "categories": [
+    "2014 comics debuts",
+    "Articles containing Polish-language text",
+    "Articles with short description",
+    "CS1 Polish-language sources (pl)",
+    "Comics about anthropomorphic hedgehogs",
+    "Comics about anthropomorphic mammals",
+    "Comics about anthropomorphic turtles",
+    "Comics about talking animals",
+    "Comics adapted into animated films",
+    "Comics set in Poland",
+    "Comics set in forests",
+    "Fantasy comics"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Tomasz Samojlik"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 23341,
+  "articleTitle": "The Shrew of Destiny",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Shrew_of_Destiny",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f9/The_Shrew_of_Destiny_%28Book_Cover%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-shrew-of-destiny-q110682344",
+  "collectedAt": "2026-12-19T08:04:21.785Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-shrew-of-destiny-q110682344.html",
+  "cite": "Rare Atlas. \"The Shrew of Destiny.\" Entry Q110682344, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/book-the-shrew-of-destiny-q110682344.html. Sources: Wikidata Q110682344; Wikipedia, \"The Shrew of Destiny\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q110682344",
+      "url": "https://www.wikidata.org/wiki/Q110682344",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Shrew of Destiny",
+      "url": "https://en.wikipedia.org/wiki/The_Shrew_of_Destiny",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

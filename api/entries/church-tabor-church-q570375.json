@@ -1,0 +1,74 @@
+{
+  "id": "church/Q570375",
+  "qid": "Q570375",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Tabor Church",
+  "titleZh": null,
+  "description": "Church building in Berlin Alt-Hohenschönhausen",
+  "descriptionZh": null,
+  "extract": "Tabor Church (Hohenschönhausen) is the church of the Evangelical Berlin-Hohenschönhausen Congregation, a member of today's Protestant umbrella organisation Evangelical Church of Berlin-Brandenburg-Silesian Upper Lusatia. The church building is located in the Berlin borough of Lichtenberg, in the locality of Alt-Hohenschönhausen. The church was named in memory of the Transfiguration of Jesus, which allegedly took place on Mount Tabor in today's Israel.",
+  "categories": [
+    "13th-century churches in Germany",
+    "16th-century Protestant churches",
+    "Articles containing German-language text",
+    "Articles containing Hebrew-language text",
+    "Buildings and structures completed in 1230",
+    "Buildings and structures completed in 1450",
+    "Buildings and structures in Lichtenberg",
+    "Churches completed in the 1230s",
+    "Churches completed in the 1450s",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in Berlin"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Lichtenberg"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1201-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 22,
+  "articleChars": 11018,
+  "articleTitle": "Tabor Church (Berlin-Hohenschönhausen)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tabor_Church_(Berlin-Hohensch%C3%B6nhausen)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Berlin-AltHs_Taborkirche_asv2022-09.jpg/330px-Berlin-AltHs_Taborkirche_asv2022-09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-tabor-church-q570375",
+  "collectedAt": "2026-12-19T08:06:03.407Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-tabor-church-q570375.html",
+  "cite": "Rare Atlas. \"Tabor Church.\" Entry Q570375, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/church-tabor-church-q570375.html. Sources: Wikidata Q570375; Wikipedia, \"Tabor Church (Berlin-Hohenschönhausen)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q570375",
+      "url": "https://www.wikidata.org/wiki/Q570375",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tabor Church (Berlin-Hohenschönhausen)",
+      "url": "https://en.wikipedia.org/wiki/Tabor_Church_(Berlin-Hohensch%C3%B6nhausen)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "aircraft/Q3095363",
+  "qid": "Q3095363",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "CAB Minicab",
+  "titleZh": null,
+  "description": "light aircraft type (prod. 1949–1955)",
+  "descriptionZh": null,
+  "extract": "The CAB GY-20 Minicab is a two-seat light aircraft designed by Yves Gardan and built in France by Construction Aeronautiques du Bearn (CAB) in the years immediately following World War II. CAB was formed in 1948 by Yves Gardan, Max Lapoerte and M. Dubouts.",
+  "categories": [
+    "1940s French civil utility aircraft",
+    "Aircraft first flown in 1949",
+    "Aircraft specs templates using more performance parameter",
+    "Articles with short description",
+    "CAB aircraft",
+    "Commons category link is on Wikidata",
+    "Homebuilt aircraft",
+    "Low-wing aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Constructions Aéronautiques du Béarn"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 41,
+  "articleChars": 9413,
+  "articleTitle": "CAB Minicab",
+  "wikipedia": "https://en.wikipedia.org/wiki/CAB_Minicab",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gardan_GY-201_Minicab_G-BGMR_Wroughton_04.07.93_edited-2.jpg/330px-Gardan_GY-201_Minicab_G-BGMR_Wroughton_04.07.93_edited-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-cab-minicab-q3095363",
+  "collectedAt": "2026-12-19T08:05:49.137Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-cab-minicab-q3095363.html",
+  "cite": "Rare Atlas. \"CAB Minicab.\" Entry Q3095363, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/aircraft-cab-minicab-q3095363.html. Sources: Wikidata Q3095363; Wikipedia, \"CAB Minicab\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3095363",
+      "url": "https://www.wikidata.org/wiki/Q3095363",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CAB Minicab",
+      "url": "https://en.wikipedia.org/wiki/CAB_Minicab",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

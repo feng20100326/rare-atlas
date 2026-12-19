@@ -1,0 +1,64 @@
+{
+  "id": "building/Q582039",
+  "qid": "Q582039",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Jamshed Bhabha Theater",
+  "titleZh": null,
+  "description": "building in Maharashtra, India",
+  "descriptionZh": null,
+  "extract": "The Jamshed Bhabha Theatre is a 1109-seater theatre inaugurated on 24 November 1999 within The National Centre for the Performing Arts premises in Mumbai, India. It was constructed on reclaimed land at Nariman Point, but a fire in December 1997 destroyed the nearly completed structure, prompting a full rebuild completed in two years. The theatre has since become one of India's premier large-format performance venues, hosting landmark productions such as Mughal‑e‑Azam (2016) and The Mirror Crack'd (2019). It features a 1,109-seat proscenium-style auditorium with finely tuned acoustics by Cyril Harris, designed to function without electronic amplification. A 100-year-old Carrara marble staircase from the demolished Petit Hall in Malabar Hill, whcich was donated by Petit family.",
+  "categories": [
+    "1999 establishments in Maharashtra",
+    "20th-century architecture in India",
+    "All Wikipedia articles written in Indian English",
+    "All articles needing coordinates",
+    "Articles missing coordinates with coordinates on Wikidata",
+    "Articles with short description",
+    "Maharashtra articles missing geocoordinate data",
+    "Short description is different from Wikidata",
+    "Theatres completed in 1999",
+    "Theatres in Mumbai",
+    "Use Indian English from January 2019",
+    "Use dmy dates from January 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "India"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mumbai"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 18,
+  "articleChars": 7023,
+  "articleTitle": "Jamshed Bhabha Theatre",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jamshed_Bhabha_Theatre",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jamshed_Bhabha_Theatre_at_NCPA%2C_Mumbai.jpg/330px-Jamshed_Bhabha_Theatre_at_NCPA%2C_Mumbai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-jamshed-bhabha-theater-q582039",
+  "collectedAt": "2026-12-19T08:06:18.301Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-jamshed-bhabha-theater-q582039.html",
+  "cite": "Rare Atlas. \"Jamshed Bhabha Theater.\" Entry Q582039, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/building-jamshed-bhabha-theater-q582039.html. Sources: Wikidata Q582039; Wikipedia, \"Jamshed Bhabha Theatre\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q582039",
+      "url": "https://www.wikidata.org/wiki/Q582039",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jamshed Bhabha Theatre",
+      "url": "https://en.wikipedia.org/wiki/Jamshed_Bhabha_Theatre",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

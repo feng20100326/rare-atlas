@@ -1,0 +1,74 @@
+{
+  "id": "newspaper/Q443329",
+  "qid": "Q443329",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Alto Adige",
+  "titleZh": "上阿迪杰报",
+  "description": "Italian local daily newspaper, based in Bolzano",
+  "descriptionZh": null,
+  "extract": "Alto Adige is an Italian local daily newspaper, based in Bolzano. It is sold in South Tyrol and since 1999 also in the province of Belluno. Prior to 2000, the newspaper was published with three local editions, for South Tyrol, Trentino and Belluno, when was subdivided with two new local newspapers: Trentino and Corriere delle Alpi. Since 2016, the newspaper has been part of the Athesia Group which, besides several radio stations, controls the daily newspaper Dolomiten.",
+  "categories": [
+    "1945 establishments in Italy",
+    "Articles containing Italian-language text",
+    "Articles with Italian-language sources (it)",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Daily newspapers published in Italy",
+    "GEDI Gruppo Editoriale",
+    "Italian-language newspapers",
+    "Mass media in Bolzano",
+    "Newspapers established in 1945",
+    "Short description is different from Wikidata",
+    "Use dmy dates from April 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1945-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Athesia"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Italian"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 139,
+  "articleChars": 6732,
+  "articleTitle": "Alto Adige (newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alto_Adige_(newspaper)",
+  "thumbnail": null,
+  "slug": "newspaper-alto-adige-q443329",
+  "collectedAt": "2026-12-19T08:05:36.853Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-alto-adige-q443329.html",
+  "cite": "Rare Atlas. \"Alto Adige.\" Entry Q443329, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/newspaper-alto-adige-q443329.html. Sources: Wikidata Q443329; Wikipedia, \"Alto Adige (newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q443329",
+      "url": "https://www.wikidata.org/wiki/Q443329",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alto Adige (newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Alto_Adige_(newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "book/Q108915819",
+  "qid": "Q108915819",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Struggle for the American Curriculum",
+  "titleZh": null,
+  "description": "1986 history book",
+  "descriptionZh": null,
+  "extract": "The Struggle for the American Curriculum, 1893–1958, is a book written by historian of education Herbert Kliebard and published by Routledge & Kegan Paul in 1986.",
+  "categories": [
+    "1986 English-language non-fiction books",
+    "1986 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Education book stubs",
+    "History books about education in the United States",
+    "Official website not in Wikidata",
+    "Routledge books",
+    "Short description is different from Wikidata",
+    "Use American English from October 2021",
+    "Use mdy dates from October 2021"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 3001,
+  "articleTitle": "The Struggle for the American Curriculum",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Struggle_for_the_American_Curriculum",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c0/The_Struggle_for_the_American_Curriculum.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-struggle-for-the-american-curriculum-q108915819",
+  "collectedAt": "2026-12-19T08:04:24.128Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-struggle-for-the-american-curriculum-q108915819.html",
+  "cite": "Rare Atlas. \"The Struggle for the American Curriculum.\" Entry Q108915819, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/book-the-struggle-for-the-american-curriculum-q108915819.html. Sources: Wikidata Q108915819; Wikipedia, \"The Struggle for the American Curriculum\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108915819",
+      "url": "https://www.wikidata.org/wiki/Q108915819",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Struggle for the American Curriculum",
+      "url": "https://en.wikipedia.org/wiki/The_Struggle_for_the_American_Curriculum",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

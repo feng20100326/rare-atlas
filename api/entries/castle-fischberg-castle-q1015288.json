@@ -1,0 +1,67 @@
+{
+  "id": "castle/Q1015288",
+  "qid": "Q1015288",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Fischberg Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Fischberg Castle was a high medieval fortification in the Felda valley that was sited on an exposed hill above the villages of Klings, Fischbach and Diedorf. Its ruins currently stand in the county of Wartburgkreis (Thuringia) - in the Anterior Rhön, part of a mountain region in central Germany.",
+  "categories": [
+    "Buildings and structures in Schmalkalden-Meiningen",
+    "Buildings and structures in Wartburgkreis",
+    "CS1: long volume value",
+    "CS1 German-language sources (de)",
+    "Castles in Thuringia",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Rhön Mountains"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kaltennordheim"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1100-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 9,
+  "articleChars": 3567,
+  "articleTitle": "Fischberg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fischberg_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/WAK_BURG_FISCHBERG05.jpg/330px-WAK_BURG_FISCHBERG05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-fischberg-castle-q1015288",
+  "collectedAt": "2026-12-19T08:05:01.022Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-fischberg-castle-q1015288.html",
+  "cite": "Rare Atlas. \"Fischberg Castle.\" Entry Q1015288, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/castle-fischberg-castle-q1015288.html. Sources: Wikidata Q1015288; Wikipedia, \"Fischberg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1015288",
+      "url": "https://www.wikidata.org/wiki/Q1015288",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Fischberg Castle",
+      "url": "https://en.wikipedia.org/wiki/Fischberg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

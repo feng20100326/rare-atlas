@@ -1,0 +1,69 @@
+{
+  "id": "church/Q509171",
+  "qid": "Q509171",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Jakobikirche",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "The  Jakobikirche  was a High Rhenish Neo-Romanesque church built in Dresden between 1898 and 1901 to plans by Jürgen Kröger. It was destroyed by bombing in the Second World War and its ruins were demolished in 1953.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Buildings and structures demolished in 1953",
+    "Buildings and structures in Germany destroyed during World War II",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Former churches in Dresden",
+    "German church stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Romanesque Revival church buildings in Germany",
+    "Saxony building and structure stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dresden"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque Revival architecture"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 9,
+  "articleChars": 2271,
+  "articleTitle": "Jakobikirche, Dresden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jakobikirche,_Dresden",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Dresden_Jakobikirche_Au%C3%9Fen_-_1901%2C_Helas_Bildnr._245.jpg/330px-Dresden_Jakobikirche_Au%C3%9Fen_-_1901%2C_Helas_Bildnr._245.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-jakobikirche-q509171",
+  "collectedAt": "2026-12-19T08:05:33.175Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-jakobikirche-q509171.html",
+  "cite": "Rare Atlas. \"Jakobikirche.\" Entry Q509171, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/church-jakobikirche-q509171.html. Sources: Wikidata Q509171; Wikipedia, \"Jakobikirche, Dresden\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q509171",
+      "url": "https://www.wikidata.org/wiki/Q509171",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jakobikirche, Dresden",
+      "url": "https://en.wikipedia.org/wiki/Jakobikirche,_Dresden",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q186801",
+  "qid": "Q186801",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Zeitschrift fuer die Neutestamentliche Wissenschaft",
+  "titleZh": null,
+  "description": "academic journal",
+  "descriptionZh": null,
+  "extract": "The Zeitschrift für die Neutestamentliche Wissenschaft und die Kunde der älteren Kirche is a biannual peer-reviewed academic journal that was established in 1900. It is published by Walter de Gruyter. The focus of the journal is the historical investigation of early Christianity, especially on the New Testament and nascent Christianity through to the Patristic period. The current editor-in-chief is Michael Wolter. Articles are in German, English, or French.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Biannual journals",
+    "Biannual journals (infobox)",
+    "Biblical studies journals",
+    "Biblical studies stubs",
+    "Christianity studies journal stubs",
+    "Commons category link is on Wikidata",
+    "De Gruyter academic journals",
+    "Journals about ancient Christianity",
+    "Multilingual journals",
+    "New Testament theology"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "De Gruyter"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1613-009X"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 47,
+  "articleChars": 1948,
+  "articleTitle": "Zeitschrift für die Neutestamentliche Wissenschaft",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zeitschrift_f%C3%BCr_die_Neutestamentliche_Wissenschaft",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/3b/ZNW-cover.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-zeitschrift-fuer-die-neutestamentliche-wissenschaft-q186801",
+  "collectedAt": "2026-12-19T08:05:50.607Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-zeitschrift-fuer-die-neutestamentliche-wissenschaft-q186801.html",
+  "cite": "Rare Atlas. \"Zeitschrift fuer die Neutestamentliche Wissenschaft.\" Entry Q186801, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/journal-zeitschrift-fuer-die-neutestamentliche-wissenschaft-q186801.html. Sources: Wikidata Q186801; Wikipedia, \"Zeitschrift für die Neutestamentliche Wissenschaft\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q186801",
+      "url": "https://www.wikidata.org/wiki/Q186801",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zeitschrift für die Neutestamentliche Wissenschaft",
+      "url": "https://en.wikipedia.org/wiki/Zeitschrift_f%C3%BCr_die_Neutestamentliche_Wissenschaft",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "bridge/Q7228096",
+  "qid": "Q7228096",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte Antiga de Santo Adrião",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "The Old Bridge of Santo Adrião is a two-arch bridge over the Rio Tedo in the civil parish of Vila Seca e Santo Adrião, municipality of Armamar, the Portuguese district of Viseu.",
+  "categories": [
+    "Articles containing Portuguese-language text",
+    "Articles with short description",
+    "Bridges in Viseu District",
+    "CS1 Portuguese-language sources (pt)",
+    "CS1 maint: location missing publisher",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.1286°, -7.6332°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 5880,
+  "articleTitle": "Ponte Antiga de Santo Adrião",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_Antiga_de_Santo_Adri%C3%A3o",
+  "thumbnail": null,
+  "slug": "bridge-ponte-antiga-de-santo-adriao-q7228096",
+  "collectedAt": "2026-12-19T08:04:54.314Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-antiga-de-santo-adriao-q7228096.html",
+  "cite": "Rare Atlas. \"Ponte Antiga de Santo Adrião.\" Entry Q7228096, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-antiga-de-santo-adriao-q7228096.html. Sources: Wikidata Q7228096; Wikipedia, \"Ponte Antiga de Santo Adrião\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228096",
+      "url": "https://www.wikidata.org/wiki/Q7228096",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte Antiga de Santo Adrião",
+      "url": "https://en.wikipedia.org/wiki/Ponte_Antiga_de_Santo_Adri%C3%A3o",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

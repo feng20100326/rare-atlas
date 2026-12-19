@@ -1,0 +1,63 @@
+{
+  "id": "ship/Q5313086",
+  "qid": "Q5313086",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Duke of Portland",
+  "titleZh": null,
+  "description": "ship from 1794",
+  "descriptionZh": null,
+  "extract": "Duke of Portland was a sailing ship built in 1790 at Bordeaux, France. The British Royal Navy captured her in 1794 after the outbreak of the French Revolutionary Wars. British owners named her Duke of Portland and employed her as a whaler. As such she made some eleven whaling voyages. On the outbound leg of her eighth voyage she transported convicts to Port Jackson, New South Wales. She was last listed in 1811.",
+  "categories": [
+    "1790 ships",
+    "Age of Sail merchant ships",
+    "Articles with short description",
+    "Captured ships",
+    "Convict ships to New South Wales",
+    "Merchant ships of the United Kingdom",
+    "Ship infoboxes without an image",
+    "Ships built in Bordeaux",
+    "Short description is different from Wikidata",
+    "Use dmy dates from August 2017",
+    "Whaling ships"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1790-01-01"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 10,
+  "articleChars": 9911,
+  "articleTitle": "Duke of Portland (1794 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Duke_of_Portland_(1794_ship)",
+  "thumbnail": null,
+  "slug": "ship-duke-of-portland-q5313086",
+  "collectedAt": "2026-12-19T08:04:38.403Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-duke-of-portland-q5313086.html",
+  "cite": "Rare Atlas. \"Duke of Portland.\" Entry Q5313086, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/ship-duke-of-portland-q5313086.html. Sources: Wikidata Q5313086; Wikipedia, \"Duke of Portland (1794 ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5313086",
+      "url": "https://www.wikidata.org/wiki/Q5313086",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Duke of Portland (1794 ship)",
+      "url": "https://en.wikipedia.org/wiki/Duke_of_Portland_(1794_ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

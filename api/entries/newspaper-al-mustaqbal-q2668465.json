@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q2668465",
+  "qid": "Q2668465",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Al-Mustaqbal",
+  "titleZh": null,
+  "description": "Beirut-based Arabic online newspaper",
+  "descriptionZh": null,
+  "extract": "Al-Mustaqbal is an Arabic language online newspaper in Lebanon, headquartered in Beirut and is an official publication of the Future Movement. In 2019, it was announced that the newspaper would cease publication of its paper edition, but that it would continue online.",
+  "categories": [
+    "1999 establishments in Lebanon",
+    "2019 disestablishments in Lebanon",
+    "Arabic-language newspapers",
+    "Articles containing Arabic-language text",
+    "Articles with Arabic-language sources (ar)",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Commons link is the pagename",
+    "Daily newspapers published in Lebanon",
+    "Defunct daily newspapers",
+    "Defunct newspapers published in Lebanon",
+    "Lebanese nationalism"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1995-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Arabic"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 78,
+  "articleChars": 7712,
+  "articleTitle": "Al-Mustaqbal (newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Al-Mustaqbal_(newspaper)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/1c/Al-Mustaqbal-14-November-2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-al-mustaqbal-q2668465",
+  "collectedAt": "2026-12-19T08:05:22.320Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-al-mustaqbal-q2668465.html",
+  "cite": "Rare Atlas. \"Al-Mustaqbal.\" Entry Q2668465, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/newspaper-al-mustaqbal-q2668465.html. Sources: Wikidata Q2668465; Wikipedia, \"Al-Mustaqbal (newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2668465",
+      "url": "https://www.wikidata.org/wiki/Q2668465",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Al-Mustaqbal (newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Al-Mustaqbal_(newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

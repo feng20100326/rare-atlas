@@ -1,0 +1,60 @@
+{
+  "id": "castle/Q1012740",
+  "qid": "Q1012740",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Kriegshoven Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Kriegshoven Castle is a castle in Heimerzheim, Swisttal municipality, Germany.",
+  "categories": [
+    "All stub articles",
+    "Articles containing German-language text",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "German castle stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Water castles in North Rhine-Westphalia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Swisttal"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 1,
+  "articleChars": 1862,
+  "articleTitle": "Kriegshoven Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kriegshoven_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Burg_Kriegshoven_018x.jpg/330px-Burg_Kriegshoven_018x.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-kriegshoven-castle-q1012740",
+  "collectedAt": "2026-12-19T08:05:10.025Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-kriegshoven-castle-q1012740.html",
+  "cite": "Rare Atlas. \"Kriegshoven Castle.\" Entry Q1012740, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/castle-kriegshoven-castle-q1012740.html. Sources: Wikidata Q1012740; Wikipedia, \"Kriegshoven Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012740",
+      "url": "https://www.wikidata.org/wiki/Q1012740",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kriegshoven Castle",
+      "url": "https://en.wikipedia.org/wiki/Kriegshoven_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

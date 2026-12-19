@@ -1,0 +1,66 @@
+{
+  "id": "castle/Q1013941",
+  "qid": "Q1013941",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Schwarzenstein Castle",
+  "titleZh": null,
+  "description": "ruined castle in Switzerland",
+  "descriptionZh": null,
+  "extract": "Schwarzenstein Castle is a ruined castle in the municipality of Obersaxen Mundaun of the Canton of Graubünden in Switzerland.",
+  "categories": [
+    "Articles with short description",
+    "Castles in the Grisons",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "HDS not on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Switzerland",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of the Grisons"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1250-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 74,
+  "articleChars": 4701,
+  "articleTitle": "Schwarzenstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Schwarzenstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Schwarzenstein2025.jpg/330px-Schwarzenstein2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-schwarzenstein-castle-q1013941",
+  "collectedAt": "2026-12-19T08:04:35.015Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-schwarzenstein-castle-q1013941.html",
+  "cite": "Rare Atlas. \"Schwarzenstein Castle.\" Entry Q1013941, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/castle-schwarzenstein-castle-q1013941.html. Sources: Wikidata Q1013941; Wikipedia, \"Schwarzenstein Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013941",
+      "url": "https://www.wikidata.org/wiki/Q1013941",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Schwarzenstein Castle",
+      "url": "https://en.wikipedia.org/wiki/Schwarzenstein_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

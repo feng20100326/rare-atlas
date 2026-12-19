@@ -1,0 +1,74 @@
+{
+  "id": "person/Q6152492",
+  "qid": "Q6152492",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Jane Lomax-Smith",
+  "titleZh": null,
+  "description": "Australian politician (born 1950)",
+  "descriptionZh": null,
+  "extract": "Jane Diane Lomax-Smith is an Australian pathologist and politician serving as Lord Mayor of Adelaide since 14 November 2022. Lomax-Smith previously held the position of Lord Mayor between 1997 and 2000. She was the member of parliament (MP) for the electorate of Adelaide from 2002 to 2010, who represented the South Australian branch of the Australian Labor Party (ALP).",
+  "categories": [
+    "1950 births",
+    "20th-century Australian medical doctors",
+    "20th-century Australian women medical doctors",
+    "21st-century Australian medical doctors",
+    "21st-century Australian politicians",
+    "21st-century Australian women medical doctors",
+    "21st-century Australian women politicians",
+    "Academic staff of the University of Adelaide",
+    "All Wikipedia articles written in Australian English",
+    "Alumni of the London Hospital Medical College",
+    "Articles with hAudio microformats",
+    "Articles with short description"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1950-06-19"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Walthamstow"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Australia"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 116,
+  "articleChars": 61057,
+  "articleTitle": "Jane Lomax-Smith",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jane_Lomax-Smith",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Jane_Lomax-Smith_at_the_Freedom_of_Entry_parade%2C_Adelaide%2C_24_October_2026_%28028A5086%29.jpg/330px-Jane_Lomax-Smith_at_the_Freedom_of_Entry_parade%2C_Adelaide%2C_24_October_2026_%28028A5086%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-jane-lomax-smith-q6152492",
+  "collectedAt": "2026-12-19T08:06:13.882Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-jane-lomax-smith-q6152492.html",
+  "cite": "Rare Atlas. \"Jane Lomax-Smith.\" Entry Q6152492, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/person-jane-lomax-smith-q6152492.html. Sources: Wikidata Q6152492; Wikipedia, \"Jane Lomax-Smith\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6152492",
+      "url": "https://www.wikidata.org/wiki/Q6152492",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jane Lomax-Smith",
+      "url": "https://en.wikipedia.org/wiki/Jane_Lomax-Smith",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

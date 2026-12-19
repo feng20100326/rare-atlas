@@ -1,0 +1,69 @@
+{
+  "id": "church/Q575341",
+  "qid": "Q575341",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Pe Tocile Orthodox church",
+  "titleZh": null,
+  "description": "heritage site in Brașov County, Romania",
+  "descriptionZh": null,
+  "extract": "The Tocile Church is a Romanian Orthodox church located at 57 Vasile Saftu Street, Brașov, Romania. Located in the Tocile section of Șcheii Brașovului, it is dedicated to the Holy Trinity.",
+  "categories": [
+    "Articles with Romanian-language sources (ro)",
+    "Articles with short description",
+    "CS1 Romanian-language sources (ro)",
+    "Churches completed in 1825",
+    "Churches in Brașov",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Gothic Revival church buildings in Romania",
+    "Historic monuments in Brașov County",
+    "Pages using gadget WikiMiniAtlas",
+    "Romanian Orthodox church buildings in Brașov County",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Romania"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Brașov County"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 4,
+  "articleChars": 3487,
+  "articleTitle": "Tocile Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tocile_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Biserica_%E2%80%9ESf%C3%A2nta_Treime%E2%80%9D_%C8%98chei_-_Pe_Tocile_din_Bra%C8%99ov_%282023%29_-_IMG_09.jpg/330px-Biserica_%E2%80%9ESf%C3%A2nta_Treime%E2%80%9D_%C8%98chei_-_Pe_Tocile_din_Bra%C8%99ov_%282023%29_-_IMG_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-pe-tocile-orthodox-church-q575341",
+  "collectedAt": "2026-12-19T08:05:14.424Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-pe-tocile-orthodox-church-q575341.html",
+  "cite": "Rare Atlas. \"Pe Tocile Orthodox church.\" Entry Q575341, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/church-pe-tocile-orthodox-church-q575341.html. Sources: Wikidata Q575341; Wikipedia, \"Tocile Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q575341",
+      "url": "https://www.wikidata.org/wiki/Q575341",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tocile Church",
+      "url": "https://en.wikipedia.org/wiki/Tocile_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "aircraft/Q2907459",
+  "qid": "Q2907459",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Blériot VII",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Blériot VII was an early French aeroplane built by Louis Blériot.",
+  "categories": [
+    "1900s French experimental aircraft",
+    "Aircraft first flown in 1907",
+    "Aircraft specs templates hiding performance section",
+    "Articles with short description",
+    "Blériot aircraft",
+    "Commons category link from Wikidata",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft",
+    "Tandem-wing aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Blériot"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 64,
+  "articleChars": 6463,
+  "articleTitle": "Blériot VII",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bl%C3%A9riot_VII",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bleriot_VII.jpg/330px-Bleriot_VII.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-bleriot-vii-q2907459",
+  "collectedAt": "2026-12-19T08:05:43.007Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-bleriot-vii-q2907459.html",
+  "cite": "Rare Atlas. \"Blériot VII.\" Entry Q2907459, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/aircraft-bleriot-vii-q2907459.html. Sources: Wikidata Q2907459; Wikipedia, \"Blériot VII\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2907459",
+      "url": "https://www.wikidata.org/wiki/Q2907459",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Blériot VII",
+      "url": "https://en.wikipedia.org/wiki/Bl%C3%A9riot_VII",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

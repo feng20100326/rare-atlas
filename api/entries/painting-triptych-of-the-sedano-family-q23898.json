@@ -1,0 +1,84 @@
+{
+  "id": "painting/Q23898",
+  "qid": "Q23898",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Triptych of the Sedano family",
+  "titleZh": null,
+  "description": "triptych by Gerard David",
+  "descriptionZh": null,
+  "extract": "Triptych of the Sedano family is an oil-on-panel triptych altarpiece by the Early Netherlandish painter Gerard David, usually dated between 1490 and 1498, probably c. 1495. It is noted for its innovative framing and for its rendering of the decorative oriental carpet seen at Mary's feet.",
+  "categories": [
+    "1490s paintings",
+    "Articles with short description",
+    "Books in art",
+    "CS1 French-language sources (fr)",
+    "Musical instruments in art",
+    "Paintings by Gerard David",
+    "Paintings in the Louvre by Flemish artists",
+    "Paintings of Adam and Eve",
+    "Paintings of John the Baptist",
+    "Paintings of the Madonna and Child",
+    "Paintings with donor portraits",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Gerard David"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1492-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "man"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Room 817"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Early Netherlandish painting"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "RF 588"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 284,
+  "articleChars": 4205,
+  "articleTitle": "Triptych of the Sedano family",
+  "wikipedia": "https://en.wikipedia.org/wiki/Triptych_of_the_Sedano_family",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/David%2C_G%C3%A9rard_-_Triptyque_de_la_famille_Sedano%2C_0000738654_OG.jpg/330px-David%2C_G%C3%A9rard_-_Triptyque_de_la_famille_Sedano%2C_0000738654_OG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-triptych-of-the-sedano-family-q23898",
+  "collectedAt": "2026-12-19T08:07:02.123Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-triptych-of-the-sedano-family-q23898.html",
+  "cite": "Rare Atlas. \"Triptych of the Sedano family.\" Entry Q23898, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/painting-triptych-of-the-sedano-family-q23898.html. Sources: Wikidata Q23898; Wikipedia, \"Triptych of the Sedano family\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23898",
+      "url": "https://www.wikidata.org/wiki/Q23898",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Triptych of the Sedano family",
+      "url": "https://en.wikipedia.org/wiki/Triptych_of_the_Sedano_family",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

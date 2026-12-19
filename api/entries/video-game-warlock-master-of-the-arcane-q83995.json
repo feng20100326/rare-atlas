@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q83995",
+  "qid": "Q83995",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Warlock: Master of the Arcane",
+  "titleZh": null,
+  "description": "4X turn-based strategy video game",
+  "descriptionZh": null,
+  "extract": "Warlock: Master of the Arcane is a 4X turn-based strategy video game developed by 1C:Ino-Co Plus and published by Paradox Interactive. It was released for Microsoft Windows on 8 May 2012. A sequel, Warlock II: The Exiled, was released in 2014.",
+  "categories": [
+    "1C Company games",
+    "2012 video games",
+    "4X video games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Fantasy video games",
+    "Paradox Interactive games",
+    "Short description is different from Wikidata",
+    "Single-player video games",
+    "Turn-based strategy video games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "1C Company"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2012-05-08"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Microsoft Windows"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "turn-based strategy video game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 17,
+  "articleChars": 11357,
+  "articleTitle": "Warlock: Master of the Arcane",
+  "wikipedia": "https://en.wikipedia.org/wiki/Warlock:_Master_of_the_Arcane",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b8/Warlock_-_Master_of_the_Arcane_box_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-warlock-master-of-the-arcane-q83995",
+  "collectedAt": "2026-12-19T08:05:03.934Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-warlock-master-of-the-arcane-q83995.html",
+  "cite": "Rare Atlas. \"Warlock: Master of the Arcane.\" Entry Q83995, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/video-game-warlock-master-of-the-arcane-q83995.html. Sources: Wikidata Q83995; Wikipedia, \"Warlock: Master of the Arcane\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q83995",
+      "url": "https://www.wikidata.org/wiki/Q83995",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Warlock: Master of the Arcane",
+      "url": "https://en.wikipedia.org/wiki/Warlock:_Master_of_the_Arcane",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "church/Q576649",
+  "qid": "Q576649",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Michaeliskirche",
+  "titleZh": null,
+  "description": "church building in Ohrdruf, Thuringia, Germany",
+  "descriptionZh": null,
+  "extract": "The Michaeliskirche or St. Michaelis Kirche in the Thuringian town of Ohrdruf was the church where Johann Sebastian Bach's eldest brother, Johann Christoph Bach, held the post of organist 1690 - 1721. He took on the care of his younger brothers Johann Jacob and Johann Sebastian after they were orphaned in 1695.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Buildings and structures demolished in 1945",
+    "Buildings and structures in Gotha (district)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Culture of Thuringia",
+    "Former churches in Germany",
+    "German church stubs",
+    "Infobox religious building with unknown affiliation",
+    "Lutheran church stubs",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ohrdruf"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 6,
+  "articleChars": 4514,
+  "articleTitle": "Michaeliskirche (Ohrdruf)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Michaeliskirche_(Ohrdruf)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Turm_Michaeliskirche_Ohrdruf.JPG/330px-Turm_Michaeliskirche_Ohrdruf.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-michaeliskirche-q576649",
+  "collectedAt": "2026-12-19T08:05:05.383Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-michaeliskirche-q576649.html",
+  "cite": "Rare Atlas. \"Michaeliskirche.\" Entry Q576649, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/church-michaeliskirche-q576649.html. Sources: Wikidata Q576649; Wikipedia, \"Michaeliskirche (Ohrdruf)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q576649",
+      "url": "https://www.wikidata.org/wiki/Q576649",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Michaeliskirche (Ohrdruf)",
+      "url": "https://en.wikipedia.org/wiki/Michaeliskirche_(Ohrdruf)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

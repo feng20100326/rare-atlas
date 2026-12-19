@@ -1,0 +1,72 @@
+{
+  "id": "mountain/Q783021",
+  "qid": "Q783021",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Monte Solarolo",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": " Monte Solarolo is a mountain of the Veneto, Italy. It has an elevation of 1,625 metres. Monte Solarolo, one of the \"Solaroli\" peaks, is one of several peaks on the ridge from Monte Valderoa leads to the summit of Monte Grappa. This divides two important valleys of the massif, the Valley of Mure, descending becomes the torrent valley muscardine and the Valley of Seren del Grappa, on the low Feltrino territory on the border with the municipalities of the Treviso foothills of Mt. Grappa.\nFighting for the conquest of this summit in a long and bloody battle 25 to 27 October 1918, the Alpini Battalion \"Aosta\" of the 4th Alpini Regiment earned a Gold Medal of Military Valor.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Mountains of Veneto",
+    "Mountains of the Alps",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Veneto geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1625"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "45.9167°, 11.8333°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Grappa Massif"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 22,
+  "articleChars": 1534,
+  "articleTitle": "Monte Solarolo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Monte_Solarolo",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/La_cresta_dei_Solaroli_e_sullo_sfondo_la_catena_dei_Lagorai.jpg/330px-La_cresta_dei_Solaroli_e_sullo_sfondo_la_catena_dei_Lagorai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-monte-solarolo-q783021",
+  "collectedAt": "2026-12-19T08:06:51.582Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-monte-solarolo-q783021.html",
+  "cite": "Rare Atlas. \"Monte Solarolo.\" Entry Q783021, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/mountain-monte-solarolo-q783021.html. Sources: Wikidata Q783021; Wikipedia, \"Monte Solarolo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q783021",
+      "url": "https://www.wikidata.org/wiki/Q783021",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Monte Solarolo",
+      "url": "https://en.wikipedia.org/wiki/Monte_Solarolo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

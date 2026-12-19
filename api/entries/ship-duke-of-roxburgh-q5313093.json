@@ -1,0 +1,57 @@
+{
+  "id": "ship/Q5313093",
+  "qid": "Q5313093",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Duke of Roxburgh",
+  "titleZh": null,
+  "description": "ship launched in 1828 at Newcastle upon Tyne",
+  "descriptionZh": null,
+  "extract": "Duke of Roxburgh was launched in 1828 at Newcastle upon Tyne. Initially she traded with India, but later she often sailed between Great Britain and her Australasian colonies carrying emigrants. She was wrecked in 1864.",
+  "categories": [
+    "1828 ships",
+    "All Wikipedia articles written in British English",
+    "Barques",
+    "Maritime incidents in 1864",
+    "Migrant ships to Australia",
+    "Migrant ships to New Zealand",
+    "Ship infoboxes without an image",
+    "Ships built by Thomas and William Smith",
+    "Use British English from October 2016",
+    "Use dmy dates from October 2016"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 108,
+  "articleChars": 6593,
+  "articleTitle": "Duke of Roxburgh (ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Duke_of_Roxburgh_(ship)",
+  "thumbnail": null,
+  "slug": "ship-duke-of-roxburgh-q5313093",
+  "collectedAt": "2026-12-19T08:04:46.364Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-duke-of-roxburgh-q5313093.html",
+  "cite": "Rare Atlas. \"Duke of Roxburgh.\" Entry Q5313093, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/ship-duke-of-roxburgh-q5313093.html. Sources: Wikidata Q5313093; Wikipedia, \"Duke of Roxburgh (ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5313093",
+      "url": "https://www.wikidata.org/wiki/Q5313093",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Duke of Roxburgh (ship)",
+      "url": "https://en.wikipedia.org/wiki/Duke_of_Roxburgh_(ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

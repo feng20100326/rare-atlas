@@ -1,0 +1,66 @@
+{
+  "id": "mountain/Q25532",
+  "qid": "Q25532",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Cnoc Meadha",
+  "titleZh": null,
+  "description": "hill west of Tuam, County Galway, Ireland.",
+  "descriptionZh": null,
+  "extract": "\n\nCnoc Meadha known as Medb's hill is a hill west of Tuam, in the parish of Caherlistrane County Galway, in Ireland.",
+  "categories": [
+    "All Wikipedia articles written in Hiberno-English",
+    "All articles needing additional references",
+    "Articles needing additional references from April 2009",
+    "Articles with short description",
+    "Irish folklore",
+    "Mountains and hills of County Galway",
+    "Short description is different from Wikidata",
+    "Use Hiberno-English from June 2020",
+    "Use dmy dates from June 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Republic of Ireland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Caltragh"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "53.4819°, -8.9605°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 24,
+  "articleChars": 2735,
+  "articleTitle": "Cnoc Meadha",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cnoc_Meadha",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Knockmaa%2C_Co._Galway_-_geograph.org.uk_-_4243753.jpg/330px-Knockmaa%2C_Co._Galway_-_geograph.org.uk_-_4243753.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-cnoc-meadha-q25532",
+  "collectedAt": "2026-12-19T08:06:54.628Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-cnoc-meadha-q25532.html",
+  "cite": "Rare Atlas. \"Cnoc Meadha.\" Entry Q25532, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/mountain-cnoc-meadha-q25532.html. Sources: Wikidata Q25532; Wikipedia, \"Cnoc Meadha\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25532",
+      "url": "https://www.wikidata.org/wiki/Q25532",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cnoc Meadha",
+      "url": "https://en.wikipedia.org/wiki/Cnoc_Meadha",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

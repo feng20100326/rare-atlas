@@ -1,0 +1,52 @@
+{
+  "id": "book/Q108916483",
+  "qid": "Q108916483",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Overspent American",
+  "titleZh": null,
+  "description": "1998 book",
+  "descriptionZh": null,
+  "extract": "The Overspent American: Upscaling, Downshifting, and the New Consumer is a 1998 book by Juliet Schor on American consumer spending patterns.",
+  "categories": [
+    "1998 English-language non-fiction books",
+    "1998 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Basic Books books",
+    "Books by Juliet Schor",
+    "Non-fiction book stubs",
+    "Short description matches Wikidata",
+    "Use American English from October 2021",
+    "Use mdy dates from October 2021"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 10,
+  "articleChars": 2622,
+  "articleTitle": "The Overspent American",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Overspent_American",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/3a/The_Overspent_American.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-overspent-american-q108916483",
+  "collectedAt": "2026-12-19T08:04:29.524Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-overspent-american-q108916483.html",
+  "cite": "Rare Atlas. \"The Overspent American.\" Entry Q108916483, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/book-the-overspent-american-q108916483.html. Sources: Wikidata Q108916483; Wikipedia, \"The Overspent American\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108916483",
+      "url": "https://www.wikidata.org/wiki/Q108916483",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Overspent American",
+      "url": "https://en.wikipedia.org/wiki/The_Overspent_American",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

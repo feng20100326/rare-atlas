@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q109231979",
+  "qid": "Q109231979",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Compton Spectrometer and Imager",
+  "titleZh": null,
+  "description": "2025 telescope, satellite part",
+  "descriptionZh": null,
+  "extract": "The Compton Spectrometer and Imager (COSI) is a NASA SMEX astrophysics mission that will launch a soft gamma-ray telescope in 2027. It is a wide-field compact Compton telescope (CCT) that will partially investigate the \"MeV gap\" with high spectral resolution but limited collecting area. It provides imaging, spectroscopy, and polarimetry of astrophysical sources, and its germanium detectors provide excellent energy resolution for emission line measurements.",
+  "categories": [
+    "2027 in spaceflight",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "American spacecraft stubs",
+    "Articles with short description",
+    "Explorers Program",
+    "Proposed NASA satellites",
+    "Proposed space telescopes",
+    "Short description is different from Wikidata",
+    "Source attribution",
+    "Use American English from October 2021",
+    "Use dmy dates from October 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "space telescope"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 330,
+  "articleChars": 11567,
+  "articleTitle": "Compton Spectrometer and Imager",
+  "wikipedia": "https://en.wikipedia.org/wiki/Compton_Spectrometer_and_Imager",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/COSI_higher_quality.jpg/330px-COSI_higher_quality.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-compton-spectrometer-and-imager-q109231979",
+  "collectedAt": "2026-12-19T08:06:27.844Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-compton-spectrometer-and-imager-q109231979.html",
+  "cite": "Rare Atlas. \"Compton Spectrometer and Imager.\" Entry Q109231979, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/spacecraft-compton-spectrometer-and-imager-q109231979.html. Sources: Wikidata Q109231979; Wikipedia, \"Compton Spectrometer and Imager\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109231979",
+      "url": "https://www.wikidata.org/wiki/Q109231979",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Compton Spectrometer and Imager",
+      "url": "https://en.wikipedia.org/wiki/Compton_Spectrometer_and_Imager",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

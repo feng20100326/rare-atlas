@@ -1,0 +1,74 @@
+{
+  "id": "film/Q25086",
+  "qid": "Q25086",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Pay or Die",
+  "titleZh": "联邦警探",
+  "description": "1960 film by Richard Wilson",
+  "descriptionZh": null,
+  "extract": "Pay or Die is a 1960 American biographical and crime film directed by Richard Wilson and starring Ernest Borgnine, Zohra Lampert, Howard Caine, Alan Austin, and Robert F. Simon.",
+  "categories": [
+    "1960 American films",
+    "1960 English-language films",
+    "1960 crime drama films",
+    "1960 films",
+    "Allied Artists films",
+    "American black-and-white films",
+    "American crime drama films",
+    "Articles with short description",
+    "English-language crime drama films",
+    "Films about Italian-American organized crime",
+    "Films directed by Richard Wilson (director)",
+    "Films scored by David Raksin"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Richard Wilson"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1960-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Zohra Lampert"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "110"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 45,
+  "articleChars": 6116,
+  "articleTitle": "Pay or Die",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pay_or_Die",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/89/Payordiepos.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-pay-or-die-q25086",
+  "collectedAt": "2026-12-19T08:06:16.824Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-pay-or-die-q25086.html",
+  "cite": "Rare Atlas. \"Pay or Die.\" Entry Q25086, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/film-pay-or-die-q25086.html. Sources: Wikidata Q25086; Wikipedia, \"Pay or Die\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25086",
+      "url": "https://www.wikidata.org/wiki/Q25086",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pay or Die",
+      "url": "https://en.wikipedia.org/wiki/Pay_or_Die",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

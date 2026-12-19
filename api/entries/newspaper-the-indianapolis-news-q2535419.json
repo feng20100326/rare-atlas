@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q2535419",
+  "qid": "Q2535419",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "The Indianapolis News",
+  "titleZh": "印第安納波利斯新聞",
+  "description": "newspaper from Indianapolis, United States",
+  "descriptionZh": null,
+  "extract": "The Indianapolis News was an evening newspaper published for 130 years, beginning December 7, 1869, and ending on October 1, 1999.",
+  "categories": [
+    "1869 establishments in Indiana",
+    "1999 disestablishments in Indiana",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Defunct daily newspapers",
+    "Defunct newspapers published in Indiana",
+    "Evening newspapers",
+    "Mass media in Indianapolis",
+    "Newspapers disestablished in 1999",
+    "Newspapers established in 1869",
+    "Newspapers published in Indiana",
+    "Pulitzer Prize for Public Service winners"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1869-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 471,
+  "articleChars": 10124,
+  "articleTitle": "Indianapolis News",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indianapolis_News",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Indianapolis_News_Building.jpg/330px-Indianapolis_News_Building.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-the-indianapolis-news-q2535419",
+  "collectedAt": "2026-12-19T08:05:44.763Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-the-indianapolis-news-q2535419.html",
+  "cite": "Rare Atlas. \"The Indianapolis News.\" Entry Q2535419, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/newspaper-the-indianapolis-news-q2535419.html. Sources: Wikidata Q2535419; Wikipedia, \"Indianapolis News\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2535419",
+      "url": "https://www.wikidata.org/wiki/Q2535419",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Indianapolis News",
+      "url": "https://en.wikipedia.org/wiki/Indianapolis_News",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

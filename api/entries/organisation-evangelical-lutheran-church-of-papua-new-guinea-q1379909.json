@@ -1,0 +1,73 @@
+{
+  "id": "organisation/Q1379909",
+  "qid": "Q1379909",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Evangelical Lutheran Church of Papua New Guinea",
+  "titleZh": null,
+  "description": "protestant church in Papua New Guinea",
+  "descriptionZh": null,
+  "extract": "The Evangelical Lutheran Church of Papua New Guinea is a Protestant church denomination located in Papua New Guinea that professes the Lutheran branch of the Christian faith. The Church is incorporated by a 1991 Act of the Parliament of Papua New Guinea and it has a baptized membership of approximately 900,000 members.",
+  "categories": [
+    "1991 establishments in Papua New Guinea",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from December 2016",
+    "Christian organizations established in 1991",
+    "Churches in Papua New Guinea",
+    "Lutheran World Federation members",
+    "Lutheranism in Papua New Guinea",
+    "Members of the World Council of Churches",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Papua New Guinea"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1991-01-01"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Mission EineWelt"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Papua New Guinea Council of Churches"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 258,
+  "articleChars": 10326,
+  "articleTitle": "Evangelical Lutheran Church of Papua New Guinea",
+  "wikipedia": "https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_of_Papua_New_Guinea",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/16/Evangelical_Lutheran_Church_of_Papua_New_Guinea_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-evangelical-lutheran-church-of-papua-new-guinea-q1379909",
+  "collectedAt": "2026-12-19T08:06:12.397Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-evangelical-lutheran-church-of-papua-new-guinea-q1379909.html",
+  "cite": "Rare Atlas. \"Evangelical Lutheran Church of Papua New Guinea.\" Entry Q1379909, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/organisation-evangelical-lutheran-church-of-papua-new-guinea-q1379909.html. Sources: Wikidata Q1379909; Wikipedia, \"Evangelical Lutheran Church of Papua New Guinea\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1379909",
+      "url": "https://www.wikidata.org/wiki/Q1379909",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Evangelical Lutheran Church of Papua New Guinea",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_of_Papua_New_Guinea",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

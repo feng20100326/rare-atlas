@@ -1,0 +1,66 @@
+{
+  "id": "person/Q30090598",
+  "qid": "Q30090598",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Doto Biteko",
+  "titleZh": null,
+  "description": "Deputy Prime Minister of Tanzania",
+  "descriptionZh": null,
+  "extract": "Doto Mashaka Biteko is a Tanzanian politician and a member of the Chama Cha Mapinduzi political party. He was elected MP representing Bukombe in 2015.",
+  "categories": [
+    "1978 births",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "CS1 Swahili-language sources (sw)",
+    "Chama Cha Mapinduzi politicians",
+    "Living people",
+    "Short description is different from Wikidata",
+    "Tanzanian MPs 2015–2020",
+    "Tanzanian Roman Catholics"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1978-12-30"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Tanzania"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 62,
+  "articleChars": 4198,
+  "articleTitle": "Doto Biteko",
+  "wikipedia": "https://en.wikipedia.org/wiki/Doto_Biteko",
+  "thumbnail": null,
+  "slug": "person-doto-biteko-q30090598",
+  "collectedAt": "2026-12-19T08:06:29.303Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-doto-biteko-q30090598.html",
+  "cite": "Rare Atlas. \"Doto Biteko.\" Entry Q30090598, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/person-doto-biteko-q30090598.html. Sources: Wikidata Q30090598; Wikipedia, \"Doto Biteko\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q30090598",
+      "url": "https://www.wikidata.org/wiki/Q30090598",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Doto Biteko",
+      "url": "https://en.wikipedia.org/wiki/Doto_Biteko",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

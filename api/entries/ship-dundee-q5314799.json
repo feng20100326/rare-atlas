@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q5314799",
+  "qid": "Q5314799",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Dundee",
+  "titleZh": null,
+  "description": "ship wrecked in 1808 off the coast of Australia",
+  "descriptionZh": null,
+  "extract": "Dundee  was a ship wrecked in 1808 off the coast of New South Wales, Australia.",
+  "categories": [
+    "1788–1850 ships of Australia",
+    "1800s ships",
+    "1808 in Australia",
+    "19th-century sailing vessels",
+    "All Wikipedia articles written in Australian English",
+    "All articles needing coordinates",
+    "All stub articles",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "History of Newcastle, New South Wales",
+    "Maritime incidents in 1808",
+    "Merchant ship stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 231,
+  "articleChars": 2006,
+  "articleTitle": "Dundee (ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dundee_(ship)",
+  "thumbnail": null,
+  "slug": "ship-dundee-q5314799",
+  "collectedAt": "2026-12-19T08:04:58.044Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-dundee-q5314799.html",
+  "cite": "Rare Atlas. \"Dundee.\" Entry Q5314799, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/ship-dundee-q5314799.html. Sources: Wikidata Q5314799; Wikipedia, \"Dundee (ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5314799",
+      "url": "https://www.wikidata.org/wiki/Q5314799",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dundee (ship)",
+      "url": "https://en.wikipedia.org/wiki/Dundee_(ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

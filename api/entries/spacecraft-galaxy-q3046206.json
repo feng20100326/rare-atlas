@@ -1,0 +1,50 @@
+{
+  "id": "spacecraft/Q3046206",
+  "qid": "Q3046206",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Galaxy",
+  "titleZh": "银河号空间站",
+  "description": "previously Guardian, a cancelled prototype space habitat",
+  "descriptionZh": null,
+  "extract": "Galaxy was a canceled prototype space habitat designed by the American firm Bigelow Aerospace, and was intended to be the third spacecraft launched by the company in their efforts to create a commercial space station. Like other modules made by Bigelow Aerospace, Galaxy was based on the inflatable TransHab design by NASA, and was to be used for advanced systems testing before the company launched human-rated vehicles.",
+  "categories": [
+    "Bigelow Aerospace",
+    "Cancelled American spacecraft",
+    "Cancelled space stations"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 102,
+  "articleChars": 5448,
+  "articleTitle": "Galaxy (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Galaxy_(spacecraft)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/53/Galaxy-logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "spacecraft-galaxy-q3046206",
+  "collectedAt": "2026-12-19T08:06:39.124Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-galaxy-q3046206.html",
+  "cite": "Rare Atlas. \"Galaxy.\" Entry Q3046206, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/spacecraft-galaxy-q3046206.html. Sources: Wikidata Q3046206; Wikipedia, \"Galaxy (spacecraft)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3046206",
+      "url": "https://www.wikidata.org/wiki/Q3046206",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Galaxy (spacecraft)",
+      "url": "https://en.wikipedia.org/wiki/Galaxy_(spacecraft)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

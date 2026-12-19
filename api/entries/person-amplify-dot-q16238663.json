@@ -1,0 +1,74 @@
+{
+  "id": "person/Q16238663",
+  "qid": "Q16238663",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Amplify Dot",
+  "titleZh": null,
+  "description": "English rapper",
+  "descriptionZh": null,
+  "extract": " Ashley Charles, also known as A.Dot or Dotty, is an English rapper, DJ, and radio and television presenter. She is best-known for presenting on BBC Radio 1Xtra from 2014 to 2020 and co-presenting the BBC One show Sounds Like Friday Night alongside Greg James from 2017 to 2018.",
+  "categories": [
+    "1988 births",
+    "21st-century English LGBTQ people",
+    "Articles with hCards",
+    "Articles with short description",
+    "BBC Radio 1Xtra presenters",
+    "Black British LGBTQ people",
+    "Black British rappers",
+    "Black British women rappers",
+    "British women radio presenters",
+    "British women rappers",
+    "English LGBTQ broadcasters",
+    "English LGBTQ rappers"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1988-04-09"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "South London"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "rapper"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 48,
+  "articleChars": 13569,
+  "articleTitle": "Amplify Dot",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amplify_Dot",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dotty_2019.jpg/330px-Dotty_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-amplify-dot-q16238663",
+  "collectedAt": "2026-12-19T08:06:04.909Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-amplify-dot-q16238663.html",
+  "cite": "Rare Atlas. \"Amplify Dot.\" Entry Q16238663, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/person-amplify-dot-q16238663.html. Sources: Wikidata Q16238663; Wikipedia, \"Amplify Dot\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q16238663",
+      "url": "https://www.wikidata.org/wiki/Q16238663",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Amplify Dot",
+      "url": "https://en.wikipedia.org/wiki/Amplify_Dot",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

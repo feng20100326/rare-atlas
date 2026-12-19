@@ -1,0 +1,74 @@
+{
+  "id": "film/Q24911",
+  "qid": "Q24911",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "The Last Winter",
+  "titleZh": null,
+  "description": "1960 Danish war film",
+  "descriptionZh": null,
+  "extract": "The Last Winter is a 1960 Danish war film directed by Frank Dunlop, Anker Sørensen and Edvin Tiemroth. It was entered into the 2nd Moscow International Film Festival.",
+  "categories": [
+    "1960 Danish films",
+    "1960 films",
+    "1960 war films",
+    "1960s Danish-language films",
+    "1960s Danish film stubs",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles containing Danish-language text",
+    "Articles needing additional references from December 2026",
+    "Articles with short description",
+    "Best Danish Film Bodil Award winners",
+    "Danish-language war films"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Frank Dunlop"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1960-09-30"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Dieter Eppler"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "93"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 85,
+  "articleChars": 2322,
+  "articleTitle": "The Last Winter (1960 film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Last_Winter_(1960_film)",
+  "thumbnail": null,
+  "slug": "film-the-last-winter-q24911",
+  "collectedAt": "2026-12-19T08:06:57.552Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-the-last-winter-q24911.html",
+  "cite": "Rare Atlas. \"The Last Winter.\" Entry Q24911, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/film-the-last-winter-q24911.html. Sources: Wikidata Q24911; Wikipedia, \"The Last Winter (1960 film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q24911",
+      "url": "https://www.wikidata.org/wiki/Q24911",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Last Winter (1960 film)",
+      "url": "https://en.wikipedia.org/wiki/The_Last_Winter_(1960_film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

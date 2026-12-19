@@ -1,0 +1,58 @@
+{
+  "id": "ship/Q5270727",
+  "qid": "Q5270727",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Diamond",
+  "titleZh": null,
+  "description": "three masted square rigger",
+  "descriptionZh": null,
+  "extract": "The Diamond was a three-masted square rigger, built in New York City in 1823. She was one of the first ships to operate a regular service for passenger and cargo between Britain and the United States. She sank en route to Liverpool from New York on 2 January 1825 in Cardigan Bay. The alleged wreck site was identified in 2000 and was designated under the Protection of Wrecks Act 1973 on 1 April 2002, the first such designation by the National Assembly for Wales. However, the identification has since been called into question.",
+  "categories": [
+    "1823 ships",
+    "1825 in Wales",
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from February 2014",
+    "Articles with specifically marked weasel-worded phrases from February 2014",
+    "Coordinates on Wikidata",
+    "Maritime incidents in 1825",
+    "Pages using gadget WikiMiniAtlas",
+    "Protected wrecks of Wales",
+    "Use dmy dates from April 2022",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "shipwreck"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 32,
+  "articleChars": 6103,
+  "articleTitle": "Diamond (1823 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Diamond_(1823_ship)",
+  "thumbnail": null,
+  "slug": "ship-diamond-q5270727",
+  "collectedAt": "2026-12-19T08:04:33.474Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-diamond-q5270727.html",
+  "cite": "Rare Atlas. \"Diamond.\" Entry Q5270727, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/ship-diamond-q5270727.html. Sources: Wikidata Q5270727; Wikipedia, \"Diamond (1823 ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5270727",
+      "url": "https://www.wikidata.org/wiki/Q5270727",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Diamond (1823 ship)",
+      "url": "https://en.wikipedia.org/wiki/Diamond_(1823_ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

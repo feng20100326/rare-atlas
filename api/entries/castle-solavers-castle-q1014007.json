@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q1014007",
+  "qid": "Q1014007",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Solavers Castle",
+  "titleZh": null,
+  "description": "castle in Switzerland",
+  "descriptionZh": null,
+  "extract": "Solavers Castle is a castle in the municipality of Seewis im Prättigau of the Canton of Graubünden in Switzerland.",
+  "categories": [
+    "Articles with short description",
+    "Castles in the Grisons",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "HDS different on Wikidata",
+    "House of Toggenburg",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Switzerland",
+    "Seewis im Prättigau",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Seewis im Prättigau"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 75,
+  "articleChars": 6305,
+  "articleTitle": "Solavers Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Solavers_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Solavers_Ansicht.jpg/330px-Solavers_Ansicht.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-solavers-castle-q1014007",
+  "collectedAt": "2026-12-19T08:05:12.863Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-solavers-castle-q1014007.html",
+  "cite": "Rare Atlas. \"Solavers Castle.\" Entry Q1014007, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/castle-solavers-castle-q1014007.html. Sources: Wikidata Q1014007; Wikipedia, \"Solavers Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014007",
+      "url": "https://www.wikidata.org/wiki/Q1014007",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Solavers Castle",
+      "url": "https://en.wikipedia.org/wiki/Solavers_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "person/Q5376132",
+  "qid": "Q5376132",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Endicott Peabody",
+  "titleZh": "恩迪葛·皮博迪",
+  "description": "Episcopal priest, headmaster (1857-1944)",
+  "descriptionZh": null,
+  "extract": "Reverend Endicott Peabody was an American Episcopal priest who founded Groton School in 1884 and Brooks School in 1926. He also founded St. Paul's Episcopal Church in 1882 and St. Andrew's Episcopal Church in 1899.",
+  "categories": [
+    "1857 births",
+    "1944 deaths",
+    "All Wikipedia articles written in American English",
+    "American Episcopalians",
+    "Articles with hCards",
+    "Articles with short description",
+    "Biography with signature",
+    "CS1 errors: ISBN date",
+    "Founders of American schools and colleges",
+    "Heads of American boarding schools",
+    "Pages using infobox person with multiple parents",
+    "Pages with missing ISBNs"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1857-05-31"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Salem"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "teacher"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "Groton"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 60,
+  "articleChars": 39218,
+  "articleTitle": "Endicott Peabody (educator)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Endicott_Peabody_(educator)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Peabodyheadmaster.jpg/330px-Peabodyheadmaster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-endicott-peabody-q5376132",
+  "collectedAt": "2026-12-19T08:06:37.623Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-endicott-peabody-q5376132.html",
+  "cite": "Rare Atlas. \"Endicott Peabody.\" Entry Q5376132, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/person-endicott-peabody-q5376132.html. Sources: Wikidata Q5376132; Wikipedia, \"Endicott Peabody (educator)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5376132",
+      "url": "https://www.wikidata.org/wiki/Q5376132",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Endicott Peabody (educator)",
+      "url": "https://en.wikipedia.org/wiki/Endicott_Peabody_(educator)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

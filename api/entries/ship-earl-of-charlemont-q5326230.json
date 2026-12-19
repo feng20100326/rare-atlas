@@ -1,0 +1,56 @@
+{
+  "id": "ship/Q5326230",
+  "qid": "Q5326230",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Earl of Charlemont",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "The Earl of Charlemont was a medium-sized, 878-ton passenger ship, which was shipwrecked on a voyage to Australia.",
+  "categories": [
+    "1849 ships",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Maritime incidents in June 1853",
+    "Pages using gadget WikiMiniAtlas",
+    "Ship infoboxes without an image",
+    "Shipwrecks of Victoria (state)",
+    "Short description is different from Wikidata",
+    "Use dmy dates from April 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 26,
+  "articleChars": 5535,
+  "articleTitle": "Earl of Charlemont (ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Earl_of_Charlemont_(ship)",
+  "thumbnail": null,
+  "slug": "ship-earl-of-charlemont-q5326230",
+  "collectedAt": "2026-12-19T08:04:48.445Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-earl-of-charlemont-q5326230.html",
+  "cite": "Rare Atlas. \"Earl of Charlemont.\" Entry Q5326230, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/ship-earl-of-charlemont-q5326230.html. Sources: Wikidata Q5326230; Wikipedia, \"Earl of Charlemont (ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5326230",
+      "url": "https://www.wikidata.org/wiki/Q5326230",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Earl of Charlemont (ship)",
+      "url": "https://en.wikipedia.org/wiki/Earl_of_Charlemont_(ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

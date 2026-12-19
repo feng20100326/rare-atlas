@@ -1,0 +1,64 @@
+{
+  "id": "bridge/Q12487728",
+  "qid": "Q12487728",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Hasan Basri Bridge",
+  "titleZh": null,
+  "description": "bridge in Central Kalimantan, Indonesia that crosses the Barito River",
+  "descriptionZh": null,
+  "extract": "The Hasan Basri Bridge is a bridge that crosses the Barito River located in Muara Teweh, Indonesia. The bridge is approximately 270 meters long and 5 meters wide and has an Australian-made steel frame. Construction on the bridge began in 1990. The name of the bridge is taken from a figure born in Muara Teweh, namely the former chairman of the central MUI, namely the K.H. Hasan Basri. The Hasan Basri Bridge is largely used to transport passengers and goods from the road that connects North Barito Regency and Murung Raya Regency and Banjarmasin. The bridge was inaugurated on February 19, 1995, by the Indonesian Minister of Information, Harmoko.",
+  "categories": [
+    "All articles with dead external links",
+    "All orphaned articles",
+    "All stub articles",
+    "Articles with dead external links from August 2025",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Asian bridge (structure) stubs",
+    "Bridges in Indonesia",
+    "Coordinates on Wikidata",
+    "Indonesia transport stubs",
+    "Indonesian building and structure stubs",
+    "Orphaned articles from August 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Indonesia"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-0.9651°, 114.8847°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 1534,
+  "articleTitle": "Hasan Basri Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hasan_Basri_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Jembatan_K.H._Hasan_Basri.jpg/330px-Jembatan_K.H._Hasan_Basri.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-hasan-basri-bridge-q12487728",
+  "collectedAt": "2026-12-19T08:04:31.923Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-hasan-basri-bridge-q12487728.html",
+  "cite": "Rare Atlas. \"Hasan Basri Bridge.\" Entry Q12487728, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/bridge-hasan-basri-bridge-q12487728.html. Sources: Wikidata Q12487728; Wikipedia, \"Hasan Basri Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q12487728",
+      "url": "https://www.wikidata.org/wiki/Q12487728",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hasan Basri Bridge",
+      "url": "https://en.wikipedia.org/wiki/Hasan_Basri_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

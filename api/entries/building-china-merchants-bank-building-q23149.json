@@ -1,0 +1,63 @@
+{
+  "id": "building/Q23149",
+  "qid": "Q23149",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "China Merchants Bank Building",
+  "titleZh": "中国通商银行大楼",
+  "description": "building on the Bund, Shanghai",
+  "descriptionZh": null,
+  "extract": "The four-story Imperial Bank of China Building is a Victorian building on the Bund, Shanghai, China. It was built in the mid-1880s or earlier.",
+  "categories": [
+    "1907 establishments in China",
+    "1907 in Shanghai",
+    "All stub articles",
+    "Articles with short description",
+    "Buildings and structures in Shanghai",
+    "Chinese building and structure stubs",
+    "Commercial buildings completed in 1907",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "The Bund"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "People's Republic of China"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Huangpu District"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 4,
+  "articleChars": 1594,
+  "articleTitle": "Imperial Bank of China Building",
+  "wikipedia": "https://en.wikipedia.org/wiki/Imperial_Bank_of_China_Building",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/China_Merchants_Bank_Building%2C_Shanghai.JPG/330px-China_Merchants_Bank_Building%2C_Shanghai.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-china-merchants-bank-building-q23149",
+  "collectedAt": "2026-12-19T08:06:48.658Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-china-merchants-bank-building-q23149.html",
+  "cite": "Rare Atlas. \"China Merchants Bank Building.\" Entry Q23149, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/building-china-merchants-bank-building-q23149.html. Sources: Wikidata Q23149; Wikipedia, \"Imperial Bank of China Building\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23149",
+      "url": "https://www.wikidata.org/wiki/Q23149",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Imperial Bank of China Building",
+      "url": "https://en.wikipedia.org/wiki/Imperial_Bank_of_China_Building",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

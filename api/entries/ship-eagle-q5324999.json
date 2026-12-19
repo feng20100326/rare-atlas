@@ -1,0 +1,58 @@
+{
+  "id": "ship/Q5324999",
+  "qid": "Q5324999",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Eagle",
+  "titleZh": null,
+  "description": "passenger steamboat",
+  "descriptionZh": null,
+  "extract": "Eagle was a passenger steamboat built in 1900 which served on Puget Sound until it was destroyed by fire.",
+  "categories": [
+    "1900 ships",
+    "All stub articles",
+    "Articles with short description",
+    "Bainbridge Island, Washington",
+    "History of Kitsap County, Washington",
+    "Passenger ship stubs",
+    "Propeller-driven steamboats of Washington (state)",
+    "Ships built in Bainbridge Island, Washington",
+    "Short description is different from Wikidata",
+    "Steamboats of Washington (state)",
+    "Transportation in Kitsap County, Washington"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 170,
+  "articleChars": 2873,
+  "articleTitle": "Eagle (steamboat)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eagle_(steamboat)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Eagle_%28steamboat%29_circa_1901.jpeg/330px-Eagle_%28steamboat%29_circa_1901.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-eagle-q5324999",
+  "collectedAt": "2026-12-19T08:04:39.958Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-eagle-q5324999.html",
+  "cite": "Rare Atlas. \"Eagle.\" Entry Q5324999, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/ship-eagle-q5324999.html. Sources: Wikidata Q5324999; Wikipedia, \"Eagle (steamboat)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5324999",
+      "url": "https://www.wikidata.org/wiki/Q5324999",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Eagle (steamboat)",
+      "url": "https://en.wikipedia.org/wiki/Eagle_(steamboat)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

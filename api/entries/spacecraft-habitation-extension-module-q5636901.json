@@ -1,0 +1,56 @@
+{
+  "id": "spacecraft/Q5636901",
+  "qid": "Q5636901",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Habitation Extension Module",
+  "titleZh": null,
+  "description": "proposed British-built ISS modules",
+  "descriptionZh": null,
+  "extract": "\nThe Habitation Extension Modules (HEM) refers to proposed British-built modules designed to connect to Node 3 (Tranquility) of the International Space Station. They were conceived by a consortium of engineers and scientists led by Mark Hempsell, aeronautical engineer at the University of Bristol.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles containing potentially dated statements",
+    "Articles containing potentially dated statements from January 2008",
+    "Articles with short description",
+    "Components of the International Space Station",
+    "Short description matches Wikidata",
+    "Space programme of the United Kingdom",
+    "Use British English from March 2015",
+    "Use dmy dates from February 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 6,
+  "articleChars": 3275,
+  "articleTitle": "Habitation Extension Modules",
+  "wikipedia": "https://en.wikipedia.org/wiki/Habitation_Extension_Modules",
+  "thumbnail": null,
+  "slug": "spacecraft-habitation-extension-module-q5636901",
+  "collectedAt": "2026-12-19T08:06:40.589Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-habitation-extension-module-q5636901.html",
+  "cite": "Rare Atlas. \"Habitation Extension Module.\" Entry Q5636901, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/spacecraft-habitation-extension-module-q5636901.html. Sources: Wikidata Q5636901; Wikipedia, \"Habitation Extension Modules\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5636901",
+      "url": "https://www.wikidata.org/wiki/Q5636901",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Habitation Extension Modules",
+      "url": "https://en.wikipedia.org/wiki/Habitation_Extension_Modules",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

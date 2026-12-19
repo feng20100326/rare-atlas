@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q1073037",
+  "qid": "Q1073037",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Chiltern-Mt Pilot National Park",
+  "titleZh": null,
+  "description": "national park in Victoria, Australia",
+  "descriptionZh": null,
+  "extract": "The Chiltern-Mt Pilot National Park is a national park in the Hume region of Victoria, Australia. The 21,650-hectare (53,500-acre) national park is situated approximately 275 kilometres (171 mi) northeast of Melbourne, and extends west from Beechworth across the Hume Freeway and the Albury-Melbourne railway line to the west of Chiltern.",
+  "categories": [
+    "2002 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from August 2014",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "Important Bird Areas of Victoria (state)",
+    "National parks of Victoria (state)",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Victoria"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2002-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-36.1331°, 146.6010°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "21650"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 220,
+  "articleChars": 34347,
+  "articleTitle": "Chiltern-Mt Pilot National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chiltern-Mt_Pilot_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Reedy_Creek_at_Gladstone_Track.jpg/330px-Reedy_Creek_at_Gladstone_Track.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-chiltern-mt-pilot-national-park-q1073037",
+  "collectedAt": "2026-12-19T08:05:24.418Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-chiltern-mt-pilot-national-park-q1073037.html",
+  "cite": "Rare Atlas. \"Chiltern-Mt Pilot National Park.\" Entry Q1073037, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/protected-area-chiltern-mt-pilot-national-park-q1073037.html. Sources: Wikidata Q1073037; Wikipedia, \"Chiltern-Mt Pilot National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1073037",
+      "url": "https://www.wikidata.org/wiki/Q1073037",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Chiltern-Mt Pilot National Park",
+      "url": "https://en.wikipedia.org/wiki/Chiltern-Mt_Pilot_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

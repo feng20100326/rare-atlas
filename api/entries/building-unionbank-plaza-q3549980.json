@@ -1,0 +1,64 @@
+{
+  "id": "building/Q3549980",
+  "qid": "Q3549980",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "UnionBank Plaza",
+  "titleZh": null,
+  "description": "skyscraper in Pasig, Philippines",
+  "descriptionZh": null,
+  "extract": "UnionBank Plaza is an office skyscraper located in Pasig, Philippines. It rises 206 meters (676 ft) from ground level to roof, and is currently the 4th-tallest building in Pasig, and the 33rd-tallest building in the country and Metro Manila as well. The building has 49 levels above ground, and 6 basement levels.",
+  "categories": [
+    "All Wikipedia articles written in Philippine English",
+    "Articles with short description",
+    "Bank headquarters in the Philippines",
+    "Coordinates on Wikidata",
+    "Office buildings completed in 2004",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Pages with non-numeric formatnum arguments",
+    "RTKL Associates buildings",
+    "Short description is different from Wikidata",
+    "Skyscraper office buildings in Metro Manila"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Philippines"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pasig"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 127,
+  "articleChars": 5900,
+  "articleTitle": "UnionBank Plaza",
+  "wikipedia": "https://en.wikipedia.org/wiki/UnionBank_Plaza",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/UnionBank_Plaza_MR_Ortigas.jpg/330px-UnionBank_Plaza_MR_Ortigas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-unionbank-plaza-q3549980",
+  "collectedAt": "2026-12-19T08:06:30.785Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-unionbank-plaza-q3549980.html",
+  "cite": "Rare Atlas. \"UnionBank Plaza.\" Entry Q3549980, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/building-unionbank-plaza-q3549980.html. Sources: Wikidata Q3549980; Wikipedia, \"UnionBank Plaza\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3549980",
+      "url": "https://www.wikidata.org/wiki/Q3549980",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "UnionBank Plaza",
+      "url": "https://en.wikipedia.org/wiki/UnionBank_Plaza",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

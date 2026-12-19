@@ -1,0 +1,69 @@
+{
+  "id": "video-game/Q57644",
+  "qid": "Q57644",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Back to Skool",
+  "titleZh": null,
+  "description": "1985 video game",
+  "descriptionZh": null,
+  "extract": "Back to Skool is an action-adventure game that is a sequel to Skool Daze. It was made by David Reidy with graphics by Keith Warrington for the ZX Spectrum and released by Microsphere in 1985. The gameplay is similar to - if more advanced than - Skool Daze, incorporating most of the same characters, elements, graphics and open world design.",
+  "categories": [
+    "1985 video games",
+    "Action-adventure games",
+    "All Wikipedia articles written in British English",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Crash Smash! award winners",
+    "Europe-exclusive video games",
+    "Microsphere (software company) games",
+    "Open-world video games",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1985-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "action-adventure game"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 25,
+  "articleChars": 5893,
+  "articleTitle": "Back to Skool",
+  "wikipedia": "https://en.wikipedia.org/wiki/Back_to_Skool",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/6b/Backtoskoolzx.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-back-to-skool-q57644",
+  "collectedAt": "2026-12-19T08:04:56.012Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-back-to-skool-q57644.html",
+  "cite": "Rare Atlas. \"Back to Skool.\" Entry Q57644, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/video-game-back-to-skool-q57644.html. Sources: Wikidata Q57644; Wikipedia, \"Back to Skool\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q57644",
+      "url": "https://www.wikidata.org/wiki/Q57644",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Back to Skool",
+      "url": "https://en.wikipedia.org/wiki/Back_to_Skool",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

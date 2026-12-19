@@ -1,0 +1,62 @@
+{
+  "id": "building/Q572705",
+  "qid": "Q572705",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "ORWOhaus",
+  "titleZh": null,
+  "description": "building in Berlin-Marzahn, Germany",
+  "descriptionZh": null,
+  "extract": "The ORWOhaus is a Berlin-based musical collective. It is located in a 1970s industrial building in Marzahn-Hellersdorf district of Berlin.",
+  "categories": [
+    "All articles lacking reliable references",
+    "Articles lacking reliable references from April 2010",
+    "Buildings and structures in Marzahn-Hellersdorf",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Marzahn-Hellersdorf"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Marzahn"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 8,
+  "articleChars": 3331,
+  "articleTitle": "ORWOhaus",
+  "wikipedia": "https://en.wikipedia.org/wiki/ORWOhaus",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Landsberger_A._OrwoHaus_Marzahn_110313_AMA_fec_%283%29.JPG/330px-Landsberger_A._OrwoHaus_Marzahn_110313_AMA_fec_%283%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-orwohaus-q572705",
+  "collectedAt": "2026-12-19T08:06:21.188Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-orwohaus-q572705.html",
+  "cite": "Rare Atlas. \"ORWOhaus.\" Entry Q572705, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/building-orwohaus-q572705.html. Sources: Wikidata Q572705; Wikipedia, \"ORWOhaus\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q572705",
+      "url": "https://www.wikidata.org/wiki/Q572705",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "ORWOhaus",
+      "url": "https://en.wikipedia.org/wiki/ORWOhaus",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

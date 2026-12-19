@@ -1,0 +1,56 @@
+{
+  "id": "ship/Q5282921",
+  "qid": "Q5282921",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Distant Waves",
+  "titleZh": null,
+  "description": "2009 novel by Suzanne Weyn",
+  "descriptionZh": null,
+  "extract": "Distant Waves is an historical novel by Suzanne Weyn published in 2009. It uses the RMS Titanic as much of its setting, mixing fiction with real people who were alive during the Titanic era.",
+  "categories": [
+    "2009 American novels",
+    "2009 English-language novels",
+    "All Wikipedia articles with plot summary needing attention",
+    "Articles with short description",
+    "Historical novels",
+    "Novels about RMS Titanic",
+    "Short description matches Wikidata",
+    "Use mdy dates from March 2025",
+    "Wikipedia articles with plot summary needing attention from September 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 1,
+  "articleChars": 7096,
+  "articleTitle": "Distant Waves",
+  "wikipedia": "https://en.wikipedia.org/wiki/Distant_Waves",
+  "thumbnail": null,
+  "slug": "ship-distant-waves-q5282921",
+  "collectedAt": "2026-12-19T08:04:44.230Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-distant-waves-q5282921.html",
+  "cite": "Rare Atlas. \"Distant Waves.\" Entry Q5282921, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/ship-distant-waves-q5282921.html. Sources: Wikidata Q5282921; Wikipedia, \"Distant Waves\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5282921",
+      "url": "https://www.wikidata.org/wiki/Q5282921",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Distant Waves",
+      "url": "https://en.wikipedia.org/wiki/Distant_Waves",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

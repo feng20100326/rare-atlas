@@ -1,0 +1,57 @@
+{
+  "id": "organisation/Q1155349",
+  "qid": "Q1155349",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "CODEFF",
+  "titleZh": null,
+  "description": "Chilean enviromental organization",
+  "descriptionZh": null,
+  "extract": "CODEFF or Comité Nacional Pro Defensa de la Flora y Fauna is a Chilean non-governmental organization working on issues regarding the conservation, research and restoration of the environment. CODEFF has created a series of protected areas including Área Costera Protegida Punta Curiñanco.",
+  "categories": [
+    "Articles with short description",
+    "Environmental organisations based in Chile",
+    "Non-governmental organizations",
+    "Short description is different from Wikidata",
+    "Sustainability organizations"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Chile"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Santiago"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 10,
+  "articleChars": 1611,
+  "articleTitle": "CODEFF",
+  "wikipedia": "https://en.wikipedia.org/wiki/CODEFF",
+  "thumbnail": null,
+  "slug": "organisation-codeff-q1155349",
+  "collectedAt": "2026-12-19T08:06:42.056Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-codeff-q1155349.html",
+  "cite": "Rare Atlas. \"CODEFF.\" Entry Q1155349, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/organisation-codeff-q1155349.html. Sources: Wikidata Q1155349; Wikipedia, \"CODEFF\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1155349",
+      "url": "https://www.wikidata.org/wiki/Q1155349",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CODEFF",
+      "url": "https://en.wikipedia.org/wiki/CODEFF",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

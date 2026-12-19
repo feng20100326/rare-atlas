@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q3099683",
+  "qid": "Q3099683",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Pennec Gaz'Aile 2",
+  "titleZh": null,
+  "description": "French aircraft",
+  "descriptionZh": null,
+  "extract": "The Pennec Gaz'Aile 2 is a French amateur-built aircraft, designed by Serge Pennec of Locmaria-Plouzané and supplied in the form of plans for amateur construction.",
+  "categories": [
+    "2000s French civil utility aircraft",
+    "Aircraft with fixed tricycle landing gear",
+    "All Wikipedia articles written in British English",
+    "Articles containing explicitly cited English-language text",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Homebuilt aircraft",
+    "Low-wing aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft",
+    "Use British English from January 2022",
+    "Use dmy dates from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 6438,
+  "articleTitle": "Pennec Gaz'Aile 2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pennec_Gaz%27Aile_2",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Pennec%2C_F-PSBJ%2C_Gaz%27Aile_2_%2835292322010%29.jpg/330px-Pennec%2C_F-PSBJ%2C_Gaz%27Aile_2_%2835292322010%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-pennec-gaz-aile-2-q3099683",
+  "collectedAt": "2026-12-19T08:05:34.625Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-pennec-gaz-aile-2-q3099683.html",
+  "cite": "Rare Atlas. \"Pennec Gaz'Aile 2.\" Entry Q3099683, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/aircraft-pennec-gaz-aile-2-q3099683.html. Sources: Wikidata Q3099683; Wikipedia, \"Pennec Gaz'Aile 2\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3099683",
+      "url": "https://www.wikidata.org/wiki/Q3099683",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pennec Gaz'Aile 2",
+      "url": "https://en.wikipedia.org/wiki/Pennec_Gaz%27Aile_2",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "spacecraft/Q5070204",
+  "qid": "Q5070204",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Champollion",
+  "titleZh": null,
+  "description": "spacecraft",
+  "descriptionZh": null,
+  "extract": "Champollion was a planned cometary rendezvous and landing spacecraft. It was named after Jean-François Champollion, a French Egyptologist known for translating the Rosetta Stone.",
+  "categories": [
+    "Articles with short description",
+    "Cancelled NASA space probes",
+    "Commons category link from Wikidata",
+    "New Millennium Program",
+    "Short description is different from Wikidata",
+    "Use mdy dates from July 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 22,
+  "articleChars": 5985,
+  "articleTitle": "Champollion (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Champollion_(spacecraft)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/DS4_Champollion_1.jpg/330px-DS4_Champollion_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-champollion-q5070204",
+  "collectedAt": "2026-12-19T08:06:09.164Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-champollion-q5070204.html",
+  "cite": "Rare Atlas. \"Champollion.\" Entry Q5070204, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/spacecraft-champollion-q5070204.html. Sources: Wikidata Q5070204; Wikipedia, \"Champollion (spacecraft)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5070204",
+      "url": "https://www.wikidata.org/wiki/Q5070204",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Champollion (spacecraft)",
+      "url": "https://en.wikipedia.org/wiki/Champollion_(spacecraft)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

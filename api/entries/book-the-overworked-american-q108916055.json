@@ -1,0 +1,59 @@
+{
+  "id": "book/Q108916055",
+  "qid": "Q108916055",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Overworked American",
+  "titleZh": null,
+  "description": "1992 book",
+  "descriptionZh": null,
+  "extract": "The Overworked American: The Unexpected Decline of Leisure is a 1992 book by labor economist Juliet Schor on the increase of Americans' working hours in the late 20th century.",
+  "categories": [
+    "1992 English-language non-fiction books",
+    "1992 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Basic Books books",
+    "Books about labour",
+    "Books by Juliet Schor",
+    "Labor in the United States",
+    "Labor stubs",
+    "Official website not in Wikidata",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Juliet Schor"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 6663,
+  "articleTitle": "The Overworked American",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Overworked_American",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/52/The_Overworked_American.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-overworked-american-q108916055",
+  "collectedAt": "2026-12-19T08:04:26.234Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-overworked-american-q108916055.html",
+  "cite": "Rare Atlas. \"The Overworked American.\" Entry Q108916055, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/book-the-overworked-american-q108916055.html. Sources: Wikidata Q108916055; Wikipedia, \"The Overworked American\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108916055",
+      "url": "https://www.wikidata.org/wiki/Q108916055",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Overworked American",
+      "url": "https://en.wikipedia.org/wiki/The_Overworked_American",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

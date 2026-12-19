@@ -1,0 +1,69 @@
+{
+  "id": "video-game/Q88226",
+  "qid": "Q88226",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "4x4 Off-Road Racing",
+  "titleZh": "4x4越野赛车",
+  "description": "1988 video game",
+  "descriptionZh": null,
+  "extract": "4x4 Off-Road Racing is a video game of the racing genre released in 1988 by Epyx and developed by Ogdan Micro Design.",
+  "categories": [
+    "1988 video games",
+    "All articles needing additional references",
+    "All stub articles",
+    "Amiga games",
+    "Amstrad CPC games",
+    "Articles needing additional references from October 2017",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Atari ST games",
+    "Commodore 64 games",
+    "DOS games"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1988-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "racing video game"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 27,
+  "articleChars": 3304,
+  "articleTitle": "4x4 Off-Road Racing",
+  "wikipedia": "https://en.wikipedia.org/wiki/4x4_Off-Road_Racing",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/59/4x4_Off-Road_Racing_Cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-4x4-off-road-racing-q88226",
+  "collectedAt": "2026-12-19T08:04:59.558Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-4x4-off-road-racing-q88226.html",
+  "cite": "Rare Atlas. \"4x4 Off-Road Racing.\" Entry Q88226, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/video-game-4x4-off-road-racing-q88226.html. Sources: Wikidata Q88226; Wikipedia, \"4x4 Off-Road Racing\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q88226",
+      "url": "https://www.wikidata.org/wiki/Q88226",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "4x4 Off-Road Racing",
+      "url": "https://en.wikipedia.org/wiki/4x4_Off-Road_Racing",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

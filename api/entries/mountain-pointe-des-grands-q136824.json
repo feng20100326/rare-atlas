@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q136824",
+  "qid": "Q136824",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Pointe des Grands",
+  "titleZh": null,
+  "description": "mountain of the Mont Blanc massif",
+  "descriptionZh": null,
+  "extract": "The Pointe des Grands is a mountain of the Mont Blanc Massif, located on the border between France and Switzerland, north-west of the Aiguille du Tour.",
+  "categories": [
+    "All stub articles",
+    "Alpine three-thousanders",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "France–Switzerland border",
+    "International mountains of Europe",
+    "Mountains of Haute-Savoie",
+    "Mountains of Switzerland",
+    "Mountains of Valais",
+    "Mountains of the Alps",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Trient"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "3100"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.0033°, 6.9898°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Mont Blanc massif"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 3,
+  "articleChars": 1440,
+  "articleTitle": "Pointe des Grands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pointe_des_Grands",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Pointe_des_Grands_%40_Le_B%C3%A9char.jpg/330px-Pointe_des_Grands_%40_Le_B%C3%A9char.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-pointe-des-grands-q136824",
+  "collectedAt": "2026-12-19T08:06:53.067Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-pointe-des-grands-q136824.html",
+  "cite": "Rare Atlas. \"Pointe des Grands.\" Entry Q136824, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/mountain-pointe-des-grands-q136824.html. Sources: Wikidata Q136824; Wikipedia, \"Pointe des Grands\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q136824",
+      "url": "https://www.wikidata.org/wiki/Q136824",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pointe des Grands",
+      "url": "https://en.wikipedia.org/wiki/Pointe_des_Grands",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

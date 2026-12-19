@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q4037852",
+  "qid": "Q4037852",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Exoplanetary Circumstellar Environments and Disk Explorer",
+  "titleZh": null,
+  "description": "planned space telescope",
+  "descriptionZh": null,
+  "extract": "Exoplanetary Circumstellar Environments and Disk Explorer (EXCEDE) is a proposed space telescope for NASA's Explorer program to observe circumstellar protoplanetary and debris discs and study planet formation around nearby stars of spectral classes M to B. Had it been selected for development, it was proposed to launch in 2019.",
+  "categories": [
+    "All Wikipedia articles in need of updating",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "American spacecraft stubs",
+    "Articles with short description",
+    "Cancelled NASA satellites",
+    "Cancelled space telescopes",
+    "Exoplanet search projects",
+    "Explorers Program",
+    "Short description matches Wikidata",
+    "Use American English from January 2014",
+    "Wikipedia articles in need of updating from February 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 424,
+  "articleChars": 9931,
+  "articleTitle": "Exoplanetary Circumstellar Environments and Disk Explorer",
+  "wikipedia": "https://en.wikipedia.org/wiki/Exoplanetary_Circumstellar_Environments_and_Disk_Explorer",
+  "thumbnail": null,
+  "slug": "spacecraft-exoplanetary-circumstellar-environments-and-disk-explorer-q4037852",
+  "collectedAt": "2026-12-19T08:06:43.587Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-exoplanetary-circumstellar-environments-and-disk-explorer-q4037852.html",
+  "cite": "Rare Atlas. \"Exoplanetary Circumstellar Environments and Disk Explorer.\" Entry Q4037852, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/spacecraft-exoplanetary-circumstellar-environments-and-disk-explorer-q4037852.html. Sources: Wikidata Q4037852; Wikipedia, \"Exoplanetary Circumstellar Environments and Disk Explorer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4037852",
+      "url": "https://www.wikidata.org/wiki/Q4037852",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Exoplanetary Circumstellar Environments and Disk Explorer",
+      "url": "https://en.wikipedia.org/wiki/Exoplanetary_Circumstellar_Environments_and_Disk_Explorer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

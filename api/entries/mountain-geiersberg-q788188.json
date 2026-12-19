@@ -1,0 +1,78 @@
+{
+  "id": "mountain/Q788188",
+  "qid": "Q788188",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Geiersberg",
+  "titleZh": null,
+  "description": "mountain in the Spessart, Germany",
+  "descriptionZh": null,
+  "extract": " Geiersberg (Spessart), also named Breitsol is a hill in the Spessart range in Bavaria, Germany. It is the highest elevation of the Spessart.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from June 2025",
+    "Bavaria geography stubs",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Hills of Bavaria",
+    "Hills of the Spessart",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Wikipedia articles incorporating a citation from the 1911 Encyclopaedia Britannica with Wikisource reference"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bavaria"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "586"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "49.9036°, 9.4288°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Spessart"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 122,
+  "articleChars": 1303,
+  "articleTitle": "Geiersberg (Spessart)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Geiersberg_(Spessart)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Geiersberg_%28Spessart%29.JPG/330px-Geiersberg_%28Spessart%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-geiersberg-q788188",
+  "collectedAt": "2026-12-19T08:06:56.105Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-geiersberg-q788188.html",
+  "cite": "Rare Atlas. \"Geiersberg.\" Entry Q788188, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/mountain-geiersberg-q788188.html. Sources: Wikidata Q788188; Wikipedia, \"Geiersberg (Spessart)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q788188",
+      "url": "https://www.wikidata.org/wiki/Q788188",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Geiersberg (Spessart)",
+      "url": "https://en.wikipedia.org/wiki/Geiersberg_(Spessart)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

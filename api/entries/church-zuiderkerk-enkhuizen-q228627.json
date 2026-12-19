@@ -1,0 +1,74 @@
+{
+  "id": "church/Q228627",
+  "qid": "Q228627",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Zuiderkerk (Enkhuizen)",
+  "titleZh": null,
+  "description": "protestant church",
+  "descriptionZh": null,
+  "extract": "The Zuiderkerk, also called Sint-Pancraskerk is a late Gothic hall church in Enkhuizen, in the Netherlands, currently used by the Protestant Church in the Netherlands.",
+  "categories": [
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2019",
+    "Bell towers in the Netherlands",
+    "CS1 Dutch-language sources (nl)",
+    "Carillons",
+    "Churches in Enkhuizen",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "History of Enkhuizen",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Enkhuizen"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Brick Gothic"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1500-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 8,
+  "articleChars": 7427,
+  "articleTitle": "Zuiderkerk (Enkhuizen)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zuiderkerk_(Enkhuizen)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Overzicht_van_de_kerk_gezien_vanaf_de_oostzijde_-_Enkhuizen_-_20420488_-_RCE.jpg/330px-Overzicht_van_de_kerk_gezien_vanaf_de_oostzijde_-_Enkhuizen_-_20420488_-_RCE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-zuiderkerk-enkhuizen-q228627",
+  "collectedAt": "2026-12-19T08:06:01.457Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-zuiderkerk-enkhuizen-q228627.html",
+  "cite": "Rare Atlas. \"Zuiderkerk (Enkhuizen).\" Entry Q228627, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/church-zuiderkerk-enkhuizen-q228627.html. Sources: Wikidata Q228627; Wikipedia, \"Zuiderkerk (Enkhuizen)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q228627",
+      "url": "https://www.wikidata.org/wiki/Q228627",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zuiderkerk (Enkhuizen)",
+      "url": "https://en.wikipedia.org/wiki/Zuiderkerk_(Enkhuizen)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

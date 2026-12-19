@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q3139940",
+  "qid": "Q3139940",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Honda MH01",
+  "titleZh": null,
+  "description": "1980s prototype aircraft",
+  "descriptionZh": null,
+  "extract": "The Honda MH01 is an experimental aircraft developed by the Japanese company Honda, in cooperation with the Raspet Flight Research Laboratory of Mississippi State University.",
+  "categories": [
+    "1980s Japanese experimental aircraft",
+    "1980s United States experimental aircraft",
+    "1980s aircraft stubs",
+    "All Wikipedia articles written in American English",
+    "All articles needing additional references",
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles needing additional references from February 2017",
+    "Articles with dead external links from March 2022",
+    "Articles with permanently dead external links",
+    "Articles with short description"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Honda Aircraft Company"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 11,
+  "articleChars": 2957,
+  "articleTitle": "Honda MH01",
+  "wikipedia": "https://en.wikipedia.org/wiki/Honda_MH01",
+  "thumbnail": null,
+  "slug": "aircraft-honda-mh01-q3139940",
+  "collectedAt": "2026-12-19T08:05:40.086Z",
+  "day": "2026-12-19",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-honda-mh01-q3139940.html",
+  "cite": "Rare Atlas. \"Honda MH01.\" Entry Q3139940, published 2026-12-19. https://feng20100326.github.io/rare-atlas/entries/aircraft-honda-mh01-q3139940.html. Sources: Wikidata Q3139940; Wikipedia, \"Honda MH01\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3139940",
+      "url": "https://www.wikidata.org/wiki/Q3139940",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Honda MH01",
+      "url": "https://en.wikipedia.org/wiki/Honda_MH01",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
