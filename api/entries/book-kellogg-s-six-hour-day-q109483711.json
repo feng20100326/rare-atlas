@@ -1,0 +1,53 @@
+{
+  "id": "book/Q109483711",
+  "qid": "Q109483711",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Kellogg's Six-Hour Day",
+  "titleZh": null,
+  "description": "1996 book",
+  "descriptionZh": null,
+  "extract": "Kellogg's Six-Hour Day is a 1996 book by Benjamin Kline Hunnicutt on the implementation and effects of a reduced work week policy at Kellogg's.",
+  "categories": [
+    "1996 English-language non-fiction books",
+    "1996 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with Internet Archive links",
+    "Articles with short description",
+    "Books by Benjamin Kline Hunnicutt",
+    "Labor stubs",
+    "Short description matches Wikidata",
+    "Social science book stubs",
+    "Temple University Press books",
+    "Use American English from November 2021"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 3136,
+  "articleTitle": "Kellogg's Six-Hour Day",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kellogg%27s_Six-Hour_Day",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/5c/Kellogg%27s_Six-Hour_Day.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-kellogg-s-six-hour-day-q109483711",
+  "collectedAt": "2026-12-20T08:05:29.418Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-kellogg-s-six-hour-day-q109483711.html",
+  "cite": "Rare Atlas. \"Kellogg's Six-Hour Day.\" Entry Q109483711, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/book-kellogg-s-six-hour-day-q109483711.html. Sources: Wikidata Q109483711; Wikipedia, \"Kellogg's Six-Hour Day\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109483711",
+      "url": "https://www.wikidata.org/wiki/Q109483711",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kellogg's Six-Hour Day",
+      "url": "https://en.wikipedia.org/wiki/Kellogg%27s_Six-Hour_Day",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

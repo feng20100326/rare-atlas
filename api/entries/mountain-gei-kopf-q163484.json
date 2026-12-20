@@ -1,0 +1,77 @@
+{
+  "id": "mountain/Q163484",
+  "qid": "Q163484",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Geißkopf",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "The Geißkopf is a mountain, 1,097.4 m above sea level (NHN), in the Bavarian Forest in Germany.",
+  "categories": [
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Mountains of Bavaria",
+    "Mountains of the Bavarian Forest",
+    "One-thousanders of Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Regen (district)",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bavaria"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1097"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "48.9238°, 13.0376°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Bavarian Forest"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 13,
+  "articleChars": 3104,
+  "articleTitle": "Geißkopf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gei%C3%9Fkopf",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Gei%C3%9Fkopfh%C3%BCtte.jpg/330px-Gei%C3%9Fkopfh%C3%BCtte.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-gei-kopf-q163484",
+  "collectedAt": "2026-12-20T08:07:25.188Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-gei-kopf-q163484.html",
+  "cite": "Rare Atlas. \"Geißkopf.\" Entry Q163484, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/mountain-gei-kopf-q163484.html. Sources: Wikidata Q163484; Wikipedia, \"Geißkopf\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q163484",
+      "url": "https://www.wikidata.org/wiki/Q163484",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Geißkopf",
+      "url": "https://en.wikipedia.org/wiki/Gei%C3%9Fkopf",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

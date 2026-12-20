@@ -1,0 +1,69 @@
+{
+  "id": "mountain/Q47467",
+  "qid": "Q47467",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Perkison",
+  "titleZh": null,
+  "description": "mountain in Aceh, Indonesia",
+  "descriptionZh": null,
+  "extract": "Perkison, also known as Mount Phokisen or Pungongesong, is a mountain located in Southeast Aceh Regency, Aceh Province, Indonesia. It has an altitude of 2,828 metres (9,278 ft) above sea level and is part of the Barisan Mountains. It is located about 30 km (19 mi) from Kutacane, the capital of Southeast Aceh, and part of its area is included in the Gunung Leuser National Park.",
+  "categories": [
+    "Articles with short description",
+    "CS1 Indonesian-language sources (id)",
+    "Coordinates on Wikidata",
+    "Mountains of Indonesia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Indonesia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Aceh"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2828"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "3.6223°, 97.8583°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 3,
+  "articleChars": 3492,
+  "articleTitle": "Perkison",
+  "wikipedia": "https://en.wikipedia.org/wiki/Perkison",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Puncak_Gunung_Perkison.jpg/330px-Puncak_Gunung_Perkison.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-perkison-q47467",
+  "collectedAt": "2026-12-20T08:07:04.365Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-perkison-q47467.html",
+  "cite": "Rare Atlas. \"Perkison.\" Entry Q47467, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/mountain-perkison-q47467.html. Sources: Wikidata Q47467; Wikipedia, \"Perkison\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q47467",
+      "url": "https://www.wikidata.org/wiki/Q47467",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Perkison",
+      "url": "https://en.wikipedia.org/wiki/Perkison",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

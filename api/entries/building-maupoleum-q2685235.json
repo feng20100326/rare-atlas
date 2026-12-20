@@ -1,0 +1,69 @@
+{
+  "id": "building/Q2685235",
+  "qid": "Q2685235",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Maupoleum",
+  "titleZh": null,
+  "description": "building in Amsterdam, Netherlands",
+  "descriptionZh": null,
+  "extract": "The Maupoleum (1971–1994) was a building on Amsterdam's Jodenbreestraat. Built in 1971, it acquired a reputation for being unattractive before being demolished in 1994.",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures completed in 1971",
+    "Buildings and structures demolished in 1994",
+    "Buildings and structures in Amsterdam",
+    "CS1 Dutch-language sources (nl)",
+    "Coordinates on Wikidata",
+    "Demolished buildings and structures in the Netherlands",
+    "Holocaust locations in the Netherlands",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Amsterdam"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Jodenbreestraat"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 22,
+  "articleChars": 9886,
+  "articleTitle": "Maupoleum",
+  "wikipedia": "https://en.wikipedia.org/wiki/Maupoleum",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Maupoleum.jpg/330px-Maupoleum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-maupoleum-q2685235",
+  "collectedAt": "2026-12-20T08:06:39.941Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-maupoleum-q2685235.html",
+  "cite": "Rare Atlas. \"Maupoleum.\" Entry Q2685235, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/building-maupoleum-q2685235.html. Sources: Wikidata Q2685235; Wikipedia, \"Maupoleum\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2685235",
+      "url": "https://www.wikidata.org/wiki/Q2685235",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Maupoleum",
+      "url": "https://en.wikipedia.org/wiki/Maupoleum",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

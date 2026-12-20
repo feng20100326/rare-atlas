@@ -1,0 +1,78 @@
+{
+  "id": "protected-area/Q29915032",
+  "qid": "Q29915032",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Manglot National Park",
+  "titleZh": null,
+  "description": "National Park",
+  "descriptionZh": null,
+  "extract": "Manglot National Park or Manglot Wildlife Park is national park established in 1990 in Khyber Pakhtunkhwa, Pakistan; the park is provide a natural sanctuary for wildlife. The area of the park is spread over on 711 hectares including hilltops and plain area near the Indus River in Nizampur, Nowshera.",
+  "categories": [
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "National parks of Pakistan",
+    "Nowshera District",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1990",
+    "Protected areas of Khyber Pakhtunkhwa",
+    "Short description matches Wikidata",
+    "Wildlife sanctuaries in Khyber Pakhtunkhwa"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Pakistan"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nowshera District"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1990-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "36.1667°, 73.3833°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "710.628"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 88,
+  "articleChars": 3361,
+  "articleTitle": "Manglot National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Manglot_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-manglot-national-park-q29915032",
+  "collectedAt": "2026-12-20T08:06:13.992Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-manglot-national-park-q29915032.html",
+  "cite": "Rare Atlas. \"Manglot National Park.\" Entry Q29915032, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/protected-area-manglot-national-park-q29915032.html. Sources: Wikidata Q29915032; Wikipedia, \"Manglot National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q29915032",
+      "url": "https://www.wikidata.org/wiki/Q29915032",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Manglot National Park",
+      "url": "https://en.wikipedia.org/wiki/Manglot_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

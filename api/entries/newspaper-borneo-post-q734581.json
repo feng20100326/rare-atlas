@@ -1,0 +1,68 @@
+{
+  "id": "newspaper/Q734581",
+  "qid": "Q734581",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Borneo Post",
+  "titleZh": "婆羅洲郵報",
+  "description": "English language newspaper in Malaysia",
+  "descriptionZh": null,
+  "extract": "The Borneo Post, established in 1978, is the largest and widely circulated English-language daily newspaper in East Malaysia and also the alternately circulated newspaper in Brunei. The newspaper is the first English newspaper in East Malaysia to use photo-composition for type-setting and printing was done in offset as against the old-fashioned letterpress.",
+  "categories": [
+    "1978 establishments in Malaysia",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "English-language newspapers published in Malaysia",
+    "Malaysian news websites",
+    "Mass media in Kuching",
+    "Newspapers established in 1978",
+    "Short description matches Wikidata",
+    "Use British English from February 2016",
+    "Use dmy dates from February 2016"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Malaysia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1978-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 500,
+  "articleChars": 12205,
+  "articleTitle": "The Borneo Post",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Borneo_Post",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e2/The_Borneo_Post.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-borneo-post-q734581",
+  "collectedAt": "2026-12-20T08:08:18.445Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-borneo-post-q734581.html",
+  "cite": "Rare Atlas. \"Borneo Post.\" Entry Q734581, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/newspaper-borneo-post-q734581.html. Sources: Wikidata Q734581; Wikipedia, \"The Borneo Post\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q734581",
+      "url": "https://www.wikidata.org/wiki/Q734581",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Borneo Post",
+      "url": "https://en.wikipedia.org/wiki/The_Borneo_Post",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

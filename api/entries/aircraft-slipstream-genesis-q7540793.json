@@ -1,0 +1,50 @@
+{
+  "id": "aircraft/Q7540793",
+  "qid": "Q7540793",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "SlipStream Genesis",
+  "titleZh": null,
+  "description": "kit aircraft",
+  "descriptionZh": null,
+  "extract": "The SlipStream Genesis is a family of American, strut-braced, high wing, pusher configuration, tricycle gear aircraft, produced in kit form, for amateur construction. Designed by Chuck Hamilton, the series were originally produced by Innovation Engineering of Davenport, Iowa and more recently by SlipStream International of Wautoma, Wisconsin.",
+  "categories": [
+    "CS1: unfit URL",
+    "Homebuilt aircraft",
+    "Light-sport aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 26,
+  "articleChars": 12698,
+  "articleTitle": "SlipStream Genesis",
+  "wikipedia": "https://en.wikipedia.org/wiki/SlipStream_Genesis",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/C-ILSE_%2821360182779%29.jpg/330px-C-ILSE_%2821360182779%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-slipstream-genesis-q7540793",
+  "collectedAt": "2026-12-20T08:05:45.532Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-slipstream-genesis-q7540793.html",
+  "cite": "Rare Atlas. \"SlipStream Genesis.\" Entry Q7540793, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/aircraft-slipstream-genesis-q7540793.html. Sources: Wikidata Q7540793; Wikipedia, \"SlipStream Genesis\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7540793",
+      "url": "https://www.wikidata.org/wiki/Q7540793",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SlipStream Genesis",
+      "url": "https://en.wikipedia.org/wiki/SlipStream_Genesis",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

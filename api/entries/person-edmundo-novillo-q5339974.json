@@ -1,0 +1,74 @@
+{
+  "id": "person/Q5339974",
+  "qid": "Q5339974",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Edmundo Novillo",
+  "titleZh": null,
+  "description": "Bolivian politician",
+  "descriptionZh": null,
+  "extract": "Edmundo Novillo Aguilar is a Bolivian lawyer, politician, and Governor of Cochabamba. His political career includes serving on the Departmental Council, as Mayor of Totora, and as a Deputy in the Bolivian Chamber of Deputies. He was Presidents of the Chamber of Deputies for four years from 2006 to 2010. He is affiliated with the Movement for Socialism (MAS-IPSP), and was the first MAS-IPSP member to serve a President of the Chamber of Deputies.",
+  "categories": [
+    "1963 births",
+    "20th-century Bolivian lawyers",
+    "21st-century Bolivian lawyers",
+    "21st-century Bolivian politicians",
+    "All stub articles",
+    "Articles with short description",
+    "Bolivian politician stubs",
+    "CS1 Spanish-language sources (es)",
+    "Defense ministers of Bolivia",
+    "Governors of departments of Bolivia",
+    "Living people",
+    "Luis Arce administration cabinet members"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1963-01-28"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Totora"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Bolivia"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 44,
+  "articleChars": 6193,
+  "articleTitle": "Edmundo Novillo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Edmundo_Novillo",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Edmundo_Novillo_speaking.JPG/330px-Edmundo_Novillo_speaking.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-edmundo-novillo-q5339974",
+  "collectedAt": "2026-12-20T08:07:40.796Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-edmundo-novillo-q5339974.html",
+  "cite": "Rare Atlas. \"Edmundo Novillo.\" Entry Q5339974, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/person-edmundo-novillo-q5339974.html. Sources: Wikidata Q5339974; Wikipedia, \"Edmundo Novillo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5339974",
+      "url": "https://www.wikidata.org/wiki/Q5339974",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Edmundo Novillo",
+      "url": "https://en.wikipedia.org/wiki/Edmundo_Novillo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

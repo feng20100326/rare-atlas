@@ -1,0 +1,51 @@
+{
+  "id": "aircraft/Q7579341",
+  "qid": "Q7579341",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Sport Copter Lightning",
+  "titleZh": null,
+  "description": "American autogyro",
+  "descriptionZh": null,
+  "extract": "The Sport Copter Lightning is an American autogyro, designed and produced by Sport Copter of Scappoose, Oregon. The aircraft is supplied as a kit for amateur construction.",
+  "categories": [
+    "1990s United States sport aircraft",
+    "Commons category link is locally defined",
+    "Homebuilt aircraft",
+    "Single-engined pusher autogyros"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 15,
+  "articleChars": 7579,
+  "articleTitle": "Sport Copter Lightning",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sport_Copter_Lightning",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sport_Copter_Vortex_M912.jpg/330px-Sport_Copter_Vortex_M912.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-sport-copter-lightning-q7579341",
+  "collectedAt": "2026-12-20T08:06:00.322Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-sport-copter-lightning-q7579341.html",
+  "cite": "Rare Atlas. \"Sport Copter Lightning.\" Entry Q7579341, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/aircraft-sport-copter-lightning-q7579341.html. Sources: Wikidata Q7579341; Wikipedia, \"Sport Copter Lightning\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7579341",
+      "url": "https://www.wikidata.org/wiki/Q7579341",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sport Copter Lightning",
+      "url": "https://en.wikipedia.org/wiki/Sport_Copter_Lightning",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

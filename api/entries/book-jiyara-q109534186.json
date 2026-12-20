@@ -1,0 +1,59 @@
+{
+  "id": "book/Q109534186",
+  "qid": "Q109534186",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Jiyara",
+  "titleZh": null,
+  "description": "2021 Nepali short stories book",
+  "descriptionZh": null,
+  "extract": "Jiyara is a 2021 Nepali short story collection by Nayan Raj Pandey. It was published on June 14, 2021, by FinePrint Publication and is the third short story collection and the tenth published book of the writer.. The book consists of 13 stories which are mostly set in Madhesh like Pandey's other two most popular works, Loo and Ulaar. The title of the book is a Hindi word meaning soul or inner heart. The book was supposed to be released during April 2020 but was delayed due to COVID-19 pandemic.",
+  "categories": [
+    "2021 short story collections",
+    "21st-century Nepalese books",
+    "All articles with dead external links",
+    "Articles containing Nepali (macrolanguage)-language text",
+    "Articles with dead external links from March 2026",
+    "Articles with short description",
+    "Books by Nayan Raj Pandey",
+    "CS1 Nepali-language sources (ne)",
+    "CS1 maint: numeric names: authors list",
+    "Nepalese short story collections",
+    "Nepali short story collections",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Nepali"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 267,
+  "articleChars": 6024,
+  "articleTitle": "Jiyara",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jiyara",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a3/Jiyara-book.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-jiyara-q109534186",
+  "collectedAt": "2026-12-20T08:05:37.025Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-jiyara-q109534186.html",
+  "cite": "Rare Atlas. \"Jiyara.\" Entry Q109534186, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/book-jiyara-q109534186.html. Sources: Wikidata Q109534186; Wikipedia, \"Jiyara\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109534186",
+      "url": "https://www.wikidata.org/wiki/Q109534186",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jiyara",
+      "url": "https://en.wikipedia.org/wiki/Jiyara",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

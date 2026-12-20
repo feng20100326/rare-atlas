@@ -1,0 +1,53 @@
+{
+  "id": "spacecraft/Q5281812",
+  "qid": "Q5281812",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Discoverer 28",
+  "titleZh": null,
+  "description": "Reconnaissance satellite",
+  "descriptionZh": null,
+  "extract": "Discoverer 28, also known as Corona 9021, was an American optical reconnaissance satellite which was lost in a launch failure in 1961. It was the seventh of ten Corona KH-2 satellites, based on the Agena-B.",
+  "categories": [
+    "All stub articles",
+    "American spacecraft stubs",
+    "Articles with short description",
+    "Satellite launch failures",
+    "Short description matches Wikidata",
+    "Spacecraft launched in 1961"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 92,
+  "articleChars": 4100,
+  "articleTitle": "Discoverer 28",
+  "wikipedia": "https://en.wikipedia.org/wiki/Discoverer_28",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/KH-2_CORONA.jpg/330px-KH-2_CORONA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-discoverer-28-q5281812",
+  "collectedAt": "2026-12-20T08:06:36.478Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-discoverer-28-q5281812.html",
+  "cite": "Rare Atlas. \"Discoverer 28.\" Entry Q5281812, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/spacecraft-discoverer-28-q5281812.html. Sources: Wikidata Q5281812; Wikipedia, \"Discoverer 28\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5281812",
+      "url": "https://www.wikidata.org/wiki/Q5281812",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Discoverer 28",
+      "url": "https://en.wikipedia.org/wiki/Discoverer_28",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

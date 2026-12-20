@@ -1,0 +1,70 @@
+{
+  "id": "church/Q390078",
+  "qid": "Q390078",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Sant Llorenç prop Bagà",
+  "titleZh": null,
+  "description": "monastery",
+  "descriptionZh": null,
+  "extract": "Sant Llorenç prop Bagà is a former Benedictine monastery in Catalonia, Spain. The Romanesque building is located near Guardiola de Berguedà in comarca Berguedà.",
+  "categories": [
+    "Articles with short description",
+    "Benedictine monasteries in Catalonia",
+    "Christian monasteries established in the 10th century",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Romanesque architecture in Catalonia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Guardiola de Berguedà"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "0901-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 49,
+  "articleChars": 2562,
+  "articleTitle": "Sant Llorenç prop Bagà",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sant_Lloren%C3%A7_prop_Bag%C3%A0",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Esgl%C3%A9sia_de_Sant_Lloren%C3%A7_prop_Bag%C3%A0_%28Guardiola_de_Bergued%C3%A0%29_-_4.jpg/330px-Esgl%C3%A9sia_de_Sant_Lloren%C3%A7_prop_Bag%C3%A0_%28Guardiola_de_Bergued%C3%A0%29_-_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-sant-llorenc-prop-baga-q390078",
+  "collectedAt": "2026-12-20T08:08:23.951Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-sant-llorenc-prop-baga-q390078.html",
+  "cite": "Rare Atlas. \"Sant Llorenç prop Bagà.\" Entry Q390078, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/church-sant-llorenc-prop-baga-q390078.html. Sources: Wikidata Q390078; Wikipedia, \"Sant Llorenç prop Bagà\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q390078",
+      "url": "https://www.wikidata.org/wiki/Q390078",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sant Llorenç prop Bagà",
+      "url": "https://en.wikipedia.org/wiki/Sant_Lloren%C3%A7_prop_Bag%C3%A0",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7537035",
+  "qid": "Q7537035",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Skunk River Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Skunk River Bridge is a Warren truss bridge that crosses Skunk River near Ames, Iowa in Story County, Iowa. It was built in 1876, and was added to the National Register of Historic Places in 1998.",
+  "categories": [
+    "1876 establishments in Iowa",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Bridges completed in 1876",
+    "Bridges in Story County, Iowa",
+    "Central Iowa Registered Historic Place stubs",
+    "Coordinates on Wikidata",
+    "Iowa bridge (structure) stubs",
+    "Iron bridges in the United States",
+    "King Bridge Company",
+    "National Register of Historic Places in Story County, Iowa"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Iowa"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.9867°, -93.5869°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 42,
+  "articleChars": 3565,
+  "articleTitle": "Skunk River Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Skunk_River_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bd/Skunk_river_bridge_-_ames_iowa.jpg/330px-Skunk_river_bridge_-_ames_iowa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-skunk-river-bridge-q7537035",
+  "collectedAt": "2026-12-20T08:06:15.907Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-skunk-river-bridge-q7537035.html",
+  "cite": "Rare Atlas. \"Skunk River Bridge.\" Entry Q7537035, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/bridge-skunk-river-bridge-q7537035.html. Sources: Wikidata Q7537035; Wikipedia, \"Skunk River Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7537035",
+      "url": "https://www.wikidata.org/wiki/Q7537035",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Skunk River Bridge",
+      "url": "https://en.wikipedia.org/wiki/Skunk_River_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

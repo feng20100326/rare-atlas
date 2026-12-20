@@ -1,0 +1,63 @@
+{
+  "id": "book/Q97686061",
+  "qid": "Q97686061",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "A Tribute for the Negro",
+  "titleZh": null,
+  "description": "19th Century defense of African culture",
+  "descriptionZh": null,
+  "extract": "A Tribute for the Negro: Being a Vindication of the Moral, Intellectual, and Religious Capabilities of the Coloured Portion of Mankind; with Particular Reference to the African Race is an 1848 work written by the Leeds-based British abolitionist Wilson Armistead, that published indictments of scientific racism, as well as slavery, and included biographies of a number of prominent campaigners including Henry Highland Garnet and Phyllis Wheatley. It was one of a number of anti-slavery books published in the 1800s by social reformers. The book was dedicated to James Pennington, Frederick Douglass, Alexander Crummell, \"as well as many other elevated noble examples of elevated humanity of the negro\". Its purpose was to argue and present evidence for the accomplishments of African Americans and act as a treatise of support. One of the didactic tools used by Armistead in the book is to draw comparisons between Britain's Roman past and its cruelties, to argue for more progressive views on abolition. The book was published by subscription with an extensive list of nearly 1000 subscribers comprising the most 'conspicuous' philanthropists of the day and including \"the Sovereign of the most enlightened country of the world\", which it has been suggested refers to Queen Victoria.",
+  "categories": [
+    "1848 in England",
+    "1848 non-fiction books",
+    "Abolitionism in the United Kingdom",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "CS1 maint: DOI inactive as of November 2026",
+    "Race-related controversies in literature",
+    "Short description is different from Wikidata",
+    "Use British English from March 2023",
+    "Use dmy dates from March 2023",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Wilson Armistead"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1848-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 18,
+  "articleChars": 12008,
+  "articleTitle": "A Tribute for the Negro",
+  "wikipedia": "https://en.wikipedia.org/wiki/A_Tribute_for_the_Negro",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_Tribute_for_the_Negro_-_frontispiece.jpg/330px-A_Tribute_for_the_Negro_-_frontispiece.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-a-tribute-for-the-negro-q97686061",
+  "collectedAt": "2026-12-20T08:05:35.234Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-a-tribute-for-the-negro-q97686061.html",
+  "cite": "Rare Atlas. \"A Tribute for the Negro.\" Entry Q97686061, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/book-a-tribute-for-the-negro-q97686061.html. Sources: Wikidata Q97686061; Wikipedia, \"A Tribute for the Negro\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q97686061",
+      "url": "https://www.wikidata.org/wiki/Q97686061",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "A Tribute for the Negro",
+      "url": "https://en.wikipedia.org/wiki/A_Tribute_for_the_Negro",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

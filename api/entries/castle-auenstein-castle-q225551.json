@@ -1,0 +1,68 @@
+{
+  "id": "castle/Q225551",
+  "qid": "Q225551",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Auenstein Castle",
+  "titleZh": null,
+  "description": "castle in Auenstein in the canton of Aargau, Switzerland",
+  "descriptionZh": null,
+  "extract": "Auenstein Castle is a castle in the municipality of Auenstein in the Swiss canton of Aargau.",
+  "categories": [
+    "13th-century architecture in Switzerland",
+    "Articles containing German-language text",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Castles in Aargau",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "HDS not on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Auenstein"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1307-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 27,
+  "articleChars": 3709,
+  "articleTitle": "Auenstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Auenstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Auenstein_Schloss.jpg/330px-Auenstein_Schloss.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-auenstein-castle-q225551",
+  "collectedAt": "2026-12-20T08:07:49.504Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-auenstein-castle-q225551.html",
+  "cite": "Rare Atlas. \"Auenstein Castle.\" Entry Q225551, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/castle-auenstein-castle-q225551.html. Sources: Wikidata Q225551; Wikipedia, \"Auenstein Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q225551",
+      "url": "https://www.wikidata.org/wiki/Q225551",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Auenstein Castle",
+      "url": "https://en.wikipedia.org/wiki/Auenstein_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

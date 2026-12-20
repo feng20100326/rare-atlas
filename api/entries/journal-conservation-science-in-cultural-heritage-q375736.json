@@ -1,0 +1,72 @@
+{
+  "id": "journal/Q375736",
+  "qid": "Q375736",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Conservation Science in Cultural Heritage",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "Conservation Science in Cultural Heritage is a peer-reviewed open access academic journal. It is published by the Department of Cultural Heritage of the Alma Mater Studiorum, University of Bologna. Its scope is both historical and technical, covering conservation science for cultural heritage. Articles are in English and Italian, with summaries in English, French, German, Italian, Russian, Spanish, and Armenian.",
+  "categories": [
+    "Academic journals established in 2001",
+    "Annual journals",
+    "Annual journals (infobox)",
+    "Articles with short description",
+    "Conservation and restoration of cultural heritage",
+    "Creative Commons-licensed journals",
+    "Multilingual journals",
+    "Open access journals (infobox)",
+    "Short description is different from Wikidata",
+    "University of Bologna"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "University of Bologna"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Italian"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1973-9494"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Italy"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 20,
+  "articleChars": 3791,
+  "articleTitle": "Conservation Science in Cultural Heritage",
+  "wikipedia": "https://en.wikipedia.org/wiki/Conservation_Science_in_Cultural_Heritage",
+  "thumbnail": null,
+  "slug": "journal-conservation-science-in-cultural-heritage-q375736",
+  "collectedAt": "2026-12-20T08:05:44.025Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-conservation-science-in-cultural-heritage-q375736.html",
+  "cite": "Rare Atlas. \"Conservation Science in Cultural Heritage.\" Entry Q375736, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/journal-conservation-science-in-cultural-heritage-q375736.html. Sources: Wikidata Q375736; Wikipedia, \"Conservation Science in Cultural Heritage\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q375736",
+      "url": "https://www.wikidata.org/wiki/Q375736",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Conservation Science in Cultural Heritage",
+      "url": "https://en.wikipedia.org/wiki/Conservation_Science_in_Cultural_Heritage",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

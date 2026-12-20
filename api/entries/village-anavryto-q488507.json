@@ -1,0 +1,72 @@
+{
+  "id": "village/Q488507",
+  "qid": "Q488507",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Anavryto",
+  "titleZh": null,
+  "description": "village in Arcadia, Greece",
+  "descriptionZh": null,
+  "extract": "Anavryto is a mountain village and a community in the municipal unit Falaisia, Arcadia, Greece. The community consists of the villages Anavryto and Kato Anavryto, 1 km south of Anavryto. Both villages are on the southwestern slope of mount Tsemperou. Anavryto is 3 km southeast of Anemodouri, 3 km northeast of Voutsaras and 11 km southeast of Megalopoli. The village has a school and a church named Agia Marina. Anavryto suffered damage from the 2007 Greek forest fires.",
+  "categories": [
+    "Articles containing Greek-language text",
+    "Articles with short description",
+    "CS1 Greek-language sources (el)",
+    "Coordinates on Wikidata",
+    "Falaisia",
+    "Megalopolis, Greece",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Arcadia, Peloponnese",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Greece"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Commune of Anavryto"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "21"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "37.3403°, 22.2350°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 73,
+  "articleChars": 2043,
+  "articleTitle": "Anavryto",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anavryto",
+  "thumbnail": null,
+  "slug": "village-anavryto-q488507",
+  "collectedAt": "2026-12-20T08:07:37.500Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-anavryto-q488507.html",
+  "cite": "Rare Atlas. \"Anavryto.\" Entry Q488507, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/village-anavryto-q488507.html. Sources: Wikidata Q488507; Wikipedia, \"Anavryto\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q488507",
+      "url": "https://www.wikidata.org/wiki/Q488507",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Anavryto",
+      "url": "https://en.wikipedia.org/wiki/Anavryto",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

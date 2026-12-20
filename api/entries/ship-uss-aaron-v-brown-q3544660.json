@@ -1,0 +1,58 @@
+{
+  "id": "ship/Q3544660",
+  "qid": "Q3544660",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS Aaron V. Brown",
+  "titleZh": null,
+  "description": "1861 Revenue cutter in the Union Navy",
+  "descriptionZh": null,
+  "extract": "USS Aaron V. Brown was a revenue schooner in the service of the Union Navy during the American Civil War. She was named for United States Postmaster General Aaron V. Brown, the only cutter to bear the name.",
+  "categories": [
+    "1857 ships",
+    "American Civil War patrol boats of the United States",
+    "Articles with short description",
+    "Cutters of the United States Navy",
+    "Gunboats of the United States Navy",
+    "Ship infoboxes without an image",
+    "Ships of the Union navy",
+    "Ships of the United States Revenue Cutter Service",
+    "Short description is different from Wikidata",
+    "Wikipedia articles incorporating text from the Dictionary of American Naval Fighting Ships",
+    "Wisconsin in the American Civil War"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 8,
+  "articleChars": 6212,
+  "articleTitle": "USS Aaron V. Brown",
+  "wikipedia": "https://en.wikipedia.org/wiki/USS_Aaron_V._Brown",
+  "thumbnail": null,
+  "slug": "ship-uss-aaron-v-brown-q3544660",
+  "collectedAt": "2026-12-20T08:06:09.028Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-aaron-v-brown-q3544660.html",
+  "cite": "Rare Atlas. \"USS Aaron V. Brown.\" Entry Q3544660, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/ship-uss-aaron-v-brown-q3544660.html. Sources: Wikidata Q3544660; Wikipedia, \"USS Aaron V. Brown\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3544660",
+      "url": "https://www.wikidata.org/wiki/Q3544660",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "USS Aaron V. Brown",
+      "url": "https://en.wikipedia.org/wiki/USS_Aaron_V._Brown",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "film/Q3997",
+  "qid": "Q3997",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Nalai Manithan",
+  "titleZh": null,
+  "description": "1989 Tamil film directed by Velu Prabhakaran",
+  "descriptionZh": null,
+  "extract": "Naalai Manithan is a 1989 Indian Tamil-language science fiction action horror film directed by Velu Prabhakaran. The film stars Prabhu, Ajay Rathnam, Amala and Jaishankar. It is a remake of the American film Silent Rage (1982). The film was remade in Kannada as Manava 2022 (1997). A sequel named Adhisaya Manithan was released a year later.",
+  "categories": [
+    "1980s action horror films",
+    "1980s serial killer films",
+    "1989 Indian films",
+    "1989 Tamil-language films",
+    "1989 directorial debut films",
+    "1989 films",
+    "1989 science fiction action films",
+    "1989 science fiction horror films",
+    "All Wikipedia articles written in Indian English",
+    "Articles with short description",
+    "CS1 Tamil-language sources (ta)",
+    "CS1 maint: deprecated archival service"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Velu Prabhakaran"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1989-01-14"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Amala Akkineni"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 30,
+  "articleChars": 11123,
+  "articleTitle": "Naalai Manithan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Naalai_Manithan",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9e/Naalai_Manithan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-nalai-manithan-q3997",
+  "collectedAt": "2026-12-20T08:06:58.019Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-nalai-manithan-q3997.html",
+  "cite": "Rare Atlas. \"Nalai Manithan.\" Entry Q3997, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/film-nalai-manithan-q3997.html. Sources: Wikidata Q3997; Wikipedia, \"Naalai Manithan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3997",
+      "url": "https://www.wikidata.org/wiki/Q3997",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Naalai Manithan",
+      "url": "https://en.wikipedia.org/wiki/Naalai_Manithan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

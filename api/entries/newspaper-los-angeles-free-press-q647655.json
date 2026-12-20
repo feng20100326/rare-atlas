@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q647655",
+  "qid": "Q647655",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Los Angeles Free Press",
+  "titleZh": "洛杉磯自由新聞",
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "The Los Angeles Free Press, also called the \"Freep\", is often cited as the first, and certainly was the largest, of the underground newspapers of the 1960s. The Freep was founded in 1964 by Art Kunkin, who served as its publisher until 1971 and continued on as its editor-in-chief through June 1973. The paper closed in 1978. It was unsuccessfully revived a number of times afterward.",
+  "categories": [
+    "1964 establishments in California",
+    "1978 disestablishments in California",
+    "All Wikipedia articles written in American English",
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "Alternative weekly newspapers published in the United States",
+    "Articles with dead external links from December 2022",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2008",
+    "Articles with unsourced statements from December 2022",
+    "Articles with unsourced statements from January 2023",
+    "Articles with unsourced statements from June 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1964-05-23"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 194,
+  "articleChars": 36943,
+  "articleTitle": "Los Angeles Free Press",
+  "wikipedia": "https://en.wikipedia.org/wiki/Los_Angeles_Free_Press",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/93/LA-Free-Press-logo.jpg/330px-LA-Free-Press-logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-los-angeles-free-press-q647655",
+  "collectedAt": "2026-12-20T08:06:05.364Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-los-angeles-free-press-q647655.html",
+  "cite": "Rare Atlas. \"Los Angeles Free Press.\" Entry Q647655, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/newspaper-los-angeles-free-press-q647655.html. Sources: Wikidata Q647655; Wikipedia, \"Los Angeles Free Press\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q647655",
+      "url": "https://www.wikidata.org/wiki/Q647655",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Los Angeles Free Press",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles_Free_Press",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

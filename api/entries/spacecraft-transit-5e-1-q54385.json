@@ -1,0 +1,56 @@
+{
+  "id": "spacecraft/Q54385",
+  "qid": "Q54385",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Transit 5E-1",
+  "titleZh": null,
+  "description": "artificial satellite of the United States Department of Defense",
+  "descriptionZh": null,
+  "extract": "Transit 5E-1, International Designator 1963-038C, is an artificial satellite of the United States Department of Defense and launched on September 28, 1963, aboard a Thor rocket from the Vandenberg Air Force Base.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "American spacecraft stubs",
+    "Articles with short description",
+    "Satellites orbiting Earth",
+    "Short description matches Wikidata",
+    "Spacecraft launched in 1963",
+    "Use American English from March 2014",
+    "Use mdy dates from March 2014"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 45,
+  "articleChars": 3260,
+  "articleTitle": "Transit 5E-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Transit_5E-1",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Apl6338c.jpg/330px-Apl6338c.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-transit-5e-1-q54385",
+  "collectedAt": "2026-12-20T08:06:51.537Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-transit-5e-1-q54385.html",
+  "cite": "Rare Atlas. \"Transit 5E-1.\" Entry Q54385, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/spacecraft-transit-5e-1-q54385.html. Sources: Wikidata Q54385; Wikipedia, \"Transit 5E-1\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q54385",
+      "url": "https://www.wikidata.org/wiki/Q54385",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Transit 5E-1",
+      "url": "https://en.wikipedia.org/wiki/Transit_5E-1",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

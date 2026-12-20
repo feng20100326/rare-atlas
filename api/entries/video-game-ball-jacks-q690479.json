@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q690479",
+  "qid": "Q690479",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Ball Jacks",
+  "titleZh": null,
+  "description": "1993 video game",
+  "descriptionZh": null,
+  "extract": "Ball Jacks  is a 1993 action video game developed and published by Namco for the Mega Drive in Japan and Europe.",
+  "categories": [
+    "1993 video games",
+    "Action games",
+    "All articles with unsourced statements",
+    "Articles containing Japanese-language text",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Articles with unsourced statements from December 2024",
+    "CS1 Japanese-language sources (ja)",
+    "CS1 uses Japanese-language script (ja)",
+    "Multiplayer and single-player video games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Namco"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1993-04-23"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Q10676"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "science fiction video game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 3537,
+  "articleTitle": "Ball Jacks",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ball_Jacks",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/31/BallJacksBoxShotGenesis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-ball-jacks-q690479",
+  "collectedAt": "2026-12-20T08:08:00.868Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-ball-jacks-q690479.html",
+  "cite": "Rare Atlas. \"Ball Jacks.\" Entry Q690479, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/video-game-ball-jacks-q690479.html. Sources: Wikidata Q690479; Wikipedia, \"Ball Jacks\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q690479",
+      "url": "https://www.wikidata.org/wiki/Q690479",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ball Jacks",
+      "url": "https://en.wikipedia.org/wiki/Ball_Jacks",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

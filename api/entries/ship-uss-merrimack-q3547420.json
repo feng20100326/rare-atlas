@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q3547420",
+  "qid": "Q3547420",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS Merrimack",
+  "titleZh": null,
+  "description": "American Navy ship",
+  "descriptionZh": null,
+  "extract": "USS Merrimack was a ship launched by an Association of Newburyport Shipwrights and presented to the Navy in 1798. She was the first ship of the Navy to be named for the Merrimack River. She saw action in the Quasi-War.",
+  "categories": [
+    "1798 ships",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2025",
+    "CS1: long volume value",
+    "Coordinates on Wikidata",
+    "Maritime incidents in 1801",
+    "Pages using gadget WikiMiniAtlas",
+    "Quasi-War ships of the United States",
+    "Ship infoboxes without an image",
+    "Ships built in Newburyport, Massachusetts",
+    "Shipwrecks of the Massachusetts coast"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1798-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 34,
+  "articleChars": 8642,
+  "articleTitle": "USS Merrimack (1798)",
+  "wikipedia": "https://en.wikipedia.org/wiki/USS_Merrimack_(1798)",
+  "thumbnail": null,
+  "slug": "ship-uss-merrimack-q3547420",
+  "collectedAt": "2026-12-20T08:05:53.569Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-merrimack-q3547420.html",
+  "cite": "Rare Atlas. \"USS Merrimack.\" Entry Q3547420, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/ship-uss-merrimack-q3547420.html. Sources: Wikidata Q3547420; Wikipedia, \"USS Merrimack (1798)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3547420",
+      "url": "https://www.wikidata.org/wiki/Q3547420",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "USS Merrimack (1798)",
+      "url": "https://en.wikipedia.org/wiki/USS_Merrimack_(1798)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

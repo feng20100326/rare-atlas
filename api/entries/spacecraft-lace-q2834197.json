@@ -1,0 +1,64 @@
+{
+  "id": "spacecraft/Q2834197",
+  "qid": "Q2834197",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "LACE",
+  "titleZh": null,
+  "description": "artificial satellite",
+  "descriptionZh": null,
+  "extract": "The Low-Power Atmospheric Compensation Experiment (LACE), also referred to as LOSAT-L and USA-51, was a military satellite developed by the Naval Research Laboratory for the United States' Strategic Defense Initiative in the late 1980s and early 1990s, otherwise referred to as the \"Star Wars\" program.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Cold War",
+    "Commons category link is on Wikidata",
+    "Short description is different from Wikidata",
+    "Source attribution",
+    "Spacecraft launched in 1990",
+    "Spacecraft which reentered in 2000",
+    "Strategic Defense Initiative",
+    "USA satellites",
+    "Use American English from June 2024",
+    "Use mdy dates from June 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "military satellite"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "United States Naval Research Laboratory"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 34,
+  "articleChars": 36553,
+  "articleTitle": "LACE (satellite)",
+  "wikipedia": "https://en.wikipedia.org/wiki/LACE_(satellite)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/SDIO_LACE_Spacecraft.jpg/330px-SDIO_LACE_Spacecraft.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-lace-q2834197",
+  "collectedAt": "2026-12-20T08:07:10.895Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-lace-q2834197.html",
+  "cite": "Rare Atlas. \"LACE.\" Entry Q2834197, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/spacecraft-lace-q2834197.html. Sources: Wikidata Q2834197; Wikipedia, \"LACE (satellite)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2834197",
+      "url": "https://www.wikidata.org/wiki/Q2834197",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "LACE (satellite)",
+      "url": "https://en.wikipedia.org/wiki/LACE_(satellite)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

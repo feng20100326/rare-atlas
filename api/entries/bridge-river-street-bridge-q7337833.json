@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7337833",
+  "qid": "Q7337833",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "River Street Bridge",
+  "titleZh": null,
+  "description": "bridge in Iowa, United States of America",
+  "descriptionZh": null,
+  "extract": "The River Street Bridge over the Iowa River at Iowa Falls, Iowa is an open spandrel bridge built during 1922–1924. It was built by the Weldon Brothers at cost of $16,900, including removal of the previous bridge on the site. It is the fourth bridge constructed on the site, a \"pivotal\" location in Iowa Falls' development. It has a long span, 140 feet (43 m), and is built with three side-by-side arched ribs supporting concrete pillars.",
+  "categories": [
+    "1924 establishments in Iowa",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Arch bridges in Iowa",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1924",
+    "Bridges in Hardin County, Iowa",
+    "Central Iowa Registered Historic Place stubs",
+    "Coordinates on Wikidata",
+    "Iowa Falls, Iowa",
+    "Iowa River"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Iowa"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "42.5177°, -93.2683°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 45,
+  "articleChars": 2482,
+  "articleTitle": "River Street Bridge (Iowa Falls, Iowa)",
+  "wikipedia": "https://en.wikipedia.org/wiki/River_Street_Bridge_(Iowa_Falls,_Iowa)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/River_street_bridge.jpg/330px-River_street_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-river-street-bridge-q7337833",
+  "collectedAt": "2026-12-20T08:07:57.064Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-river-street-bridge-q7337833.html",
+  "cite": "Rare Atlas. \"River Street Bridge.\" Entry Q7337833, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/bridge-river-street-bridge-q7337833.html. Sources: Wikidata Q7337833; Wikipedia, \"River Street Bridge (Iowa Falls, Iowa)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7337833",
+      "url": "https://www.wikidata.org/wiki/Q7337833",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "River Street Bridge (Iowa Falls, Iowa)",
+      "url": "https://en.wikipedia.org/wiki/River_Street_Bridge_(Iowa_Falls,_Iowa)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

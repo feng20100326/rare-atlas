@@ -1,0 +1,70 @@
+{
+  "id": "painting/Q3618171",
+  "qid": "Q3618171",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Annunciation",
+  "titleZh": null,
+  "description": "painting by Ambrogio Lorenzetti",
+  "descriptionZh": null,
+  "extract": "The Annunciation is a painting by the Italian late medieval painter Ambrogio Lorenzetti, signed and dated 1344, now housed in the Pinacoteca Nazionale of Siena. It was painted for the Ufficio della Gabella of the commune of Siena, as specified by two-line signature at the bottom. It was originally located in the Consistory Hall of the Palazzo Pubblico.",
+  "categories": [
+    "1344 paintings",
+    "Articles with short description",
+    "Gothic paintings",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Ambrogio Lorenzetti",
+    "Paintings in the Pinacoteca Nazionale (Siena)",
+    "Paintings of the Annunciation",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Ambrogio Lorenzetti"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1344-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "woman"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Pinacoteca Nazionale, Siena"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 2,
+  "articleChars": 3045,
+  "articleTitle": "Annunciation (Lorenzetti)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Annunciation_(Lorenzetti)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ambrogio_Lorenzetti_Annunciation.jpg/330px-Ambrogio_Lorenzetti_Annunciation.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-annunciation-q3618171",
+  "collectedAt": "2026-12-20T08:07:20.745Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-annunciation-q3618171.html",
+  "cite": "Rare Atlas. \"Annunciation.\" Entry Q3618171, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/painting-annunciation-q3618171.html. Sources: Wikidata Q3618171; Wikipedia, \"Annunciation (Lorenzetti)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3618171",
+      "url": "https://www.wikidata.org/wiki/Q3618171",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Annunciation (Lorenzetti)",
+      "url": "https://en.wikipedia.org/wiki/Annunciation_(Lorenzetti)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

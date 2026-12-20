@@ -1,0 +1,69 @@
+{
+  "id": "person/Q135270641",
+  "qid": "Q135270641",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Mario Vasquez",
+  "titleZh": null,
+  "description": "American public administrator who became the 16th City Manager of Kansas City, Missouri, in May 2025",
+  "descriptionZh": null,
+  "extract": "Mario Vasquez is an American public administrator who became the 16th City Manager of Kansas City, Missouri, in May 2025. His appointment by the City Council, on the recommendation of Mayor Quinton Lucas, made him the first Latino to permanently hold this position. His career in Kansas City's government spans three decades of extensive experience, having previously served as Assistant City Manager and Director of City Planning and Development. As City Manager, he oversees a $2.5-billion-dollar budget, a workforce of nearly 5,000 employees, and major city initiatives including public safety, economic development, and preparations for the 2026 FIFA World Cup.",
+  "categories": [
+    "Articles with short description",
+    "Bolivian emigrants to the United States",
+    "City managers of Kansas City, Missouri",
+    "Living people",
+    "Naturalized citizens of the United States",
+    "Official website not in Wikidata",
+    "Pages with non-numeric formatnum arguments",
+    "Short description is different from Wikidata",
+    "University of Missouri–Kansas City alumni",
+    "University of Wisconsin–Eau Claire alumni",
+    "University of Wisconsin–Madison alumni",
+    "Year of birth missing (living people)"
+  ],
+  "facts": [
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Bolivia"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "urban planner"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 16,
+  "articleChars": 13621,
+  "articleTitle": "Mario Vasquez",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mario_Vasquez",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mario_Vasquez_06-02-2025.jpg/330px-Mario_Vasquez_06-02-2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-mario-vasquez-q135270641",
+  "collectedAt": "2026-12-20T08:05:22.308Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-mario-vasquez-q135270641.html",
+  "cite": "Rare Atlas. \"Mario Vasquez.\" Entry Q135270641, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/person-mario-vasquez-q135270641.html. Sources: Wikidata Q135270641; Wikipedia, \"Mario Vasquez\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q135270641",
+      "url": "https://www.wikidata.org/wiki/Q135270641",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mario Vasquez",
+      "url": "https://en.wikipedia.org/wiki/Mario_Vasquez",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

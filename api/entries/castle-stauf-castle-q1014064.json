@@ -1,0 +1,68 @@
+{
+  "id": "castle/Q1014064",
+  "qid": "Q1014064",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Stauf Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Stauf Castle is a ruined spur castle near the village of Stauf in the borough of Eisenberg in the county of Donnersbergkreis in the German state of Rhineland-Palatinate.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in the Palatinate Forest",
+    "CS1 German-language sources (de)",
+    "Castles in Rhineland-Palatinate",
+    "Coordinates on Wikidata",
+    "Donnersbergkreis",
+    "Heritage sites in Rhineland-Palatinate",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Stauf"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1000-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 12,
+  "articleChars": 7386,
+  "articleTitle": "Stauf Castle (Palatinate)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stauf_Castle_(Palatinate)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Burg_Stauf.JPG/330px-Burg_Stauf.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-stauf-castle-q1014064",
+  "collectedAt": "2026-12-20T08:08:04.275Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-stauf-castle-q1014064.html",
+  "cite": "Rare Atlas. \"Stauf Castle.\" Entry Q1014064, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/castle-stauf-castle-q1014064.html. Sources: Wikidata Q1014064; Wikipedia, \"Stauf Castle (Palatinate)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014064",
+      "url": "https://www.wikidata.org/wiki/Q1014064",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Stauf Castle (Palatinate)",
+      "url": "https://en.wikipedia.org/wiki/Stauf_Castle_(Palatinate)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

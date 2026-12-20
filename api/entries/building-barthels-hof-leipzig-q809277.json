@@ -1,0 +1,63 @@
+{
+  "id": "building/Q809277",
+  "qid": "Q809277",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Barthels Hof, Leipzig",
+  "titleZh": null,
+  "description": "building in Leipzig, Germany",
+  "descriptionZh": null,
+  "extract": "Barthels Hof is a former trade court building complex in Leipzig in Germany, located in the borough Mitte, locality Zentrum. It is the last “through courtyard” that was preserved almost in its original condition. That means, the carts drove in, the goods were unloaded, and the carts drove out - without turning around. The horses were stabled in the suburbs. Later, from 1893 on, only samples of the goods were shown in the trade fairs and made to order. The Barthels Hof stretches from the market square to Kleine Fleischergasse and is now one of the city's most important sights. Today, it is used for a restaurant and some small shops.",
+  "categories": [
+    "Articles with short description",
+    "Baroque architecture in Leipzig",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Houses completed in 1750",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Tourist attractions in Leipzig",
+    "Zentrum"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Leipzig"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 8,
+  "articleChars": 7980,
+  "articleTitle": "Barthels Hof",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barthels_Hof",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Barthels_Hof_Leipzig_2009.jpg/330px-Barthels_Hof_Leipzig_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-barthels-hof-leipzig-q809277",
+  "collectedAt": "2026-12-20T08:07:16.693Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-barthels-hof-leipzig-q809277.html",
+  "cite": "Rare Atlas. \"Barthels Hof, Leipzig.\" Entry Q809277, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/building-barthels-hof-leipzig-q809277.html. Sources: Wikidata Q809277; Wikipedia, \"Barthels Hof\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q809277",
+      "url": "https://www.wikidata.org/wiki/Q809277",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barthels Hof",
+      "url": "https://en.wikipedia.org/wiki/Barthels_Hof",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

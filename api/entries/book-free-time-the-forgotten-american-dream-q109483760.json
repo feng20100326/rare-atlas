@@ -1,0 +1,53 @@
+{
+  "id": "book/Q109483760",
+  "qid": "Q109483760",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Free Time: The Forgotten American Dream",
+  "titleZh": null,
+  "description": "2013 book",
+  "descriptionZh": null,
+  "extract": "Free Time: The Forgotten American Dream is a 2013 book by Benjamin Kline Hunnicutt on the connection between the American Dream and American leisure time.",
+  "categories": [
+    "2013 English-language non-fiction books",
+    "2013 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Books by Benjamin Kline Hunnicutt",
+    "Labor stubs",
+    "Short description matches Wikidata",
+    "Social science book stubs",
+    "Temple University Press books",
+    "Use American English from November 2021",
+    "Use mdy dates from November 2021"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 2057,
+  "articleTitle": "Free Time: The Forgotten American Dream",
+  "wikipedia": "https://en.wikipedia.org/wiki/Free_Time:_The_Forgotten_American_Dream",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c6/Free_Time.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-free-time-the-forgotten-american-dream-q109483760",
+  "collectedAt": "2026-12-20T08:05:30.981Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-free-time-the-forgotten-american-dream-q109483760.html",
+  "cite": "Rare Atlas. \"Free Time: The Forgotten American Dream.\" Entry Q109483760, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/book-free-time-the-forgotten-american-dream-q109483760.html. Sources: Wikidata Q109483760; Wikipedia, \"Free Time: The Forgotten American Dream\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109483760",
+      "url": "https://www.wikidata.org/wiki/Q109483760",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Free Time: The Forgotten American Dream",
+      "url": "https://en.wikipedia.org/wiki/Free_Time:_The_Forgotten_American_Dream",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

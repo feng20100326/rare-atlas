@@ -1,0 +1,60 @@
+{
+  "id": "ship/Q3492327",
+  "qid": "Q3492327",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Southern Pride",
+  "titleZh": "南方骄傲",
+  "description": "whaling ship",
+  "descriptionZh": null,
+  "extract": "Southern Pride was a steam-powered whaler built by the Smiths Dock Company of Middlesbrough, North Yorkshire, England, in 1936. She was the initial design inspiration for the Flower-class corvettes used to escort convoys in the North Atlantic in World War II. The final design for the Flower class was significantly modified from that of Southern Pride factoring in things like ease of construction.",
+  "categories": [
+    "1936 ships",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Ships built on the River Tees",
+    "Short description is different from Wikidata",
+    "Use British English from January 2017",
+    "Use dmy dates from January 2017",
+    "Whaling ships"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Smiths Dock Company"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 31,
+  "articleChars": 4548,
+  "articleTitle": "Southern Pride",
+  "wikipedia": "https://en.wikipedia.org/wiki/Southern_Pride",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3d/Southern_Pride%2C_after_RN_conversion.jpg/330px-Southern_Pride%2C_after_RN_conversion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-southern-pride-q3492327",
+  "collectedAt": "2026-12-20T08:05:55.072Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-southern-pride-q3492327.html",
+  "cite": "Rare Atlas. \"Southern Pride.\" Entry Q3492327, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/ship-southern-pride-q3492327.html. Sources: Wikidata Q3492327; Wikipedia, \"Southern Pride\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3492327",
+      "url": "https://www.wikidata.org/wiki/Q3492327",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Southern Pride",
+      "url": "https://en.wikipedia.org/wiki/Southern_Pride",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

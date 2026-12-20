@@ -1,0 +1,78 @@
+{
+  "id": "mountain/Q164722",
+  "qid": "Q164722",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Haferberg",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "The Haferberg is a hill, 580.4 m above sea level (NN), in the Kaufungen Forest in Hesse and Lower Saxony in Germany.",
+  "categories": [
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Göttingen (district)",
+    "Hills of Hesse",
+    "Hills of Lower Saxony",
+    "Kassel (district)",
+    "No local image but image on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hesse"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "580.4"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.3213°, 9.7353°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Kaufungen Forest"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 11,
+  "articleChars": 2928,
+  "articleTitle": "Haferberg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Haferberg",
+  "thumbnail": null,
+  "slug": "mountain-haferberg-q164722",
+  "collectedAt": "2026-12-20T08:07:06.726Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-haferberg-q164722.html",
+  "cite": "Rare Atlas. \"Haferberg.\" Entry Q164722, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/mountain-haferberg-q164722.html. Sources: Wikidata Q164722; Wikipedia, \"Haferberg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q164722",
+      "url": "https://www.wikidata.org/wiki/Q164722",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Haferberg",
+      "url": "https://en.wikipedia.org/wiki/Haferberg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

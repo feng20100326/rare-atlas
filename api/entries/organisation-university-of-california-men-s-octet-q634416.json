@@ -1,0 +1,53 @@
+{
+  "id": "organisation/Q634416",
+  "qid": "Q634416",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "University of California Men's Octet",
+  "titleZh": null,
+  "description": "male acappella group at the University of California, Berkeley",
+  "descriptionZh": null,
+  "extract": "The UC Men's Octet, sometimes termed the Cal Men’s Octet or the UC Berkeley Men’s Octet, is an eight-member male a cappella group at the University of California, Berkeley. Founded in 1948 as a member of the UC Choral Ensembles, the group's broad repertoire features several genres of music including barbershop, doo-wop, pop and alternative, and a healthy dose of Berkeley fight songs. The Octet has recorded over a dozen albums and is one of only four multiple-time champions of the International Championship of Collegiate A Cappella (ICCA)—the other three being USC's SoCal VoCals, Berklee's Pitch Slapped, and Belmont’s Pitchmen—having won the competition in both 1998 and 2000.",
+  "categories": [
+    "Articles with short description",
+    "Collegiate a cappella groups",
+    "Musical groups established in 1948",
+    "Short description is different from Wikidata",
+    "University musical groups in the United States",
+    "University of California, Berkeley"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1948-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 138,
+  "articleChars": 7260,
+  "articleTitle": "University of California Men's Octet",
+  "wikipedia": "https://en.wikipedia.org/wiki/University_of_California_Men%27s_Octet",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/UC_Men%27s_Octet_at_Cal_Day_2009.JPG/330px-UC_Men%27s_Octet_at_Cal_Day_2009.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-university-of-california-men-s-octet-q634416",
+  "collectedAt": "2026-12-20T08:06:50.003Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-university-of-california-men-s-octet-q634416.html",
+  "cite": "Rare Atlas. \"University of California Men's Octet.\" Entry Q634416, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/organisation-university-of-california-men-s-octet-q634416.html. Sources: Wikidata Q634416; Wikipedia, \"University of California Men's Octet\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q634416",
+      "url": "https://www.wikidata.org/wiki/Q634416",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "University of California Men's Octet",
+      "url": "https://en.wikipedia.org/wiki/University_of_California_Men%27s_Octet",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

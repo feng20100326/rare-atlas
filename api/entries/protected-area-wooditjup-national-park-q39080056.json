@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q39080056",
+  "qid": "Q39080056",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Wooditjup National Park",
+  "titleZh": null,
+  "description": "national park in Western Australia",
+  "descriptionZh": null,
+  "extract": "Wooditjup National Park, formerly Bramley National Park, is a national park in the South West region of Western Australia, 269 km (167 mi) south of Perth. It is located adjacent to the town of Margaret River in the Shire of Augusta-Margaret River. It is located in the Jarrah Forest and Warren bioregions.",
+  "categories": [
+    "2004 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "Jarrah Forest",
+    "National parks of Western Australia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 2004",
+    "Short description matches Wikidata",
+    "South West (Western Australia)"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Western Australia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2004-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-33.9300°, 115.1100°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "38.9165551757812"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 118,
+  "articleChars": 4711,
+  "articleTitle": "Wooditjup National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wooditjup_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-wooditjup-national-park-q39080056",
+  "collectedAt": "2026-12-20T08:06:10.735Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-wooditjup-national-park-q39080056.html",
+  "cite": "Rare Atlas. \"Wooditjup National Park.\" Entry Q39080056, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/protected-area-wooditjup-national-park-q39080056.html. Sources: Wikidata Q39080056; Wikipedia, \"Wooditjup National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q39080056",
+      "url": "https://www.wikidata.org/wiki/Q39080056",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wooditjup National Park",
+      "url": "https://en.wikipedia.org/wiki/Wooditjup_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

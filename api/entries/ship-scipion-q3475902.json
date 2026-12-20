@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q3475902",
+  "qid": "Q3475902",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Scipion",
+  "titleZh": null,
+  "description": "French warship (1779)",
+  "descriptionZh": null,
+  "extract": "Scipion was a 74-gun Scipion-class ship of the line of the French Navy. She was completed in 1779. Accounts cited that she was one of the three new naval vessels - along with Hercule (1798) and Pluton (1778) - built by the French that was so top-heavy, they nearly capsized. To correct Scipion's problem, a stowage was altered and a ballast replaced a part of the water supply. These remedies, however, failed so the French had to shorten the mast to make the ship seaworthy.",
+  "categories": [
+    "1778 ships",
+    "All articles needing coordinates",
+    "All stub articles",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Caribbean Sea articles missing geocoordinate data",
+    "French military history stubs",
+    "History of the Royal Navy",
+    "Maritime incidents in 1782",
+    "Scipion-class ships of the line",
+    "Ships built in Rochefort, Charente-Maritime"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 21,
+  "articleChars": 4877,
+  "articleTitle": "French ship Scipion (1778)",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_ship_Scipion_(1778)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Le-pluton--74guns-Frederec_Roux-Album_de_Willaumez.jpg/330px-Le-pluton--74guns-Frederec_Roux-Album_de_Willaumez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-scipion-q3475902",
+  "collectedAt": "2026-12-20T08:06:02.346Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-scipion-q3475902.html",
+  "cite": "Rare Atlas. \"Scipion.\" Entry Q3475902, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/ship-scipion-q3475902.html. Sources: Wikidata Q3475902; Wikipedia, \"French ship Scipion (1778)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3475902",
+      "url": "https://www.wikidata.org/wiki/Q3475902",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French ship Scipion (1778)",
+      "url": "https://en.wikipedia.org/wiki/French_ship_Scipion_(1778)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

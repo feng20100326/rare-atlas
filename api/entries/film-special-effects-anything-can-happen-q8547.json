@@ -1,0 +1,69 @@
+{
+  "id": "film/Q8547",
+  "qid": "Q8547",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Special Effects: Anything Can Happen",
+  "titleZh": null,
+  "description": "1996 American documentary film by Ben Burtt",
+  "descriptionZh": null,
+  "extract": "Special Effects: Anything Can Happen is an American documentary film directed by Academy Award-winning sound designer Ben Burtt and narrated by John Lithgow. It was released to IMAX theaters in 1996. A making of documentary for the King Kong segment entitled Behind the Scenes with King Kong in Special Effects was released on VHS to promote the film.",
+  "categories": [
+    "1996 American films",
+    "1996 English-language films",
+    "1996 films",
+    "All Wikipedia articles written in American English",
+    "All articles needing additional references",
+    "American IMAX films",
+    "American short documentary films",
+    "Articles needing additional references from June 2026",
+    "Articles with short description",
+    "CS1 maint: url-status",
+    "Documentary films about the film industry",
+    "English-language short documentary films"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Ben Burtt"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1996-01-01"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "40"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 34,
+  "articleChars": 3778,
+  "articleTitle": "Special Effects: Anything Can Happen",
+  "wikipedia": "https://en.wikipedia.org/wiki/Special_Effects:_Anything_Can_Happen",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/75/Specialeffectsimaxfilm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-special-effects-anything-can-happen-q8547",
+  "collectedAt": "2026-12-20T08:06:56.278Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-special-effects-anything-can-happen-q8547.html",
+  "cite": "Rare Atlas. \"Special Effects: Anything Can Happen.\" Entry Q8547, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/film-special-effects-anything-can-happen-q8547.html. Sources: Wikidata Q8547; Wikipedia, \"Special Effects: Anything Can Happen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q8547",
+      "url": "https://www.wikidata.org/wiki/Q8547",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Special Effects: Anything Can Happen",
+      "url": "https://en.wikipedia.org/wiki/Special_Effects:_Anything_Can_Happen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

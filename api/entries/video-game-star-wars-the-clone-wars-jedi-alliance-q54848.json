@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q54848",
+  "qid": "Q54848",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Star Wars: The Clone Wars – Jedi Alliance",
+  "titleZh": null,
+  "description": "2008 video game",
+  "descriptionZh": null,
+  "extract": "Star Wars: The Clone Wars – Jedi Alliance is an action-adventure game developed and published by LucasArts. It was released for the Nintendo DS on November 11, 2008. It is set in the science fiction universe of Star Wars and is a tie-in to the Clone Wars TV series. A companion game for the Wii, Star Wars: The Clone Wars – Lightsaber Duels, was released on the same day.",
+  "categories": [
+    "2008 video games",
+    "Activision games",
+    "All Wikipedia articles written in American English",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Nintendo DS-only games",
+    "Nintendo DS games",
+    "Short description matches Wikidata",
+    "Single-player video games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Lucasfilm Games"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2008-11-11"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Nintendo DS"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "action-adventure game"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 216,
+  "articleChars": 16133,
+  "articleTitle": "Star Wars: The Clone Wars – Jedi Alliance",
+  "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Jedi_Alliance",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f9/Star_Wars-_The_Clone_Wars_-_Jedi_Alliance_DS_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-star-wars-the-clone-wars-jedi-alliance-q54848",
+  "collectedAt": "2026-12-20T08:08:05.812Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-the-clone-wars-jedi-alliance-q54848.html",
+  "cite": "Rare Atlas. \"Star Wars: The Clone Wars – Jedi Alliance.\" Entry Q54848, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-the-clone-wars-jedi-alliance-q54848.html. Sources: Wikidata Q54848; Wikipedia, \"Star Wars: The Clone Wars – Jedi Alliance\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q54848",
+      "url": "https://www.wikidata.org/wiki/Q54848",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Star Wars: The Clone Wars – Jedi Alliance",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Jedi_Alliance",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

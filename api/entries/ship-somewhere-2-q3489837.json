@@ -1,0 +1,69 @@
+{
+  "id": "ship/Q3489837",
+  "qid": "Q3489837",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Somewhere 2",
+  "titleZh": null,
+  "description": "IMOCA 60 (1998, Finot-Conq)",
+  "descriptionZh": null,
+  "extract": "The IMOCA 60 class yacht Somewhere 2 was designed by Finot-Conq and launched in July 1998 after being made by JMV in Cherbourg in France.",
+  "categories": [
+    "1990s sailing yachts",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from January 2022",
+    "Articles with short description",
+    "IMOCA 60 yachts",
+    "Sailboat type designs by Groupe Finot",
+    "Sailboat types built in France",
+    "Sailing yachts designed by Finot-Conq",
+    "Ship type stubs",
+    "Short description is different from Wikidata",
+    "Vendée Globe yachts"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "yacht"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1998-07-01"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "JMV Industries"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 42,
+  "articleChars": 2396,
+  "articleTitle": "IMOCA 60 Somewhere 2",
+  "wikipedia": "https://en.wikipedia.org/wiki/IMOCA_60_Somewhere_2",
+  "thumbnail": null,
+  "slug": "ship-somewhere-2-q3489837",
+  "collectedAt": "2026-12-20T08:05:51.679Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-somewhere-2-q3489837.html",
+  "cite": "Rare Atlas. \"Somewhere 2.\" Entry Q3489837, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/ship-somewhere-2-q3489837.html. Sources: Wikidata Q3489837; Wikipedia, \"IMOCA 60 Somewhere 2\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3489837",
+      "url": "https://www.wikidata.org/wiki/Q3489837",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "IMOCA 60 Somewhere 2",
+      "url": "https://en.wikipedia.org/wiki/IMOCA_60_Somewhere_2",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

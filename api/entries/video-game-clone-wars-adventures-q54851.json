@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q54851",
+  "qid": "Q54851",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Clone Wars Adventures",
+  "titleZh": null,
+  "description": "2010 video game",
+  "descriptionZh": null,
+  "extract": "Clone Wars Adventures was an online virtual world based on the animated television series Star Wars: The Clone Wars. Players could create and customize in-world avatars and participate in a variety of Clone Wars-themed mini-games and activities, earning Republic credits to purchase new weapons, outfits, ships, and furniture. Clone Wars Adventures was free to download and play, but only those with a paid membership got access to a majority of the game's features. Additionally, many outfits and premium items could only be purchased with Station Cash, a form of in game currency that players needed to purchase with real money instead of in-game credits. This massively multiplayer online game follows a similar business model to Free Realms. However, unlike Free Realms, the game was released at retail, though the game is free-to-play.",
+  "categories": [
+    "2010 video games",
+    "All Wikipedia articles written in American English",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Daybreak Game Company games",
+    "Digital collectible card games",
+    "Free-to-play video games",
+    "Inactive massively multiplayer online games",
+    "MacOS games",
+    "Massively multiplayer online role-playing games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Daybreak Game Company"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2010-09-15"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Microsoft Windows"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "adventure video game"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 257,
+  "articleChars": 27066,
+  "articleTitle": "Clone Wars Adventures",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clone_Wars_Adventures",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a8/Clone_Wars_Adventures.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-clone-wars-adventures-q54851",
+  "collectedAt": "2026-12-20T08:08:14.930Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-clone-wars-adventures-q54851.html",
+  "cite": "Rare Atlas. \"Clone Wars Adventures.\" Entry Q54851, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/video-game-clone-wars-adventures-q54851.html. Sources: Wikidata Q54851; Wikipedia, \"Clone Wars Adventures\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q54851",
+      "url": "https://www.wikidata.org/wiki/Q54851",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Clone Wars Adventures",
+      "url": "https://en.wikipedia.org/wiki/Clone_Wars_Adventures",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

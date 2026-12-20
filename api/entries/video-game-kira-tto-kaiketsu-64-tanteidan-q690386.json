@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q690386",
+  "qid": "Q690386",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Kira tto Kaiketsu! 64 Tanteidan",
+  "titleZh": null,
+  "description": "1998 video game",
+  "descriptionZh": null,
+  "extract": "Kiratto Kaiketsu! 64 Tanteidan  is a party game for the Nintendo 64. It was released in Japan on October 23, 1998.",
+  "categories": [
+    "1998 video games",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles containing Japanese-language text",
+    "Articles needing additional references from April 2023",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "CS1 Japanese-language sources (ja)",
+    "Detective video games",
+    "Digital board games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Pandora Box"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1998-10-23"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Nintendo 64"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "party video game"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 9,
+  "articleChars": 2584,
+  "articleTitle": "Kiratto Kaiketsu! 64 Tanteidan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kiratto_Kaiketsu!_64_Tanteidan",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/54/Kira_tto_Kaiketsu%21_64_Tanteidan_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-kira-tto-kaiketsu-64-tanteidan-q690386",
+  "collectedAt": "2026-12-20T08:07:58.996Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-kira-tto-kaiketsu-64-tanteidan-q690386.html",
+  "cite": "Rare Atlas. \"Kira tto Kaiketsu! 64 Tanteidan.\" Entry Q690386, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/video-game-kira-tto-kaiketsu-64-tanteidan-q690386.html. Sources: Wikidata Q690386; Wikipedia, \"Kiratto Kaiketsu! 64 Tanteidan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q690386",
+      "url": "https://www.wikidata.org/wiki/Q690386",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kiratto Kaiketsu! 64 Tanteidan",
+      "url": "https://en.wikipedia.org/wiki/Kiratto_Kaiketsu!_64_Tanteidan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

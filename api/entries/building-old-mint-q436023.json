@@ -1,0 +1,62 @@
+{
+  "id": "building/Q436023",
+  "qid": "Q436023",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Old Mint",
+  "titleZh": null,
+  "description": "protected timber-framed house in Stolberg, Germany",
+  "descriptionZh": null,
+  "extract": "The Old Mint is a protected timber-framed house in the town of Stolberg in the German state of Saxony-Anhalt. The building houses the Old Mint Museum. It is located at No. 19, Niedergasse.",
+  "categories": [
+    "1535 establishments in the Holy Roman Empire",
+    "Articles containing German-language text",
+    "Buildings and structures completed in 1535",
+    "Buildings and structures in Mansfeld-Südharz",
+    "Coordinates on Wikidata",
+    "Heritage sites in Saxony-Anhalt",
+    "Houses in Germany",
+    "Museums in Saxony-Anhalt",
+    "Pages using gadget WikiMiniAtlas",
+    "Timber framed buildings in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Südharz"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 4008,
+  "articleTitle": "Old Mint, Stolberg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Old_Mint,_Stolberg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Alte_M%C3%BCnze_Stolberg.JPG/330px-Alte_M%C3%BCnze_Stolberg.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-old-mint-q436023",
+  "collectedAt": "2026-12-20T08:06:41.439Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-old-mint-q436023.html",
+  "cite": "Rare Atlas. \"Old Mint.\" Entry Q436023, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/building-old-mint-q436023.html. Sources: Wikidata Q436023; Wikipedia, \"Old Mint, Stolberg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q436023",
+      "url": "https://www.wikidata.org/wiki/Q436023",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Old Mint, Stolberg",
+      "url": "https://en.wikipedia.org/wiki/Old_Mint,_Stolberg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

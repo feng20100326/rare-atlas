@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q1014045",
+  "qid": "Q1014045",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château Vicomtal Saint-Pierre de Fenouillet",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Château Vicomtal Saint-Pierre de Fenouillet is a ruined 11th century castle in the commune of Fenouillet in the Pyrénées-Orientales département of France. Livret De Famille Mairie De Toulon",
+  "categories": [
+    "All articles lacking in-text citations",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles lacking in-text citations from September 2015",
+    "Articles with short description",
+    "Articles with unsourced statements from September 2015",
+    "Castles in Pyrénées-Orientales",
+    "Coordinates on Wikidata",
+    "Occitania (administrative region) castle stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Fenouillet"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 2537,
+  "articleTitle": "Château Vicomtal Saint-Pierre de Fenouillet",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Vicomtal_Saint-Pierre_de_Fenouillet",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Burgruine_St._Pierre.jpg/330px-Burgruine_St._Pierre.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-vicomtal-saint-pierre-de-fenouillet-q1014045",
+  "collectedAt": "2026-12-20T08:08:13.158Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-vicomtal-saint-pierre-de-fenouillet-q1014045.html",
+  "cite": "Rare Atlas. \"Château Vicomtal Saint-Pierre de Fenouillet.\" Entry Q1014045, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-vicomtal-saint-pierre-de-fenouillet-q1014045.html. Sources: Wikidata Q1014045; Wikipedia, \"Château Vicomtal Saint-Pierre de Fenouillet\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014045",
+      "url": "https://www.wikidata.org/wiki/Q1014045",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château Vicomtal Saint-Pierre de Fenouillet",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Vicomtal_Saint-Pierre_de_Fenouillet",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

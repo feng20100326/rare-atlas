@@ -1,0 +1,55 @@
+{
+  "id": "spacecraft/Q2028724",
+  "qid": "Q2028724",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Soyuz-V",
+  "titleZh": null,
+  "description": "proposed Soviet spacecraft",
+  "descriptionZh": null,
+  "extract": "Soyuz-V or Soyuz 11K, sometimes known in the west as Soyuz-C, was a proposed Soviet spacecraft, which was designed for use as a fuel tanker. It would have been used to refuel other spacecraft, particularly the Soyuz 9K orbital tug. It was part of the Soyuz A-B-V complex for human circumlunar spaceflight.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "Crewed spacecraft",
+    "Short description matches Wikidata",
+    "Soviet lunar program",
+    "Soviet spacecraft stubs",
+    "Soyuz programme"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 42,
+  "articleChars": 3026,
+  "articleTitle": "Soyuz-V",
+  "wikipedia": "https://en.wikipedia.org/wiki/Soyuz-V",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Soyuz-A-B-C_circumlunar_complex_drawing.png/330px-Soyuz-A-B-C_circumlunar_complex_drawing.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-soyuz-v-q2028724",
+  "collectedAt": "2026-12-20T08:07:22.313Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-v-q2028724.html",
+  "cite": "Rare Atlas. \"Soyuz-V.\" Entry Q2028724, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-v-q2028724.html. Sources: Wikidata Q2028724; Wikipedia, \"Soyuz-V\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2028724",
+      "url": "https://www.wikidata.org/wiki/Q2028724",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Soyuz-V",
+      "url": "https://en.wikipedia.org/wiki/Soyuz-V",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

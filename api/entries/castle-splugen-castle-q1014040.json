@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q1014040",
+  "qid": "Q1014040",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Splügen Castle",
+  "titleZh": null,
+  "description": "Swiss castle ruins",
+  "descriptionZh": null,
+  "extract": "The ruins of the former Splügen Castle lie east of the village of Splügen in the Rheinwald forest in the Swiss canton of Graubünden. It is the only castle in the valley.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Castles in the Grisons",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Cultural property of regional significance in Switzerland",
+    "Grisons",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Rheinwald"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 76,
+  "articleChars": 5795,
+  "articleTitle": "Splügen Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spl%C3%BCgen_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Spl%C3%BCgen_von_NW.jpg/330px-Spl%C3%BCgen_von_NW.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-splugen-castle-q1014040",
+  "collectedAt": "2026-12-20T08:08:09.683Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-splugen-castle-q1014040.html",
+  "cite": "Rare Atlas. \"Splügen Castle.\" Entry Q1014040, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/castle-splugen-castle-q1014040.html. Sources: Wikidata Q1014040; Wikipedia, \"Splügen Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014040",
+      "url": "https://www.wikidata.org/wiki/Q1014040",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Splügen Castle",
+      "url": "https://en.wikipedia.org/wiki/Spl%C3%BCgen_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

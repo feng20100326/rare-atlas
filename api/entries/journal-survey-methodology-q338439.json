@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q338439",
+  "qid": "Q338439",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Survey Methodology",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": "英语期刊",
+  "extract": "Survey Methodology is a peer-reviewed open access scientific journal that publishes papers related to the development and application of survey techniques. It is published by Statistics Canada, the national statistical office of Canada, in English and French.",
+  "categories": [
+    "Academic journals established in 1975",
+    "Academic journals published by governments",
+    "All stub articles",
+    "Articles with short description",
+    "Biannual journals",
+    "Biannual journals (infobox)",
+    "English-language journals",
+    "French-language journals",
+    "Government publications of Canada",
+    "Multilingual journals",
+    "Official website different in Wikidata and Wikipedia",
+    "Open-access journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Statistics Canada"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1492-0921"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Canada"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 84,
+  "articleChars": 2518,
+  "articleTitle": "Survey Methodology",
+  "wikipedia": "https://en.wikipedia.org/wiki/Survey_Methodology",
+  "thumbnail": null,
+  "slug": "journal-survey-methodology-q338439",
+  "collectedAt": "2026-12-20T08:05:27.456Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-survey-methodology-q338439.html",
+  "cite": "Rare Atlas. \"Survey Methodology.\" Entry Q338439, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/journal-survey-methodology-q338439.html. Sources: Wikidata Q338439; Wikipedia, \"Survey Methodology\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q338439",
+      "url": "https://www.wikidata.org/wiki/Q338439",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Survey Methodology",
+      "url": "https://en.wikipedia.org/wiki/Survey_Methodology",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

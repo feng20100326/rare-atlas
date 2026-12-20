@@ -1,0 +1,71 @@
+{
+  "id": "newspaper/Q300766",
+  "qid": "Q300766",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Aachener Zeitung",
+  "titleZh": null,
+  "description": "German newspaper",
+  "descriptionZh": null,
+  "extract": "Aachener Zeitung is a daily newspaper published in Aachen, Germany. It is printed, alongside the daily Aachener Nachrichten (AN), by Mediahuis in the Rhenish format.",
+  "categories": [
+    "1946 establishments in Germany",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Daily newspapers published in Germany",
+    "German-language newspapers",
+    "Newspapers established in 1946",
+    "Pages with German IPA",
+    "Short description is different from Wikidata",
+    "Use dmy dates from November 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1946-02-22"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Medienhaus Aachen"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 174,
+  "articleChars": 6848,
+  "articleTitle": "Aachener Zeitung",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aachener_Zeitung",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Aachen_-_Hauptgeb%C3%A4ude_Nachrichtenverlag.jpg/330px-Aachen_-_Hauptgeb%C3%A4ude_Nachrichtenverlag.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-aachener-zeitung-q300766",
+  "collectedAt": "2026-12-20T08:05:56.660Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-aachener-zeitung-q300766.html",
+  "cite": "Rare Atlas. \"Aachener Zeitung.\" Entry Q300766, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/newspaper-aachener-zeitung-q300766.html. Sources: Wikidata Q300766; Wikipedia, \"Aachener Zeitung\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q300766",
+      "url": "https://www.wikidata.org/wiki/Q300766",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aachener Zeitung",
+      "url": "https://en.wikipedia.org/wiki/Aachener_Zeitung",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

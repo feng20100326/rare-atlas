@@ -1,0 +1,69 @@
+{
+  "id": "church/Q289907",
+  "qid": "Q289907",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Vangsvik Chapel",
+  "titleZh": null,
+  "description": "church in Tranøy, Norway",
+  "descriptionZh": null,
+  "extract": "Vangsvik Chapel is a parish church of the Church of Norway in Senja Municipality in the village of Vangsvik, Troms county, Norway. It is one of the churches for the Tranøy parish which is part of the Senja prosti (deanery) in the Diocese of Nord-Hålogaland. The concrete church was built in a fan-shaped design in 1975 using plans drawn up by the architect Alf Apalseth. The church seats about 150 people.",
+  "categories": [
+    "1975 establishments in Norway",
+    "20th-century Church of Norway church buildings",
+    "All stub articles",
+    "Articles containing Norwegian-language text",
+    "Articles with short description",
+    "CS1 Norwegian-language sources (no)",
+    "Churches completed in 1975",
+    "Churches in Troms",
+    "Concrete churches in Norway",
+    "Coordinates on Wikidata",
+    "Fan-shaped churches in Norway",
+    "Norwegian Lutheran church stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Norway"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Senja Municipality"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1975-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 45,
+  "articleChars": 2394,
+  "articleTitle": "Vangsvik Chapel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vangsvik_Chapel",
+  "thumbnail": null,
+  "slug": "church-vangsvik-chapel-q289907",
+  "collectedAt": "2026-12-20T08:07:43.083Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-vangsvik-chapel-q289907.html",
+  "cite": "Rare Atlas. \"Vangsvik Chapel.\" Entry Q289907, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/church-vangsvik-chapel-q289907.html. Sources: Wikidata Q289907; Wikipedia, \"Vangsvik Chapel\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q289907",
+      "url": "https://www.wikidata.org/wiki/Q289907",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Vangsvik Chapel",
+      "url": "https://en.wikipedia.org/wiki/Vangsvik_Chapel",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

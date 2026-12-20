@@ -401,6 +401,54 @@
    "title": "CODEFF",
    "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-codeff-q1155349.html",
    "description": "Chilean enviromental organization"
+  },
+  {
+   "qid": "Q926770",
+   "title": "Sealed Knot",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-sealed-knot-q926770.html",
+   "description": "English royalist organization in 1650s"
+  },
+  {
+   "qid": "Q932834",
+   "title": "European Movement Belgium",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-european-movement-belgium-q932834.html",
+   "description": "the Belgian branch of the International European Movement"
+  },
+  {
+   "qid": "Q634416",
+   "title": "University of California Men's Octet",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-university-of-california-men-s-octet-q634416.html",
+   "description": "male acappella group at the University of California, Berkeley"
+  },
+  {
+   "qid": "Q927082",
+   "title": "De Fryske Mole",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-de-fryske-mole-q927082.html",
+   "description": "organisation in the Netherlands active with built heritage preservation"
+  },
+  {
+   "qid": "Q635285",
+   "title": "Aedes Galerie für Architektur und Raum",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-aedes-galerie-fur-architektur-und-raum-q635285.html",
+   "description": "Private architecture gallery in Berlin"
+  },
+  {
+   "qid": "Q636847",
+   "title": "Institute of Archaeology, Chinese Academy of Social Sciences",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-institute-of-archaeology-chinese-academy-of-social-sciences-q636847.html",
+   "description": "facility in Beijing, China"
+  },
+  {
+   "qid": "Q931896",
+   "title": "Institut des Amériques",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-institut-des-ameriques-q931896.html",
+   "description": "organization"
+  },
+  {
+   "qid": "Q925909",
+   "title": "International Federation for Family Development",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-international-federation-for-family-development-q925909.html",
+   "description": "organization"
   }
  ],
  "newspaper": [
@@ -901,6 +949,30 @@
    "title": "De Pers",
    "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-de-pers-q696756.html",
    "description": "newspaper"
+  },
+  {
+   "qid": "Q300766",
+   "title": "Aachener Zeitung",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-aachener-zeitung-q300766.html",
+   "description": "German newspaper"
+  },
+  {
+   "qid": "Q647655",
+   "title": "Los Angeles Free Press",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-los-angeles-free-press-q647655.html",
+   "description": "newspaper"
+  },
+  {
+   "qid": "Q2366190",
+   "title": "Sunday Star-Times",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-sunday-star-times-q2366190.html",
+   "description": "New Zealand newspaper"
+  },
+  {
+   "qid": "Q734581",
+   "title": "Borneo Post",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-borneo-post-q734581.html",
+   "description": "English language newspaper in Malaysia"
   }
  ],
  "spacecraft": [
@@ -1323,6 +1395,48 @@
    "title": "Exoplanetary Circumstellar Environments and Disk Explorer",
    "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-exoplanetary-circumstellar-environments-and-disk-explorer-q4037852.html",
    "description": "planned space telescope"
+  },
+  {
+   "qid": "Q5281812",
+   "title": "Discoverer 28",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-discoverer-28-q5281812.html",
+   "description": "Reconnaissance satellite"
+  },
+  {
+   "qid": "Q54385",
+   "title": "Transit 5E-1",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-transit-5e-1-q54385.html",
+   "description": "artificial satellite of the United States Department of Defense"
+  },
+  {
+   "qid": "Q2029187",
+   "title": "Soyuz-A",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-a-q2029187.html",
+   "description": "Soviet spacecraft design"
+  },
+  {
+   "qid": "Q4473627",
+   "title": "CRAF (Cancelled)",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-craf-cancelled-q4473627.html",
+   "description": "Comet Rendezvous Asteroid Flyby. Cancelled NASA mission plan"
+  },
+  {
+   "qid": "Q2834197",
+   "title": "LACE",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-lace-q2834197.html",
+   "description": "artificial satellite"
+  },
+  {
+   "qid": "Q2028724",
+   "title": "Soyuz-V",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-v-q2028724.html",
+   "description": "proposed Soviet spacecraft"
+  },
+  {
+   "qid": "Q6514453",
+   "title": "Project Orbiter",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-project-orbiter-q6514453.html",
+   "description": "Early US plan to put a satelite in orbit"
   }
  ],
  "ship": [
@@ -1805,6 +1919,48 @@
    "title": "Dundee",
    "url": "https://feng20100326.github.io/rare-atlas/entries/ship-dundee-q5314799.html",
    "description": "ship wrecked in 1808 off the coast of Australia"
+  },
+  {
+   "qid": "Q3489837",
+   "title": "Somewhere 2",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/ship-somewhere-2-q3489837.html",
+   "description": "IMOCA 60 (1998, Finot-Conq)"
+  },
+  {
+   "qid": "Q3547420",
+   "title": "USS Merrimack",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-merrimack-q3547420.html",
+   "description": "American Navy ship"
+  },
+  {
+   "qid": "Q3492327",
+   "title": "Southern Pride",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/ship-southern-pride-q3492327.html",
+   "description": "whaling ship"
+  },
+  {
+   "qid": "Q3471488",
+   "title": "USS San Jacinto",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-san-jacinto-q3471488.html",
+   "description": "Screw frigate in the US Navy famous for her role in the Trent Affair of 1861"
+  },
+  {
+   "qid": "Q3475902",
+   "title": "Scipion",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/ship-scipion-q3475902.html",
+   "description": "French warship (1779)"
+  },
+  {
+   "qid": "Q3544660",
+   "title": "USS Aaron V. Brown",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-aaron-v-brown-q3544660.html",
+   "description": "1861 Revenue cutter in the Union Navy"
+  },
+  {
+   "qid": "Q3510518",
+   "title": "French ship Séduisant",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-ship-seduisant-q3510518.html",
+   "description": "ship of the line of the French Navy"
   }
  ],
  "bridge": [
@@ -2269,6 +2425,54 @@
    "title": "16th Avenue Bailey Bridge",
    "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-16th-avenue-bailey-bridge-q4552118.html",
    "description": "bridge in Canada"
+  },
+  {
+   "qid": "Q7545268",
+   "title": "Smith Point Bridge",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-smith-point-bridge-q7545268.html",
+   "description": "bridge in United States of America"
+  },
+  {
+   "qid": "Q7537035",
+   "title": "Skunk River Bridge",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-skunk-river-bridge-q7537035.html",
+   "description": "bridge in United States of America"
+  },
+  {
+   "qid": "Q7572057",
+   "title": "Sozh Floating Bridge",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-sozh-floating-bridge-q7572057.html",
+   "description": "floating bridge over the Sozh River in Korma, Belarus"
+  },
+  {
+   "qid": "Q7361603",
+   "title": "Roman Bridge of Talamanca de Jarama",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-roman-bridge-of-talamanca-de-jarama-q7361603.html",
+   "description": "cultural property in Talamanca de Jarama, Spain"
+  },
+  {
+   "qid": "Q7576296",
+   "title": "Spengler Bridge",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-spengler-bridge-q7576296.html",
+   "description": "bridge in United States of America"
+  },
+  {
+   "qid": "Q7272072",
+   "title": "Quinapoxet River Bridge",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-quinapoxet-river-bridge-q7272072.html",
+   "description": "bridge in United States of America"
+  },
+  {
+   "qid": "Q7338426",
+   "title": "Riverside Avenue Bridge",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-riverside-avenue-bridge-q7338426.html",
+   "description": "bridge in United States of America"
+  },
+  {
+   "qid": "Q7337833",
+   "title": "River Street Bridge",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-river-street-bridge-q7337833.html",
+   "description": "bridge in Iowa, United States of America"
   }
  ],
  "instrument": [
@@ -2729,6 +2933,24 @@
    "title": "Arzos",
    "url": "https://feng20100326.github.io/rare-atlas/entries/village-arzos-q31283.html",
    "description": "village in East Macedonia and Thrace and Trigono, Greece"
+  },
+  {
+   "qid": "Q3981",
+   "title": "Rothienorman",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/village-rothienorman-q3981.html",
+   "description": "village in Aberdeenshire, Scotland, UK"
+  },
+  {
+   "qid": "Q488507",
+   "title": "Anavryto",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/village-anavryto-q488507.html",
+   "description": "village in Arcadia, Greece"
+  },
+  {
+   "qid": "Q597094",
+   "title": "Skewjack",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/village-skewjack-q597094.html",
+   "description": "village in Cornwall, England, UK"
   }
  ],
  "person": [
@@ -3001,6 +3223,24 @@
    "title": "Endicott Peabody",
    "url": "https://feng20100326.github.io/rare-atlas/entries/person-endicott-peabody-q5376132.html",
    "description": "Episcopal priest, headmaster (1857-1944)"
+  },
+  {
+   "qid": "Q135270641",
+   "title": "Mario Vasquez",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/person-mario-vasquez-q135270641.html",
+   "description": "American public administrator who became the 16th City Manager of Kansas City, Missouri, in May 2025"
+  },
+  {
+   "qid": "Q5984638",
+   "title": "Ibrahim Kuta",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/person-ibrahim-kuta-q5984638.html",
+   "description": "Nigerian politician"
+  },
+  {
+   "qid": "Q5339974",
+   "title": "Edmundo Novillo",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/person-edmundo-novillo-q5339974.html",
+   "description": "Bolivian politician"
   }
  ],
  "book": [
@@ -3483,6 +3723,54 @@
    "title": "The Overspent American",
    "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-overspent-american-q108916483.html",
    "description": "1998 book"
+  },
+  {
+   "qid": "Q109483532",
+   "title": "Both/And",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/book-both-and-q109483532.html",
+   "description": "2021 memoir by Huma Abedin"
+  },
+  {
+   "qid": "Q109483711",
+   "title": "Kellogg's Six-Hour Day",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/book-kellogg-s-six-hour-day-q109483711.html",
+   "description": "1996 book"
+  },
+  {
+   "qid": "Q109483760",
+   "title": "Free Time: The Forgotten American Dream",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/book-free-time-the-forgotten-american-dream-q109483760.html",
+   "description": "2013 book"
+  },
+  {
+   "qid": "Q109483736",
+   "title": "Work Without End",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/book-work-without-end-q109483736.html",
+   "description": "1988 book"
+  },
+  {
+   "qid": "Q97686061",
+   "title": "A Tribute for the Negro",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/book-a-tribute-for-the-negro-q97686061.html",
+   "description": "19th Century defense of African culture"
+  },
+  {
+   "qid": "Q109534186",
+   "title": "Jiyara",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/book-jiyara-q109534186.html",
+   "description": "2021 Nepali short stories book"
+  },
+  {
+   "qid": "Q109875613",
+   "title": "The Pooh Perplex",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-pooh-perplex-q109875613.html",
+   "description": "1963 book"
+  },
+  {
+   "qid": "Q97273706",
+   "title": "Cantate!",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/book-cantate-q97273706.html",
+   "description": "German Catholic hymnal"
   }
  ],
  "species": [
@@ -4027,6 +4315,48 @@
    "title": "Storkow Castle",
    "url": "https://feng20100326.github.io/rare-atlas/entries/castle-storkow-castle-q672970.html",
    "description": "castle"
+  },
+  {
+   "qid": "Q225551",
+   "title": "Auenstein Castle",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/castle-auenstein-castle-q225551.html",
+   "description": "castle in Auenstein in the canton of Aargau, Switzerland"
+  },
+  {
+   "qid": "Q175411",
+   "title": "Herblingen Castle",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/castle-herblingen-castle-q175411.html",
+   "description": "castle in Stetten in the canton of Schaffhausen,Switzerland"
+  },
+  {
+   "qid": "Q1014064",
+   "title": "Stauf Castle",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/castle-stauf-castle-q1014064.html",
+   "description": "castle"
+  },
+  {
+   "qid": "Q1014040",
+   "title": "Splügen Castle",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/castle-splugen-castle-q1014040.html",
+   "description": "Swiss castle ruins"
+  },
+  {
+   "qid": "Q1014024",
+   "title": "Spangenberg Castle",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/castle-spangenberg-castle-q1014024.html",
+   "description": "rock castle ruin in Germany"
+  },
+  {
+   "qid": "Q1014045",
+   "title": "Château Vicomtal Saint-Pierre de Fenouillet",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-vicomtal-saint-pierre-de-fenouillet-q1014045.html",
+   "description": "castle"
+  },
+  {
+   "qid": "Q32725",
+   "title": "Innes Chonnel Castle",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/castle-innes-chonnel-castle-q32725.html",
+   "description": "ruined castle on an island on Loch Awe near Dalavich, Scotland"
   }
  ],
  "aircraft": [
@@ -4521,6 +4851,54 @@
    "title": "CAB Minicab",
    "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-cab-minicab-q3095363.html",
    "description": "light aircraft type (prod. 1949–1955)"
+  },
+  {
+   "qid": "Q7573898",
+   "title": "Spartan DFS Trike",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-spartan-dfs-trike-q7573898.html",
+   "description": "American ultralight airplane"
+  },
+  {
+   "qid": "Q7600616",
+   "title": "Star Aviation LoneStar Sport Helicopter",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-star-aviation-lonestar-sport-helicopter-q7600616.html",
+   "description": "American helicopter"
+  },
+  {
+   "qid": "Q7540793",
+   "title": "SlipStream Genesis",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-slipstream-genesis-q7540793.html",
+   "description": "kit aircraft"
+  },
+  {
+   "qid": "Q7558487",
+   "title": "Solo Wings Windlass",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-solo-wings-windlass-q7558487.html",
+   "description": "South African ultralight trike aircraft"
+  },
+  {
+   "qid": "Q7600716",
+   "title": "Star Flight Starfire",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-star-flight-starfire-q7600716.html",
+   "description": "type of aircraft"
+  },
+  {
+   "qid": "Q7579341",
+   "title": "Sport Copter Lightning",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-sport-copter-lightning-q7579341.html",
+   "description": "American autogyro"
+  },
+  {
+   "qid": "Q7563678",
+   "title": "Sorrell Guppy",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-sorrell-guppy-q7563678.html",
+   "description": "American homebuilt aircraft"
+  },
+  {
+   "qid": "Q7558488",
+   "title": "Solo Wings Aquilla",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-solo-wings-aquilla-q7558488.html",
+   "description": "South African ultralight trike aircraft"
   }
  ],
  "journal": [
@@ -4721,6 +5099,18 @@
    "title": "Zeitschrift fuer die Neutestamentliche Wissenschaft",
    "url": "https://feng20100326.github.io/rare-atlas/entries/journal-zeitschrift-fuer-die-neutestamentliche-wissenschaft-q186801.html",
    "description": "academic journal"
+  },
+  {
+   "qid": "Q338439",
+   "title": "Survey Methodology",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/journal-survey-methodology-q338439.html",
+   "description": "journal"
+  },
+  {
+   "qid": "Q375736",
+   "title": "Conservation Science in Cultural Heritage",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/journal-conservation-science-in-cultural-heritage-q375736.html",
+   "description": "scientific journal"
   }
  ],
  "compound": [
@@ -5307,6 +5697,54 @@
    "title": "China Merchants Bank Building",
    "url": "https://feng20100326.github.io/rare-atlas/entries/building-china-merchants-bank-building-q23149.html",
    "description": "building on the Bund, Shanghai"
+  },
+  {
+   "qid": "Q1252928",
+   "title": "Dover Sun House",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/building-dover-sun-house-q1252928.html",
+   "description": "architectural structure"
+  },
+  {
+   "qid": "Q2685235",
+   "title": "Maupoleum",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/building-maupoleum-q2685235.html",
+   "description": "building in Amsterdam, Netherlands"
+  },
+  {
+   "qid": "Q436023",
+   "title": "Old Mint",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/building-old-mint-q436023.html",
+   "description": "protected timber-framed house in Stolberg, Germany"
+  },
+  {
+   "qid": "Q2681120",
+   "title": "Marina Promenade",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/building-marina-promenade-q2681120.html",
+   "description": "residential in Dubai, U.A.E"
+  },
+  {
+   "qid": "Q1765841",
+   "title": "Raths-Apotheke",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/building-raths-apotheke-q1765841.html",
+   "description": "building in Bremen, Germany"
+  },
+  {
+   "qid": "Q1543790",
+   "title": "Graues Haus",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/building-graues-haus-q1543790.html",
+   "description": "medieval quarry stone building of a two-story residential building facing the Rhine and cultural monument in Winkel, Hesse, Germany"
+  },
+  {
+   "qid": "Q463452",
+   "title": "American Bar",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/building-american-bar-q463452.html",
+   "description": "architectural structure"
+  },
+  {
+   "qid": "Q809277",
+   "title": "Barthels Hof, Leipzig",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/building-barthels-hof-leipzig-q809277.html",
+   "description": "building in Leipzig, Germany"
   }
  ],
  "film": [
@@ -5417,6 +5855,24 @@
    "title": "The Last Winter",
    "url": "https://feng20100326.github.io/rare-atlas/entries/film-the-last-winter-q24911.html",
    "description": "1960 Danish war film"
+  },
+  {
+   "qid": "Q8547",
+   "title": "Special Effects: Anything Can Happen",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/film-special-effects-anything-can-happen-q8547.html",
+   "description": "1996 American documentary film by Ben Burtt"
+  },
+  {
+   "qid": "Q3997",
+   "title": "Nalai Manithan",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/film-nalai-manithan-q3997.html",
+   "description": "1989 Tamil film directed by Velu Prabhakaran"
+  },
+  {
+   "qid": "Q8907",
+   "title": "¿¡Revolución!?",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/film-revolucion-q8907.html",
+   "description": "2006 film directed by Charles Gervais"
   }
  ],
  "video-game": [
@@ -5623,6 +6079,36 @@
    "title": "Alchemist",
    "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-alchemist-q55817.html",
    "description": "1983 video game"
+  },
+  {
+   "qid": "Q690386",
+   "title": "Kira tto Kaiketsu! 64 Tanteidan",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-kira-tto-kaiketsu-64-tanteidan-q690386.html",
+   "description": "1998 video game"
+  },
+  {
+   "qid": "Q690479",
+   "title": "Ball Jacks",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-ball-jacks-q690479.html",
+   "description": "1993 video game"
+  },
+  {
+   "qid": "Q54848",
+   "title": "Star Wars: The Clone Wars – Jedi Alliance",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-the-clone-wars-jedi-alliance-q54848.html",
+   "description": "2008 video game"
+  },
+  {
+   "qid": "Q54856",
+   "title": "Star Wars Trilogy: Apprentice of the Force",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-trilogy-apprentice-of-the-force-q54856.html",
+   "description": "2004 video game"
+  },
+  {
+   "qid": "Q54851",
+   "title": "Clone Wars Adventures",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-clone-wars-adventures-q54851.html",
+   "description": "2010 video game"
   }
  ],
  "church": [
@@ -6039,6 +6525,42 @@
    "title": "Tabor Church",
    "url": "https://feng20100326.github.io/rare-atlas/entries/church-tabor-church-q570375.html",
    "description": "Church building in Berlin Alt-Hohenschönhausen"
+  },
+  {
+   "qid": "Q289907",
+   "title": "Vangsvik Chapel",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/church-vangsvik-chapel-q289907.html",
+   "description": "church in Tranøy, Norway"
+  },
+  {
+   "qid": "Q428667",
+   "title": "Mefjordvær Chapel",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/church-mefjordv-r-chapel-q428667.html",
+   "description": "church in Senja, Norway"
+  },
+  {
+   "qid": "Q189141",
+   "title": "St. Andrew's Church, Chennai",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-andrew-s-church-chennai-q189141.html",
+   "description": "church in Tamil Nadu, India"
+  },
+  {
+   "qid": "Q428320",
+   "title": "Ss. Peter and Paul, Wannsee",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/church-ss-peter-and-paul-wannsee-q428320.html",
+   "description": "church"
+  },
+  {
+   "qid": "Q387644",
+   "title": "Église Saint-André de Saint-André-de-Bâgé",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/church-eglise-saint-andre-de-saint-andre-de-bage-q387644.html",
+   "description": "church located in Ain, in France"
+  },
+  {
+   "qid": "Q390078",
+   "title": "Sant Llorenç prop Bagà",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/church-sant-llorenc-prop-baga-q390078.html",
+   "description": "monastery"
   }
  ],
  "protected-area": [
@@ -6185,6 +6707,36 @@
    "title": "Chiltern-Mt Pilot National Park",
    "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-chiltern-mt-pilot-national-park-q1073037.html",
    "description": "national park in Victoria, Australia"
+  },
+  {
+   "qid": "Q39080053",
+   "title": "Blackwood River National Park",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-blackwood-river-national-park-q39080053.html",
+   "description": "national park in Western Australia"
+  },
+  {
+   "qid": "Q39080056",
+   "title": "Wooditjup National Park",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-wooditjup-national-park-q39080056.html",
+   "description": "national park in Western Australia"
+  },
+  {
+   "qid": "Q29915032",
+   "title": "Manglot National Park",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-manglot-national-park-q29915032.html",
+   "description": "National Park"
+  },
+  {
+   "qid": "Q38223622",
+   "title": "Dalgarup National Park",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-dalgarup-national-park-q38223622.html",
+   "description": "national park in Western Australia"
+  },
+  {
+   "qid": "Q39080054",
+   "title": "Boorara-Gardner National Park",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-boorara-gardner-national-park-q39080054.html",
+   "description": "national park in Western Australia"
   }
  ],
  "mountain": [
@@ -6451,6 +7003,42 @@
    "title": "Riedholzer Kugel",
    "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-riedholzer-kugel-q785368.html",
    "description": "mountain of the foothills of the Allgäu Alps in Bavaria, Germany"
+  },
+  {
+   "qid": "Q167378",
+   "title": "Plettenberg",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-plettenberg-q167378.html",
+   "description": "mountain of the Swabian Jura in Baden-Württemberg, Germany"
+  },
+  {
+   "qid": "Q47467",
+   "title": "Perkison",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-perkison-q47467.html",
+   "description": "mountain in Aceh, Indonesia"
+  },
+  {
+   "qid": "Q164722",
+   "title": "Haferberg",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-haferberg-q164722.html",
+   "description": "mountain"
+  },
+  {
+   "qid": "Q163484",
+   "title": "Geißkopf",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-gei-kopf-q163484.html",
+   "description": "mountain"
+  },
+  {
+   "qid": "Q163232",
+   "title": "Mount Morrison",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-mount-morrison-q163232.html",
+   "description": "mountain in the Sierra Nevada of California"
+  },
+  {
+   "qid": "Q163306",
+   "title": "Kottmar",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-kottmar-q163306.html",
+   "description": "mountain in Saxony, Germany"
   }
  ],
  "painting": [
@@ -6567,6 +7155,18 @@
    "title": "Triptych of the Sedano family",
    "url": "https://feng20100326.github.io/rare-atlas/entries/painting-triptych-of-the-sedano-family-q23898.html",
    "description": "triptych by Gerard David"
+  },
+  {
+   "qid": "Q3618171",
+   "title": "Annunciation",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/painting-annunciation-q3618171.html",
+   "description": "painting by Ambrogio Lorenzetti"
+  },
+  {
+   "qid": "Q23904",
+   "title": "St. Francis of Assisi Receiving the Stigmata",
+   "url": "https://feng20100326.github.io/rare-atlas/entries/painting-st-francis-of-assisi-receiving-the-stigmata-q23904.html",
+   "description": "painting by Giotto di Bondone"
   }
  ],
  "telescope": [

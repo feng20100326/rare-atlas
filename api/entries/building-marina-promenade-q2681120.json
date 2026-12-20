@@ -1,0 +1,63 @@
+{
+  "id": "building/Q2681120",
+  "qid": "Q2681120",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Marina Promenade",
+  "titleZh": null,
+  "description": "residential in Dubai, U.A.E",
+  "descriptionZh": null,
+  "extract": "Marina Promenade is a cluster of six residential towers located in Dubai Marina in Dubai, United Arab Emirates. The six towers range in height from 77 m (250 ft) to 147 m (480 ft). The shortest tower has 23 floors while the tallest has 39 floors.",
+  "categories": [
+    "2008 establishments in the United Arab Emirates",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Residential buildings completed in 2008",
+    "Residential skyscrapers in Dubai",
+    "Short description is different from Wikidata",
+    "United Arab Emirates building and structure stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Arab Emirates"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Emirate of Dubai"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 19,
+  "articleChars": 1371,
+  "articleTitle": "Marina Promenade",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marina_Promenade",
+  "thumbnail": null,
+  "slug": "building-marina-promenade-q2681120",
+  "collectedAt": "2026-12-20T08:06:43.336Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-marina-promenade-q2681120.html",
+  "cite": "Rare Atlas. \"Marina Promenade.\" Entry Q2681120, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/building-marina-promenade-q2681120.html. Sources: Wikidata Q2681120; Wikipedia, \"Marina Promenade\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2681120",
+      "url": "https://www.wikidata.org/wiki/Q2681120",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Marina Promenade",
+      "url": "https://en.wikipedia.org/wiki/Marina_Promenade",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

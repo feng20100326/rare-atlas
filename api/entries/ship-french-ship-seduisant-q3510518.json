@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q3510518",
+  "qid": "Q3510518",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French ship Séduisant",
+  "titleZh": null,
+  "description": "ship of the line of the French Navy",
+  "descriptionZh": null,
+  "extract": "Séduisant was a 74-gun ship of the line of the French Navy, lead ship of her class.",
+  "categories": [
+    "1783 ships",
+    "All articles needing coordinates",
+    "All stub articles",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Deprecated archive template links",
+    "France articles missing geocoordinate data",
+    "French naval ship stubs",
+    "French ship of the line stubs",
+    "Maritime incidents in 1796",
+    "Ships built in Toulon",
+    "Ships of the line of the French Navy"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1783-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 68,
+  "articleChars": 3530,
+  "articleTitle": "French ship Séduisant (1783)",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_ship_S%C3%A9duisant_(1783)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/74_canons_Manuel_Ngo.jpg/330px-74_canons_Manuel_Ngo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-french-ship-seduisant-q3510518",
+  "collectedAt": "2026-12-20T08:06:21.538Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-ship-seduisant-q3510518.html",
+  "cite": "Rare Atlas. \"French ship Séduisant.\" Entry Q3510518, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/ship-french-ship-seduisant-q3510518.html. Sources: Wikidata Q3510518; Wikipedia, \"French ship Séduisant (1783)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3510518",
+      "url": "https://www.wikidata.org/wiki/Q3510518",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French ship Séduisant (1783)",
+      "url": "https://en.wikipedia.org/wiki/French_ship_S%C3%A9duisant_(1783)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

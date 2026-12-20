@@ -1,0 +1,69 @@
+{
+  "id": "church/Q189141",
+  "qid": "Q189141",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St. Andrew's Church, Chennai",
+  "titleZh": null,
+  "description": "church in Tamil Nadu, India",
+  "descriptionZh": null,
+  "extract": "St. Andrew's Church in Egmore, Chennai, India was built to serve the Scottish community in Chennai. Building started 6 April 1818 and the church was consecrated in 1821. It is one of the oldest churches in Madras. Its design was modelled on St Martin-in-the-Fields and along with St. George's Church, Dublin, it is considered one of the finest stylistic \"daughter\" churches to the famous Trafalgar Square structure.",
+  "categories": [
+    "19th-century Presbyterian churches",
+    "19th-century churches in India",
+    "All Wikipedia articles written in Indian English",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles containing Tamil-language text",
+    "Articles with short description",
+    "Articles with unsourced statements from March 2015",
+    "Chennai geography stubs",
+    "Church buildings with domes in India",
+    "Churches completed in 1821",
+    "Churches in Chennai"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "India"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Chennai"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Neoclassical architecture"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 9,
+  "articleChars": 5264,
+  "articleTitle": "St. Andrew's Church, Chennai",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Andrew%27s_Church,_Chennai",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/St_Andrews_Church_-_The_Kirk.jpg/330px-St_Andrews_Church_-_The_Kirk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-andrew-s-church-chennai-q189141",
+  "collectedAt": "2026-12-20T08:07:51.033Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-andrew-s-church-chennai-q189141.html",
+  "cite": "Rare Atlas. \"St. Andrew's Church, Chennai.\" Entry Q189141, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/church-st-andrew-s-church-chennai-q189141.html. Sources: Wikidata Q189141; Wikipedia, \"St. Andrew's Church, Chennai\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q189141",
+      "url": "https://www.wikidata.org/wiki/Q189141",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Andrew's Church, Chennai",
+      "url": "https://en.wikipedia.org/wiki/St._Andrew%27s_Church,_Chennai",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

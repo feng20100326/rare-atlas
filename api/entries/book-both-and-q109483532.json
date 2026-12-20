@@ -1,0 +1,53 @@
+{
+  "id": "book/Q109483532",
+  "qid": "Q109483532",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Both/And",
+  "titleZh": null,
+  "description": "2021 memoir by Huma Abedin",
+  "descriptionZh": null,
+  "extract": "Both/And: A Life in Many Worlds is a 2021 memoir by Huma Abedin, longtime advisor and aide to Hillary Clinton.",
+  "categories": [
+    "2021 English-language non-fiction books",
+    "2021 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Anthony Weiner",
+    "Articles with short description",
+    "Autobiographies",
+    "Charles Scribner's Sons books",
+    "Memoir stubs",
+    "Politician book stubs",
+    "Short description matches Wikidata",
+    "Use American English from November 2021"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 4006,
+  "articleTitle": "Both/And: A Life in Many Worlds",
+  "wikipedia": "https://en.wikipedia.org/wiki/Both/And:_A_Life_in_Many_Worlds",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/8f/Both-And.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-both-and-q109483532",
+  "collectedAt": "2026-12-20T08:05:25.943Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-both-and-q109483532.html",
+  "cite": "Rare Atlas. \"Both/And.\" Entry Q109483532, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/book-both-and-q109483532.html. Sources: Wikidata Q109483532; Wikipedia, \"Both/And: A Life in Many Worlds\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109483532",
+      "url": "https://www.wikidata.org/wiki/Q109483532",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Both/And: A Life in Many Worlds",
+      "url": "https://en.wikipedia.org/wiki/Both/And:_A_Life_in_Many_Worlds",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

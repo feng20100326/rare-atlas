@@ -1,0 +1,69 @@
+{
+  "id": "church/Q428320",
+  "qid": "Q428320",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Ss. Peter and Paul, Wannsee",
+  "titleZh": "聖彼得與保羅教堂",
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "Ss. Peter and Paul Church on Nikolskoë is a Protestant church in the Volkspark Glienecke in Berlin, Germany. It is currently administered by the Evangelical Church of Berlin-Brandenburg-Silesian Upper Lusatia. The church is part of the UNESCO World Heritage Site Palaces and Parks of Potsdam and Berlin.",
+  "categories": [
+    "1837 establishments in the German Confederation",
+    "19th-century Lutheran churches in Germany",
+    "All articles needing additional references",
+    "Articles needing additional references from June 2017",
+    "Articles with short description",
+    "Buildings and structures in Steglitz-Zehlendorf",
+    "Burial sites of the House of Hohenzollern",
+    "Churches completed in 1837",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Frederick William III of Prussia",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Steglitz-Zehlendorf"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1837-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 17,
+  "articleChars": 7090,
+  "articleTitle": "Ss. Peter and Paul, Wannsee",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ss._Peter_and_Paul,_Wannsee",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/St_Peter_und_Paul_Berlin_Nikolskoe.jpg/330px-St_Peter_und_Paul_Berlin_Nikolskoe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-ss-peter-and-paul-wannsee-q428320",
+  "collectedAt": "2026-12-20T08:08:16.445Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-ss-peter-and-paul-wannsee-q428320.html",
+  "cite": "Rare Atlas. \"Ss. Peter and Paul, Wannsee.\" Entry Q428320, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/church-ss-peter-and-paul-wannsee-q428320.html. Sources: Wikidata Q428320; Wikipedia, \"Ss. Peter and Paul, Wannsee\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q428320",
+      "url": "https://www.wikidata.org/wiki/Q428320",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ss. Peter and Paul, Wannsee",
+      "url": "https://en.wikipedia.org/wiki/Ss._Peter_and_Paul,_Wannsee",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

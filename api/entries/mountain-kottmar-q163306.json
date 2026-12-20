@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q163306",
+  "qid": "Q163306",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Kottmar",
+  "titleZh": null,
+  "description": "mountain in Saxony, Germany",
+  "descriptionZh": null,
+  "extract": "The Kottmar is a mountain in Saxony, southeastern Germany. It is part of the Upper Lusatian Highlands. Its elevation is 583m.",
+  "categories": [
+    "All stub articles",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Görlitz (district)",
+    "Lusatian Highlands",
+    "Mountains of Saxony",
+    "Mountains of the Sudetes",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages with German IPA"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Görlitz District"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "582"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.0101°, 14.6564°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Lusatian Highlands"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 14,
+  "articleChars": 2131,
+  "articleTitle": "Kottmar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kottmar",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Kottmaransicht_von_Ebersbach_aus_071013.jpg/330px-Kottmaransicht_von_Ebersbach_aus_071013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-kottmar-q163306",
+  "collectedAt": "2026-12-20T08:07:29.969Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-kottmar-q163306.html",
+  "cite": "Rare Atlas. \"Kottmar.\" Entry Q163306, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/mountain-kottmar-q163306.html. Sources: Wikidata Q163306; Wikipedia, \"Kottmar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q163306",
+      "url": "https://www.wikidata.org/wiki/Q163306",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kottmar",
+      "url": "https://en.wikipedia.org/wiki/Kottmar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

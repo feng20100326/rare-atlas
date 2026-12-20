@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q167378",
+  "qid": "Q167378",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Plettenberg",
+  "titleZh": null,
+  "description": "mountain of the Swabian Jura in Baden-Württemberg, Germany",
+  "descriptionZh": null,
+  "extract": "Plettenberg is a mountain of Baden-Württemberg, Germany. It is located in Zollernalbkreis.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Baden-Württemberg mountain stubs",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Mountains and hills of the Swabian Jura",
+    "One-thousanders of Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Zollernalbkreis"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dotternhausen"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1001.7"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "48.2134°, 8.8072°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Swabian Jura"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 11,
+  "articleChars": 2542,
+  "articleTitle": "Plettenberg (mountain)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Plettenberg_(mountain)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Plettenberg_Nordseite.jpg/330px-Plettenberg_Nordseite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-plettenberg-q167378",
+  "collectedAt": "2026-12-20T08:07:01.278Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-plettenberg-q167378.html",
+  "cite": "Rare Atlas. \"Plettenberg.\" Entry Q167378, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/mountain-plettenberg-q167378.html. Sources: Wikidata Q167378; Wikipedia, \"Plettenberg (mountain)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q167378",
+      "url": "https://www.wikidata.org/wiki/Q167378",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Plettenberg (mountain)",
+      "url": "https://en.wikipedia.org/wiki/Plettenberg_(mountain)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

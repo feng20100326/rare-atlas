@@ -1,0 +1,50 @@
+{
+  "id": "aircraft/Q7600716",
+  "qid": "Q7600716",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Star Flight Starfire",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Star Flight Starfire is the first aircraft in a large family of American ultralight aircraft that was designed by Dick Turner and produced by Star Flight Manufacturing, introduced in 1979. The aircraft were all supplied as kits for amateur construction.",
+  "categories": [
+    "1970s United States ultralight aircraft",
+    "Homebuilt aircraft",
+    "Single-engined pusher aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 8,
+  "articleChars": 6889,
+  "articleTitle": "Star Flight Starfire",
+  "wikipedia": "https://en.wikipedia.org/wiki/Star_Flight_Starfire",
+  "thumbnail": null,
+  "slug": "aircraft-star-flight-starfire-q7600716",
+  "collectedAt": "2026-12-20T08:05:50.179Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-star-flight-starfire-q7600716.html",
+  "cite": "Rare Atlas. \"Star Flight Starfire.\" Entry Q7600716, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/aircraft-star-flight-starfire-q7600716.html. Sources: Wikidata Q7600716; Wikipedia, \"Star Flight Starfire\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7600716",
+      "url": "https://www.wikidata.org/wiki/Q7600716",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Star Flight Starfire",
+      "url": "https://en.wikipedia.org/wiki/Star_Flight_Starfire",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

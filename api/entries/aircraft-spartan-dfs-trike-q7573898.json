@@ -1,0 +1,62 @@
+{
+  "id": "aircraft/Q7573898",
+  "qid": "Q7573898",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Spartan DFS Trike",
+  "titleZh": null,
+  "description": "American ultralight airplane",
+  "descriptionZh": null,
+  "extract": "The Spartan DFS Trike is an American ultralight aircraft designed and produced by Spartan Microlights. The aircraft was the first ultralight introduced that could be flown with a hang glider-style wing as an ultralight trike or with a powered parachute wing.",
+  "categories": [
+    "1990s United States ultralight aircraft",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Powered parachutes",
+    "Short description matches Wikidata",
+    "Single-engined pusher aircraft",
+    "Spartan Microlights aircraft",
+    "Ultralight trikes",
+    "Use American English from January 2022",
+    "Use mdy dates from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Spartan Microlights"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 13,
+  "articleChars": 7160,
+  "articleTitle": "Spartan DFS Trike",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spartan_DFS_Trike",
+  "thumbnail": null,
+  "slug": "aircraft-spartan-dfs-trike-q7573898",
+  "collectedAt": "2026-12-20T08:05:40.064Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-spartan-dfs-trike-q7573898.html",
+  "cite": "Rare Atlas. \"Spartan DFS Trike.\" Entry Q7573898, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/aircraft-spartan-dfs-trike-q7573898.html. Sources: Wikidata Q7573898; Wikipedia, \"Spartan DFS Trike\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7573898",
+      "url": "https://www.wikidata.org/wiki/Q7573898",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Spartan DFS Trike",
+      "url": "https://en.wikipedia.org/wiki/Spartan_DFS_Trike",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q7563678",
+  "qid": "Q7563678",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Sorrell Guppy",
+  "titleZh": null,
+  "description": "American homebuilt aircraft",
+  "descriptionZh": null,
+  "extract": "The Sorrell SNS-2 Guppy is an American single-seat, negative stagger, cabin biplane designed for amateur construction that was produced in kit form by the Sorrell Aircraft Company of Tenino, Washington. As of 2019 plans were available from Thunderbird Aviation of Ray, Michigan.",
+  "categories": [
+    "1960s United States sport aircraft",
+    "1960s aircraft stubs",
+    "Aircraft first flown in 1967",
+    "Aircraft with fixed conventional landing gear",
+    "All Wikipedia articles written in American English",
+    "All articles containing potentially dated statements",
+    "All stub articles",
+    "Articles containing potentially dated statements from 2019",
+    "Articles with short description",
+    "Biplanes with negative stagger",
+    "Homebuilt aircraft",
+    "Official website not in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Sorrell Aviation"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 5960,
+  "articleTitle": "Sorrell Guppy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sorrell_Guppy",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sorrell_SNS-2_Guppy_N91542.jpg/330px-Sorrell_SNS-2_Guppy_N91542.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-sorrell-guppy-q7563678",
+  "collectedAt": "2026-12-20T08:06:03.849Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-sorrell-guppy-q7563678.html",
+  "cite": "Rare Atlas. \"Sorrell Guppy.\" Entry Q7563678, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/aircraft-sorrell-guppy-q7563678.html. Sources: Wikidata Q7563678; Wikipedia, \"Sorrell Guppy\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7563678",
+      "url": "https://www.wikidata.org/wiki/Q7563678",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sorrell Guppy",
+      "url": "https://en.wikipedia.org/wiki/Sorrell_Guppy",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

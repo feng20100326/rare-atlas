@@ -1,0 +1,84 @@
+{
+  "id": "painting/Q23904",
+  "qid": "Q23904",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "St. Francis of Assisi Receiving the Stigmata",
+  "titleZh": null,
+  "description": "painting by Giotto di Bondone",
+  "descriptionZh": null,
+  "extract": "Saint Francis Receiving the Stigmata is a panel painting in tempera by the Italian artist Giotto, painted around 1295–1300 for the Church of Saint Francis in Pisa and it is now in the Musée du Louvre in Paris. It shows an episode from the life of Saint Francis of Assisi together with three scenes from his life in a predella below, and is 314 cm high by 162 cm wide. It is signed, or at least inscribed, OPUS IOCTI FLORENTINI in painted letters on a flat and now dark strip of the frame at the bottom, the inscription centred below the middle predella scene.",
+  "categories": [
+    "1290s paintings",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Giotto",
+    "Paintings in the Louvre by Italian artists",
+    "Paintings of Francis of Assisi",
+    "Paintings of Jesus",
+    "Paintings of birds",
+    "Panel painting",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Giotto"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1297-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Franciscans"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Salon Carré"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Proto-Renaissance"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "MR 253"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 346,
+  "articleChars": 5886,
+  "articleTitle": "Saint Francis Receiving the Stigmata (Giotto)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saint_Francis_Receiving_the_Stigmata_(Giotto)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Saint_Fran%C3%A7ois_d%27Assise_recevant_les_stigmates_-_Giotto_-_Mus%C3%A9e_du_Louvre_Peintures_INV_309_%3B_MR_253_-_detoure_fond_blanc.jpg/330px-Saint_Fran%C3%A7ois_d%27Assise_recevant_les_stigmates_-_Giotto_-_Mus%C3%A9e_du_Louvre_Peintures_INV_309_%3B_MR_253_-_detoure_fond_blanc.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-st-francis-of-assisi-receiving-the-stigmata-q23904",
+  "collectedAt": "2026-12-20T08:07:31.746Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-st-francis-of-assisi-receiving-the-stigmata-q23904.html",
+  "cite": "Rare Atlas. \"St. Francis of Assisi Receiving the Stigmata.\" Entry Q23904, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/painting-st-francis-of-assisi-receiving-the-stigmata-q23904.html. Sources: Wikidata Q23904; Wikipedia, \"Saint Francis Receiving the Stigmata (Giotto)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23904",
+      "url": "https://www.wikidata.org/wiki/Q23904",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Saint Francis Receiving the Stigmata (Giotto)",
+      "url": "https://en.wikipedia.org/wiki/Saint_Francis_Receiving_the_Stigmata_(Giotto)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

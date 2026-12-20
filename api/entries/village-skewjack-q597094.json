@@ -1,0 +1,68 @@
+{
+  "id": "village/Q597094",
+  "qid": "Q597094",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Skewjack",
+  "titleZh": null,
+  "description": "village in Cornwall, England, UK",
+  "descriptionZh": null,
+  "extract": "Skewjack is a plot of land in west Cornwall, England, United Kingdom. It is situated about 1.5 miles (2 km) east of Land's End on the B3315 road. It was the site of RAF Sennen, and is now the site of a Fibre-optic Link Around the Globe building.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from January 2008",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Sennen",
+    "Short description is different from Wikidata",
+    "Use British English from February 2026",
+    "Use dmy dates from April 2022",
+    "Villages in Cornwall"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Cornwall"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "50.0650°, -5.6820°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 14,
+  "articleChars": 5588,
+  "articleTitle": "Skewjack",
+  "wikipedia": "https://en.wikipedia.org/wiki/Skewjack",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Used_to_be_Skewjack_Surf_Village%2C_now_what%5E_-_geograph.org.uk_-_79890.jpg/330px-Used_to_be_Skewjack_Surf_Village%2C_now_what%5E_-_geograph.org.uk_-_79890.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-skewjack-q597094",
+  "collectedAt": "2026-12-20T08:07:44.623Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-skewjack-q597094.html",
+  "cite": "Rare Atlas. \"Skewjack.\" Entry Q597094, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/village-skewjack-q597094.html. Sources: Wikidata Q597094; Wikipedia, \"Skewjack\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q597094",
+      "url": "https://www.wikidata.org/wiki/Q597094",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Skewjack",
+      "url": "https://en.wikipedia.org/wiki/Skewjack",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

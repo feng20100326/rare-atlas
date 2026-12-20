@@ -1,0 +1,56 @@
+{
+  "id": "book/Q97273706",
+  "qid": "Q97273706",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Cantate!",
+  "titleZh": null,
+  "description": "German Catholic hymnal",
+  "descriptionZh": null,
+  "extract": "Cantate! (Sing!) is a German Catholic hymnal first published in 1847, and continued in seven editions until 1879. It was a collection of 444 old and new songs, edited by the educator and hymnwriter Heinrich Bone, and the first Catholic hymnal in German that was used in multiple dioceses. Several of the songs are still part of the common Catholic hymnal in the Germanosphere, Gotteslob.",
+  "categories": [
+    "1847 books",
+    "Articles containing Latin-language text",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Catholic Church in Germany",
+    "Catholic hymnals",
+    "Commons category link from Wikidata",
+    "Short description matches Wikidata",
+    "Traditionalist Catholicism in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 32,
+  "articleChars": 8299,
+  "articleTitle": "Cantate!",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cantate!",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Heinrich_Bone_Cantate.jpg/330px-Heinrich_Bone_Cantate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-cantate-q97273706",
+  "collectedAt": "2026-12-20T08:06:34.969Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-cantate-q97273706.html",
+  "cite": "Rare Atlas. \"Cantate!.\" Entry Q97273706, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/book-cantate-q97273706.html. Sources: Wikidata Q97273706; Wikipedia, \"Cantate!\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q97273706",
+      "url": "https://www.wikidata.org/wiki/Q97273706",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cantate!",
+      "url": "https://en.wikipedia.org/wiki/Cantate!",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

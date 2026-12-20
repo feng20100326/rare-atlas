@@ -1,0 +1,60 @@
+{
+  "id": "building/Q1765841",
+  "qid": "Q1765841",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Raths-Apotheke",
+  "titleZh": null,
+  "description": "building in Bremen, Germany",
+  "descriptionZh": null,
+  "extract": "The Raths-Apotheke is a listed building on the Market Square (Marktplatz) in Bremen, Germany. After suffering war damage, the building was restored with two gables in the Neobaroque style in 1958, re-establishing the square's sequence of gabled buildings dating from the 1820s.",
+  "categories": [
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Buildings and structures in Bremen (city)",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mitte"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 71,
+  "articleChars": 6149,
+  "articleTitle": "Raths-Apotheke (Bremen)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raths-Apotheke_(Bremen)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Raths-Apotheke_-_Bremen%2C_Am_Markt_11.jpg/330px-Raths-Apotheke_-_Bremen%2C_Am_Markt_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-raths-apotheke-q1765841",
+  "collectedAt": "2026-12-20T08:06:45.420Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-raths-apotheke-q1765841.html",
+  "cite": "Rare Atlas. \"Raths-Apotheke.\" Entry Q1765841, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/building-raths-apotheke-q1765841.html. Sources: Wikidata Q1765841; Wikipedia, \"Raths-Apotheke (Bremen)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1765841",
+      "url": "https://www.wikidata.org/wiki/Q1765841",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Raths-Apotheke (Bremen)",
+      "url": "https://en.wikipedia.org/wiki/Raths-Apotheke_(Bremen)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

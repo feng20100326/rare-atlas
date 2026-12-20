@@ -1,0 +1,53 @@
+{
+  "id": "book/Q109483736",
+  "qid": "Q109483736",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Work Without End",
+  "titleZh": null,
+  "description": "1988 book",
+  "descriptionZh": null,
+  "extract": "Work Without End: Abandoning Shorter Hours for the Right to Work is a 1988 book by Benjamin Kline Hunnicutt on the rise and decline of American leisure time.",
+  "categories": [
+    "1988 English-language non-fiction books",
+    "1988 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with Internet Archive links",
+    "Articles with short description",
+    "Books by Benjamin Kline Hunnicutt",
+    "Labor stubs",
+    "Official website not in Wikidata",
+    "Short description matches Wikidata",
+    "Social science book stubs",
+    "Temple University Press books"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 3,
+  "articleChars": 2985,
+  "articleTitle": "Work Without End",
+  "wikipedia": "https://en.wikipedia.org/wiki/Work_Without_End",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c0/Work_Without_End.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-work-without-end-q109483736",
+  "collectedAt": "2026-12-20T08:05:32.558Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-work-without-end-q109483736.html",
+  "cite": "Rare Atlas. \"Work Without End.\" Entry Q109483736, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/book-work-without-end-q109483736.html. Sources: Wikidata Q109483736; Wikipedia, \"Work Without End\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109483736",
+      "url": "https://www.wikidata.org/wiki/Q109483736",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Work Without End",
+      "url": "https://en.wikipedia.org/wiki/Work_Without_End",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

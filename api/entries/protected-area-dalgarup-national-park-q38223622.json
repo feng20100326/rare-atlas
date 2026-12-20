@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q38223622",
+  "qid": "Q38223622",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Dalgarup National Park",
+  "titleZh": null,
+  "description": "national park in Western Australia",
+  "descriptionZh": null,
+  "extract": "Dalgarup National Park is a national park in the South West region of Western Australia, 275 kilometres (171 mi) south of Perth. It is predominantly located in the Shire of Bridgetown–Greenbushes, except for a small part in the south-western corner of the national park, which is located in the Shire of Nannup. It is located in the Jarrah Forest and Warren bioregions.",
+  "categories": [
+    "2004 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "Jarrah Forest",
+    "National parks of Western Australia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 2004",
+    "Short description matches Wikidata",
+    "South West (Western Australia)"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Western Australia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2004-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-33.9846°, 115.9861°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "23.74"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 118,
+  "articleChars": 4563,
+  "articleTitle": "Dalgarup National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dalgarup_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-dalgarup-national-park-q38223622",
+  "collectedAt": "2026-12-20T08:06:29.714Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-dalgarup-national-park-q38223622.html",
+  "cite": "Rare Atlas. \"Dalgarup National Park.\" Entry Q38223622, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/protected-area-dalgarup-national-park-q38223622.html. Sources: Wikidata Q38223622; Wikipedia, \"Dalgarup National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q38223622",
+      "url": "https://www.wikidata.org/wiki/Q38223622",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dalgarup National Park",
+      "url": "https://en.wikipedia.org/wiki/Dalgarup_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

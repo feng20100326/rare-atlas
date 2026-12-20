@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q1014024",
+  "qid": "Q1014024",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Spangenberg Castle",
+  "titleZh": null,
+  "description": "rock castle ruin in Germany",
+  "descriptionZh": null,
+  "extract": "Spangenberg Castle is the partially rebuilt ruin of a rock castle in the German state of Rhineland-Palatinate. It lies in the Palatine Forest above the Elmstein valley near the village of Erfenstein, but is actually on the forest estates belong to the town of Neustadt an der Weinstraße, or more precisely, the village of Lachen-Speyerdorf. Together with the neighbouring castle of Erfenstein, it is linked to the legend of the Leather Bridge.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Castles in Rhineland-Palatinate",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in Rhineland-Palatinate",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages with non-numeric formatnum arguments",
+    "Rock castles",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Rhineland-Palatinate"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 12,
+  "articleChars": 6385,
+  "articleTitle": "Spangenberg Castle (Rhineland-Palatinate)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spangenberg_Castle_(Rhineland-Palatinate)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2014_08_20_007_Burg_Spangenberg.jpg/330px-2014_08_20_007_Burg_Spangenberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-spangenberg-castle-q1014024",
+  "collectedAt": "2026-12-20T08:08:11.342Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-spangenberg-castle-q1014024.html",
+  "cite": "Rare Atlas. \"Spangenberg Castle.\" Entry Q1014024, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/castle-spangenberg-castle-q1014024.html. Sources: Wikidata Q1014024; Wikipedia, \"Spangenberg Castle (Rhineland-Palatinate)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014024",
+      "url": "https://www.wikidata.org/wiki/Q1014024",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Spangenberg Castle (Rhineland-Palatinate)",
+      "url": "https://en.wikipedia.org/wiki/Spangenberg_Castle_(Rhineland-Palatinate)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

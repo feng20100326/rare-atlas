@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q32725",
+  "qid": "Q32725",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Innes Chonnel Castle",
+  "titleZh": null,
+  "description": "ruined castle on an island on Loch Awe near Dalavich, Scotland",
+  "descriptionZh": null,
+  "extract": "Innes Chonnel Castle or Ardchonnel Castle is a ruined 13th-century castle on Innis Chonnell, an island on Loch Awe near Dalavich, Argyll and Bute, Scotland. The fortress was once a stronghold of Clan Campbell.",
+  "categories": [
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Lowland castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Argyll and Bute",
+    "Scheduled monuments in Argyll and Bute",
+    "Short description is different from Wikidata",
+    "Use dmy dates from April 2022",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Argyll and Bute"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 15,
+  "articleChars": 3692,
+  "articleTitle": "Innes Chonnel Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Innes_Chonnel_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Innis_Chonnel_Castle_1969.jpg/330px-Innis_Chonnel_Castle_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-innes-chonnel-castle-q32725",
+  "collectedAt": "2026-12-20T08:08:20.156Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-innes-chonnel-castle-q32725.html",
+  "cite": "Rare Atlas. \"Innes Chonnel Castle.\" Entry Q32725, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/castle-innes-chonnel-castle-q32725.html. Sources: Wikidata Q32725; Wikipedia, \"Innes Chonnel Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q32725",
+      "url": "https://www.wikidata.org/wiki/Q32725",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Innes Chonnel Castle",
+      "url": "https://en.wikipedia.org/wiki/Innes_Chonnel_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

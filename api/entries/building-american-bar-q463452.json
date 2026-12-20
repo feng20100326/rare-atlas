@@ -1,0 +1,59 @@
+{
+  "id": "building/Q463452",
+  "qid": "Q463452",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "American Bar",
+  "titleZh": null,
+  "description": "architectural structure",
+  "descriptionZh": null,
+  "extract": "The American Bar is an American style cocktail bar located in downtown Vienna. Frequented by many significant historical figures, the marble and mahogany clad bar was designed in 1907 by architect Adolf Loos to challenge traditional cultural ideas about how we should decorate our buildings. Today, the smallest bar in Vienna receives avid attendance, and has recently been the subject of several recreations, and even a museum exhibition in LA.",
+  "categories": [
+    "Articles containing suspected AI-generated texts from August 2025",
+    "Articles with short description",
+    "Bars (establishments)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Innere Stadt"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 9,
+  "articleChars": 8640,
+  "articleTitle": "American Bar (Vienna)",
+  "wikipedia": "https://en.wikipedia.org/wiki/American_Bar_(Vienna)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/American_Bar_Adolf_Loos_Vienna_1908_01.jpg/330px-American_Bar_Adolf_Loos_Vienna_1908_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-american-bar-q463452",
+  "collectedAt": "2026-12-20T08:07:12.436Z",
+  "day": "2026-12-20",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-american-bar-q463452.html",
+  "cite": "Rare Atlas. \"American Bar.\" Entry Q463452, published 2026-12-20. https://feng20100326.github.io/rare-atlas/entries/building-american-bar-q463452.html. Sources: Wikidata Q463452; Wikipedia, \"American Bar (Vienna)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q463452",
+      "url": "https://www.wikidata.org/wiki/Q463452",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "American Bar (Vienna)",
+      "url": "https://en.wikipedia.org/wiki/American_Bar_(Vienna)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
