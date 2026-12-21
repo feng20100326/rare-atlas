@@ -1,0 +1,58 @@
+{
+  "id": "spacecraft/Q11984838",
+  "qid": "Q11984838",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Explorer 43",
+  "titleZh": null,
+  "description": "American satellite",
+  "descriptionZh": null,
+  "extract": "Explorer 43, also called IMP-I and IMP-6, was a NASA satellite launched as part of the Explorers program. Explorer 43 was launched on 13 March 1971 from Cape Canaveral Air Force Station (CCAFS) with a Thor-Delta M6 launch vehicle. Explorer 43 was the sixth satellite of the Interplanetary Monitoring Platform.",
+  "categories": [
+    "1971 in spaceflight",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Explorers Program",
+    "Interplanetary Monitoring Platform",
+    "Short description is different from Wikidata",
+    "Source attribution",
+    "Spacecraft launched by Delta rockets",
+    "Spacecraft launched in 1971",
+    "Use American English from November 2021",
+    "Use dmy dates from November 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 193,
+  "articleChars": 28916,
+  "articleTitle": "Explorer 43",
+  "wikipedia": "https://en.wikipedia.org/wiki/Explorer_43",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Explorer_43_IMP-I.jpg/330px-Explorer_43_IMP-I.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-explorer-43-q11984838",
+  "collectedAt": "2026-12-21T08:30:10.898Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-43-q11984838.html",
+  "cite": "Rare Atlas. \"Explorer 43.\" Entry Q11984838, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-43-q11984838.html. Sources: Wikidata Q11984838; Wikipedia, \"Explorer 43\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q11984838",
+      "url": "https://www.wikidata.org/wiki/Q11984838",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Explorer 43",
+      "url": "https://en.wikipedia.org/wiki/Explorer_43",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

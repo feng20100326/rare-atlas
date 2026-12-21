@@ -1,0 +1,79 @@
+{
+  "id": "painting/Q596677",
+  "qid": "Q596677",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Pucci Altarpiece",
+  "titleZh": null,
+  "description": "painting by Pontormo",
+  "descriptionZh": null,
+  "extract": "The Madonna and Child with Saints, also known as the Pucci Altarpiece, is a painting by the Italian late Renaissance painter Jacopo Pontormo, executed in 1516. It is housed in the church of San Michele Visdomini in Florence.",
+  "categories": [
+    "1510s painting stubs",
+    "1516 paintings",
+    "All articles needing additional references",
+    "All stub articles",
+    "Altarpieces",
+    "Articles containing Italian-language text",
+    "Articles needing additional references from May 2021",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Pontormo",
+    "Paintings of Francis of Assisi"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Pontormo"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1518-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Christ Child"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "San Michele Visdomini"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Mannerism"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 42,
+  "articleChars": 1806,
+  "articleTitle": "Pucci Altarpiece",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pucci_Altarpiece",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pala_Pucci.jpg/330px-Pala_Pucci.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-pucci-altarpiece-q596677",
+  "collectedAt": "2026-12-21T08:31:07.333Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-pucci-altarpiece-q596677.html",
+  "cite": "Rare Atlas. \"Pucci Altarpiece.\" Entry Q596677, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/painting-pucci-altarpiece-q596677.html. Sources: Wikidata Q596677; Wikipedia, \"Pucci Altarpiece\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q596677",
+      "url": "https://www.wikidata.org/wiki/Q596677",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pucci Altarpiece",
+      "url": "https://en.wikipedia.org/wiki/Pucci_Altarpiece",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

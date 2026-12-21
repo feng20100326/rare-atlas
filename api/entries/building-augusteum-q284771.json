@@ -1,0 +1,64 @@
+{
+  "id": "building/Q284771",
+  "qid": "Q284771",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Augusteum",
+  "titleZh": null,
+  "description": "building in Leipzig, Saxony, Germany",
+  "descriptionZh": null,
+  "extract": "The Augusteum was a building on the Augustusplatz in Leipzig, Germany, to the left of the Paulinerkirche. It was built on the 1543 site of the University of Leipzig and served as its main building. It was demolished and replaced by a modern building in 1968; in 2012, a \"New Augusteum\" commemorating the historic building was completed on its site.",
+  "categories": [
+    "1831 establishments in the German Confederation",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from September 2015",
+    "Articles with short description",
+    "Articles with unsourced statements from September 2015",
+    "Augustusplatz",
+    "Buildings and structures in Germany destroyed during World War II",
+    "Buildings and structures in Leipzig",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Leipzig University"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Leipzig"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 33,
+  "articleChars": 5138,
+  "articleTitle": "Augusteum (Leipzig)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Augusteum_(Leipzig)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/University_and_Mendebrunnen%2C_Leipsig_%28i.e.%2C_Leipzig%29%2C_Saxony%2C_Germany-LCCN2002720592.jpg/330px-University_and_Mendebrunnen%2C_Leipsig_%28i.e.%2C_Leipzig%29%2C_Saxony%2C_Germany-LCCN2002720592.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-augusteum-q284771",
+  "collectedAt": "2026-12-21T08:29:28.384Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-augusteum-q284771.html",
+  "cite": "Rare Atlas. \"Augusteum.\" Entry Q284771, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/building-augusteum-q284771.html. Sources: Wikidata Q284771; Wikipedia, \"Augusteum (Leipzig)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q284771",
+      "url": "https://www.wikidata.org/wiki/Q284771",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Augusteum (Leipzig)",
+      "url": "https://en.wikipedia.org/wiki/Augusteum_(Leipzig)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

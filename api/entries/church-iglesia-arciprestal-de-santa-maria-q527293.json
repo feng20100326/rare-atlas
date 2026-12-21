@@ -1,0 +1,64 @@
+{
+  "id": "church/Q527293",
+  "qid": "Q527293",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Iglesia arciprestal de Santa María",
+  "titleZh": null,
+  "description": "church located in Alcoy (Alicante), Spain",
+  "descriptionZh": null,
+  "extract": "The Iglesia arciprestal de Santa María is a former Spanish church in Alcoy, province of Alicante. It was constructed in the 18th century at the convent of St. Augustine, which was built in the 13th century. In 1936, the building was demolished, losing almost all the pictorial heritage on its walls. The reconstruction began in 1940 and on 19 May 1955, the new church was blessed on the site where the older building had stood, matching its original appearance and using the remains of the previous building.",
+  "categories": [
+    "1767 in Spain",
+    "1955 architecture",
+    "1955 in Spain",
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from March 2019",
+    "Articles with short description",
+    "Buildings and structures in Alcoy",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Alcoy"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 4,
+  "articleChars": 3379,
+  "articleTitle": "Iglesia arciprestal de Santa María (Alcoy)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Iglesia_arciprestal_de_Santa_Mar%C3%ADa_(Alcoy)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Alcoy_-_Iglesia_Arciprestal_de_Santa_Mar%C3%ADa_03.jpg/330px-Alcoy_-_Iglesia_Arciprestal_de_Santa_Mar%C3%ADa_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-iglesia-arciprestal-de-santa-maria-q527293",
+  "collectedAt": "2026-12-21T08:30:40.175Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-iglesia-arciprestal-de-santa-maria-q527293.html",
+  "cite": "Rare Atlas. \"Iglesia arciprestal de Santa María.\" Entry Q527293, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/church-iglesia-arciprestal-de-santa-maria-q527293.html. Sources: Wikidata Q527293; Wikipedia, \"Iglesia arciprestal de Santa María (Alcoy)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q527293",
+      "url": "https://www.wikidata.org/wiki/Q527293",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Iglesia arciprestal de Santa María (Alcoy)",
+      "url": "https://en.wikipedia.org/wiki/Iglesia_arciprestal_de_Santa_Mar%C3%ADa_(Alcoy)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "village/Q205107",
+  "qid": "Q205107",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Burren",
+  "titleZh": null,
+  "description": "village in County Down, Northern Ireland, UK",
+  "descriptionZh": null,
+  "extract": "Burren is a small village in County Down, Northern Ireland. It is near Warrenpoint. It is not to be confused with the Burren area in County Clare.",
+  "categories": [
+    "Articles containing Irish-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Townlands of County Down",
+    "Use dmy dates from October 2019",
+    "Villages in County Down",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Northern Ireland"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.1320°, -6.2640°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 276,
+  "articleChars": 4499,
+  "articleTitle": "Burren, County Down",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burren,_County_Down",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Approaching_Carrick_Primary_School_along_Ballydesland_Road%2C_Burren_-_geograph.org.uk_-_3342524.jpg/330px-Approaching_Carrick_Primary_School_along_Ballydesland_Road%2C_Burren_-_geograph.org.uk_-_3342524.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-burren-q205107",
+  "collectedAt": "2026-12-21T08:30:57.677Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-burren-q205107.html",
+  "cite": "Rare Atlas. \"Burren.\" Entry Q205107, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/village-burren-q205107.html. Sources: Wikidata Q205107; Wikipedia, \"Burren, County Down\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q205107",
+      "url": "https://www.wikidata.org/wiki/Q205107",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burren, County Down",
+      "url": "https://en.wikipedia.org/wiki/Burren,_County_Down",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "organisation/Q1010480",
+  "qid": "Q1010480",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "United Nations Office in Burundi",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The United Nations Office in Burundi (BNUB) was established by the United Nations Security Council in December 2010 as a scaled-down operation to replace the United Nations Integrated Office in Burundi from 1 January 2011.",
+  "categories": [
+    "Articles with short description",
+    "Burundi and the United Nations",
+    "Politics of Burundi",
+    "Short description matches Wikidata",
+    "United Nations Security Council mandates"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Burundi"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2011-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 112,
+  "articleChars": 2956,
+  "articleTitle": "United Nations Office in Burundi",
+  "wikipedia": "https://en.wikipedia.org/wiki/United_Nations_Office_in_Burundi",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/330px-Emblem_of_the_United_Nations.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-united-nations-office-in-burundi-q1010480",
+  "collectedAt": "2026-12-21T08:29:24.944Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-united-nations-office-in-burundi-q1010480.html",
+  "cite": "Rare Atlas. \"United Nations Office in Burundi.\" Entry Q1010480, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/organisation-united-nations-office-in-burundi-q1010480.html. Sources: Wikidata Q1010480; Wikipedia, \"United Nations Office in Burundi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1010480",
+      "url": "https://www.wikidata.org/wiki/Q1010480",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "United Nations Office in Burundi",
+      "url": "https://en.wikipedia.org/wiki/United_Nations_Office_in_Burundi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

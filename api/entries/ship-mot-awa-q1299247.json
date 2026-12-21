@@ -1,0 +1,58 @@
+{
+  "id": "ship/Q1299247",
+  "qid": "Q1299247",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Motława",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "Motława is a small passenger ferry operating on the river Motława in Gdańsk, Poland.",
+  "categories": [
+    "1987 ships",
+    "All stub articles",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Ferries of Poland",
+    "Ferry stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Ships articles with undated status",
+    "Short description is different from Wikidata",
+    "Transport in Gdańsk"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 8,
+  "articleChars": 2444,
+  "articleTitle": "Motława (ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mot%C5%82awa_(ship)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Gda%C5%84sk_river_Mot%C5%82awa_ferry_%282010%29.jpg/330px-Gda%C5%84sk_river_Mot%C5%82awa_ferry_%282010%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-mot-awa-q1299247",
+  "collectedAt": "2026-12-21T08:30:44.586Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mot-awa-q1299247.html",
+  "cite": "Rare Atlas. \"Motława.\" Entry Q1299247, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/ship-mot-awa-q1299247.html. Sources: Wikidata Q1299247; Wikipedia, \"Motława (ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1299247",
+      "url": "https://www.wikidata.org/wiki/Q1299247",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Motława (ship)",
+      "url": "https://en.wikipedia.org/wiki/Mot%C5%82awa_(ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

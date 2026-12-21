@@ -1,0 +1,69 @@
+{
+  "id": "church/Q514750",
+  "qid": "Q514750",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Church of St Mary Bishophill Junior",
+  "titleZh": null,
+  "description": "church in York, UK",
+  "descriptionZh": null,
+  "extract": "St Mary Bishophill Junior is a Grade I listed parish church in the Church of England, in the Bishophill area of York.",
+  "categories": [
+    "10th-century establishments in England",
+    "All Wikipedia articles written in British English",
+    "Anglo-Catholic church buildings in North Yorkshire",
+    "Anglo-Catholic churches in England receiving AEO",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Church of England church buildings in York",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Grade I listed churches in York",
+    "National Pipe Organ Register ID not in Wikidata",
+    "Official website not in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "City of York"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "0950-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 97,
+  "articleChars": 5127,
+  "articleTitle": "St Mary Bishophill Junior, York",
+  "wikipedia": "https://en.wikipedia.org/wiki/St_Mary_Bishophill_Junior,_York",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/St_Mary%2C_Bishophill_Junior%2C_York.jpg/330px-St_Mary%2C_Bishophill_Junior%2C_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-church-of-st-mary-bishophill-junior-q514750",
+  "collectedAt": "2026-12-21T08:30:25.865Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-church-of-st-mary-bishophill-junior-q514750.html",
+  "cite": "Rare Atlas. \"Church of St Mary Bishophill Junior.\" Entry Q514750, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/church-church-of-st-mary-bishophill-junior-q514750.html. Sources: Wikidata Q514750; Wikipedia, \"St Mary Bishophill Junior, York\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q514750",
+      "url": "https://www.wikidata.org/wiki/Q514750",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St Mary Bishophill Junior, York",
+      "url": "https://en.wikipedia.org/wiki/St_Mary_Bishophill_Junior,_York",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

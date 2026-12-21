@@ -1,0 +1,49 @@
+{
+  "id": "book/Q2981435",
+  "qid": "Q2981435",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Morin code",
+  "titleZh": null,
+  "description": "text on parliamentary procedure used in Quebec",
+  "descriptionZh": null,
+  "extract": "The Code Morin is the text Procédures des assemblées délibérantes, first published in 1938 by Victor Morin.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "All stub articles",
+    "Articles lacking in-text citations from August 2022",
+    "Articles with short description",
+    "Canada politics stubs",
+    "Parliamentary authority",
+    "Parliamentary procedure in Canada",
+    "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 2,
+  "inboundLinks": 84,
+  "articleChars": 1455,
+  "articleTitle": "Morin code",
+  "wikipedia": "https://en.wikipedia.org/wiki/Morin_code",
+  "thumbnail": null,
+  "slug": "book-morin-code-q2981435",
+  "collectedAt": "2026-12-21T08:29:11.689Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-morin-code-q2981435.html",
+  "cite": "Rare Atlas. \"Morin code.\" Entry Q2981435, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/book-morin-code-q2981435.html. Sources: Wikidata Q2981435; Wikipedia, \"Morin code\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2981435",
+      "url": "https://www.wikidata.org/wiki/Q2981435",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Morin code",
+      "url": "https://en.wikipedia.org/wiki/Morin_code",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

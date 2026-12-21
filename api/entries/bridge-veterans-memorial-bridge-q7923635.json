@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q7923635",
+  "qid": "Q7923635",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Veterans Memorial Bridge",
+  "titleZh": null,
+  "description": "girder bridge connecting the North Side and South Side neighborhoods of Oil City, Pennsylvania",
+  "descriptionZh": null,
+  "extract": "The Veterans Memorial Bridge is a girder bridge connecting the North Side and South Side neighborhoods of Oil City, Pennsylvania. Built in 1990, the bridge was one of several similar structures constructed during a decade that saw major replacements of Upper Allegheny crossings; an original truss bridge on the site dated to the 1910s. The bridge, which features one northbound and two southbound lanes, is significantly longer than others along this stretch of river. This is mainly due to its crossing of a riverfront park on the Oil City shores.",
+  "categories": [
+    "1990 establishments in Pennsylvania",
+    "All Wikipedia articles written in American English",
+    "All articles with dead external links",
+    "All stub articles",
+    "Articles with dead external links from July 2016",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Bridges completed in 1990",
+    "Bridges in Venango County, Pennsylvania",
+    "Bridges over the Allegheny River",
+    "Coordinates on Wikidata",
+    "Girder bridges in the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pennsylvania"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1990-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.4311°, -79.7091°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 2303,
+  "articleTitle": "Veterans Memorial Bridge (Oil City, Pennsylvania)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Veterans_Memorial_Bridge_(Oil_City,_Pennsylvania)",
+  "thumbnail": null,
+  "slug": "bridge-veterans-memorial-bridge-q7923635",
+  "collectedAt": "2026-12-21T08:28:30.270Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-veterans-memorial-bridge-q7923635.html",
+  "cite": "Rare Atlas. \"Veterans Memorial Bridge.\" Entry Q7923635, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/bridge-veterans-memorial-bridge-q7923635.html. Sources: Wikidata Q7923635; Wikipedia, \"Veterans Memorial Bridge (Oil City, Pennsylvania)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7923635",
+      "url": "https://www.wikidata.org/wiki/Q7923635",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Veterans Memorial Bridge (Oil City, Pennsylvania)",
+      "url": "https://en.wikipedia.org/wiki/Veterans_Memorial_Bridge_(Oil_City,_Pennsylvania)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

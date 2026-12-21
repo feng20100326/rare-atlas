@@ -1,0 +1,67 @@
+{
+  "id": "village/Q580024",
+  "qid": "Q580024",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Bwejuu",
+  "titleZh": null,
+  "description": "village in Tanzania",
+  "descriptionZh": null,
+  "extract": "Bwejuu is a village on the Tanzanian island of Unguja, part of Zanzibar. It is located in the southeast of the island, on the east coast immediately south of the Michamvi Peninsula and the open, beach-rich district known as Dongwe. The larger town of Jambiani lies seven kilometres to the south.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from February 2023",
+    "Articles with short description",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Short description matches Wikidata",
+    "Villages in Zanzibar",
+    "Zanzibar geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Tanzania"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kusini District"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-6.2333°, 39.5333°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 3276,
+  "articleTitle": "Bwejuu",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bwejuu",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bwejuu%2C_Zanzibar.JPG/330px-Bwejuu%2C_Zanzibar.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-bwejuu-q580024",
+  "collectedAt": "2026-12-21T08:28:44.053Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-bwejuu-q580024.html",
+  "cite": "Rare Atlas. \"Bwejuu.\" Entry Q580024, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/village-bwejuu-q580024.html. Sources: Wikidata Q580024; Wikipedia, \"Bwejuu\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q580024",
+      "url": "https://www.wikidata.org/wiki/Q580024",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bwejuu",
+      "url": "https://en.wikipedia.org/wiki/Bwejuu",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

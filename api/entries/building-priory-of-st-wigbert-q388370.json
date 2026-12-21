@@ -1,0 +1,64 @@
+{
+  "id": "building/Q388370",
+  "qid": "Q388370",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Priory of St. Wigbert",
+  "titleZh": null,
+  "description": "building in Germany",
+  "descriptionZh": null,
+  "extract": "The Priory of St. Wigbert is an ecumenical Benedictine monastery for men, named after Saint Wigbert, belonging to the Lutheran Church of Thuringia. It is located in Werningshausen near Erfurt in Germany. This community includes the Congregatio Canonicorum Sancti Augustini.",
+  "categories": [
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Benedictine monasteries in Germany",
+    "Buildings and structures in Sömmerda (district)",
+    "Christian ecumenical organizations",
+    "Christian monastery stubs",
+    "Coordinates on Wikidata",
+    "Lutheran monasteries in Germany",
+    "Monasteries in Thuringia",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Werningshausen"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 78,
+  "articleChars": 1543,
+  "articleTitle": "Priory of St. Wigbert",
+  "wikipedia": "https://en.wikipedia.org/wiki/Priory_of_St._Wigbert",
+  "thumbnail": null,
+  "slug": "building-priory-of-st-wigbert-q388370",
+  "collectedAt": "2026-12-21T08:29:17.480Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-priory-of-st-wigbert-q388370.html",
+  "cite": "Rare Atlas. \"Priory of St. Wigbert.\" Entry Q388370, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/building-priory-of-st-wigbert-q388370.html. Sources: Wikidata Q388370; Wikipedia, \"Priory of St. Wigbert\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q388370",
+      "url": "https://www.wikidata.org/wiki/Q388370",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Priory of St. Wigbert",
+      "url": "https://en.wikipedia.org/wiki/Priory_of_St._Wigbert",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1464588",
+  "qid": "Q1464588",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Friendship",
+  "titleZh": null,
+  "description": "Australian First Fleet transport ship, built 1784",
+  "descriptionZh": null,
+  "extract": "Friendship was a merchant brig built in Scarborough, England, and launched in 1784. As part of the Australian First Fleet, she transported convicts from England to New South Wales. Due to problems manning her, she was scuttled in the Makassar Strait in October 1788.",
+  "categories": [
+    "1784 ships",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Maritime incidents in 1788",
+    "Ship infoboxes without an image",
+    "Ships built in North Yorkshire",
+    "Ships of the First Fleet",
+    "Shipwrecks in the Celebes Sea",
+    "Short description is different from Wikidata",
+    "Use British English from January 2017",
+    "Use dmy dates from January 2017",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1784-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 41,
+  "articleChars": 9282,
+  "articleTitle": "Friendship (1784 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Friendship_(1784_ship)",
+  "thumbnail": null,
+  "slug": "ship-friendship-q1464588",
+  "collectedAt": "2026-12-21T08:30:27.349Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-friendship-q1464588.html",
+  "cite": "Rare Atlas. \"Friendship.\" Entry Q1464588, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/ship-friendship-q1464588.html. Sources: Wikidata Q1464588; Wikipedia, \"Friendship (1784 ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1464588",
+      "url": "https://www.wikidata.org/wiki/Q1464588",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Friendship (1784 ship)",
+      "url": "https://en.wikipedia.org/wiki/Friendship_(1784_ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

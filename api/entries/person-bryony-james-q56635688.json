@@ -1,0 +1,69 @@
+{
+  "id": "person/Q56635688",
+  "qid": "Q56635688",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Bryony James",
+  "titleZh": null,
+  "description": "New Zealand engineering academic and academic administrator",
+  "descriptionZh": null,
+  "extract": "Bryony Joanne James is a professor of engineering who is Vice-Chancellor of Victoria University of Wellington.",
+  "categories": [
+    "21st-century New Zealand engineers",
+    "21st-century New Zealand women writers",
+    "Academic staff of the University of Auckland",
+    "Academic staff of the University of Waikato",
+    "All Wikipedia articles written in New Zealand English",
+    "All stub articles",
+    "Articles with hCards",
+    "Articles with short description",
+    "Living people",
+    "New Zealand academic biography stubs",
+    "New Zealand women academics",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1970-01-01"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "academic"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "New Zealand"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 9,
+  "articleChars": 7350,
+  "articleTitle": "Bryony James",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bryony_James",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Bryony_James.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "person-bryony-james-q56635688",
+  "collectedAt": "2026-12-21T08:28:49.753Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-bryony-james-q56635688.html",
+  "cite": "Rare Atlas. \"Bryony James.\" Entry Q56635688, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/person-bryony-james-q56635688.html. Sources: Wikidata Q56635688; Wikipedia, \"Bryony James\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q56635688",
+      "url": "https://www.wikidata.org/wiki/Q56635688",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bryony James",
+      "url": "https://en.wikipedia.org/wiki/Bryony_James",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

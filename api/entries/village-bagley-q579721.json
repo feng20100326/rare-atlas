@@ -1,0 +1,74 @@
+{
+  "id": "village/Q579721",
+  "qid": "Q579721",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Bagley",
+  "titleZh": null,
+  "description": "village in Shropshire, England, UK",
+  "descriptionZh": null,
+  "extract": "Bagley is a small and rural village in the parish of Hordley, Shropshire, England.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "CS1 maint: location missing publisher",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Hamlets in Shropshire",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Shropshire geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hordley"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "3"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "52.8300°, -2.8900°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 11,
+  "articleChars": 1604,
+  "articleTitle": "Bagley, Shropshire",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bagley,_Shropshire",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Cottage_with_a_fresh_coat_of_paint_-_geograph.org.uk_-_631384.jpg/330px-Cottage_with_a_fresh_coat_of_paint_-_geograph.org.uk_-_631384.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-bagley-q579721",
+  "collectedAt": "2026-12-21T08:29:14.428Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-bagley-q579721.html",
+  "cite": "Rare Atlas. \"Bagley.\" Entry Q579721, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/village-bagley-q579721.html. Sources: Wikidata Q579721; Wikipedia, \"Bagley, Shropshire\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q579721",
+      "url": "https://www.wikidata.org/wiki/Q579721",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bagley, Shropshire",
+      "url": "https://en.wikipedia.org/wiki/Bagley,_Shropshire",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ship/Q1319799",
+  "qid": "Q1319799",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Thor",
+  "titleZh": null,
+  "description": "former ship of the Icelandic Coast Guard",
+  "descriptionZh": null,
+  "extract": "ICGV Þór was an offshore patrol vessel of the Icelandic Coast Guard. The third coast guard ship to bear the name, she was the flagship of the fleet and served in all three Cod Wars conflicts between Iceland and the United Kingdom.",
+  "categories": [
+    "1951 ships",
+    "Articles containing Icelandic-language text",
+    "Articles with short description",
+    "CS1 Icelandic-language sources (is)",
+    "IMO numbers",
+    "Patrol boats of Iceland",
+    "Ships built in Denmark",
+    "Short description is different from Wikidata",
+    "Thor"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Aalborg Shipyard"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 10,
+  "articleChars": 8306,
+  "articleTitle": "ICGV Þór (1951)",
+  "wikipedia": "https://en.wikipedia.org/wiki/ICGV_%C3%9E%C3%B3r_(1951)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/ICGV_%C3%9E%C3%B3r_%28II%29.jpg/330px-ICGV_%C3%9E%C3%B3r_%28II%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-thor-q1319799",
+  "collectedAt": "2026-12-21T08:30:41.643Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-thor-q1319799.html",
+  "cite": "Rare Atlas. \"Thor.\" Entry Q1319799, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/ship-thor-q1319799.html. Sources: Wikidata Q1319799; Wikipedia, \"ICGV Þór (1951)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1319799",
+      "url": "https://www.wikidata.org/wiki/Q1319799",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "ICGV Þór (1951)",
+      "url": "https://en.wikipedia.org/wiki/ICGV_%C3%9E%C3%B3r_(1951)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

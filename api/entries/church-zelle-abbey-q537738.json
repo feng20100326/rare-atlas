@@ -1,0 +1,69 @@
+{
+  "id": "church/Q537738",
+  "qid": "Q537738",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Zelle Abbey",
+  "titleZh": null,
+  "description": "monastery in Germany",
+  "descriptionZh": null,
+  "extract": "Zelle Abbey is a former Augustinian monastery of canons regular in the village of Zelle in the borough of Aue in the German federal state of Saxony. It served as a Lutheran church from 1879 to 1914.",
+  "categories": [
+    "12th-century churches in Germany",
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Aue",
+    "Augustinian monasteries in Germany",
+    "Buildings and structures in Erzgebirgskreis",
+    "Coordinates on Wikidata",
+    "German church stubs",
+    "Lutheran church stubs",
+    "Lutheran churches in Saxony",
+    "Monasteries in Saxony"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Aue-Bad Schlema"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1101-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 1827,
+  "articleTitle": "Zelle Abbey",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zelle_Abbey",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Kloesterlein_Zelle.jpg/330px-Kloesterlein_Zelle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-zelle-abbey-q537738",
+  "collectedAt": "2026-12-21T08:29:02.165Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-zelle-abbey-q537738.html",
+  "cite": "Rare Atlas. \"Zelle Abbey.\" Entry Q537738, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/church-zelle-abbey-q537738.html. Sources: Wikidata Q537738; Wikipedia, \"Zelle Abbey\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q537738",
+      "url": "https://www.wikidata.org/wiki/Q537738",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zelle Abbey",
+      "url": "https://en.wikipedia.org/wiki/Zelle_Abbey",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

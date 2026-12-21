@@ -1,0 +1,56 @@
+{
+  "id": "ship/Q1406984",
+  "qid": "Q1406984",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "FL-boat",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "The FL-boat was a weapon used by the Imperial German Navy during World War I. It was a remote-controlled motorboat, 17 m long, carrying 700 kilograms (1,500 lb) of explosives, which was intended to be steered directly at its targets - initially the Royal Navy monitors operating off the coast of Flanders.",
+  "categories": [
+    "Articles with short description",
+    "Short description matches Wikidata",
+    "Unmanned surface vehicles",
+    "World War I naval ships of Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Siemens-Schuckert"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 10,
+  "articleChars": 3351,
+  "articleTitle": "FL-boat",
+  "wikipedia": "https://en.wikipedia.org/wiki/FL-boat",
+  "thumbnail": null,
+  "slug": "ship-fl-boat-q1406984",
+  "collectedAt": "2026-12-21T08:28:53.388Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-fl-boat-q1406984.html",
+  "cite": "Rare Atlas. \"FL-boat.\" Entry Q1406984, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/ship-fl-boat-q1406984.html. Sources: Wikidata Q1406984; Wikipedia, \"FL-boat\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1406984",
+      "url": "https://www.wikidata.org/wiki/Q1406984",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "FL-boat",
+      "url": "https://en.wikipedia.org/wiki/FL-boat",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

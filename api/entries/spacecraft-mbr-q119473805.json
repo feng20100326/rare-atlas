@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q119473805",
+  "qid": "Q119473805",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "MBR",
+  "titleZh": null,
+  "description": "planned UAESA mission to the Asteroid belt",
+  "descriptionZh": null,
+  "extract": "The MBR Explorer is a planned UAESA space probe designed to journey to seven different main belt asteroids. Proposed under the Emirates Mission to the Asteroid Belt, it is named in recognition of the foundational role driving the creation and growth of the UAE Space Program played by Sheikh Mohammed bin Rashid Al Maktoum, the vice president and the prime minister of the United Arab Emirates.",
+  "categories": [
+    "2028 in spaceflight",
+    "All stub articles",
+    "Articles with short description",
+    "Missions to asteroids",
+    "Proposed missions to Mars",
+    "Proposed missions to Venus",
+    "Proposed space probes",
+    "Short description matches Wikidata",
+    "Space probes of the United Arab Emirates",
+    "Spacecraft stubs",
+    "United Arab Emirates stubs",
+    "Use dmy dates from July 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 494,
+  "articleChars": 8508,
+  "articleTitle": "MBR Explorer",
+  "wikipedia": "https://en.wikipedia.org/wiki/MBR_Explorer",
+  "thumbnail": null,
+  "slug": "spacecraft-mbr-q119473805",
+  "collectedAt": "2026-12-21T08:29:46.039Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-mbr-q119473805.html",
+  "cite": "Rare Atlas. \"MBR.\" Entry Q119473805, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/spacecraft-mbr-q119473805.html. Sources: Wikidata Q119473805; Wikipedia, \"MBR Explorer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q119473805",
+      "url": "https://www.wikidata.org/wiki/Q119473805",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MBR Explorer",
+      "url": "https://en.wikipedia.org/wiki/MBR_Explorer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

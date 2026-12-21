@@ -1,0 +1,52 @@
+{
+  "id": "spacecraft/Q18154627",
+  "qid": "Q18154627",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Mars Excursion Module",
+  "titleZh": "火星探测飞船",
+  "description": "proposed NASA spacecraft",
+  "descriptionZh": null,
+  "extract": "The Mars Excursion Module (MEM) was a spacecraft proposed by NASA in the 1960s for use in a human mission to Mars, and this can refer to any number of studies by corporations and spaceflight centers for Mars landers. However, primarily a MEM referred to a combination of a Manned Mars lander, short-stay surface habitat, and Mars ascent stage. Variations on a MEM included spacecraft designs like an uncrewed Mars surface cargo delivery, and there was a MEM lander that combined a communications center, living habitat, and laboratory.",
+  "categories": [
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Crewed spacecraft",
+    "Human missions to Mars",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 67,
+  "articleChars": 9701,
+  "articleTitle": "Mars Excursion Module",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mars_Excursion_Module",
+  "thumbnail": null,
+  "slug": "spacecraft-mars-excursion-module-q18154627",
+  "collectedAt": "2026-12-21T08:29:23.451Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-mars-excursion-module-q18154627.html",
+  "cite": "Rare Atlas. \"Mars Excursion Module.\" Entry Q18154627, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/spacecraft-mars-excursion-module-q18154627.html. Sources: Wikidata Q18154627; Wikipedia, \"Mars Excursion Module\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q18154627",
+      "url": "https://www.wikidata.org/wiki/Q18154627",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mars Excursion Module",
+      "url": "https://en.wikipedia.org/wiki/Mars_Excursion_Module",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

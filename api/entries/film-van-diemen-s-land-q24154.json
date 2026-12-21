@@ -1,0 +1,74 @@
+{
+  "id": "film/Q24154",
+  "qid": "Q24154",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Van Diemen's Land",
+  "titleZh": null,
+  "description": "2009 film by Jonathan auf der Heide",
+  "descriptionZh": null,
+  "extract": "Van Diemen's Land is a 2009 Australian gothic thriller, directed by Jonathan auf der Heide. Set in 1822 in colonial Tasmania it follows the story of the infamous Irish convict, Alexander Pearce, played by Oscar Redding and narrates the events of his escape from Sarah Island with seven other convicts. The voice-over and some of the dialogue is in Irish.",
+  "categories": [
+    "2009 English-language films",
+    "2009 films",
+    "2009 horror thriller films",
+    "2009 psychological thriller films",
+    "All Wikipedia articles with plot summary needing attention",
+    "All articles to be expanded",
+    "All articles with dead external links",
+    "Articles to be expanded from April 2017",
+    "Articles with dead external links from May 2025",
+    "Articles with short description",
+    "Australian epic films",
+    "Australian horror thriller films"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Jonathan auf der Heide"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2009-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Greg Stone"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "104"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 221,
+  "articleChars": 10583,
+  "articleTitle": "Van Diemen's Land (film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Van_Diemen%27s_Land_(film)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/85/Van-diemen-s-land-poster-0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-van-diemen-s-land-q24154",
+  "collectedAt": "2026-12-21T08:30:07.886Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-van-diemen-s-land-q24154.html",
+  "cite": "Rare Atlas. \"Van Diemen's Land.\" Entry Q24154, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/film-van-diemen-s-land-q24154.html. Sources: Wikidata Q24154; Wikipedia, \"Van Diemen's Land (film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q24154",
+      "url": "https://www.wikidata.org/wiki/Q24154",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Van Diemen's Land (film)",
+      "url": "https://en.wikipedia.org/wiki/Van_Diemen%27s_Land_(film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

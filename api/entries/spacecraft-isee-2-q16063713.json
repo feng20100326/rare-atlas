@@ -1,0 +1,57 @@
+{
+  "id": "spacecraft/Q16063713",
+  "qid": "Q16063713",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "ISEE-2",
+  "titleZh": null,
+  "description": "space probe used to study magnetic fields near the Earth",
+  "descriptionZh": null,
+  "extract": "The ISEE-2 was part of the mother/daughter/heliocentric mission. ISEE-2, an Explorer-class daughter spacecraft, was a 165.78 kg (365.5 lb) space probe used to study magnetic fields near the Earth. ISEE-2 was a spin-stabilized spacecraft and based on the design of the prior IMP series of spacecraft. ISEE-1 and ISEE-2 were launched on 22 October 1977, and they re-entered on 26 September 1987.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "European Space Agency space probes",
+    "NASA space probes",
+    "Short description is different from Wikidata",
+    "Source attribution",
+    "Spacecraft launched in 1977",
+    "Spacecraft which reentered in 1987",
+    "Use American English from November 2021",
+    "Use dmy dates from November 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 425,
+  "articleChars": 19659,
+  "articleTitle": "ISEE-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/ISEE-2",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/e8/ISEE-1_and_ISEE-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "spacecraft-isee-2-q16063713",
+  "collectedAt": "2026-12-21T08:31:05.838Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-isee-2-q16063713.html",
+  "cite": "Rare Atlas. \"ISEE-2.\" Entry Q16063713, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/spacecraft-isee-2-q16063713.html. Sources: Wikidata Q16063713; Wikipedia, \"ISEE-2\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q16063713",
+      "url": "https://www.wikidata.org/wiki/Q16063713",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "ISEE-2",
+      "url": "https://en.wikipedia.org/wiki/ISEE-2",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

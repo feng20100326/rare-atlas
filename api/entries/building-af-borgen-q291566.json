@@ -1,0 +1,69 @@
+{
+  "id": "building/Q291566",
+  "qid": "Q291566",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "AF-borgen",
+  "titleZh": null,
+  "description": "building",
+  "descriptionZh": null,
+  "extract": "AF Borgen, originally known as Akademiska Föreningens Stora Sal, is the house of The Academic Society in Lund, Sweden, constructed in 1848, situated opposite the University Main Building in Lundagård. AF Borgen houses a great hall, which has held concerts by artists such as Depeche Mode, Phil Lynott, Accept and Uriah Heep. AF Borgen also host The Academic Societies committeé such as Lund's Student Theater.",
+  "categories": [
+    "1848 establishments in Sweden",
+    "19th-century establishments in Malmöhus County",
+    "All stub articles",
+    "Articles with short description",
+    "Buildings and structures in Lund",
+    "Coordinates on Wikidata",
+    "Lund University",
+    "Pages using gadget WikiMiniAtlas",
+    "Public universities",
+    "Short description is different from Wikidata",
+    "Swedish building and structure stubs",
+    "Tourist attractions in Lund"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Sweden"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Lund Municipality"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Lund"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 6,
+  "articleChars": 2217,
+  "articleTitle": "AF Borgen",
+  "wikipedia": "https://en.wikipedia.org/wiki/AF_Borgen",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/AF-borgen_i_Lund_2005-05-01.jpg/330px-AF-borgen_i_Lund_2005-05-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-af-borgen-q291566",
+  "collectedAt": "2026-12-21T08:29:18.950Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-af-borgen-q291566.html",
+  "cite": "Rare Atlas. \"AF-borgen.\" Entry Q291566, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/building-af-borgen-q291566.html. Sources: Wikidata Q291566; Wikipedia, \"AF Borgen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q291566",
+      "url": "https://www.wikidata.org/wiki/Q291566",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "AF Borgen",
+      "url": "https://en.wikipedia.org/wiki/AF_Borgen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

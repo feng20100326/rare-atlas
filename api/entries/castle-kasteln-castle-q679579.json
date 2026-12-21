@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q679579",
+  "qid": "Q679579",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Kasteln Castle",
+  "titleZh": null,
+  "description": "castle in Oberflachs in the canton of Aargau, Switzerland",
+  "descriptionZh": null,
+  "extract": "Kasteln Castle is a castle in the municipality of Oberflachs in Canton Aargau, Switzerland. It is located west of the village on a rocky outcrop, surrounded by vineyards and woods. Today, it serves as a boarding school for students with behavioral problems. The immediately adjacent castle Ruchenstein was demolished in 1643, when the small fort was rebuilt into a Schloss Kasteln.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Castles in Aargau",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Schinznach"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1238-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 31,
+  "articleChars": 4565,
+  "articleTitle": "Kasteln Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kasteln_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Oberflachs_SchlossKasteln.jpg/330px-Oberflachs_SchlossKasteln.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-kasteln-castle-q679579",
+  "collectedAt": "2026-12-21T08:30:59.596Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-kasteln-castle-q679579.html",
+  "cite": "Rare Atlas. \"Kasteln Castle.\" Entry Q679579, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/castle-kasteln-castle-q679579.html. Sources: Wikidata Q679579; Wikipedia, \"Kasteln Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q679579",
+      "url": "https://www.wikidata.org/wiki/Q679579",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kasteln Castle",
+      "url": "https://en.wikipedia.org/wiki/Kasteln_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

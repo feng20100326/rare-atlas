@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q26166",
+  "qid": "Q26166",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "American Journal of Agricultural Economics",
+  "titleZh": "美國農業經濟期刊",
+  "description": "peer-reviewed academic journal",
+  "descriptionZh": "英语期刊",
+  "extract": "The American Journal of Agricultural Economics is a peer-reviewed academic journal of agricultural, natural resource, and environmental economics, as well as rural and community development. Published five times per year, it is one of two journals published by the Agricultural & Applied Economics Association, along with Applied Economic Perspectives and Policy. It was established in 1919, at which point it was called the Journal of Farm Economics.",
+  "categories": [
+    "5 times per year journals",
+    "5 times per year journals (infobox)",
+    "Academic journals established in 1919",
+    "Academic journals published by university presses of the United Kingdom",
+    "Agricultural economics",
+    "All stub articles",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "Economics journal stubs",
+    "Economics journals",
+    "English-language journals",
+    "Official website different in Wikidata and Wikipedia"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Oxford University Press"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1467-8276"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 75,
+  "articleChars": 2172,
+  "articleTitle": "American Journal of Agricultural Economics",
+  "wikipedia": "https://en.wikipedia.org/wiki/American_Journal_of_Agricultural_Economics",
+  "thumbnail": null,
+  "slug": "journal-american-journal-of-agricultural-economics-q26166",
+  "collectedAt": "2026-12-21T08:29:39.823Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-american-journal-of-agricultural-economics-q26166.html",
+  "cite": "Rare Atlas. \"American Journal of Agricultural Economics.\" Entry Q26166, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/journal-american-journal-of-agricultural-economics-q26166.html. Sources: Wikidata Q26166; Wikipedia, \"American Journal of Agricultural Economics\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q26166",
+      "url": "https://www.wikidata.org/wiki/Q26166",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "American Journal of Agricultural Economics",
+      "url": "https://en.wikipedia.org/wiki/American_Journal_of_Agricultural_Economics",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

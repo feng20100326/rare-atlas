@@ -1,0 +1,53 @@
+{
+  "id": "ship/Q819890",
+  "qid": "Q819890",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Król Dawid",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "Król Dawid was a 31-gun galleon of the Polish–Lithuanian Commonwealth Navy that fought in the Battle of Oliwa. She was launched as König David at Danzig in 1623 as a merchant ship.",
+  "categories": [
+    "1620s ships",
+    "17th-century galleons",
+    "CS1 Polish-language sources (pl)",
+    "Galleons of Poland",
+    "Ships built in Gdańsk",
+    "Tall ships of Poland"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 16,
+  "articleChars": 4983,
+  "articleTitle": "Król Dawid",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kr%C3%B3l_Dawid",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Kr%C3%B3l_Dawid%2C_bitwa_pod_Oliw%C4%85_%281627%29.jpg/330px-Kr%C3%B3l_Dawid%2C_bitwa_pod_Oliw%C4%85_%281627%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-krol-dawid-q819890",
+  "collectedAt": "2026-12-21T08:30:43.118Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-krol-dawid-q819890.html",
+  "cite": "Rare Atlas. \"Król Dawid.\" Entry Q819890, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/ship-krol-dawid-q819890.html. Sources: Wikidata Q819890; Wikipedia, \"Król Dawid\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q819890",
+      "url": "https://www.wikidata.org/wiki/Q819890",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Król Dawid",
+      "url": "https://en.wikipedia.org/wiki/Kr%C3%B3l_Dawid",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

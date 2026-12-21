@@ -1,0 +1,61 @@
+{
+  "id": "building/Q244827",
+  "qid": "Q244827",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Zwinger",
+  "titleZh": null,
+  "description": "building in Münster, Germany",
+  "descriptionZh": null,
+  "extract": "The Zwinger in the Westphalian city of Münster is part of the old city fortifications from the Early Modern Period. In the Nazi era it was both a jail and a Gestapo place of execution and was heavily damaged by allied air raids. Since its conversion to a memorial the Zwinger has belonged to the Münster City Museum and is home to the sculpture Das gegenläufige Konzert.",
+  "categories": [
+    "Building and structure articles needing translation from German Wikipedia",
+    "City walls in Germany",
+    "Commemoration of Nazi crimes",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Culture in Münster",
+    "Heritage sites in North Rhine-Westphalia",
+    "Pages using gadget WikiMiniAtlas",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Münster"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 11,
+  "articleChars": 1937,
+  "articleTitle": "Zwinger (Münster)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zwinger_(M%C3%BCnster)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/MuensterZwinger24.JPG/330px-MuensterZwinger24.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-zwinger-q244827",
+  "collectedAt": "2026-12-21T08:29:33.609Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-zwinger-q244827.html",
+  "cite": "Rare Atlas. \"Zwinger.\" Entry Q244827, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/building-zwinger-q244827.html. Sources: Wikidata Q244827; Wikipedia, \"Zwinger (Münster)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q244827",
+      "url": "https://www.wikidata.org/wiki/Q244827",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zwinger (Münster)",
+      "url": "https://en.wikipedia.org/wiki/Zwinger_(M%C3%BCnster)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

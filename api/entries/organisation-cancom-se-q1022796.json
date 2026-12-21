@@ -1,0 +1,73 @@
+{
+  "id": "organisation/Q1022796",
+  "qid": "Q1022796",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Cancom SE",
+  "titleZh": null,
+  "description": "German company",
+  "descriptionZh": null,
+  "extract": "Cancom SE is a German company for IT services based in Munich in the field of cloud computing. Cancom was the sixth-largest IT systems house in Germany in 2023.",
+  "categories": [
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Companies based in Munich",
+    "Companies in the MDAX",
+    "Companies in the TecDAX",
+    "Companies listed on the Frankfurt Stock Exchange",
+    "German companies established in 1992",
+    "ICT service providers",
+    "Information technology consulting firms of Germany",
+    "International information technology consulting firms",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1992-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Munich"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "bitkom"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 80,
+  "articleChars": 4206,
+  "articleTitle": "Cancom SE",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cancom_SE",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/CANCOM_Zentrale_Deutschland_-_Erika-Mann-Stra%C3%9Fe_69%2C_M%C3%BCnchen.jpg/330px-CANCOM_Zentrale_Deutschland_-_Erika-Mann-Stra%C3%9Fe_69%2C_M%C3%BCnchen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-cancom-se-q1022796",
+  "collectedAt": "2026-12-21T08:29:13.167Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-cancom-se-q1022796.html",
+  "cite": "Rare Atlas. \"Cancom SE.\" Entry Q1022796, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/organisation-cancom-se-q1022796.html. Sources: Wikidata Q1022796; Wikipedia, \"Cancom SE\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1022796",
+      "url": "https://www.wikidata.org/wiki/Q1022796",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cancom SE",
+      "url": "https://en.wikipedia.org/wiki/Cancom_SE",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

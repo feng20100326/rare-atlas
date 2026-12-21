@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q807235",
+  "qid": "Q807235",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Barakee National Park",
+  "titleZh": null,
+  "description": "National Park in New South Wales, Australia",
+  "descriptionZh": null,
+  "extract": "Barakee is a national park in New South Wales, Australia, 257 km north of Sydney. It is connected to Barakee State Conservation Area.",
+  "categories": [
+    "1999 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of New South Wales",
+    "New South Wales protected area stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1999",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New South Wales"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1999-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-31.6417°, 151.8517°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "49.919677734375"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 182,
+  "articleChars": 4603,
+  "articleTitle": "Barakee National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barakee_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-barakee-national-park-q807235",
+  "collectedAt": "2026-12-21T08:30:20.603Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-barakee-national-park-q807235.html",
+  "cite": "Rare Atlas. \"Barakee National Park.\" Entry Q807235, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/protected-area-barakee-national-park-q807235.html. Sources: Wikidata Q807235; Wikipedia, \"Barakee National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q807235",
+      "url": "https://www.wikidata.org/wiki/Q807235",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barakee National Park",
+      "url": "https://en.wikipedia.org/wiki/Barakee_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "person/Q16062268",
+  "qid": "Q16062268",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "James Calvert",
+  "titleZh": null,
+  "description": "English missionary",
+  "descriptionZh": null,
+  "extract": "James Calvert, was a Methodist missionary.",
+  "categories": [
+    "1813 births",
+    "1892 deaths",
+    "19th-century Methodists",
+    "All stub articles",
+    "Articles with short description",
+    "British expatriates in Fiji",
+    "British religious biography stubs",
+    "Christian biography stubs",
+    "English Methodist missionaries",
+    "Methodist missionaries in Fiji",
+    "People from Pickering, North Yorkshire",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1813-01-03"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Pickering"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "missionary"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "Hastings"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 14,
+  "articleChars": 4036,
+  "articleTitle": "James Calvert (missionary)",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_Calvert_(missionary)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/James_Calvert_%28missionary%29.jpg/330px-James_Calvert_%28missionary%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-james-calvert-q16062268",
+  "collectedAt": "2026-12-21T08:30:01.666Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-james-calvert-q16062268.html",
+  "cite": "Rare Atlas. \"James Calvert.\" Entry Q16062268, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/person-james-calvert-q16062268.html. Sources: Wikidata Q16062268; Wikipedia, \"James Calvert (missionary)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q16062268",
+      "url": "https://www.wikidata.org/wiki/Q16062268",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "James Calvert (missionary)",
+      "url": "https://en.wikipedia.org/wiki/James_Calvert_(missionary)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

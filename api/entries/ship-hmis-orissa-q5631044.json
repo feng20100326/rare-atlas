@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q5631044",
+  "qid": "Q5631044",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMIS Orissa",
+  "titleZh": null,
+  "description": "Bangor-class minesweeper of World War II",
+  "descriptionZh": null,
+  "extract": "HMIS Orissa (J200) was a Bangor-class minesweepers built for the Royal Navy, but transferred to the Royal Indian Navy (RIN) during the Second World War.",
+  "categories": [
+    "1941 ships",
+    "All Wikipedia articles written in Indian English",
+    "Articles with short description",
+    "Bangor-class minesweepers of the Royal Indian Navy",
+    "Coordinates on Wikidata",
+    "Naval ships commissioned in 1942",
+    "Naval ships decommissioned in 1949",
+    "Pages using gadget WikiMiniAtlas",
+    "Ships built on the River Clyde",
+    "Short description is different from Wikidata",
+    "Use Indian English from March 2018",
+    "Use dmy dates from March 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Lobnitz"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 96,
+  "articleChars": 6224,
+  "articleTitle": "HMIS Orissa",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMIS_Orissa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/HMIS_Orissa_FL17121.jpg/330px-HMIS_Orissa_FL17121.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-hmis-orissa-q5631044",
+  "collectedAt": "2026-12-21T08:29:26.911Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hmis-orissa-q5631044.html",
+  "cite": "Rare Atlas. \"HMIS Orissa.\" Entry Q5631044, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/ship-hmis-orissa-q5631044.html. Sources: Wikidata Q5631044; Wikipedia, \"HMIS Orissa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5631044",
+      "url": "https://www.wikidata.org/wiki/Q5631044",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HMIS Orissa",
+      "url": "https://en.wikipedia.org/wiki/HMIS_Orissa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "book/Q132802088",
+  "qid": "Q132802088",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Tove Jansson: Work and Love",
+  "titleZh": null,
+  "description": "2013 biography",
+  "descriptionZh": null,
+  "extract": "Tove Jansson: Work and Love is a biography of the Finnish-Swedish artist and author Tove Jansson by Tuula Karjalainen. It was first published in Finnish as Tove Jansson: Tee Työtä ja Rakasta by Tammi in 2013. The English translation by David McDuff was published by Particular Books in 2014 and in paperback by Penguin Books in 2016.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Biographies about artists",
+    "CS1 Chinese-language sources (zh)",
+    "CS1 Japanese-language sources (ja)",
+    "CS1 Norwegian Bokmål-language sources (nb)",
+    "CS1 Swedish-language sources (sv)",
+    "Finnish biographies",
+    "Short description matches Wikidata",
+    "Tove Jansson",
+    "Use British English from May 2026",
+    "Use dmy dates from May 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Tuula Karjalainen"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Finnish"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 52,
+  "articleChars": 5965,
+  "articleTitle": "Tove Jansson: Work and Love",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tove_Jansson:_Work_and_Love",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b5/Tove_Jansson_Work_and_Love.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-tove-jansson-work-and-love-q132802088",
+  "collectedAt": "2026-12-21T08:28:42.579Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-tove-jansson-work-and-love-q132802088.html",
+  "cite": "Rare Atlas. \"Tove Jansson: Work and Love.\" Entry Q132802088, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/book-tove-jansson-work-and-love-q132802088.html. Sources: Wikidata Q132802088; Wikipedia, \"Tove Jansson: Work and Love\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q132802088",
+      "url": "https://www.wikidata.org/wiki/Q132802088",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tove Jansson: Work and Love",
+      "url": "https://en.wikipedia.org/wiki/Tove_Jansson:_Work_and_Love",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "video-game/Q31332",
+  "qid": "Q31332",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Wind: A Breath of Heart",
+  "titleZh": "Wind: A Breath of Heart",
+  "description": "2002 video game",
+  "descriptionZh": null,
+  "extract": "Wind: A Breath of Heart is a visual novel by Japanese game studio Minori. It was first released for Windows on April 19, 2002, with adult content. It was later ported to the Dreamcast and PlayStation 2 by Alchemist in 2003 with the adult content removed. It features voiced dialog for all characters except for the protagonist. It has been adapted into an anime series with thirteen episodes and four special ones, four OVAs, and a manga. An English-language fan translation of the visual novel exists.",
+  "categories": [
+    "2002 anime OVAs",
+    "2002 video games",
+    "2004 anime OVAs",
+    "2004 anime television series debuts",
+    "2004 manga",
+    "ASCII Media Works manga",
+    "AT-X (TV network) original programming",
+    "Alchemist (company) games",
+    "All articles needing additional references",
+    "Anime and manga set in schools",
+    "Anime television series based on video games",
+    "Articles containing Japanese-language text"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Minori"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Microsoft Windows"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "harem"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 141,
+  "articleChars": 17597,
+  "articleTitle": "Wind: A Breath of Heart",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wind:_A_Breath_of_Heart",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/0b/Wind_breath_of_heart_logo.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-wind-a-breath-of-heart-q31332",
+  "collectedAt": "2026-12-21T08:30:15.847Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-wind-a-breath-of-heart-q31332.html",
+  "cite": "Rare Atlas. \"Wind: A Breath of Heart.\" Entry Q31332, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/video-game-wind-a-breath-of-heart-q31332.html. Sources: Wikidata Q31332; Wikipedia, \"Wind: A Breath of Heart\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q31332",
+      "url": "https://www.wikidata.org/wiki/Q31332",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wind: A Breath of Heart",
+      "url": "https://en.wikipedia.org/wiki/Wind:_A_Breath_of_Heart",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

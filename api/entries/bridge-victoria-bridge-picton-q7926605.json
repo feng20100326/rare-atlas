@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7926605",
+  "qid": "Q7926605",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Victoria Bridge, Picton",
+  "titleZh": null,
+  "description": "bridge in Australia",
+  "descriptionZh": null,
+  "extract": "The Victoria Bridge is a heritage-listed timber trestle truss road bridge across the Stonequarry Creek, located at Prince Street in the south-western Sydney town of Picton in the Wollondilly Shire local government area of New South Wales, Australia. The bridge is owned by Transport for NSW, an agency of the Government of New South Wales. The bridge is also known as the Victoria Bridge over Stonequarry Creek. It was added to the New South Wales State Heritage Register on 20 June 2000. Designed by Percy Allan and opened on 7 October 1897, Victoria Bridge employs Allan trusses and was built by C. J. Ford of Sydney.",
+  "categories": [
+    "1897 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Allan truss bridges",
+    "Articles incorporating text from the New South Wales State Heritage Register",
+    "Articles with short description",
+    "Bridges completed in 1897",
+    "Bridges designed by Percy Allan",
+    "Coordinates on Wikidata",
+    "New South Wales State Heritage Register",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with extra embedded table",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New South Wales"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-34.1803°, 150.6106°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 169,
+  "articleChars": 14456,
+  "articleTitle": "Victoria Bridge, Picton",
+  "wikipedia": "https://en.wikipedia.org/wiki/Victoria_Bridge,_Picton",
+  "thumbnail": null,
+  "slug": "bridge-victoria-bridge-picton-q7926605",
+  "collectedAt": "2026-12-21T08:29:05.484Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-victoria-bridge-picton-q7926605.html",
+  "cite": "Rare Atlas. \"Victoria Bridge, Picton.\" Entry Q7926605, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/bridge-victoria-bridge-picton-q7926605.html. Sources: Wikidata Q7926605; Wikipedia, \"Victoria Bridge, Picton\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7926605",
+      "url": "https://www.wikidata.org/wiki/Q7926605",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Victoria Bridge, Picton",
+      "url": "https://en.wikipedia.org/wiki/Victoria_Bridge,_Picton",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

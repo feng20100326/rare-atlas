@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q140628",
+  "qid": "Q140628",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "The Sri Lanka Gazette",
+  "titleZh": null,
+  "description": "1986 gazette",
+  "descriptionZh": null,
+  "extract": "The Sri Lanka Gazette, officially The Gazette of the Democratic Socialist Republic of Sri Lanka, is a public journal of the Government of Sri Lanka. It prints certain statutory notices from the government. Modeled after the Oxford Gazette, the Sri Lanka Gazette is the oldest surviving newspaper in Sri Lanka, having been published continuously since 1802.\nUnlike other newspapers, it does not cover general news or have a large circulation. It is printed by the Department of Government Printing.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles containing Sinhala-language text",
+    "Articles containing Tamil-language text",
+    "Articles with short description",
+    "British colonial gazettes",
+    "English-language newspapers published in Sri Lanka",
+    "Government gazettes",
+    "Law of Sri Lanka",
+    "Legal literature",
+    "Legal research",
+    "Newspapers established in 1802",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1802-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 178,
+  "articleChars": 8322,
+  "articleTitle": "The Sri Lanka Gazette",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Sri_Lanka_Gazette",
+  "thumbnail": null,
+  "slug": "newspaper-the-sri-lanka-gazette-q140628",
+  "collectedAt": "2026-12-21T08:28:57.827Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-the-sri-lanka-gazette-q140628.html",
+  "cite": "Rare Atlas. \"The Sri Lanka Gazette.\" Entry Q140628, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/newspaper-the-sri-lanka-gazette-q140628.html. Sources: Wikidata Q140628; Wikipedia, \"The Sri Lanka Gazette\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q140628",
+      "url": "https://www.wikidata.org/wiki/Q140628",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Sri Lanka Gazette",
+      "url": "https://en.wikipedia.org/wiki/The_Sri_Lanka_Gazette",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

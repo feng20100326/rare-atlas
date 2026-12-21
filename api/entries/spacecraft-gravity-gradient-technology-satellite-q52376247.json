@@ -1,0 +1,53 @@
+{
+  "id": "spacecraft/Q52376247",
+  "qid": "Q52376247",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Gravity Gradient Technology Satellite",
+  "titleZh": null,
+  "description": "U.S. Gravity Gradient Satellite",
+  "descriptionZh": null,
+  "extract": "The Gravity Gradient Test Satellite was launched by the US Air Force from Cape Canaveral LC41 aboard a Titan IIIC rocket on June 16, 1966, at 14:00:01 UTC. The satellite was launched along with seven IDCSP satellites, with which it shared a bus. In contrast to the solar-powered IDCSP satellites, GGTS was battery powered.",
+  "categories": [
+    "All articles with self-published sources",
+    "Articles with self-published sources from August 2024",
+    "Articles with short description",
+    "Short description matches Wikidata",
+    "Spacecraft launched by Titan rockets",
+    "Spacecraft launched in 1966"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 71,
+  "articleChars": 4480,
+  "articleTitle": "Gravity Gradient Technology Satellite",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gravity_Gradient_Technology_Satellite",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Gravity_Gradient_Technology_Satellite_%28GGTS%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "spacecraft-gravity-gradient-technology-satellite-q52376247",
+  "collectedAt": "2026-12-21T08:29:58.719Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-gravity-gradient-technology-satellite-q52376247.html",
+  "cite": "Rare Atlas. \"Gravity Gradient Technology Satellite.\" Entry Q52376247, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/spacecraft-gravity-gradient-technology-satellite-q52376247.html. Sources: Wikidata Q52376247; Wikipedia, \"Gravity Gradient Technology Satellite\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q52376247",
+      "url": "https://www.wikidata.org/wiki/Q52376247",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gravity Gradient Technology Satellite",
+      "url": "https://en.wikipedia.org/wiki/Gravity_Gradient_Technology_Satellite",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

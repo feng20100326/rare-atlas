@@ -1,0 +1,69 @@
+{
+  "id": "church/Q497081",
+  "qid": "Q497081",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St. Martin",
+  "titleZh": null,
+  "description": "church building in Oestrich-Winkel, Hesse, Germany",
+  "descriptionZh": null,
+  "extract": "St. Martin is the name of a Catholic church and former parish in Oestrich, Rheingau-Taunus-Kreis, Germany. It was built as a hall church from 1508 in late-Gothic style. It was destroyed in the Thirty Years' War and rebuilt in simpler style, but restored to its Gothic appearance in 1894.",
+  "categories": [
+    "16th-century Roman Catholic church buildings in Germany",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Rheingau-Taunus-Kreis",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Gothic hall churches in Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Roman Catholic church buildings in Hesse"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Oestrich-Winkel"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 27,
+  "articleChars": 8219,
+  "articleTitle": "St. Martin, Oestrich",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Martin,_Oestrich",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Oestrich-St_Martin-06-2021-gje.jpg/330px-Oestrich-St_Martin-06-2021-gje.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-martin-q497081",
+  "collectedAt": "2026-12-21T08:30:28.825Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-martin-q497081.html",
+  "cite": "Rare Atlas. \"St. Martin.\" Entry Q497081, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/church-st-martin-q497081.html. Sources: Wikidata Q497081; Wikipedia, \"St. Martin, Oestrich\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q497081",
+      "url": "https://www.wikidata.org/wiki/Q497081",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Martin, Oestrich",
+      "url": "https://en.wikipedia.org/wiki/St._Martin,_Oestrich",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

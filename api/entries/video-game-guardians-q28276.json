@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q28276",
+  "qid": "Q28276",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Guardians",
+  "titleZh": "电神魔傀2",
+  "description": "1995 video game",
+  "descriptionZh": null,
+  "extract": "Guardians (ガーディアンズ), released internationally as Denjin Makai II (電神魔傀II), is a side-scrolling beat 'em up developed by Winkysoft and published by Banpresto that was exclusively released as a coin-operated arcade game in 1995 as the sequel to the 1994 arcade game Denjin Makai.",
+  "categories": [
+    "1995 video games",
+    "All articles needing additional references",
+    "All stub articles",
+    "Arcade-only video games",
+    "Arcade game stubs",
+    "Arcade video games",
+    "Articles containing Japanese-language text",
+    "Articles needing additional references from May 2013",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Banpresto games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Winkysoft"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1995-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "arcade video game machine"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "beat 'em up"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 8,
+  "articleChars": 3400,
+  "articleTitle": "Guardians (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Guardians_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/91/Guardians_arcadeflyer.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-guardians-q28276",
+  "collectedAt": "2026-12-21T08:30:17.350Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-guardians-q28276.html",
+  "cite": "Rare Atlas. \"Guardians.\" Entry Q28276, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/video-game-guardians-q28276.html. Sources: Wikidata Q28276; Wikipedia, \"Guardians (video game)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q28276",
+      "url": "https://www.wikidata.org/wiki/Q28276",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Guardians (video game)",
+      "url": "https://en.wikipedia.org/wiki/Guardians_(video_game)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

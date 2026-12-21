@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q81361",
+  "qid": "Q81361",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "WriteAPrisoner.com",
+  "titleZh": "WriteAPrisoner",
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "WriteAPrisoner.com is an online Florida-based business. The business's goal is to reduce recidivism through a variety of methods that include positive correspondence with pen pals on the outside, educational opportunities, job placement avenues, resource guides, scholarships for children affected by crime, and advocacy. The site began primarily as a place to post pen-pal profiles and requests for legal assistance for inmates and has evolved to take a more comprehensive approach to addressing the challenges in the life of an inmate. Studies show many inmates have experienced trauma early in their lives that may have been the impetus for the actions that led to incarceration.",
+  "categories": [
+    "All articles with dead external links",
+    "Articles with dead external links from May 2019",
+    "Articles with dead external links from May 2024",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "CS1 maint: deprecated archival service",
+    "Internet properties established in 2000",
+    "Prison-related organizations",
+    "Privately held companies based in Florida",
+    "Short description is different from Wikidata",
+    "Social media companies of the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2000-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Edgewater"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 155,
+  "articleChars": 22611,
+  "articleTitle": "WriteAPrisoner.com",
+  "wikipedia": "https://en.wikipedia.org/wiki/WriteAPrisoner.com",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/2d/WriteAPrisoner-Logo.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-writeaprisoner-com-q81361",
+  "collectedAt": "2026-12-21T08:29:57.199Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-writeaprisoner-com-q81361.html",
+  "cite": "Rare Atlas. \"WriteAPrisoner.com.\" Entry Q81361, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/organisation-writeaprisoner-com-q81361.html. Sources: Wikidata Q81361; Wikipedia, \"WriteAPrisoner.com\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q81361",
+      "url": "https://www.wikidata.org/wiki/Q81361",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "WriteAPrisoner.com",
+      "url": "https://en.wikipedia.org/wiki/WriteAPrisoner.com",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

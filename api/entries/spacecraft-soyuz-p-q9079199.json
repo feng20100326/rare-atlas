@@ -1,0 +1,55 @@
+{
+  "id": "spacecraft/Q9079199",
+  "qid": "Q9079199",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Soyuz-P",
+  "titleZh": null,
+  "description": "proposed Soviet combat spacecraft",
+  "descriptionZh": null,
+  "extract": "Soyuz P also known as 11F71 or 7K-P, was a proposed Soviet crewed combat spacecraft and satellite interceptor. The Soyuz P was proposed in December 1962, along with other Soyuz variants to match the United States' Manned Orbiting Laboratory program. Active development of the Soyuz P began in 1964.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "Crewed spacecraft",
+    "Pages using infobox spacecraft class with unknown parameters",
+    "Short description matches Wikidata",
+    "Soviet spacecraft stubs",
+    "Soyuz programme"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 39,
+  "articleChars": 4236,
+  "articleTitle": "Soyuz P",
+  "wikipedia": "https://en.wikipedia.org/wiki/Soyuz_P",
+  "thumbnail": null,
+  "slug": "spacecraft-soyuz-p-q9079199",
+  "collectedAt": "2026-12-21T08:30:52.731Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-p-q9079199.html",
+  "cite": "Rare Atlas. \"Soyuz-P.\" Entry Q9079199, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-p-q9079199.html. Sources: Wikidata Q9079199; Wikipedia, \"Soyuz P\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q9079199",
+      "url": "https://www.wikidata.org/wiki/Q9079199",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Soyuz P",
+      "url": "https://en.wikipedia.org/wiki/Soyuz_P",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

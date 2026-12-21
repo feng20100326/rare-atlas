@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q368292",
+  "qid": "Q368292",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Últimas Noticias",
+  "titleZh": null,
+  "description": "Venezuelan newspaper",
+  "descriptionZh": null,
+  "extract": "Últimas Noticias is a tabloid newspaper in Venezuela founded in 1941 after pro-freedom measures implemented by President Isaías Medina Angarita and was the largest circulated newspaper in Venezuela prior to 2014. Le Monde and Reuters described it in 2024 as a \"pro-government\" newspaper. The newspaper became more critical of chavismo in the late 2000s and early 2010s. After it was bought in 2013 by British financier Robert Hanson, its editorial line became less critical of the government.",
+  "categories": [
+    "1941 establishments in Venezuela",
+    "All Wikipedia articles in need of updating",
+    "All articles with failed verification",
+    "Articles with failed verification from March 2013",
+    "Articles with short description",
+    "CS1 Spanish-language sources (es)",
+    "Mass media in Caracas",
+    "Newspapers published in Venezuela",
+    "Publishing companies established in 1941",
+    "Short description is different from Wikidata",
+    "Spanish-language newspapers",
+    "Spanish-language websites"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Venezuela"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1941-09-16"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Venezuelan Spanish"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 140,
+  "articleChars": 13965,
+  "articleTitle": "Últimas Noticias",
+  "wikipedia": "https://en.wikipedia.org/wiki/%C3%9Altimas_Noticias",
+  "thumbnail": null,
+  "slug": "newspaper-ultimas-noticias-q368292",
+  "collectedAt": "2026-12-21T08:29:35.123Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-ultimas-noticias-q368292.html",
+  "cite": "Rare Atlas. \"Últimas Noticias.\" Entry Q368292, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/newspaper-ultimas-noticias-q368292.html. Sources: Wikidata Q368292; Wikipedia, \"Últimas Noticias\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q368292",
+      "url": "https://www.wikidata.org/wiki/Q368292",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Últimas Noticias",
+      "url": "https://en.wikipedia.org/wiki/%C3%9Altimas_Noticias",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "church/Q533358",
+  "qid": "Q533358",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Church of Saint-Léon-de-Westmount",
+  "titleZh": null,
+  "description": "Catholic church building in Montreal, Quebec, Canada",
+  "descriptionZh": null,
+  "extract": "The Church of Saint-Léon-de-Westmount is a Roman Catholic church located in Westmount, Quebec at 4311 De Maisonneuve Boulevard West. Built in 1901, the church was designed by well known Montreal architect Georges-Alphonse Monette and decorated by Guido Nincheri from 1901 to 1903, using the wet plaster buon fresco technique. Designed in the Romanesque Revival style, and featuring an Italianate façade with bell tower, the Church of Saint-Léon-de-Westmount was designated a National Historic Site of Canada in 1997 and plaqued in 1999.",
+  "categories": [
+    "1900s establishments in Montreal",
+    "20th-century Roman Catholic church buildings in Canada",
+    "All Wikipedia articles written in Canadian English",
+    "Articles containing French-language text",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Buildings and structures in Westmount, Quebec",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Italianate architecture in Canada",
+    "Italianate church buildings",
+    "National Historic Sites in Quebec"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Westmount"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Renaissance Revival architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1903-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 17,
+  "articleChars": 5409,
+  "articleTitle": "Church of Saint-Léon-de-Westmount",
+  "wikipedia": "https://en.wikipedia.org/wiki/Church_of_Saint-L%C3%A9on-de-Westmount",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Montreal_StLeon1_tango7174.jpg/330px-Montreal_StLeon1_tango7174.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-church-of-saint-leon-de-westmount-q533358",
+  "collectedAt": "2026-12-21T08:31:01.072Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-church-of-saint-leon-de-westmount-q533358.html",
+  "cite": "Rare Atlas. \"Church of Saint-Léon-de-Westmount.\" Entry Q533358, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/church-church-of-saint-leon-de-westmount-q533358.html. Sources: Wikidata Q533358; Wikipedia, \"Church of Saint-Léon-de-Westmount\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q533358",
+      "url": "https://www.wikidata.org/wiki/Q533358",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Church of Saint-Léon-de-Westmount",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Saint-L%C3%A9on-de-Westmount",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

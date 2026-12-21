@@ -1,0 +1,74 @@
+{
+  "id": "person/Q26405030",
+  "qid": "Q26405030",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Isaac Towers",
+  "titleZh": null,
+  "description": "British Paralympic athlete",
+  "descriptionZh": null,
+  "extract": "Isaac Towers is a Paralympian athlete from England competing in category T34 sprint and middle-distance events. Towers won gold and became the European champion in the 800m (T34) event in 2016, qualifying for the Summer Paralympics in Rio.",
+  "categories": [
+    "1998 births",
+    "21st-century English sportsmen",
+    "Articles with short description",
+    "Athletes (track and field) at the 2020 Summer Paralympics",
+    "Athletes (track and field) at the 2024 Summer Paralympics",
+    "British men wheelchair racers",
+    "English men wheelchair racers",
+    "Living people",
+    "Medalists at the World Para Athletics Championships",
+    "Medalists at the World Para Athletics European Championships",
+    "Short description matches Wikidata",
+    "Sportspeople from Blackpool"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1998-10-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Blackpool"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "athlete"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 25,
+  "articleChars": 8969,
+  "articleTitle": "Isaac Towers",
+  "wikipedia": "https://en.wikipedia.org/wiki/Isaac_Towers",
+  "thumbnail": null,
+  "slug": "person-isaac-towers-q26405030",
+  "collectedAt": "2026-12-21T08:30:14.319Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-isaac-towers-q26405030.html",
+  "cite": "Rare Atlas. \"Isaac Towers.\" Entry Q26405030, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/person-isaac-towers-q26405030.html. Sources: Wikidata Q26405030; Wikipedia, \"Isaac Towers\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q26405030",
+      "url": "https://www.wikidata.org/wiki/Q26405030",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Isaac Towers",
+      "url": "https://en.wikipedia.org/wiki/Isaac_Towers",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

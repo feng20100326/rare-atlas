@@ -1,0 +1,64 @@
+{
+  "id": "village/Q198581",
+  "qid": "Q198581",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Ziegelbrücke",
+  "titleZh": null,
+  "description": "village in Niederurnen in the canton of Glarus and Schänis in the canton of St. Gallen, Switzerland",
+  "descriptionZh": null,
+  "extract": "Ziegelbrücke is a village situated on both sides of the Linth Channel in Switzerland. Ziegelbrücke is shared by the municipalities of Niederurnen in the canton of Glarus and Schänis in the canton of St. Gallen, with the Linth forming the boundary between these municipalities.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Short description is different from Wikidata",
+    "Villages in the canton of Glarus",
+    "Villages in the canton of St. Gallen"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Glarus Nord"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "47.1339°, 9.0613°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 54,
+  "articleChars": 6104,
+  "articleTitle": "Ziegelbrücke",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ziegelbr%C3%BCcke",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ziegelbr%C3%BCcke.JPG/330px-Ziegelbr%C3%BCcke.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-ziegelbrucke-q198581",
+  "collectedAt": "2026-12-21T08:30:51.265Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-ziegelbrucke-q198581.html",
+  "cite": "Rare Atlas. \"Ziegelbrücke.\" Entry Q198581, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/village-ziegelbrucke-q198581.html. Sources: Wikidata Q198581; Wikipedia, \"Ziegelbrücke\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q198581",
+      "url": "https://www.wikidata.org/wiki/Q198581",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ziegelbrücke",
+      "url": "https://en.wikipedia.org/wiki/Ziegelbr%C3%BCcke",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

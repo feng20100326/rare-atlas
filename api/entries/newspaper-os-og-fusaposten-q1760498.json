@@ -1,0 +1,68 @@
+{
+  "id": "newspaper/Q1760498",
+  "qid": "Q1760498",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Os og Fusaposten",
+  "titleZh": null,
+  "description": "newspaper in Norway",
+  "descriptionZh": null,
+  "extract": "Os og Fusaposten is a local newspaper published in Osøyro in Vestland county, Norway. It was established in 1987.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bjørnafjorden Municipality",
+    "CS1 Norwegian-language sources (no)",
+    "CS1 maint: archived copy as title",
+    "Mass media in Vestland",
+    "Newspapers established in 1987",
+    "Newspapers published in Norway",
+    "Newspapers published in Norway stubs",
+    "Norwegian-language newspapers",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Norway"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1987-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Nynorsk"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 11,
+  "articleChars": 2253,
+  "articleTitle": "Os og Fusaposten",
+  "wikipedia": "https://en.wikipedia.org/wiki/Os_og_Fusaposten",
+  "thumbnail": null,
+  "slug": "newspaper-os-og-fusaposten-q1760498",
+  "collectedAt": "2026-12-21T08:28:34.656Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-os-og-fusaposten-q1760498.html",
+  "cite": "Rare Atlas. \"Os og Fusaposten.\" Entry Q1760498, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/newspaper-os-og-fusaposten-q1760498.html. Sources: Wikidata Q1760498; Wikipedia, \"Os og Fusaposten\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1760498",
+      "url": "https://www.wikidata.org/wiki/Q1760498",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Os og Fusaposten",
+      "url": "https://en.wikipedia.org/wiki/Os_og_Fusaposten",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

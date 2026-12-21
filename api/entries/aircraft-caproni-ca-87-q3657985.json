@@ -1,0 +1,57 @@
+{
+  "id": "aircraft/Q3657985",
+  "qid": "Q3657985",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Caproni Ca.87",
+  "titleZh": null,
+  "description": "1920s Italian flying boat",
+  "descriptionZh": null,
+  "extract": "The Caproni Ca.87 was an Italian long-distance aircraft built in the 1920s for a planned transatlantic flight.",
+  "categories": [
+    "1920s Italian bomber aircraft",
+    "Aircraft first flown in 1929",
+    "Articles with short description",
+    "Biplanes",
+    "CS1 Polish-language sources (pl)",
+    "CS1 Russian-language sources (ru)",
+    "Caproni aircraft",
+    "Commons category link is on Wikidata",
+    "Flying boats",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 105,
+  "articleChars": 6376,
+  "articleTitle": "Caproni Ca.87",
+  "wikipedia": "https://en.wikipedia.org/wiki/Caproni_Ca.87",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Caproni_Ca.87_Polonia_5.jpg/330px-Caproni_Ca.87_Polonia_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-caproni-ca-87-q3657985",
+  "collectedAt": "2026-12-21T08:29:49.546Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-caproni-ca-87-q3657985.html",
+  "cite": "Rare Atlas. \"Caproni Ca.87.\" Entry Q3657985, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/aircraft-caproni-ca-87-q3657985.html. Sources: Wikidata Q3657985; Wikipedia, \"Caproni Ca.87\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3657985",
+      "url": "https://www.wikidata.org/wiki/Q3657985",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Caproni Ca.87",
+      "url": "https://en.wikipedia.org/wiki/Caproni_Ca.87",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

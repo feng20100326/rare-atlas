@@ -1,0 +1,59 @@
+{
+  "id": "person/Q95689109",
+  "qid": "Q95689109",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Steven Koutsis",
+  "titleZh": null,
+  "description": "American diplomat",
+  "descriptionZh": null,
+  "extract": "Steven Christopher Koutsis is an American diplomat who served as the Chargé d’Affaires of Guinea between 2020 and 2022. He was a former nominee to be the United States Ambassador to Chad.",
+  "categories": [
+    "21st-century American diplomats",
+    "Ambassadors of the United States to Sudan",
+    "Articles with short description",
+    "Boston University alumni",
+    "Burkina Faso–United States relations",
+    "Guinea–United States relations",
+    "Iraq–United States relations",
+    "Liberia–United States relations",
+    "Living people",
+    "Mauritania–United States relations",
+    "Place of birth missing (living people)",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "diplomat"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 13,
+  "articleChars": 4814,
+  "articleTitle": "Steven Koutsis",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steven_Koutsis",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/33/Steven_C._Koutsis_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "person-steven-koutsis-q95689109",
+  "collectedAt": "2026-12-21T08:30:12.350Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-steven-koutsis-q95689109.html",
+  "cite": "Rare Atlas. \"Steven Koutsis.\" Entry Q95689109, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/person-steven-koutsis-q95689109.html. Sources: Wikidata Q95689109; Wikipedia, \"Steven Koutsis\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q95689109",
+      "url": "https://www.wikidata.org/wiki/Q95689109",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Steven Koutsis",
+      "url": "https://en.wikipedia.org/wiki/Steven_Koutsis",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "bridge/Q7909524",
+  "qid": "Q7909524",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Vale of Avoca",
+  "titleZh": null,
+  "description": "name of a deep ravine and of a large viaduct in Toronto, Ontario, Canada",
+  "descriptionZh": null,
+  "extract": "The St. Clair Viaduct is a large viaduct that carries St. Clair Avenue East over the Vale of Avoca, a ravine in Toronto, Canada. Located just east of Yonge Street, the current triple arch bridge was built to connect the well-established community of Deer Park with the developing community of Moore Park in the 1920s. The bridge replaced an older structure and straightened the alignment of St. Clair Avenue in the process.",
+  "categories": [
+    "1924 establishments in Ontario",
+    "All Wikipedia articles written in Canadian English",
+    "Articles with short description",
+    "Bridges completed in 1924",
+    "Bridges in Toronto",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with clearance",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use Canadian English from January 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Toronto"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.6892°, -79.3889°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 7,
+  "articleChars": 5914,
+  "articleTitle": "St. Clair Viaduct",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Clair_Viaduct",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/St_Clair_Bridge%2C_1924.png/330px-St_Clair_Bridge%2C_1924.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-vale-of-avoca-q7909524",
+  "collectedAt": "2026-12-21T08:28:33.191Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-vale-of-avoca-q7909524.html",
+  "cite": "Rare Atlas. \"Vale of Avoca.\" Entry Q7909524, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/bridge-vale-of-avoca-q7909524.html. Sources: Wikidata Q7909524; Wikipedia, \"St. Clair Viaduct\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7909524",
+      "url": "https://www.wikidata.org/wiki/Q7909524",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Clair Viaduct",
+      "url": "https://en.wikipedia.org/wiki/St._Clair_Viaduct",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q7100107",
+  "qid": "Q7100107",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Orbiting Frog Otolith",
+  "titleZh": null,
+  "description": "NASA space program which sent frogs into orbit",
+  "descriptionZh": null,
+  "extract": "The Orbiting Frog Otolith (OFO) was a NASA space program which sent two bullfrogs into orbit on November 9, 1970, for the study of weightlessness. The name, derived through common use, was a functional description of the biological experiment carried by the satellite. Otolith referred to the frog's inner ear balance mechanism.",
+  "categories": [
+    "1970 in the United States",
+    "All articles needing additional references",
+    "Animal testing in the United States",
+    "Animal testing on amphibians",
+    "Animals in space",
+    "Articles needing additional references from November 2025",
+    "Articles with short description",
+    "Biosatellites",
+    "Frogs",
+    "NASA programs",
+    "Satellites formerly orbiting Earth",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 165,
+  "articleChars": 23225,
+  "articleTitle": "Orbiting Frog Otolith",
+  "wikipedia": "https://en.wikipedia.org/wiki/Orbiting_Frog_Otolith",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Orbiting_Frog_Otolith.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "spacecraft-orbiting-frog-otolith-q7100107",
+  "collectedAt": "2026-12-21T08:30:33.563Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-orbiting-frog-otolith-q7100107.html",
+  "cite": "Rare Atlas. \"Orbiting Frog Otolith.\" Entry Q7100107, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/spacecraft-orbiting-frog-otolith-q7100107.html. Sources: Wikidata Q7100107; Wikipedia, \"Orbiting Frog Otolith\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7100107",
+      "url": "https://www.wikidata.org/wiki/Q7100107",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Orbiting Frog Otolith",
+      "url": "https://en.wikipedia.org/wiki/Orbiting_Frog_Otolith",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

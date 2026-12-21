@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q1760197",
+  "qid": "Q1760197",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Arbeider-Avisa",
+  "titleZh": null,
+  "description": "Norwegian daily newspaper",
+  "descriptionZh": null,
+  "extract": "Arbeider-Avisa was a daily newspaper published in Trondheim, Norway, started in 1924 and defunct in 1996. Until 1989 it was officially the newspaper for the Norwegian Labour Party.",
+  "categories": [
+    "1924 establishments in Norway",
+    "1996 disestablishments in Norway",
+    "All Wikipedia articles in need of updating",
+    "All articles to be expanded",
+    "Articles containing Norwegian-language text",
+    "Articles to be expanded from June 2008",
+    "Articles with short description",
+    "Defunct newspapers published in Norway",
+    "Mass media in Trondheim",
+    "Newspapers disestablished in 1996",
+    "Newspapers established in 1924",
+    "Norwegian-language newspapers"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1924-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 25,
+  "articleChars": 11466,
+  "articleTitle": "Arbeider-Avisa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arbeider-Avisa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Arbeideravisa.jpg/330px-Arbeideravisa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-arbeider-avisa-q1760197",
+  "collectedAt": "2026-12-21T08:31:02.550Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-arbeider-avisa-q1760197.html",
+  "cite": "Rare Atlas. \"Arbeider-Avisa.\" Entry Q1760197, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/newspaper-arbeider-avisa-q1760197.html. Sources: Wikidata Q1760197; Wikipedia, \"Arbeider-Avisa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1760197",
+      "url": "https://www.wikidata.org/wiki/Q1760197",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Arbeider-Avisa",
+      "url": "https://en.wikipedia.org/wiki/Arbeider-Avisa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

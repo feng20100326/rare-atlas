@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q29723",
+  "qid": "Q29723",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Hasties Swamp National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Hasties Swamp is a national park in Queensland, Australia, 1,371 km northwest of Brisbane. The swamp is located several kilometres south of the town of Atherton in Far North Queensland. The main feature of the park is a seasonal wetland. Part of the swamp was first declared a national park on 5 April 1980.",
+  "categories": [
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Far North Queensland",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1980",
+    "Queensland protected area stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1980-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-17.3003°, 145.4742°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "0.553630180358887"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 307,
+  "articleChars": 3834,
+  "articleTitle": "Hasties Swamp National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hasties_Swamp_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Hasties_Swamp_National_Park.jpg/330px-Hasties_Swamp_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-hasties-swamp-national-park-q29723",
+  "collectedAt": "2026-12-21T08:30:19.115Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-hasties-swamp-national-park-q29723.html",
+  "cite": "Rare Atlas. \"Hasties Swamp National Park.\" Entry Q29723, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/protected-area-hasties-swamp-national-park-q29723.html. Sources: Wikidata Q29723; Wikipedia, \"Hasties Swamp National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q29723",
+      "url": "https://www.wikidata.org/wiki/Q29723",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hasties Swamp National Park",
+      "url": "https://en.wikipedia.org/wiki/Hasties_Swamp_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

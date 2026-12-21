@@ -1,0 +1,63 @@
+{
+  "id": "organisation/Q57208",
+  "qid": "Q57208",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Kambly",
+  "titleZh": null,
+  "description": "Swiss biscuit factory",
+  "descriptionZh": null,
+  "extract": "Kambly is a Swiss commercial bakery and manufacturer of biscuits based in Trubschachen (BE), Switzerland. Founded in 1910 by Oscar Robert Kambly in the Emmental region, the company remains family-owned and exports their products globally. Today the company is controlled by the third, respectively fourth generation of the Kambly family, which is also involved in philanthropic work.",
+  "categories": [
+    "Articles with short description",
+    "Biscuit brands",
+    "Brand name chocolate",
+    "CS1 German-language sources (de)",
+    "CS1 Swiss High German-language sources (de-ch)",
+    "CS1 maint: multiple names: authors list",
+    "Companies based in the canton of Bern",
+    "Companies established in 1910",
+    "Food and drink companies established in 1910",
+    "Short description matches Wikidata",
+    "Swiss brands"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1910-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Trubschachen"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 13,
+  "articleChars": 7298,
+  "articleTitle": "Kambly",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kambly",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Kambly_Geb%C3%A4ude.JPG/330px-Kambly_Geb%C3%A4ude.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-kambly-q57208",
+  "collectedAt": "2026-12-21T08:29:55.480Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-kambly-q57208.html",
+  "cite": "Rare Atlas. \"Kambly.\" Entry Q57208, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/organisation-kambly-q57208.html. Sources: Wikidata Q57208; Wikipedia, \"Kambly\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q57208",
+      "url": "https://www.wikidata.org/wiki/Q57208",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kambly",
+      "url": "https://en.wikipedia.org/wiki/Kambly",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

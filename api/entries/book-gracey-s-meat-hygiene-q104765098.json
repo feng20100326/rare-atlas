@@ -1,0 +1,52 @@
+{
+  "id": "book/Q104765098",
+  "qid": "Q104765098",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Gracey's Meat Hygiene",
+  "titleZh": null,
+  "description": "textbook first published in 1949",
+  "descriptionZh": null,
+  "extract": "Gracey's Meat Hygiene is a veterinary textbook which deals with meat inspection and meat hygiene control. The eleventh edition of the book was published in 2015.",
+  "categories": [
+    "1949 English-language non-fiction books",
+    "1949 non-fiction books",
+    "2015 English-language non-fiction books",
+    "2015 non-fiction books",
+    "All stub articles",
+    "Articles with short description",
+    "Meat inspection",
+    "Short description matches Wikidata",
+    "Veterinary medicine books",
+    "Veterinary medicine stubs",
+    "Wiley-Blackwell books"
+  ],
+  "facts": [],
+  "sitelinks": 2,
+  "inboundLinks": 9,
+  "articleChars": 2824,
+  "articleTitle": "Gracey's Meat Hygiene",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gracey%27s_Meat_Hygiene",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/53/Gracey%27s_Meat_Hygiene.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-gracey-s-meat-hygiene-q104765098",
+  "collectedAt": "2026-12-21T08:29:10.213Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-gracey-s-meat-hygiene-q104765098.html",
+  "cite": "Rare Atlas. \"Gracey's Meat Hygiene.\" Entry Q104765098, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/book-gracey-s-meat-hygiene-q104765098.html. Sources: Wikidata Q104765098; Wikipedia, \"Gracey's Meat Hygiene\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q104765098",
+      "url": "https://www.wikidata.org/wiki/Q104765098",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gracey's Meat Hygiene",
+      "url": "https://en.wikipedia.org/wiki/Gracey%27s_Meat_Hygiene",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

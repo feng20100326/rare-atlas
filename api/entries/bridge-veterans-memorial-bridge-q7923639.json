@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7923639",
+  "qid": "Q7923639",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Veterans Memorial Bridge",
+  "titleZh": null,
+  "description": "bridge that carries Pennsylvania Route 61 across the Susquehanna River near Sunbury, Pennsylvania",
+  "descriptionZh": null,
+  "extract": "The Veterans Memorial Bridge is a prestressed concrete continuous stringer/multi-beam highway bridge that carries Pennsylvania Routes 61 and 147 across the Susquehanna River near Sunbury, Pennsylvania. It is 2908 feet long, composed of nineteen spans of 149 feet each with a 149-foot approach span, and was opened in 1986 to replace the upstream Bainbridge Street Bridge.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from August 2021",
+    "Articles with short description",
+    "Bridges in Northumberland County, Pennsylvania",
+    "Bridges in Snyder County, Pennsylvania",
+    "Bridges over the Susquehanna River",
+    "Coordinates on Wikidata",
+    "Monuments and memorials in Pennsylvania",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pennsylvania"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.8514°, -76.8069°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 2181,
+  "articleTitle": "Veterans Memorial Bridge (Sunbury, Pennsylvania)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Veterans_Memorial_Bridge_(Sunbury,_Pennsylvania)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Pennsylvania_Route_61_bridge_over_the_Susquehanna_River.JPG/330px-Pennsylvania_Route_61_bridge_over_the_Susquehanna_River.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-veterans-memorial-bridge-q7923639",
+  "collectedAt": "2026-12-21T08:28:36.182Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-veterans-memorial-bridge-q7923639.html",
+  "cite": "Rare Atlas. \"Veterans Memorial Bridge.\" Entry Q7923639, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/bridge-veterans-memorial-bridge-q7923639.html. Sources: Wikidata Q7923639; Wikipedia, \"Veterans Memorial Bridge (Sunbury, Pennsylvania)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7923639",
+      "url": "https://www.wikidata.org/wiki/Q7923639",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Veterans Memorial Bridge (Sunbury, Pennsylvania)",
+      "url": "https://en.wikipedia.org/wiki/Veterans_Memorial_Bridge_(Sunbury,_Pennsylvania)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

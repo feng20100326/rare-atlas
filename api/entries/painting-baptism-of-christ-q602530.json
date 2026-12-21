@@ -1,0 +1,84 @@
+{
+  "id": "painting/Q602530",
+  "qid": "Q602530",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Baptism of Christ",
+  "titleZh": null,
+  "description": "triptych by Gerard David",
+  "descriptionZh": null,
+  "extract": "The Baptism of Christ or the Jan des Trompes Triptych is an altarpiece painted between 1502 and 1508 by the Flemish painter Gerard David. It is now in the Groeningemuseum in Bruges, Belgium.",
+  "categories": [
+    "1508 paintings",
+    "All articles needing additional references",
+    "Angels in art",
+    "Articles needing additional references from November 2017",
+    "Articles with Spanish-language sources (es)",
+    "Articles with short description",
+    "Books in art",
+    "Collection of the Groeningemuseum",
+    "God the Father in art",
+    "Oil paintings on panel",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Gerard David"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Gerard David"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1505-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Jesus Christ"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Groeningemuseum"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Early Netherlandish painting"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "0000.GRO0035.I-0039.I"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 25,
+  "articleChars": 2430,
+  "articleTitle": "The Baptism of Christ (David)",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Baptism_of_Christ_(David)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gerard_David_-_Triptych_of_Jan_Des_Trompes_-_WGA6031.jpg/330px-Gerard_David_-_Triptych_of_Jan_Des_Trompes_-_WGA6031.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-baptism-of-christ-q602530",
+  "collectedAt": "2026-12-21T08:29:51.517Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-baptism-of-christ-q602530.html",
+  "cite": "Rare Atlas. \"Baptism of Christ.\" Entry Q602530, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/painting-baptism-of-christ-q602530.html. Sources: Wikidata Q602530; Wikipedia, \"The Baptism of Christ (David)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q602530",
+      "url": "https://www.wikidata.org/wiki/Q602530",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Baptism of Christ (David)",
+      "url": "https://en.wikipedia.org/wiki/The_Baptism_of_Christ_(David)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q1012261",
+  "qid": "Q1012261",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Heiligenburg Castle",
+  "titleZh": null,
+  "description": "castle ruin on the hill of Heiligenberg in the district of Schwalm-Eder-Kreis, Hesse, Germany.",
+  "descriptionZh": null,
+  "extract": "Heiligenburg Castle is a castle on the hill of Heiligenberg in the district of Schwalm-Eder-Kreis, Hesse, Germany.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Schwalm-Eder-Kreis",
+    "CS1 German-language sources (de)",
+    "CS1 maint: periodical has ISBN",
+    "Castles in Hesse",
+    "Coordinates on Wikidata",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use dmy dates from January 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gensungen"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 9,
+  "articleChars": 7158,
+  "articleTitle": "Heiligenburg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Heiligenburg_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Heiligenberg_Altenbrunslar.jpg/330px-Heiligenberg_Altenbrunslar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-heiligenburg-castle-q1012261",
+  "collectedAt": "2026-12-21T08:31:04.060Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-heiligenburg-castle-q1012261.html",
+  "cite": "Rare Atlas. \"Heiligenburg Castle.\" Entry Q1012261, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/castle-heiligenburg-castle-q1012261.html. Sources: Wikidata Q1012261; Wikipedia, \"Heiligenburg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012261",
+      "url": "https://www.wikidata.org/wiki/Q1012261",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Heiligenburg Castle",
+      "url": "https://en.wikipedia.org/wiki/Heiligenburg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

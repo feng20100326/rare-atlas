@@ -1,0 +1,69 @@
+{
+  "id": "village/Q578880",
+  "qid": "Q578880",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Chadwell",
+  "titleZh": null,
+  "description": "village in Shropshire, United Kingdom",
+  "descriptionZh": null,
+  "extract": "Chadwell is a hamlet in the county of Shropshire, England. It lies 1/2 mile west of the village of Great Chatwell over the Staffordshire border and comprises a number of red brick buildings including a converted water mill. The name derives either from the Old English for 'the cold spring' or from St. Chad's well, which can be found in the hamlet. The hamlet falls within the civil parish of Sheriffhales.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Articles with unsourced statements from May 2025",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Holy wells in England",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Sheriffhales"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "52.7284°, -2.3173°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 12,
+  "articleChars": 2795,
+  "articleTitle": "Chadwell, Shropshire",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chadwell,_Shropshire",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Chadwell_mill.jpg/330px-Chadwell_mill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-chadwell-q578880",
+  "collectedAt": "2026-12-21T08:30:54.192Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-chadwell-q578880.html",
+  "cite": "Rare Atlas. \"Chadwell.\" Entry Q578880, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/village-chadwell-q578880.html. Sources: Wikidata Q578880; Wikipedia, \"Chadwell, Shropshire\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q578880",
+      "url": "https://www.wikidata.org/wiki/Q578880",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Chadwell, Shropshire",
+      "url": "https://en.wikipedia.org/wiki/Chadwell,_Shropshire",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

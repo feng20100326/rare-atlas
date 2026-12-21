@@ -1,0 +1,69 @@
+{
+  "id": "painting/Q595722",
+  "qid": "Q595722",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Kokawa-dera Engi Emaki",
+  "titleZh": "粉河寺缘起绘卷",
+  "description": "Japanese emakimono about the Kokawadera Buddhist temple",
+  "descriptionZh": null,
+  "extract": "The Kokawa-dera Engi Emaki , is an emakimono or emaki from the 12th century, in either the Heian or Kamakura periods of Japanese history. An illuminated manuscript composed of a single scroll of paper, it illustrates the foundation of, and the miracles associated with, the Kokawa-dera Buddhist temple in the former Kii Province. The long paintings in the work were executed in a simple, uncluttered, Yamato-e style typical of Japanese paintings of the time.",
+  "categories": [
+    "12th-century paintings",
+    "All Wikipedia articles written in British English",
+    "Articles containing Japanese-language text",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "CS1 Japanese-language sources (ja)",
+    "Collection of the Kyoto National Museum",
+    "Commons category link from Wikidata",
+    "Emakimono",
+    "National Treasures (Japan)",
+    "Pages using infobox mapframe with missing coordinates",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1150-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Kokawa-dera Temple"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Kyoto National Museum"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 19,
+  "articleChars": 15912,
+  "articleTitle": "Kokawa-dera Engi Emaki",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kokawa-dera_Engi_Emaki",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/The_Legendary_Origins_of_Kokawadera_2.jpg/330px-The_Legendary_Origins_of_Kokawadera_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-kokawa-dera-engi-emaki-q595722",
+  "collectedAt": "2026-12-21T08:29:41.278Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-kokawa-dera-engi-emaki-q595722.html",
+  "cite": "Rare Atlas. \"Kokawa-dera Engi Emaki.\" Entry Q595722, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/painting-kokawa-dera-engi-emaki-q595722.html. Sources: Wikidata Q595722; Wikipedia, \"Kokawa-dera Engi Emaki\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q595722",
+      "url": "https://www.wikidata.org/wiki/Q595722",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kokawa-dera Engi Emaki",
+      "url": "https://en.wikipedia.org/wiki/Kokawa-dera_Engi_Emaki",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

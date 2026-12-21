@@ -1,0 +1,73 @@
+{
+  "id": "journal/Q59755",
+  "qid": "Q59755",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Clinical Anatomy",
+  "titleZh": null,
+  "description": "peer-reviewed scientific journal",
+  "descriptionZh": null,
+  "extract": "Clinical Anatomy is a peer-reviewed medical journal that covers human anatomy in all its aspects—gross, histologic, developmental, and neurologic—as applied to medical practice. It is the official publication of the American Association of Clinical Anatomists and the British Association of Clinical Anatomists and published on their behalf by Wiley.",
+  "categories": [
+    "8 times per year journals",
+    "8 times per year journals (infobox)",
+    "Academic journals established in 1988",
+    "Anatomy journals",
+    "Articles with outdated impact factors from 2024",
+    "Articles with short description",
+    "English-language journals",
+    "Hybrid open access journals (infobox)",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata",
+    "Wiley (publisher) academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Wiley"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1098-2353"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 101,
+  "articleChars": 2054,
+  "articleTitle": "Clinical Anatomy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clinical_Anatomy",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/3c/Clinical_Anatomy_%28journal%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-clinical-anatomy-q59755",
+  "collectedAt": "2026-12-21T08:29:15.984Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-clinical-anatomy-q59755.html",
+  "cite": "Rare Atlas. \"Clinical Anatomy.\" Entry Q59755, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/journal-clinical-anatomy-q59755.html. Sources: Wikidata Q59755; Wikipedia, \"Clinical Anatomy\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q59755",
+      "url": "https://www.wikidata.org/wiki/Q59755",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Clinical Anatomy",
+      "url": "https://en.wikipedia.org/wiki/Clinical_Anatomy",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

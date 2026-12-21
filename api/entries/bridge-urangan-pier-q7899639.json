@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q7899639",
+  "qid": "Q7899639",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Urangan Pier",
+  "titleZh": null,
+  "description": "bridge in Australia",
+  "descriptionZh": null,
+  "extract": "Urangan Pier is a historic pier in Urangan, Hervey Bay, Queensland, Australia.",
+  "categories": [
+    "1917 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Deprecated archive template links",
+    "Hervey Bay",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Piers in Australia",
+    "Short description is different from Wikidata",
+    "Transport buildings and structures in Queensland"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1917-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-25.2794°, 152.9058°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 26,
+  "articleChars": 8892,
+  "articleTitle": "Urangan Pier",
+  "wikipedia": "https://en.wikipedia.org/wiki/Urangan_Pier",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Urangan_Pier_Christmas_2013.JPG/330px-Urangan_Pier_Christmas_2013.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-urangan-pier-q7899639",
+  "collectedAt": "2026-12-21T08:30:04.640Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-urangan-pier-q7899639.html",
+  "cite": "Rare Atlas. \"Urangan Pier.\" Entry Q7899639, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/bridge-urangan-pier-q7899639.html. Sources: Wikidata Q7899639; Wikipedia, \"Urangan Pier\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7899639",
+      "url": "https://www.wikidata.org/wiki/Q7899639",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Urangan Pier",
+      "url": "https://en.wikipedia.org/wiki/Urangan_Pier",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

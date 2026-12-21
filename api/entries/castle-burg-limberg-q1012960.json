@@ -1,0 +1,61 @@
+{
+  "id": "castle/Q1012960",
+  "qid": "Q1012960",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Limberg",
+  "titleZh": "林貝格城堡",
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Limberg Castle is a ruined hill castle on the 190-metre-high Limberg in the Wiehen Hills. It is located near the village of Börninghausen in the borough of Preußisch Oldendorf in the East Westphalian county of Minden-Lübbecke in the German state of North Rhine-Westphalia.",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Minden-Lübbecke",
+    "Castles in North Rhine-Westphalia",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Preußisch Oldendorf",
+    "Wikisource templates with missing id"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Preußisch Oldendorf"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 9,
+  "articleChars": 5762,
+  "articleTitle": "Limberg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Limberg_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Burg_Limberg1.jpg/330px-Burg_Limberg1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-limberg-q1012960",
+  "collectedAt": "2026-12-21T08:30:30.312Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-limberg-q1012960.html",
+  "cite": "Rare Atlas. \"Burg Limberg.\" Entry Q1012960, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/castle-burg-limberg-q1012960.html. Sources: Wikidata Q1012960; Wikipedia, \"Limberg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012960",
+      "url": "https://www.wikidata.org/wiki/Q1012960",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Limberg Castle",
+      "url": "https://en.wikipedia.org/wiki/Limberg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

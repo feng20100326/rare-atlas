@@ -1,0 +1,53 @@
+{
+  "id": "book/Q84509854",
+  "qid": "Q84509854",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "From the life of King Gorilla",
+  "titleZh": null,
+  "description": "1887 Dutch satirical pamphlet",
+  "descriptionZh": null,
+  "extract": "From the life of King Gorilla is a Dutch satirical pamphlet, published by B. Liebers in 1887. The pamphlet describes the many incidents of King William III, who is called 'King Gorilla' in the pamphlet. Later, 'King Gorilla' would become the nickname of King William III.",
+  "categories": [
+    "1887 in the Netherlands",
+    "Anarchism in the Netherlands",
+    "Articles containing Dutch-language text",
+    "Articles with short description",
+    "CS1 Dutch-language sources (nl)",
+    "CS1 Netherlands Dutch-language sources (nl-nl)",
+    "Dutch pamphlets",
+    "Monarchy of the Netherlands",
+    "Political satire",
+    "Republicanism in the Netherlands",
+    "Short description matches Wikidata",
+    "Socialism in the Netherlands"
+  ],
+  "facts": [],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 12845,
+  "articleTitle": "From the life of King Gorilla",
+  "wikipedia": "https://en.wikipedia.org/wiki/From_the_life_of_King_Gorilla",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Uit_het_leven_van_koning_Gorilla%2C_NG-1972-28-36.jpg/330px-Uit_het_leven_van_koning_Gorilla%2C_NG-1972-28-36.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-from-the-life-of-king-gorilla-q84509854",
+  "collectedAt": "2026-12-21T08:30:38.691Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-from-the-life-of-king-gorilla-q84509854.html",
+  "cite": "Rare Atlas. \"From the life of King Gorilla.\" Entry Q84509854, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/book-from-the-life-of-king-gorilla-q84509854.html. Sources: Wikidata Q84509854; Wikipedia, \"From the life of King Gorilla\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q84509854",
+      "url": "https://www.wikidata.org/wiki/Q84509854",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "From the life of King Gorilla",
+      "url": "https://en.wikipedia.org/wiki/From_the_life_of_King_Gorilla",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

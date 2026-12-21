@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q116049",
+  "qid": "Q116049",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Jewish Internet Defense Force",
+  "titleZh": "猶太互聯網防衛隊",
+  "description": "online activist group",
+  "descriptionZh": null,
+  "extract": "The Jewish Internet Defense Force (JIDF) was an organization that ran social media campaigns from 2000 to 2014 against websites and Facebook groups that it described as Islamic terrorism or antisemitism. The group's website, whose former domain now links to a gambling site, described the JIDF as a \"private, independent, non-violent protest organization representing a collective of activists\". The JIDF's activities were termed \"hacktivism\" by the BBC and Haaretz.\nThe JIDF web site was live in February 2014 with little activity, and is no longer available.",
+  "categories": [
+    "All articles lacking reliable references",
+    "Articles containing Hebrew-language text",
+    "Articles lacking reliable references from March 2024",
+    "Articles with short description",
+    "Blogs critical of Islam",
+    "CS1 errors: url suppressed",
+    "CS1 maint: deprecated archival service",
+    "Defunct Zionist organizations",
+    "Defunct political advocacy groups in the United States",
+    "Deprecated archive template links",
+    "Hacktivists",
+    "Internet-based activism"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2000-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 218,
+  "articleChars": 17779,
+  "articleTitle": "Jewish Internet Defense Force",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jewish_Internet_Defense_Force",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7e/Jidf_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-jewish-internet-defense-force-q116049",
+  "collectedAt": "2026-12-21T08:29:43.028Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-jewish-internet-defense-force-q116049.html",
+  "cite": "Rare Atlas. \"Jewish Internet Defense Force.\" Entry Q116049, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/organisation-jewish-internet-defense-force-q116049.html. Sources: Wikidata Q116049; Wikipedia, \"Jewish Internet Defense Force\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q116049",
+      "url": "https://www.wikidata.org/wiki/Q116049",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jewish Internet Defense Force",
+      "url": "https://en.wikipedia.org/wiki/Jewish_Internet_Defense_Force",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

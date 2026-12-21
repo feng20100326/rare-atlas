@@ -1,0 +1,73 @@
+{
+  "id": "church/Q1241508",
+  "qid": "Q1241508",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Vineyard Church Pillnitz",
+  "titleZh": null,
+  "description": "heritage church building in Dresden, Germany",
+  "descriptionZh": null,
+  "extract": "The Protestant Vineyard Church \"Zum Heiligen Geist\" is a baroque village church in the Dresden district of Pillnitz, named after its location in the Royal Vineyard. It is not to be confused with the Vineyard Church built in the 20th century in the Trachenberge district of Dresden.",
+  "categories": [
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from September 2025",
+    "Baroque architecture in Dresden",
+    "Churches in Dresden",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Lutheran churches in Dresden",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dresden"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1723-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 43147,
+  "articleTitle": "Vineyard Church (Dresden)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vineyard_Church_(Dresden)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Weinbergkirche_Pillnitz_2.jpg/330px-Weinbergkirche_Pillnitz_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-vineyard-church-pillnitz-q1241508",
+  "collectedAt": "2026-12-21T08:28:59.381Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-vineyard-church-pillnitz-q1241508.html",
+  "cite": "Rare Atlas. \"Vineyard Church Pillnitz.\" Entry Q1241508, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/church-vineyard-church-pillnitz-q1241508.html. Sources: Wikidata Q1241508; Wikipedia, \"Vineyard Church (Dresden)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1241508",
+      "url": "https://www.wikidata.org/wiki/Q1241508",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Vineyard Church (Dresden)",
+      "url": "https://en.wikipedia.org/wiki/Vineyard_Church_(Dresden)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "aircraft/Q3657961",
+  "qid": "Q3657961",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Caproni Ca.355",
+  "titleZh": null,
+  "description": "Italian WWII dive bomber",
+  "descriptionZh": null,
+  "extract": "The Caproni Ca.355 Tuffo was a low-wing single-engine dive bomber, designed and built by the Italian Caproni company in 1941, which never proceeded beyond a single prototype. Derived from Ca.335 Mistral, the Ca.355 was proposed to equip the Regia Aeronautica, but it was found to offer little advantage over the German Junkers Ju 87 \"Stuka\" and the project was abandoned.",
+  "categories": [
+    "1940s Italian attack aircraft",
+    "Abandoned military aircraft projects of Italy",
+    "Aircraft first flown in 1941",
+    "Articles with short description",
+    "CS1 Russian-language sources (ru)",
+    "Caproni aircraft",
+    "Commons category link is on Wikidata",
+    "Low-wing aircraft",
+    "Short description matches Wikidata",
+    "Single-engined piston aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 109,
+  "articleChars": 7229,
+  "articleTitle": "Caproni Ca.355",
+  "wikipedia": "https://en.wikipedia.org/wiki/Caproni_Ca.355",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ca.355-Caproni_01.JPG/330px-Ca.355-Caproni_01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-caproni-ca-355-q3657961",
+  "collectedAt": "2026-12-21T08:29:54.016Z",
+  "day": "2026-12-21",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-caproni-ca-355-q3657961.html",
+  "cite": "Rare Atlas. \"Caproni Ca.355.\" Entry Q3657961, published 2026-12-21. https://feng20100326.github.io/rare-atlas/entries/aircraft-caproni-ca-355-q3657961.html. Sources: Wikidata Q3657961; Wikipedia, \"Caproni Ca.355\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3657961",
+      "url": "https://www.wikidata.org/wiki/Q3657961",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Caproni Ca.355",
+      "url": "https://en.wikipedia.org/wiki/Caproni_Ca.355",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
