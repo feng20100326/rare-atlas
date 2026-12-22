@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q138691",
+  "qid": "Q138691",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Bureau de Recherches Géologiques et Minières",
+  "titleZh": "法国国家地质矿产研究院",
+  "description": "French geological survey",
+  "descriptionZh": null,
+  "extract": "BRGM is France's public reference institution in Earth Science applications for the management of surface and subsurface resources and risks. It also deals with geological surveys of French territory.",
+  "categories": [
+    "1959 establishments in France",
+    "All articles with a promotional tone",
+    "Articles containing Czech-language text",
+    "Articles containing German-language text",
+    "Articles containing explicitly cited English-language text",
+    "Articles with a promotional tone from April 2023",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Geological surveys",
+    "Geology of France",
+    "Government agencies established in 1959",
+    "Government agencies of France"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1959-10-23"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Orléans"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 110,
+  "articleChars": 29096,
+  "articleTitle": "Bureau de Recherches Géologiques et Minières",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bureau_de_Recherches_G%C3%A9ologiques_et_Mini%C3%A8res",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b5/Logo_brgm_english.jpg/330px-Logo_brgm_english.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-bureau-de-recherches-geologiques-et-minieres-q138691",
+  "collectedAt": "2026-12-22T08:07:48.515Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-bureau-de-recherches-geologiques-et-minieres-q138691.html",
+  "cite": "Rare Atlas. \"Bureau de Recherches Géologiques et Minières.\" Entry Q138691, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/organisation-bureau-de-recherches-geologiques-et-minieres-q138691.html. Sources: Wikidata Q138691; Wikipedia, \"Bureau de Recherches Géologiques et Minières\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q138691",
+      "url": "https://www.wikidata.org/wiki/Q138691",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bureau de Recherches Géologiques et Minières",
+      "url": "https://en.wikipedia.org/wiki/Bureau_de_Recherches_G%C3%A9ologiques_et_Mini%C3%A8res",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

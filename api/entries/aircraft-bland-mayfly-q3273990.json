@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q3273990",
+  "qid": "Q3273990",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Bland Mayfly",
+  "titleZh": null,
+  "description": "early aircraft constructed in 1910 by Lilian E. Bland",
+  "descriptionZh": null,
+  "extract": "The Bland Mayfly was an early aircraft constructed in 1910 by Lilian E. Bland in Carnmoney in Ireland. It is credited as the first aeroplane to be designed and constructed by a woman.",
+  "categories": [
+    "1910s British civil aircraft",
+    "Aircraft first flown in 1910",
+    "Aircraft manufactured in the United Kingdom",
+    "Aircraft specs templates hiding performance section",
+    "All Wikipedia articles written in British English",
+    "Biplanes",
+    "CS1 errors: periodical ignored",
+    "CS1 maint: location missing publisher",
+    "CS1 maint: multiple names: authors list",
+    "CS1 maint: numeric names: authors list",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 20,
+  "articleChars": 10375,
+  "articleTitle": "Bland Mayfly",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bland_Mayfly",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bland_Mayfly.png/330px-Bland_Mayfly.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-bland-mayfly-q3273990",
+  "collectedAt": "2026-12-22T08:05:36.668Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-bland-mayfly-q3273990.html",
+  "cite": "Rare Atlas. \"Bland Mayfly.\" Entry Q3273990, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/aircraft-bland-mayfly-q3273990.html. Sources: Wikidata Q3273990; Wikipedia, \"Bland Mayfly\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3273990",
+      "url": "https://www.wikidata.org/wiki/Q3273990",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bland Mayfly",
+      "url": "https://en.wikipedia.org/wiki/Bland_Mayfly",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

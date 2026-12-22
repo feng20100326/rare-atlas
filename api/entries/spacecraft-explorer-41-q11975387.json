@@ -1,0 +1,58 @@
+{
+  "id": "spacecraft/Q11975387",
+  "qid": "Q11975387",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Explorer 41",
+  "titleZh": null,
+  "description": "NASA satellite of the Explorer program",
+  "descriptionZh": null,
+  "extract": "Explorer 41, also called IMP-G and IMP-5, was a NASA satellite launched as part of the Explorers program. Explorer 41 launched on 21 June 1969 from Vandenberg AFB, California, with a Thor-Delta E1 launch vehicle. Explorer 41 was the seventh satellite launched as part of the overall Interplanetary Monitoring Platform series, though it received the post-launch designation \"IMP-5\" because two previous flights had used the \"AIMP\" designation instead. It was preceded by the second of those flights, Explorer 35, launched in July 1967. Its predecessor in the strict IMP series of launches was Explorer 34, launched in May 1967, which shared a similar design to Explorer 41. The next launch of an IMP satellite was Explorer 43 in 1971.",
+  "categories": [
+    "1969 in spaceflight",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Explorers Program",
+    "Interplanetary Monitoring Platform",
+    "Short description matches Wikidata",
+    "Source attribution",
+    "Spacecraft launched by Delta rockets",
+    "Spacecraft launched in 1969",
+    "Use American English from November 2021",
+    "Use dmy dates from November 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 198,
+  "articleChars": 23373,
+  "articleTitle": "Explorer 41",
+  "wikipedia": "https://en.wikipedia.org/wiki/Explorer_41",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Explorer-41_IMP-G.jpg/330px-Explorer-41_IMP-G.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-explorer-41-q11975387",
+  "collectedAt": "2026-12-22T08:07:25.706Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-41-q11975387.html",
+  "cite": "Rare Atlas. \"Explorer 41.\" Entry Q11975387, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-41-q11975387.html. Sources: Wikidata Q11975387; Wikipedia, \"Explorer 41\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q11975387",
+      "url": "https://www.wikidata.org/wiki/Q11975387",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Explorer 41",
+      "url": "https://en.wikipedia.org/wiki/Explorer_41",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

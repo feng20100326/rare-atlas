@@ -1,0 +1,69 @@
+{
+  "id": "church/Q302622",
+  "qid": "Q302622",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Byåsen Church",
+  "titleZh": null,
+  "description": "church in Trondheim, Norway",
+  "descriptionZh": null,
+  "extract": "Byåsen Church is a parish church of the Church of Norway in Trondheim Municipality in Trøndelag county, Norway. It is located in the Byåsen neighborhood in the city of Trondheim. It is the church for the Byåsen parish which is part of the Heimdal og Byåsen prosti (deanery) in the Diocese of Nidaros. The modern, concrete church was built in a hexagonal design in 1974 using plans drawn up by the architects Johan Arnstad and Ottar Heggenhougen. The church seats about 525 people.",
+  "categories": [
+    "1974 establishments in Norway",
+    "20th-century Church of Norway church buildings",
+    "Articles containing Norwegian-language text",
+    "Articles with short description",
+    "CS1 Norwegian-language sources (no)",
+    "Churches completed in 1974",
+    "Churches in Trondheim",
+    "Churches in Trøndelag",
+    "Concrete churches in Norway",
+    "Coordinates on Wikidata",
+    "Hexagonal churches in Norway",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Norway"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Trondheim municipality"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1974-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 28,
+  "articleChars": 3912,
+  "articleTitle": "Byåsen Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/By%C3%A5sen_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Byaasen_church.JPG/330px-Byaasen_church.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-byasen-church-q302622",
+  "collectedAt": "2026-12-22T08:06:48.686Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-byasen-church-q302622.html",
+  "cite": "Rare Atlas. \"Byåsen Church.\" Entry Q302622, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/church-byasen-church-q302622.html. Sources: Wikidata Q302622; Wikipedia, \"Byåsen Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q302622",
+      "url": "https://www.wikidata.org/wiki/Q302622",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Byåsen Church",
+      "url": "https://en.wikipedia.org/wiki/By%C3%A5sen_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

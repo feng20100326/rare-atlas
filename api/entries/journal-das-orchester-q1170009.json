@@ -1,0 +1,69 @@
+{
+  "id": "journal/Q1170009",
+  "qid": "Q1170009",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Das Orchester",
+  "titleZh": null,
+  "description": "magazine",
+  "descriptionZh": null,
+  "extract": "Das Orchester is a German-language magazine for musicians and management which has been published eleven times a year since 1953 by Schott Music and is distributed in over 45 countries worldwide. The editor-in-chief is based in Berlin while the publishing house's editorial office is located in Mainz.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from September 2020",
+    "Articles with short description",
+    "Magazines established in 1953",
+    "Music magazines published in Germany",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Schott Music"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0030-4468"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 47,
+  "articleChars": 3018,
+  "articleTitle": "Das Orchester",
+  "wikipedia": "https://en.wikipedia.org/wiki/Das_Orchester",
+  "thumbnail": null,
+  "slug": "journal-das-orchester-q1170009",
+  "collectedAt": "2026-12-22T08:05:48.559Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-das-orchester-q1170009.html",
+  "cite": "Rare Atlas. \"Das Orchester.\" Entry Q1170009, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/journal-das-orchester-q1170009.html. Sources: Wikidata Q1170009; Wikipedia, \"Das Orchester\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1170009",
+      "url": "https://www.wikidata.org/wiki/Q1170009",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Das Orchester",
+      "url": "https://en.wikipedia.org/wiki/Das_Orchester",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

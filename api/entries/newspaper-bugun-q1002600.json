@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q1002600",
+  "qid": "Q1002600",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Bugün",
+  "titleZh": null,
+  "description": "Turkish daily newspaper",
+  "descriptionZh": null,
+  "extract": "Bugün was a Turkish daily newspaper. It was established in 2005. Columnists and journalists working for it have included Cengiz Çandar, Ahmet Almaz, Toktamış Ateş and Kamil Maman.",
+  "categories": [
+    "2005 establishments in Turkey",
+    "2016 disestablishments in Turkey",
+    "All articles with dead external links",
+    "All stub articles",
+    "Articles containing explicitly cited English-language text",
+    "Articles with Turkish-language sources (tr)",
+    "Articles with dead external links from October 2016",
+    "Articles with short description",
+    "Banned newspapers",
+    "Companies formerly affiliated with the Gülen movement",
+    "Daily newspapers published in Turkey",
+    "Defunct Turkish-language newspapers"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Turkey"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2005-09-06"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Turkish"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 62,
+  "articleChars": 3829,
+  "articleTitle": "Bugün",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bug%C3%BCn",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2-gazete-2-televizyon-kanali-kapatiliyor-2902161200_m2~2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-bugun-q1002600",
+  "collectedAt": "2026-12-22T08:07:11.122Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-bugun-q1002600.html",
+  "cite": "Rare Atlas. \"Bugün.\" Entry Q1002600, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/newspaper-bugun-q1002600.html. Sources: Wikidata Q1002600; Wikipedia, \"Bugün\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1002600",
+      "url": "https://www.wikidata.org/wiki/Q1002600",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bugün",
+      "url": "https://en.wikipedia.org/wiki/Bug%C3%BCn",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

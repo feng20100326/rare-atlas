@@ -1,0 +1,61 @@
+{
+  "id": "spacecraft/Q15000",
+  "qid": "Q15000",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "ASSET",
+  "titleZh": null,
+  "description": "experimental US space project",
+  "descriptionZh": null,
+  "extract": "ASSET, or Aerothermodynamic Elastic Structural Systems Environmental Tests was an experimental US space project involving the testing of an uncrewed sub-scale reentry vehicle.",
+  "categories": [
+    "1960s United States experimental aircraft",
+    "American spacecraft",
+    "Articles with short description",
+    "Glider aircraft",
+    "Lifting bodies",
+    "McDonnell aircraft",
+    "Short description is different from Wikidata",
+    "Spaceplanes",
+    "Unmanned aerial vehicles of the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "McDonnell Aircraft Corporation"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 139,
+  "articleChars": 7619,
+  "articleTitle": "ASSET (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/ASSET_(spacecraft)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ASV-3_ASSET_Lifting_Body.jpg/330px-ASV-3_ASSET_Lifting_Body.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-asset-q15000",
+  "collectedAt": "2026-12-22T08:07:39.579Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-asset-q15000.html",
+  "cite": "Rare Atlas. \"ASSET.\" Entry Q15000, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/spacecraft-asset-q15000.html. Sources: Wikidata Q15000; Wikipedia, \"ASSET (spacecraft)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q15000",
+      "url": "https://www.wikidata.org/wiki/Q15000",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "ASSET (spacecraft)",
+      "url": "https://en.wikipedia.org/wiki/ASSET_(spacecraft)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

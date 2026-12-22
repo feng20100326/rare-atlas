@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q278270",
+  "qid": "Q278270",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Keyboardmania",
+  "titleZh": null,
+  "description": "2000 video game",
+  "descriptionZh": null,
+  "extract": "Keyboardmania  is a rhythm video game created by the Bemani division of Konami. In this game, up to two players use 24-key keyboards to play the piano or keyboard part of a selected song. Notes are represented on-screen by small bars that scroll downward above an image of the keyboard itself. The goal is to play the matching key when a note bar descends to the red play point line. The arcade cabinet has two screens - one for each player.",
+  "categories": [
+    "2000 video games",
+    "All articles needing additional references",
+    "Arcade video games",
+    "Articles containing Japanese-language text",
+    "Articles needing additional references from June 2014",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Bemani games",
+    "Japan-exclusive video games",
+    "Keyboard video games",
+    "Konami franchises"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Konami"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2000-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Q10680"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "music video game"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 25,
+  "articleChars": 16026,
+  "articleTitle": "Keyboardmania",
+  "wikipedia": "https://en.wikipedia.org/wiki/Keyboardmania",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Keyboardmania_Cabinet.jpg/330px-Keyboardmania_Cabinet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "video-game-keyboardmania-q278270",
+  "collectedAt": "2026-12-22T08:06:28.483Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-keyboardmania-q278270.html",
+  "cite": "Rare Atlas. \"Keyboardmania.\" Entry Q278270, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/video-game-keyboardmania-q278270.html. Sources: Wikidata Q278270; Wikipedia, \"Keyboardmania\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q278270",
+      "url": "https://www.wikidata.org/wiki/Q278270",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Keyboardmania",
+      "url": "https://en.wikipedia.org/wiki/Keyboardmania",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

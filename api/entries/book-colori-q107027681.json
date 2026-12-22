@@ -1,0 +1,53 @@
+{
+  "id": "book/Q107027681",
+  "qid": "Q107027681",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Colori",
+  "titleZh": null,
+  "description": "1941 poetry collection by Virgilio Giotti",
+  "descriptionZh": null,
+  "extract": "Colori is a collection of poems by Italian poet Virgilio Giotti published in Florence in 1941. The poems are in the Triestine dialect, and were composed in the 1930s. The work features some of Giotti's most intense poems.",
+  "categories": [
+    "1941 poetry books",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Italian books",
+    "Poetry books",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Triestine"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 4105,
+  "articleTitle": "Colori",
+  "wikipedia": "https://en.wikipedia.org/wiki/Colori",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/2e/Colori_book_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-colori-q107027681",
+  "collectedAt": "2026-12-22T08:05:16.279Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-colori-q107027681.html",
+  "cite": "Rare Atlas. \"Colori.\" Entry Q107027681, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/book-colori-q107027681.html. Sources: Wikidata Q107027681; Wikipedia, \"Colori\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q107027681",
+      "url": "https://www.wikidata.org/wiki/Q107027681",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Colori",
+      "url": "https://en.wikipedia.org/wiki/Colori",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

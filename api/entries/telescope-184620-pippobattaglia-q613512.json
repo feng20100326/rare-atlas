@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q613512",
+  "qid": "Q613512",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "184620 Pippobattaglia",
+  "titleZh": "小行星184620",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 2005",
+    "Background asteroids",
+    "Discoveries by Vincenzo Silvano Casulli",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Vincenzo Silvano Casulli"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Borbona"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 10,
+  "articleChars": 297,
+  "articleTitle": "184620 Pippobattaglia",
+  "wikipedia": "https://en.wikipedia.org/wiki/184620_Pippobattaglia",
+  "thumbnail": null,
+  "slug": "telescope-184620-pippobattaglia-q613512",
+  "collectedAt": "2026-12-22T08:07:16.486Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-184620-pippobattaglia-q613512.html",
+  "cite": "Rare Atlas. \"184620 Pippobattaglia.\" Entry Q613512, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/telescope-184620-pippobattaglia-q613512.html. Sources: Wikidata Q613512; Wikipedia, \"184620 Pippobattaglia\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q613512",
+      "url": "https://www.wikidata.org/wiki/Q613512",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "184620 Pippobattaglia",
+      "url": "https://en.wikipedia.org/wiki/184620_Pippobattaglia",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

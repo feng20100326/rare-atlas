@@ -1,0 +1,74 @@
+{
+  "id": "film/Q38143",
+  "qid": "Q38143",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "The File of the Golden Goose",
+  "titleZh": "神探急先锋",
+  "description": "1969 film by Sam Wanamaker",
+  "descriptionZh": null,
+  "extract": "The File of the Golden Goose is a 1969 British neo noir thriller film directed by Sam Wanamaker and starring Yul Brynner, Charles Gray and Edward Woodward. Its plot involves an American detective being sent to Britain to track down a major international criminal. It is a reworking of the 1947 American film noir T-Men, directed by Anthony Mann.",
+  "categories": [
+    "1969 British films",
+    "1969 English-language films",
+    "1969 crime thriller films",
+    "1969 films",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "British crime thriller films",
+    "English-language crime thriller films",
+    "Films about counterfeit money",
+    "Films directed by Sam Wanamaker",
+    "Films produced by Edward Small",
+    "Films scored by Harry Robertson"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Sam Wanamaker"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1970-05-29"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Walter Gotell"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "109"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 180,
+  "articleChars": 6936,
+  "articleTitle": "The File of the Golden Goose",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_File_of_the_Golden_Goose",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/de/The-file-of-the-golden-goose-movie-poster-1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-the-file-of-the-golden-goose-q38143",
+  "collectedAt": "2026-12-22T08:05:25.108Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-the-file-of-the-golden-goose-q38143.html",
+  "cite": "Rare Atlas. \"The File of the Golden Goose.\" Entry Q38143, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/film-the-file-of-the-golden-goose-q38143.html. Sources: Wikidata Q38143; Wikipedia, \"The File of the Golden Goose\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q38143",
+      "url": "https://www.wikidata.org/wiki/Q38143",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The File of the Golden Goose",
+      "url": "https://en.wikipedia.org/wiki/The_File_of_the_Golden_Goose",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

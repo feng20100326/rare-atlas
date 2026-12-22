@@ -1,0 +1,59 @@
+{
+  "id": "building/Q912948",
+  "qid": "Q912948",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Orpheum Dresden",
+  "titleZh": null,
+  "description": "event hall and ballroom in Dresden, Germany",
+  "descriptionZh": null,
+  "extract": "The Orpheum Dresden is an event hall, the oldest ballroom in the Äußere Neustadt district of Dresden, Germany.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from February 2019",
+    "Articles with short description",
+    "Buildings and structures in Dresden",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dresden"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 2295,
+  "articleTitle": "Orpheum Dresden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Orpheum_Dresden",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Dresden-Orpheum1.jpg/330px-Dresden-Orpheum1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-orpheum-dresden-q912948",
+  "collectedAt": "2026-12-22T08:06:54.671Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-orpheum-dresden-q912948.html",
+  "cite": "Rare Atlas. \"Orpheum Dresden.\" Entry Q912948, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/building-orpheum-dresden-q912948.html. Sources: Wikidata Q912948; Wikipedia, \"Orpheum Dresden\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q912948",
+      "url": "https://www.wikidata.org/wiki/Q912948",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Orpheum Dresden",
+      "url": "https://en.wikipedia.org/wiki/Orpheum_Dresden",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

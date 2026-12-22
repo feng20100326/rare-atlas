@@ -1,0 +1,74 @@
+{
+  "id": "village/Q19886",
+  "qid": "Q19886",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Bricket Wood",
+  "titleZh": null,
+  "description": "village in the county of Hertfordshire, England",
+  "descriptionZh": null,
+  "extract": "Bricket Wood is a village in the county of Hertfordshire, England, 4.2 miles (6.8 km) south of St Albans city centre and 4.2 miles (6.8 km) north-northeast of Watford.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles needing additional references",
+    "Articles needing additional references from October 2020",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use British English from October 2020",
+    "Use dmy dates from September 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "St Stephen"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "4095"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.7067°, -0.3686°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 75,
+  "articleChars": 7696,
+  "articleTitle": "Bricket Wood",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bricket_Wood",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bricket_Wood_Common_-_geograph.org.uk_-_71828.jpg/330px-Bricket_Wood_Common_-_geograph.org.uk_-_71828.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-bricket-wood-q19886",
+  "collectedAt": "2026-12-22T08:07:45.610Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-bricket-wood-q19886.html",
+  "cite": "Rare Atlas. \"Bricket Wood.\" Entry Q19886, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/village-bricket-wood-q19886.html. Sources: Wikidata Q19886; Wikipedia, \"Bricket Wood\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q19886",
+      "url": "https://www.wikidata.org/wiki/Q19886",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bricket Wood",
+      "url": "https://en.wikipedia.org/wiki/Bricket_Wood",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

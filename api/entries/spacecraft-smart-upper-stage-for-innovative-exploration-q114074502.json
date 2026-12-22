@@ -1,0 +1,57 @@
+{
+  "id": "spacecraft/Q114074502",
+  "qid": "Q114074502",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Smart Upper Stage for Innovative Exploration",
+  "titleZh": null,
+  "description": "proposed European VTOL lifting body spacecraft",
+  "descriptionZh": null,
+  "extract": "The Smart Upper Stage for Innovative Exploration (SUSIE) is a proposal for a reusable spacecraft designed by ArianeGroup. It is capable of crewed operations, carrying up to five astronauts to low Earth orbit (LEO), or alternatively functioning as an automated freighter capable of delivering payloads of up to seven tons. It is envisioned to be launched on the Ariane 64 launch vehicle for European Space Agency (ESA) missions.",
+  "categories": [
+    "All articles containing potentially dated statements",
+    "Arianespace",
+    "Articles containing potentially dated statements from November 2023",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "CS1 Italian-language sources (it)",
+    "Commons category link from Wikidata",
+    "Pages using infobox spacecraft class with unknown parameters",
+    "Proposed crewed spacecraft",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 188,
+  "articleChars": 11378,
+  "articleTitle": "Smart Upper Stage for Innovative Exploration",
+  "wikipedia": "https://en.wikipedia.org/wiki/Smart_Upper_Stage_for_Innovative_Exploration",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Model_of_Smart_Upper_Stage_for_Innovative_Exploration_and_Ariane_64.jpg/330px-Model_of_Smart_Upper_Stage_for_Innovative_Exploration_and_Ariane_64.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-smart-upper-stage-for-innovative-exploration-q114074502",
+  "collectedAt": "2026-12-22T08:07:44.178Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-smart-upper-stage-for-innovative-exploration-q114074502.html",
+  "cite": "Rare Atlas. \"Smart Upper Stage for Innovative Exploration.\" Entry Q114074502, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/spacecraft-smart-upper-stage-for-innovative-exploration-q114074502.html. Sources: Wikidata Q114074502; Wikipedia, \"Smart Upper Stage for Innovative Exploration\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q114074502",
+      "url": "https://www.wikidata.org/wiki/Q114074502",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Smart Upper Stage for Innovative Exploration",
+      "url": "https://en.wikipedia.org/wiki/Smart_Upper_Stage_for_Innovative_Exploration",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

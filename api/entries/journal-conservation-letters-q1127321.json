@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q1127321",
+  "qid": "Q1127321",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Conservation Letters",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": "英语期刊",
+  "extract": "Conservation Letters is a bimonthly peer-reviewed open access scientific journal of the Society for Conservation Biology published by Wiley-Blackwell. It was established in 2008 and covers research on all aspects of conservation biology. The editor-in-chief is Graeme Cumming.",
+  "categories": [
+    "Academic journals established in 2008",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "Bimonthly journals",
+    "Bimonthly journals (infobox)",
+    "Creative Commons-licensed journals",
+    "Ecology journals",
+    "English-language journals",
+    "Official website different in Wikidata and Wikipedia",
+    "Open access journals (infobox)",
+    "Short description is different from Wikidata",
+    "Wiley-Blackwell academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Wiley"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1755-263X"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 29,
+  "articleChars": 3487,
+  "articleTitle": "Conservation Letters",
+  "wikipedia": "https://en.wikipedia.org/wiki/Conservation_Letters",
+  "thumbnail": null,
+  "slug": "journal-conservation-letters-q1127321",
+  "collectedAt": "2026-12-22T08:05:28.040Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-conservation-letters-q1127321.html",
+  "cite": "Rare Atlas. \"Conservation Letters.\" Entry Q1127321, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/journal-conservation-letters-q1127321.html. Sources: Wikidata Q1127321; Wikipedia, \"Conservation Letters\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1127321",
+      "url": "https://www.wikidata.org/wiki/Q1127321",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Conservation Letters",
+      "url": "https://en.wikipedia.org/wiki/Conservation_Letters",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

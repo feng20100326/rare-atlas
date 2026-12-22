@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q129932",
+  "qid": "Q129932",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Kanchi Kamakoti Peetham",
+  "titleZh": null,
+  "description": "Advaita Hindu monastery",
+  "descriptionZh": null,
+  "extract": "Sri Kanchi Kamakoti Peetham, also called the Sri Kanchi Matham or the Moolamnaya Sarvagnya Peetham, is a Hindu religious center of Vedic learning, located in Kanchipuram, Tamil Nadu. It is located near the Kamakshi Amman Temple of the Shaktism tradition, which also contains a shrine dedicated to the alleged final resting place (disputed) of the Advaita Vedanta teacher Adi Shankara.",
+  "categories": [
+    "Advaita Vedanta",
+    "All Wikipedia articles written in Indian English",
+    "All Wikipedia neutral point of view disputes",
+    "Articles with short description",
+    "CS1 Tamil-language sources (ta)",
+    "Coordinates on Wikidata",
+    "Hindu monasteries in India",
+    "Hinduism in Tamil Nadu",
+    "Pages using div col with small parameter",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Use Indian English from October 2016"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "India"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 170,
+  "articleChars": 24858,
+  "articleTitle": "Kanchi Kamakoti Peetham",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kanchi_Kamakoti_Peetham",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kamakoti_Vimana_Gopuram.jpg/330px-Kamakoti_Vimana_Gopuram.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-kanchi-kamakoti-peetham-q129932",
+  "collectedAt": "2026-12-22T08:07:22.482Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-kanchi-kamakoti-peetham-q129932.html",
+  "cite": "Rare Atlas. \"Kanchi Kamakoti Peetham.\" Entry Q129932, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/organisation-kanchi-kamakoti-peetham-q129932.html. Sources: Wikidata Q129932; Wikipedia, \"Kanchi Kamakoti Peetham\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q129932",
+      "url": "https://www.wikidata.org/wiki/Q129932",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kanchi Kamakoti Peetham",
+      "url": "https://en.wikipedia.org/wiki/Kanchi_Kamakoti_Peetham",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

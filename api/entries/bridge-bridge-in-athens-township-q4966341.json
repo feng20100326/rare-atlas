@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q4966341",
+  "qid": "Q4966341",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Bridge in Athens Township",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "Bridge in Athens Township was a historic Pennsylvania (petit) truss bridge in Athens Township and Athens, Bradford County, Pennsylvania. It spanned the Susquehanna River. It was built between 1913 and 1916, and measured 540 feet (164.6 m) long. It had two spans; one measuring 253 feet (77.1 m) long and built by the Penn Bridge Co. and the second measuring 287 feet (87.5 m) long and built by the Bethlehem Steel Bridge Co.",
+  "categories": [
+    "1916 establishments in Pennsylvania",
+    "2005 disestablishments in Pennsylvania",
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1916",
+    "Bridges in Bradford County, Pennsylvania",
+    "Coordinates on Wikidata",
+    "Former National Register of Historic Places in Pennsylvania",
+    "National Register of Historic Places in Bradford County, Pennsylvania",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pennsylvania"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.9581°, -76.5144°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 2691,
+  "articleTitle": "Bridge in Athens Township",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bridge_in_Athens_Township",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Bridge_in_Athens_Township.jpg/330px-Bridge_in_Athens_Township.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-bridge-in-athens-township-q4966341",
+  "collectedAt": "2026-12-22T08:05:32.375Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-athens-township-q4966341.html",
+  "cite": "Rare Atlas. \"Bridge in Athens Township.\" Entry Q4966341, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-athens-township-q4966341.html. Sources: Wikidata Q4966341; Wikipedia, \"Bridge in Athens Township\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4966341",
+      "url": "https://www.wikidata.org/wiki/Q4966341",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bridge in Athens Township",
+      "url": "https://en.wikipedia.org/wiki/Bridge_in_Athens_Township",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

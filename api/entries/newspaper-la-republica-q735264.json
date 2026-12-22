@@ -1,0 +1,65 @@
+{
+  "id": "newspaper/Q735264",
+  "qid": "Q735264",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "La República",
+  "titleZh": null,
+  "description": "Colombian newspaper",
+  "descriptionZh": null,
+  "extract": "La República (LR) is an economic, business, financial and political newspaper of Colombia. Its main headquarters is in Bogotá, D.C., and its circulation reaches the main capitals and municipalities of the country. It has a printed audience of over 200,000 readers and an average national circulation of 70,000 copies of mixed circulation. The newspaper was founded in 1954 by president Mariano Ospina Pérez and the businessman Julio C. Hernández.",
+  "categories": [
+    "Articles with Spanish-language sources (es)",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Newspapers established in 1940",
+    "Newspapers published in Colombia",
+    "Short description matches Wikidata",
+    "Spanish-language newspapers",
+    "Spanish-language websites"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Colombia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1954-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Spanish"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 55,
+  "articleChars": 5193,
+  "articleTitle": "La República (Colombia)",
+  "wikipedia": "https://en.wikipedia.org/wiki/La_Rep%C3%BAblica_(Colombia)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_LR.jpg/330px-Logo_LR.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-la-republica-q735264",
+  "collectedAt": "2026-12-22T08:06:42.622Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-la-republica-q735264.html",
+  "cite": "Rare Atlas. \"La República.\" Entry Q735264, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/newspaper-la-republica-q735264.html. Sources: Wikidata Q735264; Wikipedia, \"La República (Colombia)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q735264",
+      "url": "https://www.wikidata.org/wiki/Q735264",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "La República (Colombia)",
+      "url": "https://en.wikipedia.org/wiki/La_Rep%C3%BAblica_(Colombia)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

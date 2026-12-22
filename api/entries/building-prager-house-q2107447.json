@@ -1,0 +1,59 @@
+{
+  "id": "building/Q2107447",
+  "qid": "Q2107447",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Prager house",
+  "titleZh": null,
+  "description": "building in Apolda, Germany",
+  "descriptionZh": null,
+  "extract": "The Prager-Haus or Bernhard-Prager-Haus is the former home of the Jewish Prager family, situated in Apolda, Thuringia, Germany, in Pragergasse, a narrow alley.",
+  "categories": [
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "History organisations based in Germany",
+    "Holocaust commemoration",
+    "Houses in Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Apolda"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 10,
+  "articleChars": 4741,
+  "articleTitle": "Prager house",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prager_house",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b3/Logo_Christine_Haus_bunt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "building-prager-house-q2107447",
+  "collectedAt": "2026-12-22T08:07:02.460Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-prager-house-q2107447.html",
+  "cite": "Rare Atlas. \"Prager house.\" Entry Q2107447, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/building-prager-house-q2107447.html. Sources: Wikidata Q2107447; Wikipedia, \"Prager house\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2107447",
+      "url": "https://www.wikidata.org/wiki/Q2107447",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Prager house",
+      "url": "https://en.wikipedia.org/wiki/Prager_house",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

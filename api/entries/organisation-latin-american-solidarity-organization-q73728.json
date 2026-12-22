@@ -1,0 +1,52 @@
+{
+  "id": "organisation/Q73728",
+  "qid": "Q73728",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Latin American Solidarity Organization",
+  "titleZh": "拉丁美洲团结组织",
+  "description": "organization created in August 1967 in Cuba on the initiative of Salvador Allende composed of several revolutionary and anti-imperialist movements in Latin America that shared the strategic proposals of the Cuban Revolution",
+  "descriptionZh": null,
+  "extract": "The Latin American Solidarity Organization, or simply OLAS, was an organization created in August 1967 in Cuba on the initiative of Salvador Allende, composed of several revolutionary and anti-imperialist movements in Latin America that, to a greater or lesser extent, shared the strategic proposals of the Cuban Revolution. The organization's motto was \"The duty of every revolutionary is to make the revolution\".",
+  "categories": [
+    "Articles with short description",
+    "CS1 errors: missing periodical",
+    "Guerrilla organizations",
+    "Organizations established in 1967",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Paraguay"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 9,
+  "articleChars": 5111,
+  "articleTitle": "Latin American Solidarity Organization",
+  "wikipedia": "https://en.wikipedia.org/wiki/Latin_American_Solidarity_Organization",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8f/OLAS_Conference_-_Cuba.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-latin-american-solidarity-organization-q73728",
+  "collectedAt": "2026-12-22T08:07:30.450Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-latin-american-solidarity-organization-q73728.html",
+  "cite": "Rare Atlas. \"Latin American Solidarity Organization.\" Entry Q73728, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/organisation-latin-american-solidarity-organization-q73728.html. Sources: Wikidata Q73728; Wikipedia, \"Latin American Solidarity Organization\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q73728",
+      "url": "https://www.wikidata.org/wiki/Q73728",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Latin American Solidarity Organization",
+      "url": "https://en.wikipedia.org/wiki/Latin_American_Solidarity_Organization",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

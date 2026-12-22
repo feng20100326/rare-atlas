@@ -1,0 +1,60 @@
+{
+  "id": "ship/Q1730635",
+  "qid": "Q1730635",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Helix Producer 1",
+  "titleZh": null,
+  "description": "ship built in 1986",
+  "descriptionZh": null,
+  "extract": "Helix Producer I is a ship-shaped monohull floating production and offloading vessel, converted from the ferry MV Karl Carstens. It has no storage capability.",
+  "categories": [
+    "1986 ships",
+    "CS1 errors: missing periodical",
+    "Deepwater Horizon oil spill",
+    "Floating production storage and offloading vessels",
+    "IMO numbers",
+    "Merchant ships of the Bahamas",
+    "Ships built in Kiel",
+    "Use dmy dates from February 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Howaldtswerke-Deutsche Werft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 86,
+  "articleChars": 7516,
+  "articleTitle": "Helix Producer 1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Helix_Producer_1",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/HelixProducer1FlaringGas.JPG/330px-HelixProducer1FlaringGas.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-helix-producer-1-q1730635",
+  "collectedAt": "2026-12-22T08:05:33.830Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-helix-producer-1-q1730635.html",
+  "cite": "Rare Atlas. \"Helix Producer 1.\" Entry Q1730635, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/ship-helix-producer-1-q1730635.html. Sources: Wikidata Q1730635; Wikipedia, \"Helix Producer 1\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1730635",
+      "url": "https://www.wikidata.org/wiki/Q1730635",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Helix Producer 1",
+      "url": "https://en.wikipedia.org/wiki/Helix_Producer_1",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

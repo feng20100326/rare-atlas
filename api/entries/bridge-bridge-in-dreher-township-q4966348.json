@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q4966348",
+  "qid": "Q4966348",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Bridge in Dreher Township",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "Bridge in Dreher Township is a historic stone arch bridge located in Dreher Township, Wayne County, Pennsylvania. It is a single span, high-rise stone arch built in 1934. It measures 34-foot-long (10 m) and crosses the Haags Mill Creek.",
+  "categories": [
+    "1934 establishments in Pennsylvania",
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1934",
+    "Bridges in Wayne County, Pennsylvania",
+    "Coordinates on Wikidata",
+    "National Register of Historic Places in Wayne County, Pennsylvania",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges on the National Register of Historic Places in Pennsylvania",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pennsylvania"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.2881°, -75.3311°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 7,
+  "articleChars": 2041,
+  "articleTitle": "Bridge in Dreher Township",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bridge_in_Dreher_Township",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Bridge_in_Dreher_Township.jpg/330px-Bridge_in_Dreher_Township.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-bridge-in-dreher-township-q4966348",
+  "collectedAt": "2026-12-22T08:06:01.252Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-dreher-township-q4966348.html",
+  "cite": "Rare Atlas. \"Bridge in Dreher Township.\" Entry Q4966348, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-dreher-township-q4966348.html. Sources: Wikidata Q4966348; Wikipedia, \"Bridge in Dreher Township\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4966348",
+      "url": "https://www.wikidata.org/wiki/Q4966348",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bridge in Dreher Township",
+      "url": "https://en.wikipedia.org/wiki/Bridge_in_Dreher_Township",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

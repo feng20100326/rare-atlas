@@ -1,0 +1,74 @@
+{
+  "id": "newspaper/Q927372",
+  "qid": "Q927372",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Magyar Demokrata",
+  "titleZh": null,
+  "description": "Hungarian newspaper",
+  "descriptionZh": null,
+  "extract": "Magyar Demokrata is a weekly political magazine published in Budapest, Hungary. It has been in circulation since 1997.",
+  "categories": [
+    "1997 establishments in Hungary",
+    "Articles containing Hungarian-language text",
+    "Articles with short description",
+    "Conservatism in Hungary",
+    "Conservative magazines",
+    "Cultural magazines",
+    "Hungarian-language magazines",
+    "Magazines established in 1997",
+    "Magazines published in Budapest",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages with Hungarian IPA",
+    "Political magazines published in Hungary"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1997-09-18"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Artamondo Kft."
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Hungarian"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 72,
+  "articleChars": 5574,
+  "articleTitle": "Magyar Demokrata",
+  "wikipedia": "https://en.wikipedia.org/wiki/Magyar_Demokrata",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Magyar_Demokrata_logo.png/330px-Magyar_Demokrata_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-magyar-demokrata-q927372",
+  "collectedAt": "2026-12-22T08:06:51.750Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-magyar-demokrata-q927372.html",
+  "cite": "Rare Atlas. \"Magyar Demokrata.\" Entry Q927372, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/newspaper-magyar-demokrata-q927372.html. Sources: Wikidata Q927372; Wikipedia, \"Magyar Demokrata\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q927372",
+      "url": "https://www.wikidata.org/wiki/Q927372",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Magyar Demokrata",
+      "url": "https://en.wikipedia.org/wiki/Magyar_Demokrata",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

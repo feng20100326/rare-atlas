@@ -1,0 +1,60 @@
+{
+  "id": "castle/Q742533",
+  "qid": "Q742533",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Castello di Monterone",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "\nCastello di Monterone, known also as Castello Piceller, is a small restored 13th-century castle in Perugia, Italy. It is located in the road that connects Perugia to Assisi, through Ponte San Giovanni. Very close to the Monastery of San Pietro and to the Church of San Bevignate, this street is one of the \"royal roads\", that led out of the town through the main gates of Perugia, along a road network already used by the Etruscans and Romans.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from March 2024",
+    "Articles with short description",
+    "Castles in Umbria",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Use dmy dates from January 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Casaglia"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 2,
+  "articleChars": 7937,
+  "articleTitle": "Castello di Monterone (Monterone Castle)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Castello_di_Monterone_(Monterone_Castle)",
+  "thumbnail": null,
+  "slug": "castle-castello-di-monterone-q742533",
+  "collectedAt": "2026-12-22T08:06:17.749Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-castello-di-monterone-q742533.html",
+  "cite": "Rare Atlas. \"Castello di Monterone.\" Entry Q742533, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/castle-castello-di-monterone-q742533.html. Sources: Wikidata Q742533; Wikipedia, \"Castello di Monterone (Monterone Castle)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q742533",
+      "url": "https://www.wikidata.org/wiki/Q742533",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Castello di Monterone (Monterone Castle)",
+      "url": "https://en.wikipedia.org/wiki/Castello_di_Monterone_(Monterone_Castle)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

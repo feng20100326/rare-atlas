@@ -1,0 +1,69 @@
+{
+  "id": "ship/Q1795963",
+  "qid": "Q1795963",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS U. S. Grant",
+  "titleZh": null,
+  "description": "transport ship",
+  "descriptionZh": null,
+  "extract": "USS U. S. Grant (AP-29) was a transport ship that saw service with the United States Navy in World War II. Originally a German ocean liner named König Wilhelm II, she was seized by the United States during the First World War and renamed USS Madawaska (ID-3011) in 1917 before being renamed USS U. S. Grant (AP-29) in 1922.",
+  "categories": [
+    "1907 ships",
+    "All articles with dead external links",
+    "Articles with dead external links from September 2016",
+    "Articles with short description",
+    "Naval ships commissioned in 1917",
+    "Naval ships commissioned in 1941",
+    "Naval ships decommissioned in 1919",
+    "Naval ships decommissioned in 1945",
+    "Ships built in Stettin",
+    "Ships of the Hamburg America Line",
+    "Short description matches Wikidata",
+    "Wikipedia articles incorporating text from the Dictionary of American Naval Fighting Ships"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "AG Vulcan Stettin"
+    },
+    {
+      "prop": "P607",
+      "label": "P607",
+      "value": "World War II"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 34,
+  "articleChars": 14416,
+  "articleTitle": "USS U. S. Grant",
+  "wikipedia": "https://en.wikipedia.org/wiki/USS_U._S._Grant",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/USAT_Grant.jpg/330px-USAT_Grant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-uss-u-s-grant-q1795963",
+  "collectedAt": "2026-12-22T08:06:11.113Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-u-s-grant-q1795963.html",
+  "cite": "Rare Atlas. \"USS U. S. Grant.\" Entry Q1795963, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/ship-uss-u-s-grant-q1795963.html. Sources: Wikidata Q1795963; Wikipedia, \"USS U. S. Grant\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1795963",
+      "url": "https://www.wikidata.org/wiki/Q1795963",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "USS U. S. Grant",
+      "url": "https://en.wikipedia.org/wiki/USS_U._S._Grant",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

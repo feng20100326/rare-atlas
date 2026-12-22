@@ -1,0 +1,54 @@
+{
+  "id": "book/Q106631124",
+  "qid": "Q106631124",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Toronto, No Mean City",
+  "titleZh": null,
+  "description": "toronto architecture book",
+  "descriptionZh": null,
+  "extract": "Toronto, No Mean City is a 1964 book by Canadian architect Eric Arthur covering the architectural history of Toronto. The book advocates for conservation of the city's architecture and helped to expand the city's heritage movement.",
+  "categories": [
+    "1964 non-fiction books",
+    "Architecture books",
+    "Architecture in Canada",
+    "Articles with short description",
+    "Books about Toronto",
+    "Pages using worldCat with unknown parameters",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Eric Arthur"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 16,
+  "articleChars": 17542,
+  "articleTitle": "Toronto, No Mean City",
+  "wikipedia": "https://en.wikipedia.org/wiki/Toronto,_No_Mean_City",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c2/Toronto%2C_No_Mean_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-toronto-no-mean-city-q106631124",
+  "collectedAt": "2026-12-22T08:05:47.120Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-toronto-no-mean-city-q106631124.html",
+  "cite": "Rare Atlas. \"Toronto, No Mean City.\" Entry Q106631124, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/book-toronto-no-mean-city-q106631124.html. Sources: Wikidata Q106631124; Wikipedia, \"Toronto, No Mean City\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q106631124",
+      "url": "https://www.wikidata.org/wiki/Q106631124",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Toronto, No Mean City",
+      "url": "https://en.wikipedia.org/wiki/Toronto,_No_Mean_City",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

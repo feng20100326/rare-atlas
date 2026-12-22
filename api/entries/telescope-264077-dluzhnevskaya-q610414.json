@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q610414",
+  "qid": "Q610414",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "264077 Dluzhnevskaya",
+  "titleZh": "小行星264077",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 2009",
+    "Background asteroids",
+    "Discoveries by Timur Kryachko",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Timur Kryachko"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Astronomical station at North Caucasus ﻿of Kazan Federal University"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 9,
+  "articleChars": 286,
+  "articleTitle": "264077 Dluzhnevskaya",
+  "wikipedia": "https://en.wikipedia.org/wiki/264077_Dluzhnevskaya",
+  "thumbnail": null,
+  "slug": "telescope-264077-dluzhnevskaya-q610414",
+  "collectedAt": "2026-12-22T08:07:19.514Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-264077-dluzhnevskaya-q610414.html",
+  "cite": "Rare Atlas. \"264077 Dluzhnevskaya.\" Entry Q610414, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/telescope-264077-dluzhnevskaya-q610414.html. Sources: Wikidata Q610414; Wikipedia, \"264077 Dluzhnevskaya\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q610414",
+      "url": "https://www.wikidata.org/wiki/Q610414",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "264077 Dluzhnevskaya",
+      "url": "https://en.wikipedia.org/wiki/264077_Dluzhnevskaya",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

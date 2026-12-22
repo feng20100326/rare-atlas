@@ -1,0 +1,56 @@
+{
+  "id": "ship/Q1881175",
+  "qid": "Q1881175",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Cape Farewell",
+  "titleZh": null,
+  "description": "American Boat built in 1973",
+  "descriptionZh": null,
+  "extract": "SS Cape Farewell (AK-5073) was laid down in 1973, as SS Delta Mar, a Maritime Administration type (C9-S-81d) hull under Maritime Administration contract at Avondale Industries Corp., New Orleans, LA. She launched and delivered to the Maritime Administration for operation by Delta Line. She was renamed SS American Mar and reacquired by the Maritime Administration for assignment to the Ready Reserve Fleet (RRF), 2 April 1987. She was assigned to the Beaumont Reserve Fleet as part of the Maritime Administration Ready Reserve Fleet. When activated Cape Farewell was assigned to Military Sealift Command (MSC) was one of four LASH Ready Reserve Force Ships. Cape Farewell arrived for scrapping in Brownsville on 15 June 2023.",
+  "categories": [
+    "1973 ships",
+    "IMO numbers",
+    "Ships built in Bridge City, Louisiana",
+    "Wikipedia articles incorporating text from the Naval Vessel Register"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Avondale Shipyard"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 11,
+  "articleChars": 2649,
+  "articleTitle": "SS Cape Farewell",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Cape_Farewell",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SS_Cape_Farewell.jpg/330px-SS_Cape_Farewell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ss-cape-farewell-q1881175",
+  "collectedAt": "2026-12-22T08:05:57.786Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-cape-farewell-q1881175.html",
+  "cite": "Rare Atlas. \"SS Cape Farewell.\" Entry Q1881175, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/ship-ss-cape-farewell-q1881175.html. Sources: Wikidata Q1881175; Wikipedia, \"SS Cape Farewell\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1881175",
+      "url": "https://www.wikidata.org/wiki/Q1881175",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Cape Farewell",
+      "url": "https://en.wikipedia.org/wiki/SS_Cape_Farewell",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

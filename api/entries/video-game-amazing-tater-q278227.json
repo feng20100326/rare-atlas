@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q278227",
+  "qid": "Q278227",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Amazing Tater",
+  "titleZh": null,
+  "description": "1991 video game",
+  "descriptionZh": null,
+  "extract": "Amazing Tater is a video game for the Game Boy developed and published by Atlus.",
+  "categories": [
+    "1991 video games",
+    "All articles lacking reliable references",
+    "All articles needing additional references",
+    "All stub articles",
+    "Anthropomorphic fruits and vegetables",
+    "Articles containing Japanese-language text",
+    "Articles lacking reliable references from May 2026",
+    "Articles needing additional references from January 2021",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Q780528"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1991-08-02"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Game Boy"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "puzzle video game"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 79,
+  "articleChars": 4945,
+  "articleTitle": "Amazing Tater",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amazing_Tater",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f2/Amazing_Tater.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-amazing-tater-q278227",
+  "collectedAt": "2026-12-22T08:06:34.574Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-amazing-tater-q278227.html",
+  "cite": "Rare Atlas. \"Amazing Tater.\" Entry Q278227, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/video-game-amazing-tater-q278227.html. Sources: Wikidata Q278227; Wikipedia, \"Amazing Tater\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q278227",
+      "url": "https://www.wikidata.org/wiki/Q278227",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Amazing Tater",
+      "url": "https://en.wikipedia.org/wiki/Amazing_Tater",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "building/Q617787",
+  "qid": "Q617787",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "BRD Tower Bucharest",
+  "titleZh": null,
+  "description": "building in Bucharest, Romania",
+  "descriptionZh": null,
+  "extract": "BRD Tower is a class A office building located in the city of Bucharest, Romania. It has 19 floors, containing a total of 37,000 m2 floor space, making it one of the largest office buildings in Bucharest. There are an additional 3 floors underground that serve as parking space.",
+  "categories": [
+    "2003 establishments in Romania",
+    "21st-century architecture in Romania",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Office buildings completed in 2003",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Romanian building and structure stubs",
+    "Short description is different from Wikidata",
+    "Skyscraper office buildings in Bucharest"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Romania"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bucharest"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 70,
+  "articleChars": 1886,
+  "articleTitle": "BRD Tower Bucharest",
+  "wikipedia": "https://en.wikipedia.org/wiki/BRD_Tower_Bucharest",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5b/BRD_Tower_in_Bucharest.JPG/330px-BRD_Tower_in_Bucharest.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-brd-tower-bucharest-q617787",
+  "collectedAt": "2026-12-22T08:06:53.219Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-brd-tower-bucharest-q617787.html",
+  "cite": "Rare Atlas. \"BRD Tower Bucharest.\" Entry Q617787, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/building-brd-tower-bucharest-q617787.html. Sources: Wikidata Q617787; Wikipedia, \"BRD Tower Bucharest\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q617787",
+      "url": "https://www.wikidata.org/wiki/Q617787",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "BRD Tower Bucharest",
+      "url": "https://en.wikipedia.org/wiki/BRD_Tower_Bucharest",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

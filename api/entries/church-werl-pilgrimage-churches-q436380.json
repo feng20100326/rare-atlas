@@ -1,0 +1,74 @@
+{
+  "id": "church/Q436380",
+  "qid": "Q436380",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Werl Pilgrimage Churches",
+  "titleZh": null,
+  "description": "Baroque pilgrimage church in Werl, North Rhine-Westphalia, Germany",
+  "descriptionZh": null,
+  "extract": "A pilgrimage to a statue of Mary in Werl, North Rhine-Westphalia, Germany, caused the building of pilgrimage churches there. The first one, completed in 1662, was replaced by a Baroque building completed in 1789, which later became known as the Alte Wallfahrtskirche. When it became too small, an adjacent Wallfahrtsbasilika was built, dedicated to the Visitation. It was declared a Basilica minor in 1953.",
+  "categories": [
+    "1662 establishments in the Holy Roman Empire",
+    "17th-century Roman Catholic church buildings in Austria",
+    "All articles with dead external links",
+    "Articles with German-language sources (de)",
+    "Articles with dead external links from August 2025",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Baroque architecture in North Rhine-Westphalia",
+    "Baroque church buildings in Germany",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Infobox religious building with unknown affiliation"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Werl"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1861-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 30,
+  "articleChars": 7514,
+  "articleTitle": "Werl pilgrimage",
+  "wikipedia": "https://en.wikipedia.org/wiki/Werl_pilgrimage",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Alte_Wallfahrtskirche_in_Werl_Innenansicht.jpg/330px-Alte_Wallfahrtskirche_in_Werl_Innenansicht.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-werl-pilgrimage-churches-q436380",
+  "collectedAt": "2026-12-22T08:07:18.071Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-werl-pilgrimage-churches-q436380.html",
+  "cite": "Rare Atlas. \"Werl Pilgrimage Churches.\" Entry Q436380, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/church-werl-pilgrimage-churches-q436380.html. Sources: Wikidata Q436380; Wikipedia, \"Werl pilgrimage\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q436380",
+      "url": "https://www.wikidata.org/wiki/Q436380",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Werl pilgrimage",
+      "url": "https://en.wikipedia.org/wiki/Werl_pilgrimage",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "building/Q956599",
+  "qid": "Q956599",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Denton Hall, Wharfedale",
+  "titleZh": "丹頓廳",
+  "description": "English country house in Yorkshire, UK",
+  "descriptionZh": null,
+  "extract": "Denton Hall is an English country house located to the north of the River Wharfe, at Denton, North Yorkshire, England between Otley and Ilkley, and set within a larger Denton estate of about 2,500 acres (1,000 ha), including a village, church, and landscaped gardens. It is a Grade I listed building.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Country houses in North Yorkshire",
+    "Fairfax family residences",
+    "Grade I listed houses in North Yorkshire",
+    "Houses completed in 1778",
+    "John Carr (architect) buildings",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Use British English from October 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Denton"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 79,
+  "articleChars": 7418,
+  "articleTitle": "Denton Hall, Wharfedale",
+  "wikipedia": "https://en.wikipedia.org/wiki/Denton_Hall,_Wharfedale",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Denton_Hall_-_Wharfedale.jpg/330px-Denton_Hall_-_Wharfedale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-denton-hall-wharfedale-q956599",
+  "collectedAt": "2026-12-22T08:06:05.973Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-denton-hall-wharfedale-q956599.html",
+  "cite": "Rare Atlas. \"Denton Hall, Wharfedale.\" Entry Q956599, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/building-denton-hall-wharfedale-q956599.html. Sources: Wikidata Q956599; Wikipedia, \"Denton Hall, Wharfedale\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q956599",
+      "url": "https://www.wikidata.org/wiki/Q956599",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Denton Hall, Wharfedale",
+      "url": "https://en.wikipedia.org/wiki/Denton_Hall,_Wharfedale",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

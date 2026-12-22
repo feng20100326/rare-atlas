@@ -1,0 +1,77 @@
+{
+  "id": "mountain/Q22604",
+  "qid": "Q22604",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Weinbiet",
+  "titleZh": null,
+  "description": "mountain in Germany",
+  "descriptionZh": null,
+  "extract": "The Weinbiet is a hill, 554 m above sea level (NHN), in the borough of Neustadt an der Weinstraße in the German state of Rhineland-Palatinate and is one of the highest hills in the Haardt, the line of mountains and hills forming the eastern edge of the Palatine Forest and facing the Upper Rhine Plain. On the summit is an inn, the Weinbiethaus, a stone-built panorama tower with a weather station and a radio transmission mast.",
+  "categories": [
+    "All stub articles",
+    "Articles containing German-language text",
+    "Baden-Württemberg geography stubs",
+    "Commons link from Wikidata",
+    "Coordinates on Wikidata",
+    "Mountains and hills of Rhineland-Palatinate",
+    "Mountains and hills of the Palatinate Forest",
+    "Neustadt an der Weinstraße",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Neustadt an der Weinstraße"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "554"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "49.3761°, 8.1208°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Haardt"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 14,
+  "articleChars": 7137,
+  "articleTitle": "Weinbiet",
+  "wikipedia": "https://en.wikipedia.org/wiki/Weinbiet",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2008-Mussbach-Weinbiet-116.jpg/330px-2008-Mussbach-Weinbiet-116.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-weinbiet-q22604",
+  "collectedAt": "2026-12-22T08:07:35.192Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-weinbiet-q22604.html",
+  "cite": "Rare Atlas. \"Weinbiet.\" Entry Q22604, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/mountain-weinbiet-q22604.html. Sources: Wikidata Q22604; Wikipedia, \"Weinbiet\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q22604",
+      "url": "https://www.wikidata.org/wiki/Q22604",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Weinbiet",
+      "url": "https://en.wikipedia.org/wiki/Weinbiet",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

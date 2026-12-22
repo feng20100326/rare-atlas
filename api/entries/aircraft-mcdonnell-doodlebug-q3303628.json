@@ -1,0 +1,58 @@
+{
+  "id": "aircraft/Q3303628",
+  "qid": "Q3303628",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "McDonnell Doodlebug",
+  "titleZh": null,
+  "description": "airplane designed by James Smith McDonnell",
+  "descriptionZh": null,
+  "extract": "The McDonnell Doodlebug is a light aircraft that was built to win the Guggenheim Safe Aircraft Competition in 1929 by McDonnell Aircraft founder, James Smith McDonnell.",
+  "categories": [
+    "1920s United States experimental aircraft",
+    "Aircraft first flown in 1929",
+    "CS1 maint: numeric names: authors list",
+    "Commons category link is on Wikidata",
+    "Low-wing aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "McDonnell Aircraft Corporation"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 6,
+  "articleChars": 5740,
+  "articleTitle": "McDonnell Doodlebug",
+  "wikipedia": "https://en.wikipedia.org/wiki/McDonnell_Doodlebug",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/EL-2001-00032.jpg/330px-EL-2001-00032.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-mcdonnell-doodlebug-q3303628",
+  "collectedAt": "2026-12-22T08:05:35.252Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-mcdonnell-doodlebug-q3303628.html",
+  "cite": "Rare Atlas. \"McDonnell Doodlebug.\" Entry Q3303628, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/aircraft-mcdonnell-doodlebug-q3303628.html. Sources: Wikidata Q3303628; Wikipedia, \"McDonnell Doodlebug\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3303628",
+      "url": "https://www.wikidata.org/wiki/Q3303628",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "McDonnell Doodlebug",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Doodlebug",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

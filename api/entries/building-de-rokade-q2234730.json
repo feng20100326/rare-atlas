@@ -1,0 +1,69 @@
+{
+  "id": "building/Q2234730",
+  "qid": "Q2234730",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "De Rokade",
+  "titleZh": null,
+  "description": "building in Spijkenisse, Netherlands",
+  "descriptionZh": null,
+  "extract": "De Rokade is a residential skyscraper in the Spijkenisse town of the Nissewaard municipality of Rotterdam. Built between 2008 and 2010, the tower stands at 113 m (371 ft) tall with 33 floors and is the 14th tallest building in the Rotterdam metropolitan area.",
+  "categories": [
+    "2010 establishments in the Netherlands",
+    "21st-century architecture in the Netherlands",
+    "Articles with short description",
+    "Buildings and structures completed in 2010",
+    "CS1 Dutch-language sources (nl)",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Residential buildings completed in 2010",
+    "Residential skyscrapers in the Netherlands"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nissewaard"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Spijkenisse"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 39,
+  "articleChars": 6144,
+  "articleTitle": "De Rokade",
+  "wikipedia": "https://en.wikipedia.org/wiki/De_Rokade",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/De_Rokade.jpg/330px-De_Rokade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-de-rokade-q2234730",
+  "collectedAt": "2026-12-22T08:05:26.590Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-de-rokade-q2234730.html",
+  "cite": "Rare Atlas. \"De Rokade.\" Entry Q2234730, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/building-de-rokade-q2234730.html. Sources: Wikidata Q2234730; Wikipedia, \"De Rokade\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2234730",
+      "url": "https://www.wikidata.org/wiki/Q2234730",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "De Rokade",
+      "url": "https://en.wikipedia.org/wiki/De_Rokade",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

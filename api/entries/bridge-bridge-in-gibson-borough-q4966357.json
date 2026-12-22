@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q4966357",
+  "qid": "Q4966357",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Bridge in Gibson Borough",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Bridge in Gibson Borough near South Gibson, Pennsylvania was a stone false arch bridge over Bell Creek, north of its confluence with Tunkhannock Creek. It was constructed sometime between 1750 and 1824 and listed on the National Register of Historic Places in 1988.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges in Susquehanna County, Pennsylvania",
+    "Coordinates on Wikidata",
+    "National Register of Historic Places in Susquehanna County, Pennsylvania",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges on the National Register of Historic Places in Pennsylvania",
+    "Short description is different from Wikidata",
+    "Stone arch bridges in the United States",
+    "Use American English from January 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pennsylvania"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.7422°, -75.6308°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 13,
+  "articleChars": 2864,
+  "articleTitle": "Bridge in Gibson Borough",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bridge_in_Gibson_Borough",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bridge_in_Gibson_Borough.jpg/330px-Bridge_in_Gibson_Borough.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-bridge-in-gibson-borough-q4966357",
+  "collectedAt": "2026-12-22T08:05:59.417Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-gibson-borough-q4966357.html",
+  "cite": "Rare Atlas. \"Bridge in Gibson Borough.\" Entry Q4966357, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-gibson-borough-q4966357.html. Sources: Wikidata Q4966357; Wikipedia, \"Bridge in Gibson Borough\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4966357",
+      "url": "https://www.wikidata.org/wiki/Q4966357",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bridge in Gibson Borough",
+      "url": "https://en.wikipedia.org/wiki/Bridge_in_Gibson_Borough",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

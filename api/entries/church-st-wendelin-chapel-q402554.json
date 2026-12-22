@@ -1,0 +1,64 @@
+{
+  "id": "church/Q402554",
+  "qid": "Q402554",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St. Wendelin chapel",
+  "titleZh": null,
+  "description": "church building in Freiburg",
+  "descriptionZh": null,
+  "extract": "The small St. Wendelin's Chapel is located about 750 metres east of St. Odile above the Musbach valley, Germany, on the Small Roßkopf, a spur of the Roßkopf, at a height of 540 m. It belongs to the parish of St. Hilarius in Freiburg's suburb Ebnet. It is named after Saint Wendelin, a king's son who lived as a shepherd and hermit. Wendelin is the patron saint of shepherds and flocks. According to the documents of the Capuchins the first chapel was built of wood in 1723 and served the herdsmen from Ebnet also as a protection against storms. Pilgrims who went from Freiburg over the Roßkopf to St. Peter used this chapel as a shelter and for devotion. The present stone chapel was funded and built by the citizens of Ebnet in 1895. Even today it is maintained from Ebnet.",
+  "categories": [
+    "19th-century Roman Catholic church buildings in Germany",
+    "All stub articles",
+    "Articles with short description",
+    "Buildings and structures in Freiburg im Breisgau",
+    "Catholic chapels in Germany",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Germany Roman Catholic church building stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Roman Catholic churches completed in 1895",
+    "Short description is different from Wikidata",
+    "Tourist attractions in Freiburg im Breisgau"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Freiburg im Breisgau"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 2,
+  "articleChars": 2117,
+  "articleTitle": "St. Wendelin's Chapel",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Wendelin%27s_Chapel",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/St._Wendelin_%28Freiburg%29_07.jpg/330px-St._Wendelin_%28Freiburg%29_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-wendelin-chapel-q402554",
+  "collectedAt": "2026-12-22T08:07:05.272Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-wendelin-chapel-q402554.html",
+  "cite": "Rare Atlas. \"St. Wendelin chapel.\" Entry Q402554, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/church-st-wendelin-chapel-q402554.html. Sources: Wikidata Q402554; Wikipedia, \"St. Wendelin's Chapel\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q402554",
+      "url": "https://www.wikidata.org/wiki/Q402554",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Wendelin's Chapel",
+      "url": "https://en.wikipedia.org/wiki/St._Wendelin%27s_Chapel",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

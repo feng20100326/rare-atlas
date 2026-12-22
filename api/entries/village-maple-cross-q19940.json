@@ -1,0 +1,74 @@
+{
+  "id": "village/Q19940",
+  "qid": "Q19940",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Maple Cross",
+  "titleZh": "梅波克羅斯",
+  "description": "village in Hertfordshire, England",
+  "descriptionZh": null,
+  "extract": "Maple Cross is a village in Hertfordshire, England, which up until the Second World War consisted of an inn, a blacksmith's shop and a few cottages. Today there are around 800 postwar council houses. Some of these have been sold into private ownership. The area is close by junction 17 of the M25 motorway, which makes up the western boundary of the village. It lies on the western fringe of Rickmansworth, about 5 miles (8.0 km) west of Watford and 6 miles north of Uxbridge.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Short description matches Wikidata",
+    "Three Rivers District",
+    "Unparished areas in Hertfordshire",
+    "Use British English from May 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Three Rivers"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "2426"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.6250°, -0.5080°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 46,
+  "articleChars": 13855,
+  "articleTitle": "Maple Cross",
+  "wikipedia": "https://en.wikipedia.org/wiki/Maple_Cross",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/The_Cross%2C_Maple_Cross_-_geograph.org.uk_-_177035.jpg/330px-The_Cross%2C_Maple_Cross_-_geograph.org.uk_-_177035.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-maple-cross-q19940",
+  "collectedAt": "2026-12-22T08:07:47.072Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-maple-cross-q19940.html",
+  "cite": "Rare Atlas. \"Maple Cross.\" Entry Q19940, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/village-maple-cross-q19940.html. Sources: Wikidata Q19940; Wikipedia, \"Maple Cross\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q19940",
+      "url": "https://www.wikidata.org/wiki/Q19940",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Maple Cross",
+      "url": "https://en.wikipedia.org/wiki/Maple_Cross",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

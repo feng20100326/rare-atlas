@@ -1,0 +1,49 @@
+{
+  "id": "book/Q142467711",
+  "qid": "Q142467711",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Rhododendrons and the Various Hybrids",
+  "titleZh": null,
+  "description": "Two-volume book on rhododendrons by J. G. Millais",
+  "descriptionZh": null,
+  "extract": "Rhododendrons and the Various Hybrids is a two-volume monograph on the genus Rhododendron by the English naturalist and painter John Guille Millais (1865–1931), published in London by Longmans, Green and Co. in 1917 and 1924. Both volumes were issued in elephant folio, about 16 inches high and 12 inches wide, in numbered editions of 550 copies each. Together they run to about 530 pages and weigh about 14 pounds (6.4 kg).",
+  "categories": [
+    "1917 non-fiction books",
+    "1924 non-fiction books",
+    "Articles with short description",
+    "Botany books",
+    "British non-fiction books",
+    "Pages using multiple image with auto scaled images",
+    "Rhododendron",
+    "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 2,
+  "inboundLinks": 12,
+  "articleChars": 13030,
+  "articleTitle": "Rhododendrons and the Various Hybrids",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rhododendrons_and_the_Various_Hybrids",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Rhododendrons_and_the_Various_Hybrids%2C_Second_Series_-_title_page.jpg/330px-Rhododendrons_and_the_Various_Hybrids%2C_Second_Series_-_title_page.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-rhododendrons-and-the-various-hybrids-q142467711",
+  "collectedAt": "2026-12-22T08:05:29.525Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-rhododendrons-and-the-various-hybrids-q142467711.html",
+  "cite": "Rare Atlas. \"Rhododendrons and the Various Hybrids.\" Entry Q142467711, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/book-rhododendrons-and-the-various-hybrids-q142467711.html. Sources: Wikidata Q142467711; Wikipedia, \"Rhododendrons and the Various Hybrids\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q142467711",
+      "url": "https://www.wikidata.org/wiki/Q142467711",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rhododendrons and the Various Hybrids",
+      "url": "https://en.wikipedia.org/wiki/Rhododendrons_and_the_Various_Hybrids",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "building/Q1590191",
+  "qid": "Q1590191",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Heineken House",
+  "titleZh": null,
+  "description": "historic building in Bremen, Germany",
+  "descriptionZh": null,
+  "extract": "The Heineken House is a historic building in Bremen, Germany. The house has Bremen's oldest painted wooden ceiling. The building's exterior dates from the 18th century but its core is medieval.",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Bremen (city)",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Gothic architecture in Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mitte"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "International Gothic"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 70,
+  "articleChars": 2751,
+  "articleTitle": "Heineken House",
+  "wikipedia": "https://en.wikipedia.org/wiki/Heineken_House",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HausHeineken-01.jpg/330px-HausHeineken-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-heineken-house-q1590191",
+  "collectedAt": "2026-12-22T08:06:04.493Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-heineken-house-q1590191.html",
+  "cite": "Rare Atlas. \"Heineken House.\" Entry Q1590191, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/building-heineken-house-q1590191.html. Sources: Wikidata Q1590191; Wikipedia, \"Heineken House\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1590191",
+      "url": "https://www.wikidata.org/wiki/Q1590191",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Heineken House",
+      "url": "https://en.wikipedia.org/wiki/Heineken_House",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ship/Q1881892",
+  "qid": "Q1881892",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MS Wissenschaft",
+  "titleZh": null,
+  "description": "riverboat traveling German and Austrian rivers with a science exhibition",
+  "descriptionZh": null,
+  "extract": "MS Wissenschaft is an exhibition ship in Germany. It is named after Wissenschaft, the German term for any study or science that involves systematic research and teaching. It is a project of Wissenschaft im Dialog and the Federal Ministry of Education and Research (Germany). The ship travels through Germany and also through Switzerland and Austria for several months of the year showing temporary exhibitions in line with the respective Science Year.",
+  "categories": [
+    "1969 ships",
+    "Articles containing German-language text",
+    "CS1 German-language sources (de)",
+    "CS1 maint: deprecated archival service",
+    "Commons category link is on Wikidata",
+    "Exhibitions in Germany",
+    "Ships of Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 10028,
+  "articleTitle": "MS Wissenschaft",
+  "wikipedia": "https://en.wikipedia.org/wiki/MS_Wissenschaft",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/MS_Wissenschaft_-_Zukunftsschiff_%282009%29_-_1.jpg/330px-MS_Wissenschaft_-_Zukunftsschiff_%282009%29_-_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ms-wissenschaft-q1881892",
+  "collectedAt": "2026-12-22T08:06:09.652Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ms-wissenschaft-q1881892.html",
+  "cite": "Rare Atlas. \"MS Wissenschaft.\" Entry Q1881892, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/ship-ms-wissenschaft-q1881892.html. Sources: Wikidata Q1881892; Wikipedia, \"MS Wissenschaft\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1881892",
+      "url": "https://www.wikidata.org/wiki/Q1881892",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MS Wissenschaft",
+      "url": "https://en.wikipedia.org/wiki/MS_Wissenschaft",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

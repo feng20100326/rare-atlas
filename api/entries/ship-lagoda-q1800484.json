@@ -1,0 +1,58 @@
+{
+  "id": "ship/Q1800484",
+  "qid": "Q1800484",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Lagoda",
+  "titleZh": null,
+  "description": "half-scale model of the whaling ship Lagoda, located at the New Bedford Whaling Museum",
+  "descriptionZh": null,
+  "extract": "The Lagoda was a merchant ship built in 1826, converted to a whaling ship in 1841, and broken up in 1899. A half-scale model of the Lagoda in the New Bedford Whaling Museum commissioned in 1916 is the world's largest ship model.",
+  "categories": [
+    "1826 ships",
+    "Articles with short description",
+    "Coal hulks",
+    "Maritime folklore",
+    "Maritime incidents in 1871",
+    "Merchant ships of the United States",
+    "New Bedford Whaling National Historical Park",
+    "Pages with non-numeric formatnum arguments",
+    "Short description matches Wikidata",
+    "Three-masted ships",
+    "Whaling ships"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship model"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 44,
+  "articleChars": 6505,
+  "articleTitle": "Lagoda",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lagoda",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Half-scale_model_of_the_Lagoda_%28New_Bedford_Whaling_Museum%29.jpg/330px-Half-scale_model_of_the_Lagoda_%28New_Bedford_Whaling_Museum%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-lagoda-q1800484",
+  "collectedAt": "2026-12-22T08:05:39.547Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-lagoda-q1800484.html",
+  "cite": "Rare Atlas. \"Lagoda.\" Entry Q1800484, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/ship-lagoda-q1800484.html. Sources: Wikidata Q1800484; Wikipedia, \"Lagoda\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1800484",
+      "url": "https://www.wikidata.org/wiki/Q1800484",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lagoda",
+      "url": "https://en.wikipedia.org/wiki/Lagoda",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

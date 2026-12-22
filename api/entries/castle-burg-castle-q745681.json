@@ -1,0 +1,69 @@
+{
+  "id": "castle/Q745681",
+  "qid": "Q745681",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Castle",
+  "titleZh": null,
+  "description": "castle and chapel in Burg im Leimental in the canton of Basel-Landschaft, Switzerland",
+  "descriptionZh": null,
+  "extract": "Burg Castle is a castle in the municipality of Burg im Leimental of the Canton of Basel-Country in Switzerland. It is a Swiss heritage site of national significance.",
+  "categories": [
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Castles in Basel-Landschaft",
+    "Coordinates on Wikidata",
+    "Cultural property of national significance in Basel-Landschaft",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Switzerland",
+    "Short description is different from Wikidata",
+    "Swiss castle stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Burg im Leimental"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1250-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 25,
+  "articleChars": 1755,
+  "articleTitle": "Burg Castle (Burg im Leimental)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burg_Castle_(Burg_im_Leimental)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Picswiss_BL-62-10.jpg/330px-Picswiss_BL-62-10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-castle-q745681",
+  "collectedAt": "2026-12-22T08:06:19.215Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-castle-q745681.html",
+  "cite": "Rare Atlas. \"Burg Castle.\" Entry Q745681, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/castle-burg-castle-q745681.html. Sources: Wikidata Q745681; Wikipedia, \"Burg Castle (Burg im Leimental)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q745681",
+      "url": "https://www.wikidata.org/wiki/Q745681",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burg Castle (Burg im Leimental)",
+      "url": "https://en.wikipedia.org/wiki/Burg_Castle_(Burg_im_Leimental)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

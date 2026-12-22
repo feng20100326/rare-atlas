@@ -1,0 +1,74 @@
+{
+  "id": "person/Q29138522",
+  "qid": "Q29138522",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Mona Fortier",
+  "titleZh": "蒙福爾蒂",
+  "description": "Canadian politician",
+  "descriptionZh": null,
+  "extract": "Mona N. Fortier is a Canadian politician who previously served as the President of the Treasury Board from 2021 to 2023. A member of the Liberal Party, Fortier has represented the electoral district of Ottawa—Vanier since winning the 3 April 2017 by-election. She previously served as the associate minister of finance and minister of middle class prosperity. Prior to her election, Fortier worked as Chief Director of Communications and Market Development for La Cité Collégiale in Ottawa. She was also president of the Ottawa—Vanier Liberal riding association and was an advisor on the Alex Munter mayoral campaign in 2006.",
+  "categories": [
+    "1972 births",
+    "21st-century Canadian women politicians",
+    "21st-century members of the House of Commons of Canada",
+    "All Wikipedia articles written in Canadian English",
+    "All stub articles",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Franco-Ontarian people",
+    "Liberal Party of Canada, Ontario MP stubs",
+    "Liberal Party of Canada MPs",
+    "Living people"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1972-08-26"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Ottawa"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "communications adviser"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Canada"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 500,
+  "articleChars": 6016,
+  "articleTitle": "Mona Fortier",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mona_Fortier",
+  "thumbnail": null,
+  "slug": "person-mona-fortier-q29138522",
+  "collectedAt": "2026-12-22T08:06:07.737Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-mona-fortier-q29138522.html",
+  "cite": "Rare Atlas. \"Mona Fortier.\" Entry Q29138522, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/person-mona-fortier-q29138522.html. Sources: Wikidata Q29138522; Wikipedia, \"Mona Fortier\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q29138522",
+      "url": "https://www.wikidata.org/wiki/Q29138522",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mona Fortier",
+      "url": "https://en.wikipedia.org/wiki/Mona_Fortier",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

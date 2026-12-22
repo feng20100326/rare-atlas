@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q741669",
+  "qid": "Q741669",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Utin",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Utin was the name of a Wendish castle that was built in the 9th century on Pheasant Island in the lake known as the Großer Eutiner See in what is now the German state of Schleswig-Holstein. It was the centre of the eponymous Wendish Gau. The castle was linked to the shore via a bridge next to which a settlement, also called Utin, grew up.",
+  "categories": [
+    "All stub articles",
+    "Archaeological sites in Germany",
+    "Articles with short description",
+    "Castles in Schleswig-Holstein",
+    "Coordinates on Wikidata",
+    "Eutin",
+    "Pages using gadget WikiMiniAtlas",
+    "Schleswig-Holstein building and structure stubs",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Eutin"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 2471,
+  "articleTitle": "Utin (castle)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Utin_(castle)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Eutin_-_Fasaneninsel_-_Utin.jpg/330px-Eutin_-_Fasaneninsel_-_Utin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-utin-q741669",
+  "collectedAt": "2026-12-22T08:05:19.483Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-utin-q741669.html",
+  "cite": "Rare Atlas. \"Utin.\" Entry Q741669, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/castle-utin-q741669.html. Sources: Wikidata Q741669; Wikipedia, \"Utin (castle)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q741669",
+      "url": "https://www.wikidata.org/wiki/Q741669",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Utin (castle)",
+      "url": "https://en.wikipedia.org/wiki/Utin_(castle)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

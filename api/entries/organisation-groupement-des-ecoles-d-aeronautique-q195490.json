@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q195490",
+  "qid": "Q195490",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Groupement des écoles d'aéronautique",
+  "titleZh": "航空学校集团",
+  "description": "French aeronautical universities network",
+  "descriptionZh": null,
+  "extract": "The Groupement des écoles d'aéronautique includes three French national aerospace engineering grandes écoles focused on this scope:École nationale de l'aviation civile (ÉNAC), Aix-en-Provence, Carcassonne, Castelnaudary, Toulouse, Muret, Montpellier, Grenoble, Biscarrosse, Château-Arnoux-Saint-Auban, Saint-Yan et Melun,\nÉcole nationale supérieure de mécanique et d'aérotechnique (ISAE-ENSMA), Poitiers,\nInstitut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO), Toulouse.",
+  "categories": [
+    "All articles needing coordinates",
+    "All stub articles",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with French-language sources (fr)",
+    "Aviation schools",
+    "CS1: unfit URL",
+    "CS1 French-language sources (fr)",
+    "Engineering universities and colleges in France",
+    "Engineering university associations and consortia",
+    "France articles missing geocoordinate data",
+    "France university stubs",
+    "Grandes écoles"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Conference of European Schools for Advanced Engineering Education and Research"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 10,
+  "articleChars": 4668,
+  "articleTitle": "Groupement des écoles d'aéronautique",
+  "wikipedia": "https://en.wikipedia.org/wiki/Groupement_des_%C3%A9coles_d%27a%C3%A9ronautique",
+  "thumbnail": null,
+  "slug": "organisation-groupement-des-ecoles-d-aeronautique-q195490",
+  "collectedAt": "2026-12-22T08:07:41.033Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-groupement-des-ecoles-d-aeronautique-q195490.html",
+  "cite": "Rare Atlas. \"Groupement des écoles d'aéronautique.\" Entry Q195490, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/organisation-groupement-des-ecoles-d-aeronautique-q195490.html. Sources: Wikidata Q195490; Wikipedia, \"Groupement des écoles d'aéronautique\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q195490",
+      "url": "https://www.wikidata.org/wiki/Q195490",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Groupement des écoles d'aéronautique",
+      "url": "https://en.wikipedia.org/wiki/Groupement_des_%C3%A9coles_d%27a%C3%A9ronautique",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

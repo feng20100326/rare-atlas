@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q4966339",
+  "qid": "Q4966339",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Bridge in Bangor Borough",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "Bridge in Bangor Borough is a historic concrete arch bridge spanning Martins Creek at Bangor, Northampton County, Pennsylvania. It was built in 1915, and is a small, single arched bridge spanning 45 ft (14 m). It features molded ornamental designs on the spandrel walls and abutments.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1915",
+    "Bridges in Northampton County, Pennsylvania",
+    "Concrete bridges in the United States",
+    "Coordinates on Wikidata",
+    "National Register of Historic Places in Northampton County, Pennsylvania",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges on the National Register of Historic Places in Pennsylvania",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pennsylvania"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.8694°, -75.2078°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 2179,
+  "articleTitle": "Bridge in Bangor Borough",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bridge_in_Bangor_Borough",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Bridge_in_Bangor_Borough.jpg/330px-Bridge_in_Bangor_Borough.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-bridge-in-bangor-borough-q4966339",
+  "collectedAt": "2026-12-22T08:05:14.793Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-bangor-borough-q4966339.html",
+  "cite": "Rare Atlas. \"Bridge in Bangor Borough.\" Entry Q4966339, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-bangor-borough-q4966339.html. Sources: Wikidata Q4966339; Wikipedia, \"Bridge in Bangor Borough\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4966339",
+      "url": "https://www.wikidata.org/wiki/Q4966339",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bridge in Bangor Borough",
+      "url": "https://en.wikipedia.org/wiki/Bridge_in_Bangor_Borough",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

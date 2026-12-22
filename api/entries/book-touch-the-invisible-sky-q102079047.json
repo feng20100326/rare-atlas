@@ -1,0 +1,50 @@
+{
+  "id": "book/Q102079047",
+  "qid": "Q102079047",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Touch the Invisible Sky",
+  "titleZh": null,
+  "description": "2007 book",
+  "descriptionZh": null,
+  "extract": "Touch the Invisible Sky is a 60-page tactile astronomy book written by astronomy educator Noreen Grice, and astronomers Simon Steel and Doris Daou, and was published in 2007 by Ozone publishing. The book contains colour images alongside Braille and large print descriptions of celestial objects, and colour photographs from the Hubble Space Telescope, Chandra X-Ray Observatory, and Spitzer Space Telescope, amongst others. The pages are overlaid with braille & tactile images embossed in an epoxy layer, in a process known as TechnoBraille, allowing visually impaired readers to feel the images. The images featured include nebulae, stars, galaxies and some of the telescopes used to photograph the celestial objects. The images span a range of wavelengths on the electromagnetic spectrum, with a variety of textures and shapes used to convey the characteristics of the objects. The objects featured include the Sun, the star Eta Carinae, The Crab Nebula, and Kepler's Supernova.",
+  "categories": [
+    "2007 in outer space",
+    "2007 non-fiction books",
+    "All stub articles",
+    "Articles with short description",
+    "Astronomy book stubs",
+    "Astronomy books",
+    "Books with missing cover",
+    "No local image but image on Wikidata",
+    "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 3203,
+  "articleTitle": "Touch the Invisible Sky",
+  "wikipedia": "https://en.wikipedia.org/wiki/Touch_the_Invisible_Sky",
+  "thumbnail": null,
+  "slug": "book-touch-the-invisible-sky-q102079047",
+  "collectedAt": "2026-12-22T08:05:11.820Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-touch-the-invisible-sky-q102079047.html",
+  "cite": "Rare Atlas. \"Touch the Invisible Sky.\" Entry Q102079047, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/book-touch-the-invisible-sky-q102079047.html. Sources: Wikidata Q102079047; Wikipedia, \"Touch the Invisible Sky\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q102079047",
+      "url": "https://www.wikidata.org/wiki/Q102079047",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Touch the Invisible Sky",
+      "url": "https://en.wikipedia.org/wiki/Touch_the_Invisible_Sky",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

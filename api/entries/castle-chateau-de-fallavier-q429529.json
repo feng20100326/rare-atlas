@@ -1,0 +1,59 @@
+{
+  "id": "castle/Q429529",
+  "qid": "Q429529",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château de Fallavier",
+  "titleZh": "法拉维耶城堡",
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Château de Fallavier is a castle in the Isère département of France.",
+  "categories": [
+    "Articles with short description",
+    "Commons link is locally defined",
+    "Coordinates on Wikidata",
+    "Isère",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruined castles in Auvergne-Rhône-Alpes",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Saint Quentin-Fallavier"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 8,
+  "articleChars": 1953,
+  "articleTitle": "Château de Fallavier",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Fallavier",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ch%C3%A2teau_de_Fallavier_%28sud%29.JPG/330px-Ch%C3%A2teau_de_Fallavier_%28sud%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-de-fallavier-q429529",
+  "collectedAt": "2026-12-22T08:06:16.271Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-fallavier-q429529.html",
+  "cite": "Rare Atlas. \"Château de Fallavier.\" Entry Q429529, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-fallavier-q429529.html. Sources: Wikidata Q429529; Wikipedia, \"Château de Fallavier\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q429529",
+      "url": "https://www.wikidata.org/wiki/Q429529",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château de Fallavier",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Fallavier",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

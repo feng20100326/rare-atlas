@@ -1,0 +1,56 @@
+{
+  "id": "spacecraft/Q125576163",
+  "qid": "Q125576163",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Lunar Pathfinder",
+  "titleZh": null,
+  "description": "European communication satellite for the Moon",
+  "descriptionZh": null,
+  "extract": "Lunar Pathfinder is a future lunar communications satellite and a precursor to the Moonlight constellation, under development by the European Space Agency (ESA). Its purpose is to relay data between Earth and spacecraft operating around and on the Moon. It is expected to launch in 2027 with the Firefly Aerospace's Blue Ghost Mission 2.",
+  "categories": [
+    "2027 in spaceflight",
+    "All stub articles",
+    "Articles with short description",
+    "European Space Agency space probes",
+    "Future spaceflights",
+    "Proposed missions to the Moon",
+    "Proposed space probes",
+    "Short description matches Wikidata",
+    "Spacecraft stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 500,
+  "articleChars": 5462,
+  "articleTitle": "Lunar Pathfinder",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lunar_Pathfinder",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Blue_Ghost_Mission_2.png/330px-Blue_Ghost_Mission_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-lunar-pathfinder-q125576163",
+  "collectedAt": "2026-12-22T08:06:26.024Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-lunar-pathfinder-q125576163.html",
+  "cite": "Rare Atlas. \"Lunar Pathfinder.\" Entry Q125576163, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/spacecraft-lunar-pathfinder-q125576163.html. Sources: Wikidata Q125576163; Wikipedia, \"Lunar Pathfinder\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q125576163",
+      "url": "https://www.wikidata.org/wiki/Q125576163",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lunar Pathfinder",
+      "url": "https://en.wikipedia.org/wiki/Lunar_Pathfinder",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

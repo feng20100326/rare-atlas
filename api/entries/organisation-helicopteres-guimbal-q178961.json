@@ -1,0 +1,66 @@
+{
+  "id": "organisation/Q178961",
+  "qid": "Q178961",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Hélicoptères Guimbal",
+  "titleZh": "亙柏",
+  "description": "French helicopter manufacturer",
+  "descriptionZh": null,
+  "extract": "Hélicoptères Guimbal is a French helicopter manufacturing company. The company produces the Guimbal Cabri G2.",
+  "categories": [
+    "Airframe manufacturers of Europe",
+    "All Wikipedia articles needing clarification",
+    "Articles with short description",
+    "French companies established in 2000",
+    "Helicopter manufacturers of France",
+    "Short description matches Wikidata",
+    "Use dmy dates from September 2019",
+    "Webarchive template wayback links",
+    "Wikipedia articles needing clarification from December 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2000-09-08"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Aix-en-Provence"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 13,
+  "articleChars": 9588,
+  "articleTitle": "Hélicoptères Guimbal",
+  "wikipedia": "https://en.wikipedia.org/wiki/H%C3%A9licopt%C3%A8res_Guimbal",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Guimbal_Cabri_G2_side_in-flight.jpg/330px-Guimbal_Cabri_G2_side_in-flight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-helicopteres-guimbal-q178961",
+  "collectedAt": "2026-12-22T08:07:01.003Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-helicopteres-guimbal-q178961.html",
+  "cite": "Rare Atlas. \"Hélicoptères Guimbal.\" Entry Q178961, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/organisation-helicopteres-guimbal-q178961.html. Sources: Wikidata Q178961; Wikipedia, \"Hélicoptères Guimbal\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q178961",
+      "url": "https://www.wikidata.org/wiki/Q178961",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hélicoptères Guimbal",
+      "url": "https://en.wikipedia.org/wiki/H%C3%A9licopt%C3%A8res_Guimbal",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

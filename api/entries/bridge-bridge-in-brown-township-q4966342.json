@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q4966342",
+  "qid": "Q4966342",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Bridge in Brown Township",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "Bridge in Brown Township is a historic lattice truss bridge spanning Pine Creek at PA 414 in Brown Township, Lycoming County, Pennsylvania. It was built in 1890, by the Berlin Iron Bridge Co. of East Berlin, Connecticut. The bridge measures 227 feet (69 m) long and 19 feet (5.8 m) wide.",
+  "categories": [
+    "1890 establishments in Pennsylvania",
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1890",
+    "Bridges in Lycoming County, Pennsylvania",
+    "Coordinates on Wikidata",
+    "Historic American Engineering Record in Pennsylvania",
+    "Lattice truss bridges in the United States",
+    "National Register of Historic Places in Lycoming County, Pennsylvania",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pennsylvania"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.4864°, -77.4972°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 10,
+  "articleChars": 3108,
+  "articleTitle": "Bridge in Brown Township",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bridge_in_Brown_Township",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Brown_township_bridge_pano.jpg/330px-Brown_township_bridge_pano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-bridge-in-brown-township-q4966342",
+  "collectedAt": "2026-12-22T08:05:18.055Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-brown-township-q4966342.html",
+  "cite": "Rare Atlas. \"Bridge in Brown Township.\" Entry Q4966342, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-brown-township-q4966342.html. Sources: Wikidata Q4966342; Wikipedia, \"Bridge in Brown Township\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4966342",
+      "url": "https://www.wikidata.org/wiki/Q4966342",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bridge in Brown Township",
+      "url": "https://en.wikipedia.org/wiki/Bridge_in_Brown_Township",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

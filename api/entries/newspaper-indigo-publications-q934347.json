@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q934347",
+  "qid": "Q934347",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Indigo Publications",
+  "titleZh": null,
+  "description": "French publication company",
+  "descriptionZh": null,
+  "extract": "Indigo Publications is a French company founded in 1981 that publishes four news websites dedicated to specialized business sectors: Intelligence Online, Africa Intelligence, La Lettre, and Glitz.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from June 2015",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2015",
+    "CS1 French-language sources (fr)",
+    "French companies established in 1981",
+    "Newsletter publishing companies",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages with non-numeric formatnum arguments",
+    "Publishing companies of France",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1981-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 76,
+  "articleChars": 10595,
+  "articleTitle": "Indigo Publications",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indigo_Publications",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Logo_Indigo_Publications.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-indigo-publications-q934347",
+  "collectedAt": "2026-12-22T08:07:12.617Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-indigo-publications-q934347.html",
+  "cite": "Rare Atlas. \"Indigo Publications.\" Entry Q934347, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/newspaper-indigo-publications-q934347.html. Sources: Wikidata Q934347; Wikipedia, \"Indigo Publications\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q934347",
+      "url": "https://www.wikidata.org/wiki/Q934347",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Indigo Publications",
+      "url": "https://en.wikipedia.org/wiki/Indigo_Publications",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

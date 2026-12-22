@@ -1,0 +1,58 @@
+{
+  "id": "book/Q108431028",
+  "qid": "Q108431028",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Conant Report",
+  "titleZh": null,
+  "description": "1959 report on American secondary schooling",
+  "descriptionZh": null,
+  "extract": "The American High School Today: A First Report to Interested Citizens, better known as the Conant Report, is a 1959 assessment of American secondary schooling and 21 recommendations, authored by James B. Conant.",
+  "categories": [
+    "1959 English-language non-fiction books",
+    "1959 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Books about education in the United States",
+    "Education book stubs",
+    "Secondary schools in the United States",
+    "Short description matches Wikidata",
+    "Use American English from September 2021",
+    "Use mdy dates from September 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "James Bryant Conant"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 5645,
+  "articleTitle": "Conant Report",
+  "wikipedia": "https://en.wikipedia.org/wiki/Conant_Report",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/91/Conant_Report.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-conant-report-q108431028",
+  "collectedAt": "2026-12-22T08:05:54.797Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-conant-report-q108431028.html",
+  "cite": "Rare Atlas. \"Conant Report.\" Entry Q108431028, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/book-conant-report-q108431028.html. Sources: Wikidata Q108431028; Wikipedia, \"Conant Report\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108431028",
+      "url": "https://www.wikidata.org/wiki/Q108431028",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Conant Report",
+      "url": "https://en.wikipedia.org/wiki/Conant_Report",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

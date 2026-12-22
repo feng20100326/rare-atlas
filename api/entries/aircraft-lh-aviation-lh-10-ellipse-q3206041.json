@@ -1,0 +1,60 @@
+{
+  "id": "aircraft/Q3206041",
+  "qid": "Q3206041",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "LH Aviation LH-10 Ellipse",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The LH Aviation LH-10 Ellipse is a two-seat light aircraft kitplane designed by LH Aviation of France and manufactured in Morocco. It is a low-wing single-engine pusher configuration with a tandem seating arrangement, and is constructed of composite materials. The plane is marketed in a surveillance configuration as the Grand Duc.",
+  "categories": [
+    "Aircraft first flown in 2007",
+    "CS1 French-language sources (fr)",
+    "Commons category link is on Wikidata",
+    "Homebuilt aircraft",
+    "LH Aviation aircraft",
+    "Low-wing aircraft",
+    "Mid-engined aircraft",
+    "Single-engined pusher aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "LH Aviation"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 9,
+  "articleChars": 9214,
+  "articleTitle": "LH Aviation LH-10 Ellipse",
+  "wikipedia": "https://en.wikipedia.org/wiki/LH_Aviation_LH-10_Ellipse",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/LH-10_Ellipse_F-WWML.JPG/330px-LH-10_Ellipse_F-WWML.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-lh-aviation-lh-10-ellipse-q3206041",
+  "collectedAt": "2026-12-22T08:06:56.602Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-lh-aviation-lh-10-ellipse-q3206041.html",
+  "cite": "Rare Atlas. \"LH Aviation LH-10 Ellipse.\" Entry Q3206041, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/aircraft-lh-aviation-lh-10-ellipse-q3206041.html. Sources: Wikidata Q3206041; Wikipedia, \"LH Aviation LH-10 Ellipse\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3206041",
+      "url": "https://www.wikidata.org/wiki/Q3206041",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "LH Aviation LH-10 Ellipse",
+      "url": "https://en.wikipedia.org/wiki/LH_Aviation_LH-10_Ellipse",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

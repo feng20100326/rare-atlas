@@ -1,0 +1,57 @@
+{
+  "id": "spacecraft/Q11943800",
+  "qid": "Q11943800",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Explorer 34",
+  "titleZh": null,
+  "description": "NASA satellite of the Explorer program",
+  "descriptionZh": null,
+  "extract": "Explorer 34, was a NASA satellite launched as part of Explorer program. Explorer 34 as launched on 24 May 1967 from Vandenberg Air Force Base, California, with Thor-Delta E1 launch vehicle. Explorer 34 was the fifth satellite launched as part of the Interplanetary Monitoring Platform program, but was known as \"IMP-4\" because the preceding launch was more specifically part of the \"Anchored IMP\" sub-program. The spacecraft was put into space between the launches of Explorer 33 in 1966 and Explorer 35 in July 1967, but the next satellite to use Explorer 34's general design was Explorer 41, which flew in 1969.",
+  "categories": [
+    "1967 in spaceflight",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Explorers Program",
+    "Interplanetary Monitoring Platform",
+    "Short description matches Wikidata",
+    "Source attribution",
+    "Spacecraft launched by Delta rockets",
+    "Use American English from November 2021",
+    "Use dmy dates from November 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 209,
+  "articleChars": 20612,
+  "articleTitle": "Explorer 34",
+  "wikipedia": "https://en.wikipedia.org/wiki/Explorer_34",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Explorer_34.jpg/330px-Explorer_34.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-explorer-34-q11943800",
+  "collectedAt": "2026-12-22T08:07:31.946Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-34-q11943800.html",
+  "cite": "Rare Atlas. \"Explorer 34.\" Entry Q11943800, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-34-q11943800.html. Sources: Wikidata Q11943800; Wikipedia, \"Explorer 34\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q11943800",
+      "url": "https://www.wikidata.org/wiki/Q11943800",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Explorer 34",
+      "url": "https://en.wikipedia.org/wiki/Explorer_34",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

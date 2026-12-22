@@ -1,0 +1,55 @@
+{
+  "id": "spacecraft/Q1105741",
+  "qid": "Q1105741",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Payload for Antimatter Matter Exploration and Light-nuclei Astrophysics",
+  "titleZh": "PAMELA",
+  "description": "Cosmic ray research module",
+  "descriptionZh": null,
+  "extract": "PAMELA was a cosmic ray research module attached to an Earth orbiting satellite. PAMELA was launched on 15 June 2006 and was the first satellite-based experiment dedicated to the detection of cosmic rays, with a particular focus on their antimatter component, in the form of positrons and antiprotons. Other objectives included long-term monitoring of the solar modulation of cosmic rays, measurements of energetic particles from the Sun, high-energy particles in Earth's magnetosphere and Jovian electrons. It was also hoped that it may detect evidence of dark matter annihilation. PAMELA operations were terminated in 2016, as were the operations of the host-satellite Resurs-DK1. The experiment was a recognized CERN experiment (RE2B).",
+  "categories": [
+    "Articles with short description",
+    "CERN experiments",
+    "Cosmic-ray experiments",
+    "Experiments for dark matter search",
+    "Piggyback mission",
+    "Short description matches Wikidata",
+    "Space science experiments",
+    "Use dmy dates from July 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 325,
+  "articleChars": 14391,
+  "articleTitle": "PAMELA detector",
+  "wikipedia": "https://en.wikipedia.org/wiki/PAMELA_detector",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/PAMELAonResurs-DK.jpg/330px-PAMELAonResurs-DK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-payload-for-antimatter-matter-exploration-and-light-nuclei-astrophysics-q1105741",
+  "collectedAt": "2026-12-22T08:07:42.748Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-payload-for-antimatter-matter-exploration-and-light-nuclei-astrophysics-q1105741.html",
+  "cite": "Rare Atlas. \"Payload for Antimatter Matter Exploration and Light-nuclei Astrophysics.\" Entry Q1105741, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/spacecraft-payload-for-antimatter-matter-exploration-and-light-nuclei-astrophysics-q1105741.html. Sources: Wikidata Q1105741; Wikipedia, \"PAMELA detector\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1105741",
+      "url": "https://www.wikidata.org/wiki/Q1105741",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "PAMELA detector",
+      "url": "https://en.wikipedia.org/wiki/PAMELA_detector",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "village/Q34278",
+  "qid": "Q34278",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Kaluk",
+  "titleZh": null,
+  "description": "village in Dagestan, Russia",
+  "descriptionZh": null,
+  "extract": "Kaluk is a rural locality in Akhtynsky District, Republic of Dagestan, Russia. The population was 1,240 as of 2012. There are 3 streets.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "Dagestan geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Rural localities in Akhtynsky District",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Selo Kaluk"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "254"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.4700°, 47.6533°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 18,
+  "articleChars": 2350,
+  "articleTitle": "Kaluk, Republic of Dagestan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kaluk,_Republic_of_Dagestan",
+  "thumbnail": null,
+  "slug": "village-kaluk-q34278",
+  "collectedAt": "2026-12-22T08:07:33.790Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-kaluk-q34278.html",
+  "cite": "Rare Atlas. \"Kaluk.\" Entry Q34278, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/village-kaluk-q34278.html. Sources: Wikidata Q34278; Wikipedia, \"Kaluk, Republic of Dagestan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q34278",
+      "url": "https://www.wikidata.org/wiki/Q34278",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kaluk, Republic of Dagestan",
+      "url": "https://en.wikipedia.org/wiki/Kaluk,_Republic_of_Dagestan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

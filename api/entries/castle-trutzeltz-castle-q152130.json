@@ -1,0 +1,69 @@
+{
+  "id": "castle/Q152130",
+  "qid": "Q152130",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Trutzeltz Castle",
+  "titleZh": null,
+  "description": "castle ruin in Wierschem, Rhineland-Palatinate, Germany",
+  "descriptionZh": null,
+  "extract": "The ruins of Trutzeltz Castle, also known as Balduineltz, Baldeneltz or Neueltz, are the remains of a hill castle in the valley of the Elz in the parish of Wierschem near the town of Münstermaifeld. It was built as a counter-castle during the medieval Eltz Feud in the Moselle region.",
+  "categories": [
+    "14th-century architecture",
+    "All Wikipedia articles written in British English",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Mayen-Koblenz",
+    "Castles in Rhineland-Palatinate",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Germany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Wierschem"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1336-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 10,
+  "articleChars": 7765,
+  "articleTitle": "Trutzeltz Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Trutzeltz_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Burg_Eltz_und_Burg_Trutzeltz.jpg/330px-Burg_Eltz_und_Burg_Trutzeltz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-trutzeltz-castle-q152130",
+  "collectedAt": "2026-12-22T08:06:39.711Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-trutzeltz-castle-q152130.html",
+  "cite": "Rare Atlas. \"Trutzeltz Castle.\" Entry Q152130, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/castle-trutzeltz-castle-q152130.html. Sources: Wikidata Q152130; Wikipedia, \"Trutzeltz Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q152130",
+      "url": "https://www.wikidata.org/wiki/Q152130",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Trutzeltz Castle",
+      "url": "https://en.wikipedia.org/wiki/Trutzeltz_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

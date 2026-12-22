@@ -1,0 +1,69 @@
+{
+  "id": "church/Q429033",
+  "qid": "Q429033",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Finnsæter Chapel",
+  "titleZh": null,
+  "description": "church in Senja, Norway",
+  "descriptionZh": null,
+  "extract": "Finnsæter Chapel is a chapel of the Church of Norway in Senja Municipality in Troms county, Norway. It is located in the village of Finnsæter. It is an annex chapel for the Berg parish which is part of the Senja prosti (deanery) in the Diocese of Nord-Hålogaland. The white, wooden chapel was built in a long church style in 1982 using plans drawn up by the architecture company Ric. Bjørn A/S. The chapel seats about 77 people. The chapel was consecrated on 29 August 1982 by the Bishop Arvid Nergård.",
+  "categories": [
+    "1982 establishments in Norway",
+    "20th-century Church of Norway church buildings",
+    "Articles containing Norwegian-language text",
+    "Articles with short description",
+    "CS1 Norwegian-language sources (no)",
+    "Churches completed in 1982",
+    "Churches in Troms",
+    "Coordinates on Wikidata",
+    "Long churches in Norway",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Norway"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Senja Municipality"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1982-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 47,
+  "articleChars": 2683,
+  "articleTitle": "Finnsæter Chapel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Finns%C3%A6ter_Chapel",
+  "thumbnail": null,
+  "slug": "church-finns-ter-chapel-q429033",
+  "collectedAt": "2026-12-22T08:06:45.839Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-finns-ter-chapel-q429033.html",
+  "cite": "Rare Atlas. \"Finnsæter Chapel.\" Entry Q429033, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/church-finns-ter-chapel-q429033.html. Sources: Wikidata Q429033; Wikipedia, \"Finnsæter Chapel\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q429033",
+      "url": "https://www.wikidata.org/wiki/Q429033",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Finnsæter Chapel",
+      "url": "https://en.wikipedia.org/wiki/Finns%C3%A6ter_Chapel",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "church/Q421512",
+  "qid": "Q421512",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St. Nicholas Russian Orthodox Church",
+  "titleZh": null,
+  "description": "church building in Juneau, United States of America",
+  "descriptionZh": null,
+  "extract": "The St. Nicholas Russian Orthodox Church in Juneau, Alaska, United States, was built in 1893 and was listed on the National Register of Historic Places in 1973. The church is a part of the Diocese of Alaska of the Orthodox Church in America.",
+  "categories": [
+    "Alaska Native culture in Juneau",
+    "All Wikipedia articles written in American English",
+    "Articles containing Russian-language text",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Buildings and structures in Juneau, Alaska",
+    "Buildings and structures on the National Register of Historic Places in Juneau, Alaska",
+    "Churches completed in 1893",
+    "Churches on the National Register of Historic Places in Alaska",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Historic American Buildings Survey in Alaska"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "朱諾"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1893-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 463,
+  "articleChars": 7903,
+  "articleTitle": "St. Nicholas Russian Orthodox Church (Juneau, Alaska)",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Nicholas_Russian_Orthodox_Church_(Juneau,_Alaska)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Saint_Nicholas_Russian_Orthodox_Church%2C_Downtown_Juneau%2C_Alaska_3.jpg/330px-Saint_Nicholas_Russian_Orthodox_Church%2C_Downtown_Juneau%2C_Alaska_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-nicholas-russian-orthodox-church-q421512",
+  "collectedAt": "2026-12-22T08:06:44.367Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-nicholas-russian-orthodox-church-q421512.html",
+  "cite": "Rare Atlas. \"St. Nicholas Russian Orthodox Church.\" Entry Q421512, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/church-st-nicholas-russian-orthodox-church-q421512.html. Sources: Wikidata Q421512; Wikipedia, \"St. Nicholas Russian Orthodox Church (Juneau, Alaska)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q421512",
+      "url": "https://www.wikidata.org/wiki/Q421512",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Nicholas Russian Orthodox Church (Juneau, Alaska)",
+      "url": "https://en.wikipedia.org/wiki/St._Nicholas_Russian_Orthodox_Church_(Juneau,_Alaska)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

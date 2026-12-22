@@ -1,0 +1,79 @@
+{
+  "id": "organisation/Q176311",
+  "qid": "Q176311",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Yamaha Music Foundation",
+  "titleZh": "YAMAHA音樂振興會",
+  "description": "organization established by the authority of Japanese Ministry of Education for the purpose of promoting music education and music popularization",
+  "descriptionZh": null,
+  "extract": "The Yamaha Music Foundation is an organization established in 1966 by the authority of the Japanese Ministry of Education for the purpose of promoting music education and music popularization. It continued a program of music classes begun by Yamaha Corporation in 1954. Its unique, systematic teaching method and teacher training programs are highly valued in Japan and other countries.",
+  "categories": [
+    "1966 establishments in Japan",
+    "All stub articles",
+    "Articles with short description",
+    "Arts organizations established in 1966",
+    "CS1: unfit URL",
+    "Culture articles needing translation from Japanese Wikipedia",
+    "Japanese organization stubs",
+    "Music education organizations",
+    "Music organization stubs",
+    "Music organizations based in Japan",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Japan"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1966-08-29"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Shimo-Meguro 3-chōme"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Yamaha"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Q11508307"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 101,
+  "articleChars": 2582,
+  "articleTitle": "Yamaha Music Foundation",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yamaha_Music_Foundation",
+  "thumbnail": null,
+  "slug": "organisation-yamaha-music-foundation-q176311",
+  "collectedAt": "2026-12-22T08:07:38.137Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-yamaha-music-foundation-q176311.html",
+  "cite": "Rare Atlas. \"Yamaha Music Foundation.\" Entry Q176311, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/organisation-yamaha-music-foundation-q176311.html. Sources: Wikidata Q176311; Wikipedia, \"Yamaha Music Foundation\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q176311",
+      "url": "https://www.wikidata.org/wiki/Q176311",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Yamaha Music Foundation",
+      "url": "https://en.wikipedia.org/wiki/Yamaha_Music_Foundation",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "person/Q62710865",
+  "qid": "Q62710865",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Trudi Makhaya",
+  "titleZh": null,
+  "description": "South African economist, entrepreneur, and writer",
+  "descriptionZh": null,
+  "extract": "Gertrude “Trudi” Makhaya is a South African economist, entrepreneur, and writer. She is the economic advisor to President Cyril Ramaphosa, South Africa's current president. Makhaya previously worked at Deloitte, Genesis Analytics and AngloGold Ashanti in South Africa. She then worked the Competition Commission from 2010 to 2014. In 2015, Makhaya established Makhaya Advisory. Makhaya has several published papers, mainly focusing on competition economics and policy.",
+  "categories": [
+    "21st-century South African businesspeople",
+    "21st-century South African businesswomen",
+    "21st-century South African economists",
+    "Articles with hCards",
+    "Articles with short description",
+    "Living people",
+    "People from Hammanskraal",
+    "Short description is different from Wikidata",
+    "Use dmy dates from September 2019",
+    "Writers from Gauteng",
+    "Year of birth missing (living people)"
+  ],
+  "facts": [
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Hammanskraal"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "writer"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "South Africa"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 8,
+  "articleChars": 15776,
+  "articleTitle": "Trudi Makhaya",
+  "wikipedia": "https://en.wikipedia.org/wiki/Trudi_Makhaya",
+  "thumbnail": null,
+  "slug": "person-trudi-makhaya-q62710865",
+  "collectedAt": "2026-12-22T08:06:13.351Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-trudi-makhaya-q62710865.html",
+  "cite": "Rare Atlas. \"Trudi Makhaya.\" Entry Q62710865, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/person-trudi-makhaya-q62710865.html. Sources: Wikidata Q62710865; Wikipedia, \"Trudi Makhaya\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q62710865",
+      "url": "https://www.wikidata.org/wiki/Q62710865",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Trudi Makhaya",
+      "url": "https://en.wikipedia.org/wiki/Trudi_Makhaya",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

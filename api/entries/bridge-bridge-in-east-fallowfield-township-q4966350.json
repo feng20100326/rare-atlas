@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q4966350",
+  "qid": "Q4966350",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Bridge in East Fallowfield Township",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "Bridge in East Fallowfield Township is a historic metal truss bridge spanning Unger Run at Atlantic, Crawford County, Pennsylvania. It was built in 1894 by the Wrought Iron Bridge Company. It is a multiple span, metal truss bridge.",
+  "categories": [
+    "1894 establishments in Pennsylvania",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1894",
+    "Bridges in Crawford County, Pennsylvania",
+    "Coordinates on Wikidata",
+    "National Register of Historic Places in Crawford County, Pennsylvania",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pennsylvania bridge (structure) stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Atlantic"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.5350°, -80.3372°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 10,
+  "articleChars": 2207,
+  "articleTitle": "Bridge in East Fallowfield Township (Atlantic, Pennsylvania)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bridge_in_East_Fallowfield_Township_(Atlantic,_Pennsylvania)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bridge_in_East_Fallowfield_Township_site.jpg/330px-Bridge_in_East_Fallowfield_Township_site.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-bridge-in-east-fallowfield-township-q4966350",
+  "collectedAt": "2026-12-22T08:05:30.947Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-east-fallowfield-township-q4966350.html",
+  "cite": "Rare Atlas. \"Bridge in East Fallowfield Township.\" Entry Q4966350, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-in-east-fallowfield-township-q4966350.html. Sources: Wikidata Q4966350; Wikipedia, \"Bridge in East Fallowfield Township (Atlantic, Pennsylvania)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4966350",
+      "url": "https://www.wikidata.org/wiki/Q4966350",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bridge in East Fallowfield Township (Atlantic, Pennsylvania)",
+      "url": "https://en.wikipedia.org/wiki/Bridge_in_East_Fallowfield_Township_(Atlantic,_Pennsylvania)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

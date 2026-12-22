@@ -1,0 +1,51 @@
+{
+  "id": "ship/Q1921766",
+  "qid": "Q1921766",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CSS Nashville",
+  "titleZh": null,
+  "description": "United States historic place",
+  "descriptionZh": null,
+  "extract": "The Nashville-class ironclad was a class of three side-wheel casemate ironclads built for the Confederate States Navy during the American Civil War. Only the lead ship of the class, Nashville, was commissioned into Confederate States Navy service; two sister ships were broken up on the stocks before they were completed.",
+  "categories": [
+    "Ironclad classes",
+    "Nashville-class ironclads",
+    "Ship infoboxes without an image",
+    "Wikipedia articles incorporating text from the Dictionary of American Naval Fighting Ships"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 7,
+  "articleChars": 3035,
+  "articleTitle": "Nashville-class ironclad",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nashville-class_ironclad",
+  "thumbnail": null,
+  "slug": "ship-css-nashville-q1921766",
+  "collectedAt": "2026-12-22T08:05:42.502Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-css-nashville-q1921766.html",
+  "cite": "Rare Atlas. \"CSS Nashville.\" Entry Q1921766, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/ship-css-nashville-q1921766.html. Sources: Wikidata Q1921766; Wikipedia, \"Nashville-class ironclad\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1921766",
+      "url": "https://www.wikidata.org/wiki/Q1921766",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nashville-class ironclad",
+      "url": "https://en.wikipedia.org/wiki/Nashville-class_ironclad",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

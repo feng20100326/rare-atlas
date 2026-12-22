@@ -1,0 +1,69 @@
+{
+  "id": "church/Q334141",
+  "qid": "Q334141",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Charlieu Abbey",
+  "titleZh": null,
+  "description": "abbey located in Loire, in France",
+  "descriptionZh": null,
+  "extract": "Charlieu Abbey or St. Fortunatus' Abbey, Charlieu was a Benedictine abbey located at Charlieu, Loire, Burgundy, France. It was later a Cluniac priory.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles containing French-language text",
+    "Articles needing additional references from May 2024",
+    "Articles needing translation from French Wikipedia",
+    "Articles with short description",
+    "Benedictine monasteries in France",
+    "Carolingian architecture",
+    "Cluniac monasteries in France",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Loire (department)",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Charlieu"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 16,
+  "articleChars": 4851,
+  "articleTitle": "Charlieu Abbey",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charlieu_Abbey",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Abbaye_de_Charlieu_-_Avant-Nef.jpg/330px-Abbaye_de_Charlieu_-_Avant-Nef.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-charlieu-abbey-q334141",
+  "collectedAt": "2026-12-22T08:07:09.698Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-charlieu-abbey-q334141.html",
+  "cite": "Rare Atlas. \"Charlieu Abbey.\" Entry Q334141, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/church-charlieu-abbey-q334141.html. Sources: Wikidata Q334141; Wikipedia, \"Charlieu Abbey\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q334141",
+      "url": "https://www.wikidata.org/wiki/Q334141",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Charlieu Abbey",
+      "url": "https://en.wikipedia.org/wiki/Charlieu_Abbey",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

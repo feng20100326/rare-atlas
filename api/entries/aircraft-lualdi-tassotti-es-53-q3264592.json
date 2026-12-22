@@ -1,0 +1,55 @@
+{
+  "id": "aircraft/Q3264592",
+  "qid": "Q3264592",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Lualdi-Tassotti ES 53",
+  "titleZh": null,
+  "description": "Italian experimental helicopter",
+  "descriptionZh": null,
+  "extract": "The Lualdi-Tassotti ES 53 was an Italian experimental helicopter designed by Carlo Lualdi around a Hiller-designed rotor system and a gyro stabiliser of his own design. It first flew at Campoformido in September 1953.",
+  "categories": [
+    "1950s Italian experimental aircraft",
+    "1950s Italian helicopters",
+    "Aircraft first flown in 1953",
+    "All articles needing additional references",
+    "Articles needing additional references from September 2012",
+    "Articles with short description",
+    "Short description is different from Wikidata",
+    "Single-engined piston helicopters"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 13,
+  "articleChars": 3862,
+  "articleTitle": "Lualdi-Tassotti ES 53",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lualdi-Tassotti_ES_53",
+  "thumbnail": null,
+  "slug": "aircraft-lualdi-tassotti-es-53-q3264592",
+  "collectedAt": "2026-12-22T08:06:29.933Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-lualdi-tassotti-es-53-q3264592.html",
+  "cite": "Rare Atlas. \"Lualdi-Tassotti ES 53.\" Entry Q3264592, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/aircraft-lualdi-tassotti-es-53-q3264592.html. Sources: Wikidata Q3264592; Wikipedia, \"Lualdi-Tassotti ES 53\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3264592",
+      "url": "https://www.wikidata.org/wiki/Q3264592",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lualdi-Tassotti ES 53",
+      "url": "https://en.wikipedia.org/wiki/Lualdi-Tassotti_ES_53",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

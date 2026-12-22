@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q808720",
+  "qid": "Q808720",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Barool National Park",
+  "titleZh": null,
+  "description": "National Park in New South Wales, Australia",
+  "descriptionZh": null,
+  "extract": "Barool is a national park in New South Wales, Australia, 479 km north of Sydney. It is located north of the River Mann and is characterized by high eucalyptus forests.",
+  "categories": [
+    "1999 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from August 2011",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of New South Wales",
+    "New South Wales protected area stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New South Wales"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1999-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-29.6603°, 152.1925°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "111.56"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 185,
+  "articleChars": 2618,
+  "articleTitle": "Barool National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barool_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-barool-national-park-q808720",
+  "collectedAt": "2026-12-22T08:06:31.518Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-barool-national-park-q808720.html",
+  "cite": "Rare Atlas. \"Barool National Park.\" Entry Q808720, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/protected-area-barool-national-park-q808720.html. Sources: Wikidata Q808720; Wikipedia, \"Barool National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q808720",
+      "url": "https://www.wikidata.org/wiki/Q808720",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barool National Park",
+      "url": "https://en.wikipedia.org/wiki/Barool_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

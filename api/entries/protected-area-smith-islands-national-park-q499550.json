@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q499550",
+  "qid": "Q499550",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Smith Islands National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Smith Islands is a national park in North Queensland, Australia, 862 km northwest of Brisbane.",
+  "categories": [
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "Islands of Queensland",
+    "National parks of Queensland",
+    "North Queensland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Queensland protected area stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1994-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-20.5892°, 149.1106°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "119"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 281,
+  "articleChars": 1996,
+  "articleTitle": "Smith Islands National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Smith_Islands_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-smith-islands-national-park-q499550",
+  "collectedAt": "2026-12-22T08:06:36.528Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-smith-islands-national-park-q499550.html",
+  "cite": "Rare Atlas. \"Smith Islands National Park.\" Entry Q499550, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/protected-area-smith-islands-national-park-q499550.html. Sources: Wikidata Q499550; Wikipedia, \"Smith Islands National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q499550",
+      "url": "https://www.wikidata.org/wiki/Q499550",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Smith Islands National Park",
+      "url": "https://en.wikipedia.org/wiki/Smith_Islands_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

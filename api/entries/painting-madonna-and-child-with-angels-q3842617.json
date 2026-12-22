@@ -1,0 +1,75 @@
+{
+  "id": "painting/Q3842617",
+  "qid": "Q3842617",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Madonna and Child with Angels",
+  "titleZh": null,
+  "description": "painting by Marco Zoppo",
+  "descriptionZh": null,
+  "extract": "The Wimborne Madonna, also known as the Madonna del Latte or  La Vierge allaitant l'Enfant avec huit anges musiciens, is an oil painting by the Italian Renaissance artist Marco Zoppo, dated to 1455. It was owned by Lord Wimborne and displayed at Canford Manor in the 19th century, and has been held by the Louvre in Paris since 1980.",
+  "categories": [
+    "1455 paintings",
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from August 2022",
+    "Articles with short description",
+    "Paintings in the Louvre by Italian artists",
+    "Paintings of the Madonna and Child",
+    "Renaissance paintings",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Marco Zoppo"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1453-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Christ Child"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Room 710"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "RF 1980 1"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 2708,
+  "articleTitle": "Wimborne Madonna",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wimborne_Madonna",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/La_Vierge_et_l%27Enfant_entour%C3%A9s_de_huit_anges_-_Marco_Zoppo_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1980_1.jpg/330px-La_Vierge_et_l%27Enfant_entour%C3%A9s_de_huit_anges_-_Marco_Zoppo_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1980_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-madonna-and-child-with-angels-q3842617",
+  "collectedAt": "2026-12-22T08:05:40.990Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-madonna-and-child-with-angels-q3842617.html",
+  "cite": "Rare Atlas. \"Madonna and Child with Angels.\" Entry Q3842617, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/painting-madonna-and-child-with-angels-q3842617.html. Sources: Wikidata Q3842617; Wikipedia, \"Wimborne Madonna\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3842617",
+      "url": "https://www.wikidata.org/wiki/Q3842617",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wimborne Madonna",
+      "url": "https://en.wikipedia.org/wiki/Wimborne_Madonna",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

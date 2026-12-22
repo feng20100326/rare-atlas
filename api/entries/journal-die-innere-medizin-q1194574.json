@@ -1,0 +1,73 @@
+{
+  "id": "journal/Q1194574",
+  "qid": "Q1194574",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Die Innere Medizin",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "Der Internist is a monthly German language medical journal published by Springer Science+Business Media. In 2007, it was ranked among the largest German scientific journals in terms of revenue.",
+  "categories": [
+    "Academic journals established in 1960",
+    "Articles with outdated impact factors from 2012",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "General medical journals",
+    "German-language journals",
+    "Monthly journals",
+    "Monthly journals (infobox)",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata",
+    "Springer Science+Business Media academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Springer Science+Business Media"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1432-1289"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 2436,
+  "articleTitle": "Der Internist",
+  "wikipedia": "https://en.wikipedia.org/wiki/Der_Internist",
+  "thumbnail": null,
+  "slug": "journal-die-innere-medizin-q1194574",
+  "collectedAt": "2026-12-22T08:05:52.957Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-die-innere-medizin-q1194574.html",
+  "cite": "Rare Atlas. \"Die Innere Medizin.\" Entry Q1194574, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/journal-die-innere-medizin-q1194574.html. Sources: Wikidata Q1194574; Wikipedia, \"Der Internist\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1194574",
+      "url": "https://www.wikidata.org/wiki/Q1194574",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Der Internist",
+      "url": "https://en.wikipedia.org/wiki/Der_Internist",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

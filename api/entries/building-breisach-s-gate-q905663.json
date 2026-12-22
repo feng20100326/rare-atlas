@@ -1,0 +1,63 @@
+{
+  "id": "building/Q905663",
+  "qid": "Q905663",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Breisach's Gate",
+  "titleZh": "布赖萨赫门",
+  "description": "building in Freiburg im Breisgau, Germany",
+  "descriptionZh": null,
+  "extract": "The Breisach Gate is a city gateway of Freiburg im Breisgau. It is located at the boundary of the old city at the crossing of Rempartstraβe and Gartenstraβe. The edifice was listed as a cultural monument of special significance in accordance with paragraph 12 of the Monument Protection Law.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "All orphaned articles",
+    "Articles lacking in-text citations from January 2025",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Buildings and structures in Freiburg im Breisgau",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Orphaned articles from November 2022",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Freiburg im Breisgau"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 2,
+  "articleChars": 3537,
+  "articleTitle": "Breisach Gate",
+  "wikipedia": "https://en.wikipedia.org/wiki/Breisach_Gate",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Breisacher_Tor_Freiburg_2009.jpg/330px-Breisacher_Tor_Freiburg_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-breisach-s-gate-q905663",
+  "collectedAt": "2026-12-22T08:07:14.025Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-breisach-s-gate-q905663.html",
+  "cite": "Rare Atlas. \"Breisach's Gate.\" Entry Q905663, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/building-breisach-s-gate-q905663.html. Sources: Wikidata Q905663; Wikipedia, \"Breisach Gate\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q905663",
+      "url": "https://www.wikidata.org/wiki/Q905663",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Breisach Gate",
+      "url": "https://en.wikipedia.org/wiki/Breisach_Gate",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

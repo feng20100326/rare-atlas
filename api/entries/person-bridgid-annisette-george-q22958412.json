@@ -1,0 +1,69 @@
+{
+  "id": "person/Q22958412",
+  "qid": "Q22958412",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Bridgid Annisette-George",
+  "titleZh": null,
+  "description": "politician from Trinidad and Tobago",
+  "descriptionZh": null,
+  "extract": "Bridgid Annisette-George is a Trinidadian lawyer and politician. She was the Speaker of House of Representatives of Trinidad and Tobago in 2015–2025, and was the second woman to hold the position. By the end of her tenure, she was the world's longest serving female incumbent Speaker of a National Legislature at the time. She previously served as a Senator and the third female Attorney General of Trinidad and Tobago for the PNM before resigning to return to her private law practice.",
+  "categories": [
+    "1958 births",
+    "20th-century Trinidad and Tobago lawyers",
+    "20th-century women lawyers",
+    "21st-century Trinidad and Tobago politicians",
+    "21st-century Trinidad and Tobago women politicians",
+    "All articles with dead external links",
+    "All stub articles",
+    "Articles with dead external links from June 2019",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Female justice ministers"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1958-01-01"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Trinidad and Tobago"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 15,
+  "articleChars": 9821,
+  "articleTitle": "Bridgid Annisette-George",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bridgid_Annisette-George",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sen_The_Hon_Mrs._Bridgid_Annisette-George.jpg/330px-Sen_The_Hon_Mrs._Bridgid_Annisette-George.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-bridgid-annisette-george-q22958412",
+  "collectedAt": "2026-12-22T08:06:22.789Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-bridgid-annisette-george-q22958412.html",
+  "cite": "Rare Atlas. \"Bridgid Annisette-George.\" Entry Q22958412, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/person-bridgid-annisette-george-q22958412.html. Sources: Wikidata Q22958412; Wikipedia, \"Bridgid Annisette-George\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q22958412",
+      "url": "https://www.wikidata.org/wiki/Q22958412",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bridgid Annisette-George",
+      "url": "https://en.wikipedia.org/wiki/Bridgid_Annisette-George",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

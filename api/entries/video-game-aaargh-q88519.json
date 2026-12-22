@@ -1,0 +1,69 @@
+{
+  "id": "video-game/Q88519",
+  "qid": "Q88519",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Aaargh!",
+  "titleZh": null,
+  "description": "1987 video game",
+  "descriptionZh": null,
+  "extract": "Aaargh! is a single-player action video game in which the player controls a giant monster with the goal of obtaining eggs by destroying buildings in different cities across a lost island. It was designed for Mastertronic's Arcadia Systems, an arcade machine based on the custom hardware of the Amiga, and was released in 1987. It was ported to a range of other platforms and released on these across 1988 and 1989. Electronic Arts distributed the Amiga version of the game.",
+  "categories": [
+    "1987 video games",
+    "All articles lacking in-text citations",
+    "All articles needing additional references",
+    "Amiga games",
+    "Amstrad CPC games",
+    "Apple IIGS games",
+    "Arcadia Systems games",
+    "Articles lacking in-text citations from February 2008",
+    "Articles needing additional references from July 2009",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1987-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Commodore 64"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "action game"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 38,
+  "articleChars": 8474,
+  "articleTitle": "Aaargh!",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aaargh!",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/83/Aaargh%21_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-aaargh-q88519",
+  "collectedAt": "2026-12-22T08:06:24.261Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-aaargh-q88519.html",
+  "cite": "Rare Atlas. \"Aaargh!.\" Entry Q88519, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/video-game-aaargh-q88519.html. Sources: Wikidata Q88519; Wikipedia, \"Aaargh!\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q88519",
+      "url": "https://www.wikidata.org/wiki/Q88519",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aaargh!",
+      "url": "https://en.wikipedia.org/wiki/Aaargh!",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

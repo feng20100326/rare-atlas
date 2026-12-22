@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q3400020",
+  "qid": "Q3400020",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Potez 32",
+  "titleZh": "波特茲32/33型",
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Potez 32 and its military version the Potez 33 was a single-engine monoplane transport design and built by the French aircraft manufacturer Potez. It was the first French-built medium-sized aircraft to see active use by both domestic and foreign airlines.",
+  "categories": [
+    "1920s French civil utility aircraft",
+    "Aircraft first flown in 1928",
+    "Commons category link is on Wikidata",
+    "High-wing aircraft",
+    "Potez aircraft",
+    "Single-engined piston aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Potez"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 67,
+  "articleChars": 12036,
+  "articleTitle": "Potez 32",
+  "wikipedia": "https://en.wikipedia.org/wiki/Potez_32",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Potez_33_right_side_photo_NACA_Aircraft_Circular_No.96.jpg/330px-Potez_33_right_side_photo_NACA_Aircraft_Circular_No.96.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-potez-32-q3400020",
+  "collectedAt": "2026-12-22T08:05:56.263Z",
+  "day": "2026-12-22",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-potez-32-q3400020.html",
+  "cite": "Rare Atlas. \"Potez 32.\" Entry Q3400020, published 2026-12-22. https://feng20100326.github.io/rare-atlas/entries/aircraft-potez-32-q3400020.html. Sources: Wikidata Q3400020; Wikipedia, \"Potez 32\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3400020",
+      "url": "https://www.wikidata.org/wiki/Q3400020",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Potez 32",
+      "url": "https://en.wikipedia.org/wiki/Potez_32",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
