@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q288396",
+  "qid": "Q288396",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Laboratoires Expanscience",
+  "titleZh": null,
+  "description": "company",
+  "descriptionZh": null,
+  "extract": "Laboratoires Expanscience was created in 1950 by Paul Berthomé and a pharmacist and is a pharmaceutical laboratory specializing in dermocosmetics, rheumatology, dermatology and the marketing of active cosmetic ingredients. It owns a well known brand Mustela.",
+  "categories": [
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2022",
+    "B Lab-certified corporations",
+    "CS1 maint: deprecated archival service",
+    "Companies based in Île-de-France",
+    "Cosmetics companies of France",
+    "French brands",
+    "French companies established in 1950",
+    "Pharmaceutical companies established in 1950",
+    "Pharmaceutical companies of France",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1950-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "La Défense"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 11093,
+  "articleTitle": "Laboratoires Expanscience",
+  "wikipedia": "https://en.wikipedia.org/wiki/Laboratoires_Expanscience",
+  "thumbnail": null,
+  "slug": "organisation-laboratoires-expanscience-q288396",
+  "collectedAt": "2026-12-23T08:03:02.441Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-laboratoires-expanscience-q288396.html",
+  "cite": "Rare Atlas. \"Laboratoires Expanscience.\" Entry Q288396, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/organisation-laboratoires-expanscience-q288396.html. Sources: Wikidata Q288396; Wikipedia, \"Laboratoires Expanscience\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q288396",
+      "url": "https://www.wikidata.org/wiki/Q288396",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Laboratoires Expanscience",
+      "url": "https://en.wikipedia.org/wiki/Laboratoires_Expanscience",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

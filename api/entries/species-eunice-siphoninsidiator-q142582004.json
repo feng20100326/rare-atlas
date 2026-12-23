@@ -1,0 +1,63 @@
+{
+  "id": "species/Q142582004",
+  "qid": "Q142582004",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Eunice siphoninsidiator",
+  "titleZh": null,
+  "description": "species of polychaetum",
+  "descriptionZh": null,
+  "extract": "Eunice siphoninsidiator is a species of polychaeta from genus Eunice that was described by a team of Chinese authors in 2025. All worms found have been inside central cavities of glass sponges of Farreidae family collected on Guyot O-Hakucho in North-West Pacific at depth slighlty over 1 km using a submersible Jiaolong.",
+  "categories": [
+    "All articles needing additional references",
+    "Animals described in 2025",
+    "Articles needing additional references from December 2026",
+    "Articles with 'species' microformats",
+    "Articles with short description",
+    "CS1 maint: multiple names: authors list",
+    "Errantia",
+    "Short description matches Wikidata",
+    "Taxonbars desynced from Wikidata",
+    "Taxonbars on possible non-taxon pages",
+    "Taxonbars without primary Wikidata taxon IDs"
+  ],
+  "facts": [
+    {
+      "prop": "P171",
+      "label": "taxon parent",
+      "value": "Eunice"
+    },
+    {
+      "prop": "P225",
+      "label": "taxon name",
+      "value": "Eunice siphoninsidiator"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 6,
+  "articleChars": 3003,
+  "articleTitle": "Eunice siphoninsidiator",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eunice_siphoninsidiator",
+  "thumbnail": null,
+  "slug": "species-eunice-siphoninsidiator-q142582004",
+  "collectedAt": "2026-12-23T08:02:31.904Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/species-eunice-siphoninsidiator-q142582004.html",
+  "cite": "Rare Atlas. \"Eunice siphoninsidiator.\" Entry Q142582004, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/species-eunice-siphoninsidiator-q142582004.html. Sources: Wikidata Q142582004; Wikipedia, \"Eunice siphoninsidiator\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q142582004",
+      "url": "https://www.wikidata.org/wiki/Q142582004",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Eunice siphoninsidiator",
+      "url": "https://en.wikipedia.org/wiki/Eunice_siphoninsidiator",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "film/Q59408",
+  "qid": "Q59408",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Endangered Species",
+  "titleZh": null,
+  "description": "2003 film directed by Kevin S. Tenney",
+  "descriptionZh": null,
+  "extract": "Endangered Species is a 2003 American science fiction horror film written and directed by Kevin S. Tenney. It follows a cop, Mike \"Sully\" Sullivan trying to find out who is behind a series of killings at the local gyms, eventually realising that the killer is actually an indestructible alien, who has come to make clothes out of human beings. Along the way, he teams up with Warden, also an alien who has come to earth to protect humanity. The supporting cast includes John Rhys-Davies.",
+  "categories": [
+    "2003 American films",
+    "2003 films",
+    "2003 science fiction horror films",
+    "American films about extraterrestrial life",
+    "American science fiction horror films",
+    "Articles with short description",
+    "Films about alien visitations",
+    "Films directed by Kevin S. Tenney",
+    "Films scored by Harry Manfredini",
+    "Films set in the 2000s",
+    "Short description is different from Wikidata",
+    "Template film date with 1 release date"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Kevin S. Tenney"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2002-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Arnold Vosloo"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "94"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 32,
+  "articleChars": 6339,
+  "articleTitle": "Endangered Species (2003 film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Endangered_Species_(2003_film)",
+  "thumbnail": null,
+  "slug": "film-endangered-species-q59408",
+  "collectedAt": "2026-12-23T08:04:09.942Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-endangered-species-q59408.html",
+  "cite": "Rare Atlas. \"Endangered Species.\" Entry Q59408, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/film-endangered-species-q59408.html. Sources: Wikidata Q59408; Wikipedia, \"Endangered Species (2003 film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q59408",
+      "url": "https://www.wikidata.org/wiki/Q59408",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Endangered Species (2003 film)",
+      "url": "https://en.wikipedia.org/wiki/Endangered_Species_(2003_film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

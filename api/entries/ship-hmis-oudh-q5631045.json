@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q5631045",
+  "qid": "Q5631045",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMIS Oudh",
+  "titleZh": null,
+  "description": "Bangor-class minesweepers of the Royal Indian Navy",
+  "descriptionZh": null,
+  "extract": "HMIS Oudh (J245) was a Bangor-class minesweepers built for the Royal Navy, but transferred to the Royal Indian Navy (RIN) during the Second World War.",
+  "categories": [
+    "1942 ships",
+    "All Wikipedia articles written in Indian English",
+    "Articles with short description",
+    "Bangor-class minesweepers of the Pakistan Navy",
+    "Bangor-class minesweepers of the Royal Indian Navy",
+    "British ships built in India",
+    "Naval ships commissioned in 1943",
+    "Naval ships decommissioned in 1948",
+    "Ship infoboxes without an image",
+    "Short description matches Wikidata",
+    "Use Indian English from March 2018",
+    "Use dmy dates from March 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Garden Reach Shipbuilders & Engineers"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 90,
+  "articleChars": 5893,
+  "articleTitle": "HMIS Oudh",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMIS_Oudh",
+  "thumbnail": null,
+  "slug": "ship-hmis-oudh-q5631045",
+  "collectedAt": "2026-12-23T08:03:24.943Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hmis-oudh-q5631045.html",
+  "cite": "Rare Atlas. \"HMIS Oudh.\" Entry Q5631045, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/ship-hmis-oudh-q5631045.html. Sources: Wikidata Q5631045; Wikipedia, \"HMIS Oudh\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5631045",
+      "url": "https://www.wikidata.org/wiki/Q5631045",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HMIS Oudh",
+      "url": "https://en.wikipedia.org/wiki/HMIS_Oudh",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

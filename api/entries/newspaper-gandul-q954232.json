@@ -1,0 +1,68 @@
+{
+  "id": "newspaper/Q954232",
+  "qid": "Q954232",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Gândul",
+  "titleZh": null,
+  "description": "Romanian online newspaper",
+  "descriptionZh": null,
+  "extract": "Gândul is a Romanian online newspaper published in Bucharest. It was founded in May 2005 by Mircea Dinescu, who used to write a daily editorial called \"Vorba lu' Dinescu\", and Cristian Tudor Popescu, who was also the editor-in-chief until January 2008. Its initial circulation was about 52,000. In 2006, Publimedia acquired Gândul and subsequently changed the format, nameplate and design.",
+  "categories": [
+    "2005 establishments in Romania",
+    "All stub articles",
+    "Articles with Romanian-language sources (ro)",
+    "Articles with short description",
+    "CS1 Romanian-language sources (ro)",
+    "Newspapers established in 2005",
+    "Newspapers published in Bucharest",
+    "Newspapers published in Romania stubs",
+    "Pages with Romanian IPA",
+    "Romanian-language newspapers",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Romania"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2005-05-04"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Romanian"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 292,
+  "articleChars": 2206,
+  "articleTitle": "Gândul",
+  "wikipedia": "https://en.wikipedia.org/wiki/G%C3%A2ndul",
+  "thumbnail": null,
+  "slug": "newspaper-gandul-q954232",
+  "collectedAt": "2026-12-23T08:03:43.115Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-gandul-q954232.html",
+  "cite": "Rare Atlas. \"Gândul.\" Entry Q954232, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/newspaper-gandul-q954232.html. Sources: Wikidata Q954232; Wikipedia, \"Gândul\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q954232",
+      "url": "https://www.wikidata.org/wiki/Q954232",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gândul",
+      "url": "https://en.wikipedia.org/wiki/G%C3%A2ndul",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

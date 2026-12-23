@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q1453867",
+  "qid": "Q1453867",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Glasflügel H-101",
+  "titleZh": null,
+  "description": "German single-seat aerobatic glider, 1970",
+  "descriptionZh": null,
+  "extract": "The H-101 Salto ('Loop') is an aerobatic glider of glass composite construction, developed in Germany in the 1970s. Based on the Standard Libelle H-201, it was designed by Ursula Hänle, widow of Eugen Hänle, former Director of Glasflügel. It was first produced by Start + Flug GmbH Saulgau.",
+  "categories": [
+    "1970s German sailplanes",
+    "Aircraft first flown in 1970",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Glasflügel aircraft",
+    "Short description matches Wikidata",
+    "V-tail aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Glasflügel"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 29,
+  "articleChars": 4856,
+  "articleTitle": "Start + Flug H-101",
+  "wikipedia": "https://en.wikipedia.org/wiki/Start_%2B_Flug_H-101",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/H101_Salto.jpg/330px-H101_Salto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-glasflugel-h-101-q1453867",
+  "collectedAt": "2026-12-23T08:02:21.251Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-glasflugel-h-101-q1453867.html",
+  "cite": "Rare Atlas. \"Glasflügel H-101.\" Entry Q1453867, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/aircraft-glasflugel-h-101-q1453867.html. Sources: Wikidata Q1453867; Wikipedia, \"Start + Flug H-101\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1453867",
+      "url": "https://www.wikidata.org/wiki/Q1453867",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Start + Flug H-101",
+      "url": "https://en.wikipedia.org/wiki/Start_%2B_Flug_H-101",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

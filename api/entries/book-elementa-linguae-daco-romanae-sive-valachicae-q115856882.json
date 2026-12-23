@@ -1,0 +1,73 @@
+{
+  "id": "book/Q115856882",
+  "qid": "Q115856882",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Elementa linguae daco-romanae sive valachicae",
+  "titleZh": null,
+  "description": "First Romanian grammar book",
+  "descriptionZh": null,
+  "extract": "Elementa linguae daco-romanae sive valachicae is a Romanian grammar book written by Samuil Micu-Klein and revised by Gheorghe Șincai in 1780 at the Saint Barbara College in Vienna. It was printed by Joseph Typography, owned by the nobleman of Kurzböck, in the same year. The book, and subsequently the year, are considered the starting point of the Romanian language's modern form.",
+  "categories": [
+    "1780 books",
+    "18th-century Latin-language books",
+    "Articles containing Romanian-language text",
+    "Articles with short description",
+    "History of the Romanian language",
+    "Pages with plain IPA",
+    "Romanian books",
+    "Romanian grammar",
+    "Short description matches Wikidata",
+    "Transylvanian School",
+    "Use dmy dates from December 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Samuil Micu-Klein"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1780-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Latin"
+    },
+    {
+      "prop": "P291",
+      "label": "place of publication",
+      "value": "Vienna"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 13,
+  "articleChars": 3983,
+  "articleTitle": "Elementa linguae daco-romanae sive valachicae",
+  "wikipedia": "https://en.wikipedia.org/wiki/Elementa_linguae_daco-romanae_sive_valachicae",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Elementa_linguae_daco-romanae_sive_valachicae%2C_Viena%2C_1780.jpg/330px-Elementa_linguae_daco-romanae_sive_valachicae%2C_Viena%2C_1780.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-elementa-linguae-daco-romanae-sive-valachicae-q115856882",
+  "collectedAt": "2026-12-23T08:02:28.728Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-elementa-linguae-daco-romanae-sive-valachicae-q115856882.html",
+  "cite": "Rare Atlas. \"Elementa linguae daco-romanae sive valachicae.\" Entry Q115856882, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/book-elementa-linguae-daco-romanae-sive-valachicae-q115856882.html. Sources: Wikidata Q115856882; Wikipedia, \"Elementa linguae daco-romanae sive valachicae\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q115856882",
+      "url": "https://www.wikidata.org/wiki/Q115856882",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Elementa linguae daco-romanae sive valachicae",
+      "url": "https://en.wikipedia.org/wiki/Elementa_linguae_daco-romanae_sive_valachicae",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

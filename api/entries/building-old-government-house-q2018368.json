@@ -1,0 +1,69 @@
+{
+  "id": "building/Q2018368",
+  "qid": "Q2018368",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Old Government House",
+  "titleZh": null,
+  "description": "former government building in Brisbane, Queensland, Australia",
+  "descriptionZh": null,
+  "extract": "Queensland's first Government House is located at Gardens Point in the grounds of the Queensland University of Technology at the end of George Street in Brisbane, Queensland, Australia. The building's construction was the first important architectural work undertaken by the newly formed Government of Queensland. It is listed on the Queensland Heritage Register.",
+  "categories": [
+    "1862 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All articles with dead external links",
+    "Articles with dead external links from April 2018",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Brisbane central business district",
+    "CS1 maint: archived copy as title",
+    "Charles Tiffin buildings",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Government Houses of Australia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Brisbane"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Neoclassical architecture"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 13,
+  "articleChars": 17019,
+  "articleTitle": "Old Government House, Brisbane",
+  "wikipedia": "https://en.wikipedia.org/wiki/Old_Government_House,_Brisbane",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Old_Government_House%2C_Brisbane_02.jpg/330px-Old_Government_House%2C_Brisbane_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-old-government-house-q2018368",
+  "collectedAt": "2026-12-23T08:03:20.305Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-old-government-house-q2018368.html",
+  "cite": "Rare Atlas. \"Old Government House.\" Entry Q2018368, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/building-old-government-house-q2018368.html. Sources: Wikidata Q2018368; Wikipedia, \"Old Government House, Brisbane\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2018368",
+      "url": "https://www.wikidata.org/wiki/Q2018368",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Old Government House, Brisbane",
+      "url": "https://en.wikipedia.org/wiki/Old_Government_House,_Brisbane",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

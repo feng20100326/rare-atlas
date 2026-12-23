@@ -1,0 +1,58 @@
+{
+  "id": "book/Q109918215",
+  "qid": "Q109918215",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Chhuteka Anuhar",
+  "titleZh": null,
+  "description": "2018 Memoir by Ramesh Sayan",
+  "descriptionZh": null,
+  "extract": "Chhuteka Anuhar is a memoir by the poet Ramesh Sayan The book was published on October 6, 2018 by Lipi Books. The book contains nineteen anecdotes in essay form. The book won the Padmashree Sahitya Puraskar, 2075 BS (2018). It is the second book of the author who previously released a collection of poems called Bhagera Bhugol Bhari.",
+  "categories": [
+    "2010s memoirs",
+    "21st-century Nepalese books",
+    "Articles containing Nepali (macrolanguage)-language text",
+    "Articles with short description",
+    "CS1 Hindi-language sources (hi)",
+    "CS1 Nepali-language sources (ne)",
+    "Nepalese autobiographies",
+    "Nepalese memoirs",
+    "Nepalese non-fiction books",
+    "Padmashree Sahitya Puraskar–winning works",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Nepali"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 266,
+  "articleChars": 4730,
+  "articleTitle": "Chhuteka Anuhar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chhuteka_Anuhar",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/5e/Chhuteka-Anuhar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-chhuteka-anuhar-q109918215",
+  "collectedAt": "2026-12-23T08:02:02.266Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-chhuteka-anuhar-q109918215.html",
+  "cite": "Rare Atlas. \"Chhuteka Anuhar.\" Entry Q109918215, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/book-chhuteka-anuhar-q109918215.html. Sources: Wikidata Q109918215; Wikipedia, \"Chhuteka Anuhar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109918215",
+      "url": "https://www.wikidata.org/wiki/Q109918215",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Chhuteka Anuhar",
+      "url": "https://en.wikipedia.org/wiki/Chhuteka_Anuhar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

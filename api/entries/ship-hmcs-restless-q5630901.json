@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q5630901",
+  "qid": "Q5630901",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMCS Restless",
+  "titleZh": null,
+  "description": "Canadian Navy ship",
+  "descriptionZh": null,
+  "extract": "HMCS Restless was a commissioned patrol vessel of the Royal Canadian Navy that served during the First World War. Built at New Westminster, British Columbia, she was purchased for fisheries patrol in 1908 and requisitioned for naval use in 1914. Following the war she served as a training ship at the Royal Naval College of Canada, Esquimalt, British Columbia before being sold for commercial use.",
+  "categories": [
+    "1906 ships",
+    "All Wikipedia articles written in Canadian English",
+    "Articles with short description",
+    "Auxiliary ships of the Royal Canadian Navy",
+    "Canadian Government Ship",
+    "Maritime incidents in 1950",
+    "Naval ships commissioned in 1914",
+    "Naval ships decommissioned in 1920",
+    "Patrol boats of the Royal Canadian Navy",
+    "Ship infoboxes without an image",
+    "Ships built in British Columbia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 3162,
+  "articleTitle": "HMCS Restless",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMCS_Restless",
+  "thumbnail": null,
+  "slug": "ship-hmcs-restless-q5630901",
+  "collectedAt": "2026-12-23T08:02:08.340Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hmcs-restless-q5630901.html",
+  "cite": "Rare Atlas. \"HMCS Restless.\" Entry Q5630901, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/ship-hmcs-restless-q5630901.html. Sources: Wikidata Q5630901; Wikipedia, \"HMCS Restless\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5630901",
+      "url": "https://www.wikidata.org/wiki/Q5630901",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HMCS Restless",
+      "url": "https://en.wikipedia.org/wiki/HMCS_Restless",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

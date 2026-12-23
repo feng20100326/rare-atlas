@@ -1,0 +1,64 @@
+{
+  "id": "bridge/Q2516006",
+  "qid": "Q2516006",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Verige Bridge",
+  "titleZh": null,
+  "description": "bridge in Montenegro",
+  "descriptionZh": null,
+  "extract": "The Verige bridge is a planned bridge in Montenegro that would span the Bay of Kotor, crossing the Verige Strait at its narrowest point. It will be part of the Adriatic Highway. As of 2007, the planning stage of the bridge is completed, and construction of the bridge can begin upon the providing of the financial means. The project is estimated to cost 48.5 million US dollars. Because the Kotor Bay is a UNESCO World Heritage Site, UNESCO has had some concerns regarding this project.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Montenegrin-language text",
+    "Articles containing Serbian-language text",
+    "Articles with short description",
+    "Bay of Kotor",
+    "Bridges in Montenegro",
+    "CS1: unfit URL",
+    "Coordinates on Wikidata",
+    "European bridge (structure) stubs",
+    "Montenegrin building and structure stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Montenegro"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "42.4778°, 18.6878°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 15,
+  "articleChars": 3299,
+  "articleTitle": "Verige bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Verige_bridge",
+  "thumbnail": null,
+  "slug": "bridge-verige-bridge-q2516006",
+  "collectedAt": "2026-12-23T08:03:05.510Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-verige-bridge-q2516006.html",
+  "cite": "Rare Atlas. \"Verige Bridge.\" Entry Q2516006, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/bridge-verige-bridge-q2516006.html. Sources: Wikidata Q2516006; Wikipedia, \"Verige bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2516006",
+      "url": "https://www.wikidata.org/wiki/Q2516006",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Verige bridge",
+      "url": "https://en.wikipedia.org/wiki/Verige_bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

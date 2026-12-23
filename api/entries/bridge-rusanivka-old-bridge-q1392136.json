@@ -1,0 +1,68 @@
+{
+  "id": "bridge/Q1392136",
+  "qid": "Q1392136",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Rusanivka Old Bridge",
+  "titleZh": null,
+  "description": "bridge in Ukraine",
+  "descriptionZh": null,
+  "extract": "The Rusanivskyi Bridge was a bridge spanning the Rusanivka Channel of the Dnieper River on the Brovary Highway; from 1906 to 1943, it connected Trukhaniv Island with Mykilska Slobidka. It was located within the current city limits of Kyiv.",
+  "categories": [
+    "1906 establishments in Ukraine",
+    "Bridges completed in 1906",
+    "Coordinates on Wikidata",
+    "Demolished bridges in Ukraine",
+    "Demolished buildings and structures in Kyiv",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Ukraine"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kyiv"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1906-10-24"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "50.4481°, 30.5844°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 14,
+  "articleChars": 7693,
+  "articleTitle": "Rusanivskyi Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rusanivskyi_Bridge",
+  "thumbnail": null,
+  "slug": "bridge-rusanivka-old-bridge-q1392136",
+  "collectedAt": "2026-12-23T08:02:56.465Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-rusanivka-old-bridge-q1392136.html",
+  "cite": "Rare Atlas. \"Rusanivka Old Bridge.\" Entry Q1392136, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/bridge-rusanivka-old-bridge-q1392136.html. Sources: Wikidata Q1392136; Wikipedia, \"Rusanivskyi Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1392136",
+      "url": "https://www.wikidata.org/wiki/Q1392136",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rusanivskyi Bridge",
+      "url": "https://en.wikipedia.org/wiki/Rusanivskyi_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

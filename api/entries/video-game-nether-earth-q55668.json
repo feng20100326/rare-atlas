@@ -1,0 +1,68 @@
+{
+  "id": "video-game/Q55668",
+  "qid": "Q55668",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Nether Earth",
+  "titleZh": null,
+  "description": "computer real-time strategy game",
+  "descriptionZh": null,
+  "extract": "Nether Earth is a real-time strategy video game released for the Amstrad CPC, ZX Spectrum, and Commodore 64 in 1987. It was published in the United Kingdom by Argus Press Software and re-released in Spain by Mind Games Espana S.A.",
+  "categories": [
+    "1987 video games",
+    "Amstrad CPC games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Commodore 64 games",
+    "Short description is different from Wikidata",
+    "Single-player video games",
+    "Video games developed in the United Kingdom",
+    "ZX Spectrum games"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1987-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Commodore 64"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "real-time strategy"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 20,
+  "articleChars": 4571,
+  "articleTitle": "Nether Earth",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nether_Earth",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4b/Nether_Earth_Cover.jpg/330px-Nether_Earth_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "video-game-nether-earth-q55668",
+  "collectedAt": "2026-12-23T08:03:41.648Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-nether-earth-q55668.html",
+  "cite": "Rare Atlas. \"Nether Earth.\" Entry Q55668, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/video-game-nether-earth-q55668.html. Sources: Wikidata Q55668; Wikipedia, \"Nether Earth\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55668",
+      "url": "https://www.wikidata.org/wiki/Q55668",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nether Earth",
+      "url": "https://en.wikipedia.org/wiki/Nether_Earth",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

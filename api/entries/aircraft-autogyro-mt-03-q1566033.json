@@ -1,0 +1,63 @@
+{
+  "id": "aircraft/Q1566033",
+  "qid": "Q1566033",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "AutoGyro MT-03",
+  "titleZh": null,
+  "description": "German autogyro",
+  "descriptionZh": null,
+  "extract": "The AutoGyro MT-03 is a German autogyro, designed and produced by AutoGyro GmbH of Hildesheim. The aircraft is supplied as a complete ready-to-fly-aircraft.",
+  "categories": [
+    "2000s German sport aircraft",
+    "Aircraft specs templates using more performance parameter",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "AutoGyro GmbH aircraft",
+    "Commons category link from Wikidata",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description matches Wikidata",
+    "Single-engined pusher autogyros",
+    "Use British English from January 2022",
+    "Use dmy dates from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "AutoGyro GmbH"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 19,
+  "articleChars": 8285,
+  "articleTitle": "AutoGyro MT-03",
+  "wikipedia": "https://en.wikipedia.org/wiki/AutoGyro_MT-03",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Autogyro_MT-03_%28D-MTBI%29_06.jpg/330px-Autogyro_MT-03_%28D-MTBI%29_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-autogyro-mt-03-q1566033",
+  "collectedAt": "2026-12-23T08:04:03.163Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-autogyro-mt-03-q1566033.html",
+  "cite": "Rare Atlas. \"AutoGyro MT-03.\" Entry Q1566033, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/aircraft-autogyro-mt-03-q1566033.html. Sources: Wikidata Q1566033; Wikipedia, \"AutoGyro MT-03\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1566033",
+      "url": "https://www.wikidata.org/wiki/Q1566033",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "AutoGyro MT-03",
+      "url": "https://en.wikipedia.org/wiki/AutoGyro_MT-03",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q2498984",
+  "qid": "Q2498984",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Calandbrug",
+  "titleZh": null,
+  "description": "bridge in Rotterdam, Netherlands",
+  "descriptionZh": null,
+  "extract": "The Calandbrug is a road and former railroad bridge over the Caland Canal in the port of Rotterdam in the Dutch municipality of Rotterdam. It is located west of Rozenburg at the end of the canal, which flows into the Brittanniëhaven here. Completed in 1969, the truss bridge with integrated vertical lift bridge connects the Europoort and Botlek port areas and carries two lanes of Rijksweg 15, a separate path for mopeds and bicycles and a footpath. Until 2021, it also carried two tracks of the Havenspoorlijn Rotterdam.",
+  "categories": [
+    "1960s architecture",
+    "Articles with short description",
+    "Bridges in Europe",
+    "CS1 German-language sources (de)",
+    "CS1 Netherlands Dutch-language sources (nl-nl)",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using multiple image with zero images",
+    "Pages using the Kartographer extension",
+    "Railway bridges in the Netherlands",
+    "Road bridges in the Netherlands"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Rotterdam"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.9014°, 4.2269°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 19400,
+  "articleTitle": "Calandbrug",
+  "wikipedia": "https://en.wikipedia.org/wiki/Calandbrug",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Calandbrug_juli_2007_%28cropped%29.jpg/330px-Calandbrug_juli_2007_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-calandbrug-q2498984",
+  "collectedAt": "2026-12-23T08:03:52.603Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-calandbrug-q2498984.html",
+  "cite": "Rare Atlas. \"Calandbrug.\" Entry Q2498984, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/bridge-calandbrug-q2498984.html. Sources: Wikidata Q2498984; Wikipedia, \"Calandbrug\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2498984",
+      "url": "https://www.wikidata.org/wiki/Q2498984",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Calandbrug",
+      "url": "https://en.wikipedia.org/wiki/Calandbrug",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

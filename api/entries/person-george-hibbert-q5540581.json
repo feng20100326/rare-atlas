@@ -1,0 +1,74 @@
+{
+  "id": "person/Q5540581",
+  "qid": "Q5540581",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "George Hibbert",
+  "titleZh": null,
+  "description": "British politician, merchant, collector and slave owner (1757–1837)",
+  "descriptionZh": null,
+  "extract": "George Hibbert was an English merchant, politician and ship-owner. Alongside fellow slaver Robert Milligan, he was also one of the principals of the West India Dock Company which instigated the construction of the West India Docks on London's Isle of Dogs in 1800. An amateur botanist and book-collector, he also helped found the Royal National Lifeboat Institution in 1824.",
+  "categories": [
+    "1757 births",
+    "1837 deaths",
+    "18th-century English botanists",
+    "19th-century English botanists",
+    "All Wikipedia articles written in British English",
+    "All articles with dead external links",
+    "Articles with dead external links from August 2025",
+    "Articles with dead external links from January 2017",
+    "Articles with hCards",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "British fellows of the Royal Society"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1757-01-13"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Manchester"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "botanist"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Kingdom of Great Britain"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 85,
+  "articleChars": 19890,
+  "articleTitle": "George Hibbert",
+  "wikipedia": "https://en.wikipedia.org/wiki/George_Hibbert",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Portrait_of_George_Hibbert.jpg/330px-Portrait_of_George_Hibbert.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-george-hibbert-q5540581",
+  "collectedAt": "2026-12-23T08:02:24.213Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-george-hibbert-q5540581.html",
+  "cite": "Rare Atlas. \"George Hibbert.\" Entry Q5540581, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/person-george-hibbert-q5540581.html. Sources: Wikidata Q5540581; Wikipedia, \"George Hibbert\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5540581",
+      "url": "https://www.wikidata.org/wiki/Q5540581",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "George Hibbert",
+      "url": "https://en.wikipedia.org/wiki/George_Hibbert",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

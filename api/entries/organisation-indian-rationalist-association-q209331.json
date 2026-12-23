@@ -1,0 +1,63 @@
+{
+  "id": "organisation/Q209331",
+  "qid": "Q209331",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Indian Rationalist Association",
+  "titleZh": null,
+  "description": "voluntary organization in India to promote scientific skepticism",
+  "descriptionZh": null,
+  "extract": "The Indian Rationalist Association is a voluntary organisation in India whose 100,000 members promote scientific skepticism and critique supernatural claims. It publishes books and magazines, organises seminars and lectures and its representatives regularly appear in television and print media exposing superstitions. The present president of Indian Rationalist Association Sanal Edamaruku was elected in 2005. He was the General Secretary of the association from 1984 till 2005.",
+  "categories": [
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "Articles with dead external links from July 2024",
+    "Articles with dead external links from September 2024",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2023",
+    "Rationalist groups based in India",
+    "Scientific skepticism organizations",
+    "Short description is different from Wikidata",
+    "Use dmy dates from June 2020",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "India"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1949-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 33,
+  "articleChars": 10640,
+  "articleTitle": "Indian Rationalist Association",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indian_Rationalist_Association",
+  "thumbnail": null,
+  "slug": "organisation-indian-rationalist-association-q209331",
+  "collectedAt": "2026-12-23T08:04:06.056Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-indian-rationalist-association-q209331.html",
+  "cite": "Rare Atlas. \"Indian Rationalist Association.\" Entry Q209331, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/organisation-indian-rationalist-association-q209331.html. Sources: Wikidata Q209331; Wikipedia, \"Indian Rationalist Association\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q209331",
+      "url": "https://www.wikidata.org/wiki/Q209331",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Indian Rationalist Association",
+      "url": "https://en.wikipedia.org/wiki/Indian_Rationalist_Association",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

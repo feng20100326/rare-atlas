@@ -1,0 +1,63 @@
+{
+  "id": "ship/Q5635925",
+  "qid": "Q5635925",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HSC Our Lady Pamela",
+  "titleZh": null,
+  "description": "ship built in 1986",
+  "descriptionZh": null,
+  "extract": "Our Lady Pamela was a high-speed catamaran ferry which operated between the Isle of Wight and mainland England. She had operated on the Wightlink Ryde Pier to Portsmouth route since 1986 under Sealink along with sister ship Our Lady Patricia. Both ships were named after the daughters of Lord Mountbatten, who had been the Governor of the Isle of Wight. It was built for Sealink by Incat, Australia.",
+  "categories": [
+    "1986 ships",
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Ferries of England",
+    "Ferry stubs",
+    "Ferry transport on the Isle of Wight",
+    "IMO numbers",
+    "Incat high-speed craft",
+    "Individual catamarans",
+    "Use British English from January 2018",
+    "Use dmy dates from February 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Incat"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 49,
+  "articleChars": 2834,
+  "articleTitle": "Our Lady Pamela",
+  "wikipedia": "https://en.wikipedia.org/wiki/Our_Lady_Pamela",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/OurLadyPamela.jpg/330px-OurLadyPamela.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-hsc-our-lady-pamela-q5635925",
+  "collectedAt": "2026-12-23T08:03:08.350Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hsc-our-lady-pamela-q5635925.html",
+  "cite": "Rare Atlas. \"HSC Our Lady Pamela.\" Entry Q5635925, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/ship-hsc-our-lady-pamela-q5635925.html. Sources: Wikidata Q5635925; Wikipedia, \"Our Lady Pamela\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5635925",
+      "url": "https://www.wikidata.org/wiki/Q5635925",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Our Lady Pamela",
+      "url": "https://en.wikipedia.org/wiki/Our_Lady_Pamela",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

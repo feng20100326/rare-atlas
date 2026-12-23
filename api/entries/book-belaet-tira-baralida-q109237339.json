@@ -1,0 +1,54 @@
+{
+  "id": "book/Q109237339",
+  "qid": "Q109237339",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Belaet Tira Baralida",
+  "titleZh": null,
+  "description": "Nepali travelogue by Tara Nath Sharma",
+  "descriptionZh": null,
+  "extract": "Belaet Tira Baralida is a travelogue by Dr.Tara Nath Sharma. It was published in 1970 by Sajha Prakashan and won the prestigious Madan Puraskar for that year. The author wrote the book under the pen name Tanasarma. The book was reprinted by Manjari Publication in 2017.",
+  "categories": [
+    "Articles containing Nepali (macrolanguage)-language text",
+    "Articles with short description",
+    "Madan Puraskar–winning works",
+    "Nepalese non-fiction books",
+    "Nepalese non-fiction literature",
+    "Nepalese travel books",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Nepali"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 267,
+  "articleChars": 3040,
+  "articleTitle": "Belaet Tira Baralida",
+  "wikipedia": "https://en.wikipedia.org/wiki/Belaet_Tira_Baralida",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ed/Belaet_Tira_Baralida.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-belaet-tira-baralida-q109237339",
+  "collectedAt": "2026-12-23T08:02:03.699Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-belaet-tira-baralida-q109237339.html",
+  "cite": "Rare Atlas. \"Belaet Tira Baralida.\" Entry Q109237339, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/book-belaet-tira-baralida-q109237339.html. Sources: Wikidata Q109237339; Wikipedia, \"Belaet Tira Baralida\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109237339",
+      "url": "https://www.wikidata.org/wiki/Q109237339",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Belaet Tira Baralida",
+      "url": "https://en.wikipedia.org/wiki/Belaet_Tira_Baralida",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "newspaper/Q686585",
+  "qid": "Q686585",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Al-Ittihad",
+  "titleZh": "团结报",
+  "description": "newspaper",
+  "descriptionZh": "阿联酋报纸",
+  "extract": "Al-Ittihad is an Arabic language newspaper published daily in the United Arab Emirates. It is part of the Abu Dhabi Media group, a state-owned organization. The paper is the first regular publication of the country.",
+  "categories": [
+    "1969 establishments in the Trucial States",
+    "Arabic-language newspapers",
+    "Articles containing Arabic-language text",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Daily newspapers published in the United Arab Emirates",
+    "Mass media in the United Arab Emirates",
+    "Newspapers established in 1969",
+    "Short description matches Wikidata",
+    "State media",
+    "Use dmy dates from May 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1969-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Abu Dhabi Media"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Arabic"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 108,
+  "articleChars": 6733,
+  "articleTitle": "Al-Ittihad (Emirati newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Al-Ittihad_(Emirati_newspaper)",
+  "thumbnail": null,
+  "slug": "newspaper-al-ittihad-q686585",
+  "collectedAt": "2026-12-23T08:03:46.010Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-al-ittihad-q686585.html",
+  "cite": "Rare Atlas. \"Al-Ittihad.\" Entry Q686585, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/newspaper-al-ittihad-q686585.html. Sources: Wikidata Q686585; Wikipedia, \"Al-Ittihad (Emirati newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q686585",
+      "url": "https://www.wikidata.org/wiki/Q686585",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Al-Ittihad (Emirati newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Al-Ittihad_(Emirati_newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

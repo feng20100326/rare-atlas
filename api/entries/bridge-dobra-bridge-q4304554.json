@@ -1,0 +1,68 @@
+{
+  "id": "bridge/Q4304554",
+  "qid": "Q4304554",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Dobra Bridge",
+  "titleZh": null,
+  "description": "bridge in Central Croatia",
+  "descriptionZh": null,
+  "extract": "The Dobra Bridge is located between Karlovac and Novigrad interchanges of the A1 motorway in Croatia, spanning Dobra River. It is 546 metres (1,791 ft) long, and it comprises four traffic lanes and two emergency lanes.",
+  "categories": [
+    "Articles with short description",
+    "Bridges completed in 2001",
+    "Buildings and structures in Karlovac County",
+    "CS1 Croatian-language sources (hr)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Plate girder bridges",
+    "Short description matches Wikidata",
+    "Toll bridges in Croatia",
+    "Transport in Karlovac County"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Croatia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2001-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "45.5050°, 15.4600°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 13,
+  "articleChars": 4805,
+  "articleTitle": "Dobra Bridge (A1)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dobra_Bridge_(A1)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/A1_highway_Croatia_aerial.jpg/330px-A1_highway_Croatia_aerial.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-dobra-bridge-q4304554",
+  "collectedAt": "2026-12-23T08:02:46.478Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-dobra-bridge-q4304554.html",
+  "cite": "Rare Atlas. \"Dobra Bridge.\" Entry Q4304554, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/bridge-dobra-bridge-q4304554.html. Sources: Wikidata Q4304554; Wikipedia, \"Dobra Bridge (A1)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4304554",
+      "url": "https://www.wikidata.org/wiki/Q4304554",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dobra Bridge (A1)",
+      "url": "https://en.wikipedia.org/wiki/Dobra_Bridge_(A1)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

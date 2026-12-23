@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q1011988",
+  "qid": "Q1011988",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Gnandstein Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Burg Gnandstein or Gnandstein Castle is located in Gnandstein, part of the city of Kohren-Sahlis in the Leipziger Land district of Saxony, Germany. The castle is considered the best preserved fortress in Saxony.",
+  "categories": [
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles with short description",
+    "Articles with unsourced statements from November 2018",
+    "Buildings and structures in Leipzig (district)",
+    "Castles in Saxony",
+    "Coordinates on Wikidata",
+    "Historic house museums in Germany",
+    "Museums in Saxony",
+    "Pages using gadget WikiMiniAtlas",
+    "Saxony building and structure stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Frohburg"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 8,
+  "articleChars": 2058,
+  "articleTitle": "Gnandstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gnandstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Burg_gnandstein-2.jpg/330px-Burg_gnandstein-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-gnandstein-castle-q1011988",
+  "collectedAt": "2026-12-23T08:04:01.769Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-gnandstein-castle-q1011988.html",
+  "cite": "Rare Atlas. \"Gnandstein Castle.\" Entry Q1011988, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/castle-gnandstein-castle-q1011988.html. Sources: Wikidata Q1011988; Wikipedia, \"Gnandstein Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1011988",
+      "url": "https://www.wikidata.org/wiki/Q1011988",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gnandstein Castle",
+      "url": "https://en.wikipedia.org/wiki/Gnandstein_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

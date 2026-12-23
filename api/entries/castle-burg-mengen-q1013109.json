@@ -1,0 +1,61 @@
+{
+  "id": "castle/Q1013109",
+  "qid": "Q1013109",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Mengen",
+  "titleZh": null,
+  "description": "castle in Bliesmengen-Bolchen",
+  "descriptionZh": null,
+  "extract": "Burg Mengen, or Mengen Castle in English, is a medieval lowland water castle located in Bliesmengen-Bolchen, Mandelbachtal, Saarland, Germany. It was founded by the Lords of Mengen, a cadet branch of the Lords of Warnesberg-Raville, in the 12th century. Only minor ruins remain today.",
+  "categories": [
+    "Articles with short description",
+    "CS1 maint: location missing publisher",
+    "CS1 maint: url-status",
+    "Castles in Germany",
+    "Castles in Saarland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mandelbachtal"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 17,
+  "articleChars": 5980,
+  "articleTitle": "Burg Mengen (Bliesmengen-Bolchen)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burg_Mengen_(Bliesmengen-Bolchen)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/20210829Burg_Mengen.jpg/330px-20210829Burg_Mengen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-mengen-q1013109",
+  "collectedAt": "2026-12-23T08:03:06.865Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-mengen-q1013109.html",
+  "cite": "Rare Atlas. \"Burg Mengen.\" Entry Q1013109, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/castle-burg-mengen-q1013109.html. Sources: Wikidata Q1013109; Wikipedia, \"Burg Mengen (Bliesmengen-Bolchen)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013109",
+      "url": "https://www.wikidata.org/wiki/Q1013109",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burg Mengen (Bliesmengen-Bolchen)",
+      "url": "https://en.wikipedia.org/wiki/Burg_Mengen_(Bliesmengen-Bolchen)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "newspaper/Q970454",
+  "qid": "Q970454",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Times Colonist",
+  "titleZh": "殖民者時報",
+  "description": "newspaper in Victoria, British Columbia",
+  "descriptionZh": null,
+  "extract": "The Times Colonist is an English-language daily newspaper in Victoria, British Columbia, Canada. It was formed by the September 2, 1980, merger of the Victoria Daily Times, established in 1884, and the British Colonist, established in 1858 by Amor De Cosmos who was later British Columbia's second premier. The British Colonist was B.C.'s first paper \"of any permanence\". De Cosmos was the editor until 1866 when D. W. Higgins took over—he would remain in the role for the next twenty years.",
+  "categories": [
+    "1980 establishments in British Columbia",
+    "Articles with short description",
+    "CS1 errors: ISBN date",
+    "Daily newspapers published in British Columbia",
+    "Mass media in Victoria, British Columbia",
+    "Newspapers established in 1980",
+    "Short description is different from Wikidata",
+    "Use mdy dates from June 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1884-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 500,
+  "articleChars": 12887,
+  "articleTitle": "Times Colonist",
+  "wikipedia": "https://en.wikipedia.org/wiki/Times_Colonist",
+  "thumbnail": null,
+  "slug": "newspaper-times-colonist-q970454",
+  "collectedAt": "2026-12-23T08:03:57.515Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-times-colonist-q970454.html",
+  "cite": "Rare Atlas. \"Times Colonist.\" Entry Q970454, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/newspaper-times-colonist-q970454.html. Sources: Wikidata Q970454; Wikipedia, \"Times Colonist\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q970454",
+      "url": "https://www.wikidata.org/wiki/Q970454",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Times Colonist",
+      "url": "https://en.wikipedia.org/wiki/Times_Colonist",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

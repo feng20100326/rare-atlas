@@ -1,0 +1,60 @@
+{
+  "id": "building/Q2004119",
+  "qid": "Q2004119",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "De Vishal",
+  "titleZh": null,
+  "description": "building on the Grote Markt in Haarlem, the Netherlands",
+  "descriptionZh": null,
+  "extract": "De Vishal is a historical building dating from 1769 on the Grote Markt in Haarlem, the Netherlands.",
+  "categories": [
+    "1769 establishments in the Dutch Republic",
+    "18th-century architecture in the Netherlands",
+    "Commercial buildings completed in 1769",
+    "Coordinates on Wikidata",
+    "History of Haarlem",
+    "Museums in Haarlem",
+    "Pages using gadget WikiMiniAtlas",
+    "Rijksmonuments in Haarlem"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Haarlem"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 1866,
+  "articleTitle": "De Vishal",
+  "wikipedia": "https://en.wikipedia.org/wiki/De_Vishal",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Haarlem_vishal.jpg/330px-Haarlem_vishal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-de-vishal-q2004119",
+  "collectedAt": "2026-12-23T08:03:16.929Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-de-vishal-q2004119.html",
+  "cite": "Rare Atlas. \"De Vishal.\" Entry Q2004119, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/building-de-vishal-q2004119.html. Sources: Wikidata Q2004119; Wikipedia, \"De Vishal\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2004119",
+      "url": "https://www.wikidata.org/wiki/Q2004119",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "De Vishal",
+      "url": "https://en.wikipedia.org/wiki/De_Vishal",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

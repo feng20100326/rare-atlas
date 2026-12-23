@@ -1,0 +1,51 @@
+{
+  "id": "organisation/Q282850",
+  "qid": "Q282850",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Külföldi Magyar Cserkészszövetség",
+  "titleZh": null,
+  "description": "Hungarian scouts-in-exile organization",
+  "descriptionZh": null,
+  "extract": " Külföldi Magyar Cserkészszövetség is a Scouts-in-Exile organization created for youth of Hungarian descent. Scouting makes it possible for young men and women to learn more about their Hungarian heritage, language and culture. The organization is dedicated to carrying out its obligations at four levels: God, their adopted countries, their fellow man and the Hungarian nation. The Boy Scout and Girl Scout units meet in conjunction with Hungarian weekend schools, which in many instances they also operate.",
+  "categories": [
+    "Articles with short description",
+    "Exile organizations",
+    "Scouting and Guiding in Hungary",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 154,
+  "articleChars": 7996,
+  "articleTitle": "Külföldi Magyar Cserkészszövetség",
+  "wikipedia": "https://en.wikipedia.org/wiki/K%C3%BClf%C3%B6ldi_Magyar_Cserk%C3%A9szsz%C3%B6vets%C3%A9g",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/4b/Magyar_Cserk%C3%A9szsz%C3%B6vets%C3%A9g.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-kulfoldi-magyar-cserkeszszovetseg-q282850",
+  "collectedAt": "2026-12-23T08:02:36.205Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-kulfoldi-magyar-cserkeszszovetseg-q282850.html",
+  "cite": "Rare Atlas. \"Külföldi Magyar Cserkészszövetség.\" Entry Q282850, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/organisation-kulfoldi-magyar-cserkeszszovetseg-q282850.html. Sources: Wikidata Q282850; Wikipedia, \"Külföldi Magyar Cserkészszövetség\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q282850",
+      "url": "https://www.wikidata.org/wiki/Q282850",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Külföldi Magyar Cserkészszövetség",
+      "url": "https://en.wikipedia.org/wiki/K%C3%BClf%C3%B6ldi_Magyar_Cserk%C3%A9szsz%C3%B6vets%C3%A9g",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

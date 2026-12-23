@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q55670",
+  "qid": "Q55670",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Quazatron",
+  "titleZh": null,
+  "description": "1986 video game",
+  "descriptionZh": null,
+  "extract": "Quazatron is an action game developed by Graftgold, and released in 1986 by Hewson Consultants. It was designed by Steve Turner for the ZX Spectrum, and draws inspiration from the Commodore 64 game Paradroid.",
+  "categories": [
+    "1986 video games",
+    "Action games",
+    "All Wikipedia articles written in British English",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Graftgold games",
+    "Hewson Consultants games",
+    "Short description matches Wikidata",
+    "Single-player video games",
+    "Use British English from April 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Graftgold"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1986-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "action game"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 32,
+  "articleChars": 10235,
+  "articleTitle": "Quazatron",
+  "wikipedia": "https://en.wikipedia.org/wiki/Quazatron",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e0/Quazatron_cassette_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-quazatron-q55670",
+  "collectedAt": "2026-12-23T08:03:35.904Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-quazatron-q55670.html",
+  "cite": "Rare Atlas. \"Quazatron.\" Entry Q55670, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/video-game-quazatron-q55670.html. Sources: Wikidata Q55670; Wikipedia, \"Quazatron\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55670",
+      "url": "https://www.wikidata.org/wiki/Q55670",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Quazatron",
+      "url": "https://en.wikipedia.org/wiki/Quazatron",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

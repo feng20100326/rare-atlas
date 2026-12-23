@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q4304566",
+  "qid": "Q4304566",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Kama Bridge",
+  "titleZh": "卡马大桥",
+  "description": "bridge in Russia",
+  "descriptionZh": null,
+  "extract": "The Kama Bridge, is a bridge on the highway R239 between Soroch'i Gory and Alekseevskoye settlements in Tatarstan, Russia. It is a part of the longest artificial road structure in Russia if measured by the total length of elevated roadway. The structure with a total length of 13,967 m incorporates three bridges: over the Kama River, over the Arkharovka River and over the Kurlyanka River. The rest is elevated embankment, not bridges.",
+  "categories": [
+    "All orphaned articles",
+    "All stub articles",
+    "Articles containing Russian-language text",
+    "Articles with Russian-language sources (ru)",
+    "Articles with short description",
+    "Asian bridge (structure) stubs",
+    "Bridges completed in 2002",
+    "Buildings and structures in Tatarstan",
+    "Coordinates on Wikidata",
+    "European bridge (structure) stubs",
+    "Kama (river)",
+    "Orphaned articles from August 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Sayısqan Tawı"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2016-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "55.3494°, 50.0081°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 2,
+  "articleChars": 1918,
+  "articleTitle": "Kama Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kama_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%D0%9A%D0%B0%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%282%29.jpg/330px-%D0%9A%D0%B0%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-kama-bridge-q4304566",
+  "collectedAt": "2026-12-23T08:02:58.179Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-kama-bridge-q4304566.html",
+  "cite": "Rare Atlas. \"Kama Bridge.\" Entry Q4304566, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/bridge-kama-bridge-q4304566.html. Sources: Wikidata Q4304566; Wikipedia, \"Kama Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4304566",
+      "url": "https://www.wikidata.org/wiki/Q4304566",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kama Bridge",
+      "url": "https://en.wikipedia.org/wiki/Kama_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

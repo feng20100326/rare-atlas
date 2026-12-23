@@ -1,0 +1,59 @@
+{
+  "id": "instrument/Q15294559",
+  "qid": "Q15294559",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "gralla",
+  "titleZh": "格拉拉 (乐器)",
+  "description": "instrument",
+  "descriptionZh": null,
+  "extract": "The gralla, also known as grall de pastor, xaramita, dulzaina catalana or xirimita, is a traditional Catalan double reed instrument in the shawm family classified in the group 422.112 in the Hornbostel-Sachs system. The gralla comes from the ancient xeremia a medieval instrument largely used until the Baroque. Probably, the name of the instrument comes from its strident sound similar to the sound of a Jackdaw native to Catalonia and northern Spain and also called 'Gralla' in Catalan.",
+  "categories": [
+    "Articles with short description",
+    "Catalan musical instruments",
+    "Commons category link is on Wikidata",
+    "Oboes",
+    "Pages with Catalan IPA",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "dulzaina"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 256,
+  "articleChars": 3623,
+  "articleTitle": "Gralla (instrument)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gralla_(instrument)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Grallers_i_tabalers.JPG/330px-Grallers_i_tabalers.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-gralla-q15294559",
+  "collectedAt": "2026-12-23T08:04:27.293Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-gralla-q15294559.html",
+  "cite": "Rare Atlas. \"gralla.\" Entry Q15294559, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/instrument-gralla-q15294559.html. Sources: Wikidata Q15294559; Wikipedia, \"Gralla (instrument)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q15294559",
+      "url": "https://www.wikidata.org/wiki/Q15294559",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gralla (instrument)",
+      "url": "https://en.wikipedia.org/wiki/Gralla_(instrument)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q55676",
+  "qid": "Q55676",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Sherlock",
+  "titleZh": null,
+  "description": "1984 video game",
+  "descriptionZh": null,
+  "extract": "Sherlock is a 1984 text adventure developed under the lead of Philip Mitchell by Beam Software. It was published by Melbourne House. Five programmers worked for 18 months on the title and a Sherlock Holmes expert was employed full-time for a year to advise the team on accuracy.",
+  "categories": [
+    "1980s interactive fiction",
+    "1984 video games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Commodore 64 games",
+    "Detective video games",
+    "Interactive fiction based on works",
+    "Short description matches Wikidata",
+    "Single-player video games",
+    "Video games based on Sherlock Holmes",
+    "Video games developed in Australia"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Krome Studios Melbourne"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1984-12-31"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "interactive fiction"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 54,
+  "articleChars": 3157,
+  "articleTitle": "Sherlock (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sherlock_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/4a/Sherlock_1984_video_game_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-sherlock-q55676",
+  "collectedAt": "2026-12-23T08:02:37.651Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-sherlock-q55676.html",
+  "cite": "Rare Atlas. \"Sherlock.\" Entry Q55676, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/video-game-sherlock-q55676.html. Sources: Wikidata Q55676; Wikipedia, \"Sherlock (video game)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55676",
+      "url": "https://www.wikidata.org/wiki/Q55676",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sherlock (video game)",
+      "url": "https://en.wikipedia.org/wiki/Sherlock_(video_game)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

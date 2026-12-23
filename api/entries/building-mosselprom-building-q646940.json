@@ -1,0 +1,69 @@
+{
+  "id": "building/Q646940",
+  "qid": "Q646940",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Mosselprom building",
+  "titleZh": null,
+  "description": "architectural structure",
+  "descriptionZh": null,
+  "extract": "The Mosselprom building is a notable example of early Russian constructivism and avantgarde architecture. It is located in the centre of Moscow between Kalashny, Nizhny Kislovksy and Maly Kislovky side streets. It was designed by architect Nikolay Strukov and is notable for its painted panels by the artists Alexander Rodchenko and his wife Varvara Stepanova.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "Buildings and structures in Moscow",
+    "Commons category link is on Wikidata",
+    "Constructivist architecture",
+    "Coordinates on Wikidata",
+    "Cultural heritage monuments of regional significance in Moscow",
+    "Moscow geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Presnensky District"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "constructivist architecture"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 2,
+  "articleChars": 3403,
+  "articleTitle": "Mosselprom Building",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mosselprom_Building",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Mosselprom_building.jpg/330px-Mosselprom_building.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-mosselprom-building-q646940",
+  "collectedAt": "2026-12-23T08:04:25.610Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-mosselprom-building-q646940.html",
+  "cite": "Rare Atlas. \"Mosselprom building.\" Entry Q646940, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/building-mosselprom-building-q646940.html. Sources: Wikidata Q646940; Wikipedia, \"Mosselprom Building\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q646940",
+      "url": "https://www.wikidata.org/wiki/Q646940",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mosselprom Building",
+      "url": "https://en.wikipedia.org/wiki/Mosselprom_Building",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

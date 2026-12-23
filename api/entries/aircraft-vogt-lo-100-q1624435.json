@@ -1,0 +1,55 @@
+{
+  "id": "aircraft/Q1624435",
+  "qid": "Q1624435",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Vogt Lo-100",
+  "titleZh": null,
+  "description": "German single-seat aerobatic glider, 1952",
+  "descriptionZh": null,
+  "extract": "The Lo-100 is an aerobatic glider of classic wood and fabric construction well suited to amateur building methods. The designation Lo was bestowed by the designer Alfred Vogt in memory of his brother Lothar Vogt, with whom he had developed the predecessor model Lo-105 Zwergreiher. The first flight of the prototype took place in 1952 at the Klippeneck.\nAn example is on display at the Gliding Heritage Centre.",
+  "categories": [
+    "1950s German sailplanes",
+    "Aircraft first flown in 1952",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Glider aircraft",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 27,
+  "articleChars": 5488,
+  "articleTitle": "Vogt Lo-100",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vogt_Lo-100",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lo100d0546.JPG/330px-Lo100d0546.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-vogt-lo-100-q1624435",
+  "collectedAt": "2026-12-23T08:02:16.803Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-vogt-lo-100-q1624435.html",
+  "cite": "Rare Atlas. \"Vogt Lo-100.\" Entry Q1624435, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/aircraft-vogt-lo-100-q1624435.html. Sources: Wikidata Q1624435; Wikipedia, \"Vogt Lo-100\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1624435",
+      "url": "https://www.wikidata.org/wiki/Q1624435",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Vogt Lo-100",
+      "url": "https://en.wikipedia.org/wiki/Vogt_Lo-100",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

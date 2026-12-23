@@ -1,0 +1,65 @@
+{
+  "id": "castle/Q1013076",
+  "qid": "Q1013076",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Marquartstein",
+  "titleZh": null,
+  "description": "castle in Upper Bavaria, Germany",
+  "descriptionZh": null,
+  "extract": "Burg Marquartstein is an 11th-century castle in Marquartstein, Bavaria, Germany.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Castles in Bavaria",
+    "Coordinates on Wikidata",
+    "German castle stubs",
+    "Houses completed in the 11th century",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Marquartstein"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1075-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 1794,
+  "articleTitle": "Burg Marquartstein",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burg_Marquartstein",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Marquartstein_Castle_North-West_View.jpg/330px-Marquartstein_Castle_North-West_View.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-marquartstein-q1013076",
+  "collectedAt": "2026-12-23T08:02:42.199Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-marquartstein-q1013076.html",
+  "cite": "Rare Atlas. \"Burg Marquartstein.\" Entry Q1013076, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/castle-burg-marquartstein-q1013076.html. Sources: Wikidata Q1013076; Wikipedia, \"Burg Marquartstein\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013076",
+      "url": "https://www.wikidata.org/wiki/Q1013076",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burg Marquartstein",
+      "url": "https://en.wikipedia.org/wiki/Burg_Marquartstein",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

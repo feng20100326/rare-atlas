@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q55675",
+  "qid": "Q55675",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "The Trap Door",
+  "titleZh": null,
+  "description": "1986 video game",
+  "descriptionZh": null,
+  "extract": "The Trap Door is a video game published for the ZX Spectrum in 1986 by Piranha Software and ported to the Amstrad CPC and Commodore 64 by Five Ways Software. It was written by Don Priestley and based on the British children's television show of the same name.",
+  "categories": [
+    "1986 video games",
+    "Amstrad CPC games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Commodore 64 games",
+    "Europe-exclusive video games",
+    "Five Ways Software games",
+    "Piranha Software games",
+    "Short description matches Wikidata",
+    "Single-player video games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Don Priestley"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1986-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Amstrad CPC"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "action-adventure game"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 18,
+  "articleChars": 7949,
+  "articleTitle": "The Trap Door (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Trap_Door_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ef/The_Trap_Door_Commodore_64_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-the-trap-door-q55675",
+  "collectedAt": "2026-12-23T08:02:48.648Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-the-trap-door-q55675.html",
+  "cite": "Rare Atlas. \"The Trap Door.\" Entry Q55675, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/video-game-the-trap-door-q55675.html. Sources: Wikidata Q55675; Wikipedia, \"The Trap Door (video game)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55675",
+      "url": "https://www.wikidata.org/wiki/Q55675",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Trap Door (video game)",
+      "url": "https://en.wikipedia.org/wiki/The_Trap_Door_(video_game)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

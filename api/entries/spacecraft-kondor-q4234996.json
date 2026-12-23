@@ -1,0 +1,61 @@
+{
+  "id": "spacecraft/Q4234996",
+  "qid": "Q4234996",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Kondor",
+  "titleZh": null,
+  "description": "series of Russian satellites",
+  "descriptionZh": null,
+  "extract": "Kondor, GRAU index 14F133, is a series of Earth imaging or military reconnaissance satellites developed by NPO Mashinostroyeniya for the Russian Aerospace Defence Forces which in 2015 became the Russian Space Forces and export customers. Satellites for the Russian military are designated \"Kondor\", whilst those for export are designated Kondor-E.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Russian-language sources (ru)",
+    "NPO Mashinostroyeniya products",
+    "Pages using infobox spacecraft class with unknown parameters",
+    "Reconnaissance satellites of Russia",
+    "Russian spacecraft stubs",
+    "Short description matches Wikidata",
+    "Space synthetic aperture radar"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "NPO Mashinostroyeniya"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 382,
+  "articleChars": 4594,
+  "articleTitle": "Kondor (satellite)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kondor_(satellite)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/%22Kondor-E%22_reconnaissance_satellite_on_MAKS-2021_airshow.jpg/330px-%22Kondor-E%22_reconnaissance_satellite_on_MAKS-2021_airshow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-kondor-q4234996",
+  "collectedAt": "2026-12-23T08:04:22.768Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-kondor-q4234996.html",
+  "cite": "Rare Atlas. \"Kondor.\" Entry Q4234996, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/spacecraft-kondor-q4234996.html. Sources: Wikidata Q4234996; Wikipedia, \"Kondor (satellite)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4234996",
+      "url": "https://www.wikidata.org/wiki/Q4234996",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kondor (satellite)",
+      "url": "https://en.wikipedia.org/wiki/Kondor_(satellite)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

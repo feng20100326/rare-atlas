@@ -1,0 +1,75 @@
+{
+  "id": "protected-area/Q815431",
+  "qid": "Q815431",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Belford National Park",
+  "titleZh": null,
+  "description": "National Park in New South Wales, Australia",
+  "descriptionZh": null,
+  "extract": "Belford National Park is a national park in New South Wales, Australia, 5 km west of Branxton. The park is in the traditional country of the Wonnarua. The park was created in January 2003 under the Lower North East Regional Forest Agreement 2000. Previously, the park was the Belford State Forest. The park is 294 hectares of isolated forest bounded by the New England Highway to the south.",
+  "categories": [
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category Ia",
+    "National parks of Australia",
+    "National parks of New South Wales",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New South Wales"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2006-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-32.6496°, 151.2962°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "2.88469879150391"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 184,
+  "articleChars": 3650,
+  "articleTitle": "Belford National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Belford_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-belford-national-park-q815431",
+  "collectedAt": "2026-12-23T08:02:51.503Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-belford-national-park-q815431.html",
+  "cite": "Rare Atlas. \"Belford National Park.\" Entry Q815431, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/protected-area-belford-national-park-q815431.html. Sources: Wikidata Q815431; Wikipedia, \"Belford National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q815431",
+      "url": "https://www.wikidata.org/wiki/Q815431",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Belford National Park",
+      "url": "https://en.wikipedia.org/wiki/Belford_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

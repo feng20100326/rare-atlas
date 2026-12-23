@@ -1,0 +1,64 @@
+{
+  "id": "building/Q2009633",
+  "qid": "Q2009633",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Oberfrankenhalle",
+  "titleZh": "上弗兰肯体育馆",
+  "description": "building in Bayreuth, Upper Franconia, Germany",
+  "descriptionZh": null,
+  "extract": "The Oberfrankenhalle is a multi-purpose indoor sporting arena that is located in Bayreuth, Germany. It is a part of the Bayreuth Sports Park, which also includes the Hans-Walter-Wild-Stadion football stadium, an ice rink, and an indoor pool. The arena is mainly used to host basketball, handball, and volleyball games, boxing matches, concerts and congresses. The seating capacity of the arena for basketball games is 4,000.",
+  "categories": [
+    "1988 establishments in West Germany",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Basketball in Bavaria",
+    "Basketball venues in Germany",
+    "Boxing venues in Germany",
+    "Buildings and structures in Bayreuth",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Handball venues in Germany",
+    "Indoor arenas in Germany",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bayreuth"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 57,
+  "articleChars": 4710,
+  "articleTitle": "Oberfrankenhalle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oberfrankenhalle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Oberfrankenhalle_Bayreuth.JPG/330px-Oberfrankenhalle_Bayreuth.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-oberfrankenhalle-q2009633",
+  "collectedAt": "2026-12-23T08:03:18.863Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-oberfrankenhalle-q2009633.html",
+  "cite": "Rare Atlas. \"Oberfrankenhalle.\" Entry Q2009633, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/building-oberfrankenhalle-q2009633.html. Sources: Wikidata Q2009633; Wikipedia, \"Oberfrankenhalle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2009633",
+      "url": "https://www.wikidata.org/wiki/Q2009633",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Oberfrankenhalle",
+      "url": "https://en.wikipedia.org/wiki/Oberfrankenhalle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

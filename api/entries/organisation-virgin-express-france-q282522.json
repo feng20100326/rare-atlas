@@ -1,0 +1,55 @@
+{
+  "id": "organisation/Q282522",
+  "qid": "Q282522",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Virgin Express France",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "Virgin Express France was a French airline subsidiary of the Belgian Virgin Express, with its head office on the grounds of Charles de Gaulle Airport in Tremblay-en-France.",
+  "categories": [
+    "Airlines disestablished in 1999",
+    "Airlines established in 1995",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Defunct airlines of France",
+    "Short description is different from Wikidata",
+    "Transport articles needing translation from French Wikipedia",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 102,
+  "articleChars": 3196,
+  "articleTitle": "Virgin Express France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Virgin_Express_France",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Boeing_737-4Y0%2C_Virgin_Express_%28Air_Provence_Charter%29_AN0597874.jpg/330px-Boeing_737-4Y0%2C_Virgin_Express_%28Air_Provence_Charter%29_AN0597874.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-virgin-express-france-q282522",
+  "collectedAt": "2026-12-23T08:02:50.071Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-virgin-express-france-q282522.html",
+  "cite": "Rare Atlas. \"Virgin Express France.\" Entry Q282522, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/organisation-virgin-express-france-q282522.html. Sources: Wikidata Q282522; Wikipedia, \"Virgin Express France\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q282522",
+      "url": "https://www.wikidata.org/wiki/Q282522",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Virgin Express France",
+      "url": "https://en.wikipedia.org/wiki/Virgin_Express_France",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

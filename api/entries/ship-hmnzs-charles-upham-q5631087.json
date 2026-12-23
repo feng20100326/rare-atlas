@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q5631087",
+  "qid": "Q5631087",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMNZS Charles Upham",
+  "titleZh": null,
+  "description": "ship built in 1984",
+  "descriptionZh": null,
+  "extract": "HMNZS Charles Upham (A02) was a Mercandian 2-in-1 class roll-on/roll-off vessel operated by the Royal New Zealand Navy (RNZN) between 1994 and 2001. The vessel was built for the Danish shipping company Mercandia during the early 1980s, and operated under the names Mercandian Queen II and Continental Queen II. The New Zealand Defence Force had identified the need for a logistic support ship as early as the 1970s but it was not until the 1991 white paper that planning to acquire a ship commenced in earnest. Mercandian Queen II was for sale around that time, and although not as capable as the RNZN had initially specified, was purchased in 1994.",
+  "categories": [
+    "1983 ships",
+    "All articles with dead external links",
+    "Articles with dead external links from May 2022",
+    "Articles with short description",
+    "Auxiliary ships of the Royal New Zealand Navy",
+    "CS1 Swedish-language sources (sv)",
+    "IMO numbers",
+    "Naval ships commissioned in 1995",
+    "Naval ships decommissioned in 1998",
+    "Ship infoboxes without an image",
+    "Short description is different from Wikidata",
+    "Use dmy dates from March 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Frederikshavn Shipyard"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 28,
+  "articleChars": 22025,
+  "articleTitle": "HMNZS Charles Upham",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMNZS_Charles_Upham",
+  "thumbnail": null,
+  "slug": "ship-hmnzs-charles-upham-q5631087",
+  "collectedAt": "2026-12-23T08:02:11.212Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hmnzs-charles-upham-q5631087.html",
+  "cite": "Rare Atlas. \"HMNZS Charles Upham.\" Entry Q5631087, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/ship-hmnzs-charles-upham-q5631087.html. Sources: Wikidata Q5631087; Wikipedia, \"HMNZS Charles Upham\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5631087",
+      "url": "https://www.wikidata.org/wiki/Q5631087",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HMNZS Charles Upham",
+      "url": "https://en.wikipedia.org/wiki/HMNZS_Charles_Upham",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

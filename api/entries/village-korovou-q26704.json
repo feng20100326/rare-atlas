@@ -1,0 +1,68 @@
+{
+  "id": "village/Q26704",
+  "qid": "Q26704",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Korovou",
+  "titleZh": null,
+  "description": "village in Fiji",
+  "descriptionZh": null,
+  "extract": "Korovou is a village in the Fijian Tailevu Province, 31 km from Nausori. It is considered the centre of Fiji's dairy industry, which was established at the end of the First World War by British settlers, on land donated by Fijian chiefs.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Fiji geography stubs",
+    "Pages including recorded pronunciations",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages using the Phonos extension",
+    "Pages with Fijian IPA",
+    "Populated places in Fiji",
+    "Short description is different from Wikidata",
+    "Tailevu Province"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Fiji"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Tailevu"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-17.4427°, 177.8934°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 16,
+  "articleChars": 3472,
+  "articleTitle": "Korovou",
+  "wikipedia": "https://en.wikipedia.org/wiki/Korovou",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Yellow_sunset_3_%283376560075%29.jpg/330px-Yellow_sunset_3_%283376560075%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-korovou-q26704",
+  "collectedAt": "2026-12-23T08:03:58.947Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-korovou-q26704.html",
+  "cite": "Rare Atlas. \"Korovou.\" Entry Q26704, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/village-korovou-q26704.html. Sources: Wikidata Q26704; Wikipedia, \"Korovou\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q26704",
+      "url": "https://www.wikidata.org/wiki/Q26704",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Korovou",
+      "url": "https://en.wikipedia.org/wiki/Korovou",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

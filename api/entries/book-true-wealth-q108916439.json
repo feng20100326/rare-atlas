@@ -1,0 +1,53 @@
+{
+  "id": "book/Q108916439",
+  "qid": "Q108916439",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "True Wealth",
+  "titleZh": null,
+  "description": "2010 book",
+  "descriptionZh": null,
+  "extract": "True Wealth: How and Why Millions of Americans are Creating a Time-Rich, Ecologically Light, Small-Scale, High-Satisfaction Economy is a 2010 book by Juliet Schor that argues for a redefinition of wealth based on allocation of free time, making things for oneself, environmentally-aware consumption, and stronger social connections.",
+  "categories": [
+    "2010 English-language non-fiction books",
+    "2010 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Books by Juliet Schor",
+    "Economics and finance book stubs",
+    "Non-fiction books about consumerism",
+    "Penguin Press books",
+    "Short description matches Wikidata",
+    "Use American English from October 2021",
+    "Use mdy dates from October 2021"
+  ],
+  "facts": [],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 3066,
+  "articleTitle": "True Wealth",
+  "wikipedia": "https://en.wikipedia.org/wiki/True_Wealth",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/11/True_Wealth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-true-wealth-q108916439",
+  "collectedAt": "2026-12-23T08:01:56.946Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-true-wealth-q108916439.html",
+  "cite": "Rare Atlas. \"True Wealth.\" Entry Q108916439, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/book-true-wealth-q108916439.html. Sources: Wikidata Q108916439; Wikipedia, \"True Wealth\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108916439",
+      "url": "https://www.wikidata.org/wiki/Q108916439",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "True Wealth",
+      "url": "https://en.wikipedia.org/wiki/True_Wealth",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

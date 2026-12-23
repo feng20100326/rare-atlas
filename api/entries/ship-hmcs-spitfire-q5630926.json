@@ -1,0 +1,54 @@
+{
+  "id": "ship/Q5630926",
+  "qid": "Q5630926",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMCS Spitfire",
+  "titleZh": null,
+  "description": "pilot boat and military craft in colonial Austalia (1855)",
+  "descriptionZh": null,
+  "extract": "HMCS Spitfire was a 65-ton sail gunboat built at Cuthberts Shipyard, Port Jackson, Australia and launched on 3 April 1855 for the Colony of New South Wales. Her hull was sheathed with 22-ounce copper. She was the first warship built in Australia for a colonial government. Spitfire was given to the Colony of Queensland in 1859 and she was used as the pilot cutter on Moreton Bay. In 1860, she was used as part of an expedition to find the mouth of the Burdekin River. She was to become the pilot boat for Cooktown, until sold out of service in 1885 and purchased by Captain Alex Mathewson, for use as a fishing vessel. She was sold in 1892 to Dan Moynahan and S.B. Andreassen and during a cyclone in 1896 she was damaged off Hinchinbrook Island.",
+  "categories": [
+    "1855 ships",
+    "Articles with short description",
+    "Gunboats of the New South Wales Naval Brigade",
+    "Ship infoboxes without an image",
+    "Ships built in New South Wales",
+    "Short description is different from Wikidata",
+    "Use dmy dates from January 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 9,
+  "articleChars": 3449,
+  "articleTitle": "HMCS Spitfire",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMCS_Spitfire",
+  "thumbnail": null,
+  "slug": "ship-hmcs-spitfire-q5630926",
+  "collectedAt": "2026-12-23T08:02:15.407Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hmcs-spitfire-q5630926.html",
+  "cite": "Rare Atlas. \"HMCS Spitfire.\" Entry Q5630926, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/ship-hmcs-spitfire-q5630926.html. Sources: Wikidata Q5630926; Wikipedia, \"HMCS Spitfire\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5630926",
+      "url": "https://www.wikidata.org/wiki/Q5630926",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HMCS Spitfire",
+      "url": "https://en.wikipedia.org/wiki/HMCS_Spitfire",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

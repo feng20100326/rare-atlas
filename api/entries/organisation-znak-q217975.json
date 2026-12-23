@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q217975",
+  "qid": "Q217975",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Znak",
+  "titleZh": "Znak协会",
+  "description": "association of lay Catholics in Poland",
+  "descriptionZh": null,
+  "extract": "Znak was an association of lay Catholics in Poland, active between 1956 and 1976.",
+  "categories": [
+    "1976 disestablishments",
+    "Articles containing Polish-language text",
+    "Catholicism and far-left politics",
+    "Christian organizations established in 1956",
+    "History of Catholicism in Poland",
+    "Polish People's Republic",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Polish People's Republic"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1956-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 22,
+  "articleChars": 2786,
+  "articleTitle": "Znak (association)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Znak_(association)",
+  "thumbnail": null,
+  "slug": "organisation-znak-q217975",
+  "collectedAt": "2026-12-23T08:03:01.028Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-znak-q217975.html",
+  "cite": "Rare Atlas. \"Znak.\" Entry Q217975, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/organisation-znak-q217975.html. Sources: Wikidata Q217975; Wikipedia, \"Znak (association)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q217975",
+      "url": "https://www.wikidata.org/wiki/Q217975",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Znak (association)",
+      "url": "https://en.wikipedia.org/wiki/Znak_(association)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

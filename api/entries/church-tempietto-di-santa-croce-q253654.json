@@ -1,0 +1,68 @@
+{
+  "id": "church/Q253654",
+  "qid": "Q253654",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Tempietto di Santa Croce",
+  "titleZh": "圣十字小堂 (贝加莫)",
+  "description": "octagonal Romanesque chapel in the upper town of Bergamo, Italy",
+  "descriptionZh": null,
+  "extract": "The Tempietto di Santa Croce is a small octagonal Romanesque chapel found in the upper city of Bergamo, near the Santa Maria Maggiore. The original building was constructed in the first half of the 11th century, though first documentation of the structure dates to 1133.\nOther Romanesque structures in the province include the Rotonda di San Tomè, the Basilica di Santa Giulia, and the Priorato di Sant'Egidio.",
+  "categories": [
+    "12th-century Roman Catholic church buildings in Italy",
+    "All articles needing additional references",
+    "Articles needing additional references from August 2021",
+    "Articles with short description",
+    "Churches in Bergamo",
+    "Coordinates on Wikidata",
+    "Octagonal churches in Italy",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Romanesque architecture in Lombardy",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bergamo"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 2,
+  "articleChars": 2947,
+  "articleTitle": "Tempietto di Santa Croce (Bergamo)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tempietto_di_Santa_Croce_(Bergamo)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/BGSCroce2.JPG/330px-BGSCroce2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-tempietto-di-santa-croce-q253654",
+  "collectedAt": "2026-12-23T08:03:14.095Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-tempietto-di-santa-croce-q253654.html",
+  "cite": "Rare Atlas. \"Tempietto di Santa Croce.\" Entry Q253654, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/church-tempietto-di-santa-croce-q253654.html. Sources: Wikidata Q253654; Wikipedia, \"Tempietto di Santa Croce (Bergamo)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q253654",
+      "url": "https://www.wikidata.org/wiki/Q253654",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tempietto di Santa Croce (Bergamo)",
+      "url": "https://en.wikipedia.org/wiki/Tempietto_di_Santa_Croce_(Bergamo)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

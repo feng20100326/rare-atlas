@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q383504",
+  "qid": "Q383504",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Kernen",
+  "titleZh": null,
+  "description": "hill in Baden-Württemberg, Germany",
+  "descriptionZh": null,
+  "extract": "Kernen is a mountain of Baden-Württemberg, Germany.",
+  "categories": [
+    "All articles lacking sources",
+    "All stub articles",
+    "Articles lacking sources from May 2026",
+    "Articles with short description",
+    "Baden-Württemberg mountain stubs",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Mountains and hills of Baden-Württemberg",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Fellbach"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "513.2"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "48.7828°, 9.3111°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Schurwald"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 7,
+  "articleChars": 795,
+  "articleTitle": "Kernen (hill)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kernen_(hill)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Kernenturm.jpg/330px-Kernenturm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-kernen-q383504",
+  "collectedAt": "2026-12-23T08:03:15.521Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-kernen-q383504.html",
+  "cite": "Rare Atlas. \"Kernen.\" Entry Q383504, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/mountain-kernen-q383504.html. Sources: Wikidata Q383504; Wikipedia, \"Kernen (hill)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q383504",
+      "url": "https://www.wikidata.org/wiki/Q383504",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kernen (hill)",
+      "url": "https://en.wikipedia.org/wiki/Kernen_(hill)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

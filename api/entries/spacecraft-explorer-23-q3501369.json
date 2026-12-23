@@ -1,0 +1,55 @@
+{
+  "id": "spacecraft/Q3501369",
+  "qid": "Q3501369",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Explorer 23",
+  "titleZh": null,
+  "description": "NASA satellite of the Explorer program",
+  "descriptionZh": null,
+  "extract": "Explorer 23 was the last of three S-55 NASA micrometeoroid satellites launched as part of the Explorer program. Its purpose was to obtain data on the near-earth meteoroid environment, thus providing an accurate estimate of the probability of penetration in spacecraft structures by meteoroids and allowing a more confident definition of the penetration flux-material thickness relation to be derived.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Explorers Program",
+    "Short description matches Wikidata",
+    "Source attribution",
+    "Spacecraft launched in 1964",
+    "Use American English from November 2021",
+    "Use dmy dates from November 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 192,
+  "articleChars": 11633,
+  "articleTitle": "Explorer 23",
+  "wikipedia": "https://en.wikipedia.org/wiki/Explorer_23",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Explorer-13.jpg/330px-Explorer-13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-explorer-23-q3501369",
+  "collectedAt": "2026-12-23T08:04:12.761Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-23-q3501369.html",
+  "cite": "Rare Atlas. \"Explorer 23.\" Entry Q3501369, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-23-q3501369.html. Sources: Wikidata Q3501369; Wikipedia, \"Explorer 23\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3501369",
+      "url": "https://www.wikidata.org/wiki/Q3501369",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Explorer 23",
+      "url": "https://en.wikipedia.org/wiki/Explorer_23",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

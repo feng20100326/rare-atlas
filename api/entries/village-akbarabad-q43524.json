@@ -1,0 +1,71 @@
+{
+  "id": "village/Q43524",
+  "qid": "Q43524",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Akbarabad",
+  "titleZh": null,
+  "description": "village in Central District of Jam County, Bushehr Province, Iran",
+  "descriptionZh": null,
+  "extract": "Akbarabad is a village in Jam Rural District, in the Central District of Jam County, Bushehr Province, Iran. At the 2006 census, its population was 81, in 13 families.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Jam County geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Jam County",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Jam Rural District"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "251"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "27.8622°, 52.2950°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 81,
+  "articleChars": 1899,
+  "articleTitle": "Akbarabad, Bushehr",
+  "wikipedia": "https://en.wikipedia.org/wiki/Akbarabad,_Bushehr",
+  "thumbnail": null,
+  "slug": "village-akbarabad-q43524",
+  "collectedAt": "2026-12-23T08:04:28.731Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-akbarabad-q43524.html",
+  "cite": "Rare Atlas. \"Akbarabad.\" Entry Q43524, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/village-akbarabad-q43524.html. Sources: Wikidata Q43524; Wikipedia, \"Akbarabad, Bushehr\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43524",
+      "url": "https://www.wikidata.org/wiki/Q43524",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Akbarabad, Bushehr",
+      "url": "https://en.wikipedia.org/wiki/Akbarabad,_Bushehr",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

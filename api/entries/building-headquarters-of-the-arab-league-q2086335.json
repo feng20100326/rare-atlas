@@ -1,0 +1,62 @@
+{
+  "id": "building/Q2086335",
+  "qid": "Q2086335",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Headquarters of the Arab League",
+  "titleZh": null,
+  "description": "building in Cairo Governorate, Egypt",
+  "descriptionZh": null,
+  "extract": "The Headquarters of the Arab League is located in Tahrir Square and near the downtown business district of Cairo, Egypt. The headquarters building has views of the Nile River and Qasr al-Nil Bridge just to the west.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Arab League",
+    "Articles needing additional references from July 2015",
+    "Buildings and structures in Cairo",
+    "Coordinates on Wikidata",
+    "Downtown Cairo",
+    "Egyptian building and structure stubs",
+    "Organisations based in Cairo",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Egypt"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Cairo Governorate"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 69,
+  "articleChars": 1787,
+  "articleTitle": "Headquarters of the Arab League",
+  "wikipedia": "https://en.wikipedia.org/wiki/Headquarters_of_the_Arab_League",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Arab_Leage_HQ_977.PNG/330px-Arab_Leage_HQ_977.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-headquarters-of-the-arab-league-q2086335",
+  "collectedAt": "2026-12-23T08:02:43.661Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-headquarters-of-the-arab-league-q2086335.html",
+  "cite": "Rare Atlas. \"Headquarters of the Arab League.\" Entry Q2086335, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/building-headquarters-of-the-arab-league-q2086335.html. Sources: Wikidata Q2086335; Wikipedia, \"Headquarters of the Arab League\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2086335",
+      "url": "https://www.wikidata.org/wiki/Q2086335",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Headquarters of the Arab League",
+      "url": "https://en.wikipedia.org/wiki/Headquarters_of_the_Arab_League",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

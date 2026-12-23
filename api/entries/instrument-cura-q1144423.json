@@ -1,0 +1,54 @@
+{
+  "id": "instrument/Q1144423",
+  "qid": "Q1144423",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "cura",
+  "titleZh": null,
+  "description": "Turkish musical instrument",
+  "descriptionZh": null,
+  "extract": "The cura is a Turkish plucked string folk instrument. It is the smallest and highest pitched member of the bağlama family of instruments. It is found in nearly every region of the country with varying exact dimensions, tunings, playing techniques, and names including dede sazı, parmak cura, üç telli cura, bağlama curası, and tanbura curası. The two other members of the bağlama family are the larger tambura and the largest divan sazı, which are one and two octaves lower than the cura, respectively.",
+  "categories": [
+    "Articles with short description",
+    "Pages with Turkish IPA",
+    "Short description matches Wikidata",
+    "String instruments",
+    "Turkish folk music instruments",
+    "Turkish inventions",
+    "Turkish words and phrases"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 69,
+  "articleChars": 2697,
+  "articleTitle": "Cura (instrument)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cura_(instrument)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Cura.png/330px-Cura.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-cura-q1144423",
+  "collectedAt": "2026-12-23T08:04:19.149Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-cura-q1144423.html",
+  "cite": "Rare Atlas. \"cura.\" Entry Q1144423, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/instrument-cura-q1144423.html. Sources: Wikidata Q1144423; Wikipedia, \"Cura (instrument)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1144423",
+      "url": "https://www.wikidata.org/wiki/Q1144423",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cura (instrument)",
+      "url": "https://en.wikipedia.org/wiki/Cura_(instrument)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "building/Q2085056",
+  "qid": "Q2085056",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Phare du Monde",
+  "titleZh": null,
+  "description": "Paris, France observation tower which was never built",
+  "descriptionZh": null,
+  "extract": "Phare du Monde was an observation tower planned for the \n1937 World Fair in Paris, France. The Phare du Monde, advertised as a \"Pleasure Tower Half Mile High\" was designed by Eugène Freyssinet, and was to be a 701-metre tall concrete tower with a light beacon and a restaurant on the top. A spiralling road on the outside of the tower shaft was to be built for driving access to a height of 1,640 feet (500 m), to a parking garage for 500 cars. This focus on the car in such an eye-catching construction has been seen as proof of the car having become \"the primary force in determining the appearance of the ordinary landscape of cities.\" The costs were estimated to have been $2.5 million; it was never built.",
+  "categories": [
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Exposition Internationale des Arts et Techniques dans la Vie Moderne",
+    "Lighthouses in France",
+    "Pages using infobox mapframe with missing coordinates",
+    "Short description matches Wikidata",
+    "Towers in Paris",
+    "Unbuilt buildings and structures in France",
+    "World's fair architecture in Paris"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Paris"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 24,
+  "articleChars": 3635,
+  "articleTitle": "Phare du Monde",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phare_du_Monde",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Phare_du_Monde.png/330px-Phare_du_Monde.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-phare-du-monde-q2085056",
+  "collectedAt": "2026-12-23T08:04:04.628Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-phare-du-monde-q2085056.html",
+  "cite": "Rare Atlas. \"Phare du Monde.\" Entry Q2085056, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/building-phare-du-monde-q2085056.html. Sources: Wikidata Q2085056; Wikipedia, \"Phare du Monde\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2085056",
+      "url": "https://www.wikidata.org/wiki/Q2085056",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Phare du Monde",
+      "url": "https://en.wikipedia.org/wiki/Phare_du_Monde",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

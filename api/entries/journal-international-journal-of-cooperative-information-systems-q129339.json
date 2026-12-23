@@ -1,0 +1,71 @@
+{
+  "id": "journal/Q129339",
+  "qid": "Q129339",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "International Journal of Cooperative Information Systems",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "The International Journal of Cooperative Information Systems was founded in 1992 and is published by World Scientific. It \"addresses the intricacies of cooperative work in the framework of distributed interoperable information systems\" from principles, frameworks, and methodology, to actual application in business process management systems.",
+  "categories": [
+    "Academic journals established in 1992",
+    "All stub articles",
+    "Articles with outdated impact factors from 2019",
+    "Articles with short description",
+    "Computer science journal stubs",
+    "Computer science journals",
+    "English-language journals",
+    "Short description is different from Wikidata",
+    "World Scientific academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "World Scientific"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1793-6365"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Singapore"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 15,
+  "articleChars": 1457,
+  "articleTitle": "International Journal of Cooperative Information Systems",
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Journal_of_Cooperative_Information_Systems",
+  "thumbnail": null,
+  "slug": "journal-international-journal-of-cooperative-information-systems-q129339",
+  "collectedAt": "2026-12-23T08:03:34.476Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-international-journal-of-cooperative-information-systems-q129339.html",
+  "cite": "Rare Atlas. \"International Journal of Cooperative Information Systems.\" Entry Q129339, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/journal-international-journal-of-cooperative-information-systems-q129339.html. Sources: Wikidata Q129339; Wikipedia, \"International Journal of Cooperative Information Systems\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q129339",
+      "url": "https://www.wikidata.org/wiki/Q129339",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "International Journal of Cooperative Information Systems",
+      "url": "https://en.wikipedia.org/wiki/International_Journal_of_Cooperative_Information_Systems",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

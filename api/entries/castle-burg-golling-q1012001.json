@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q1012001",
+  "qid": "Q1012001",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Golling",
+  "titleZh": null,
+  "description": "castle in the state of Salzburg, Austria",
+  "descriptionZh": null,
+  "extract": "Burg Golling is a castle in Golling an der Salzach, in the Austrian state of Salzburg, erected by the Prince-Archbishops of Salzburg in the 13th century. The large fortress is located on a rock above the Salzach valley near the strategically important narrows between the Hagen and Tennen Mountains, at 469 metres (1,539 ft) above sea level.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Castles in Salzburg (state)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Salzburg geography stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Golling an der Salzach"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 213,
+  "articleChars": 2250,
+  "articleTitle": "Burg Golling",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burg_Golling",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Golling_-_Burg_%281%29.JPG/330px-Golling_-_Burg_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-golling-q1012001",
+  "collectedAt": "2026-12-23T08:03:04.096Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-golling-q1012001.html",
+  "cite": "Rare Atlas. \"Burg Golling.\" Entry Q1012001, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/castle-burg-golling-q1012001.html. Sources: Wikidata Q1012001; Wikipedia, \"Burg Golling\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012001",
+      "url": "https://www.wikidata.org/wiki/Q1012001",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burg Golling",
+      "url": "https://en.wikipedia.org/wiki/Burg_Golling",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

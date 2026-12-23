@@ -1,0 +1,74 @@
+{
+  "id": "person/Q105627885",
+  "qid": "Q105627885",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Sejiro Avoseh",
+  "titleZh": null,
+  "description": "Nigerian contemporary artist",
+  "descriptionZh": null,
+  "extract": "Sejiro Avoseh is a contemporary artist based in the United Kingdom. His work, primarily in painting and collage, explores themes of migration, identity, and self-invention. Drawing on his experiences of leaving Nigeria to settle in the UK, Avoseh creates layered, fragmented compositions that reflect memory, dislocation, and the search for belonging. His work has been exhibited internationally, including at Kravets Wehby Gallery, Afikaris Gallery (Paris), and Jupiter Contemporary (Miami). His works are deeply autobiographical, lending critical voices on the poor fate of the indigent underclass in his society, and on the highhandedness and abuse of power by public servants and elected officials.",
+  "categories": [
+    "1990 births",
+    "All Wikipedia articles written in Nigerian English",
+    "All articles with dead external links",
+    "Alumni of the University for the Creative Arts",
+    "Articles with dead external links from January 2026",
+    "Articles with hCards",
+    "Articles with short description",
+    "Artists from Lagos",
+    "CS1 French-language sources (fr)",
+    "CS1 German-language sources (de)",
+    "Lagos State Polytechnic alumni",
+    "Living people"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1990-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Lagos"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "artist"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Nigeria"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 3,
+  "articleChars": 12425,
+  "articleTitle": "Sejiro Avoseh",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sejiro_Avoseh",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sejiro_Avoseh.jpg/330px-Sejiro_Avoseh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-sejiro-avoseh-q105627885",
+  "collectedAt": "2026-12-23T08:02:25.791Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-sejiro-avoseh-q105627885.html",
+  "cite": "Rare Atlas. \"Sejiro Avoseh.\" Entry Q105627885, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/person-sejiro-avoseh-q105627885.html. Sources: Wikidata Q105627885; Wikipedia, \"Sejiro Avoseh\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q105627885",
+      "url": "https://www.wikidata.org/wiki/Q105627885",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sejiro Avoseh",
+      "url": "https://en.wikipedia.org/wiki/Sejiro_Avoseh",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

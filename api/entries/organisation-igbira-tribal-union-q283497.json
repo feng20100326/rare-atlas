@@ -1,0 +1,58 @@
+{
+  "id": "organisation/Q283497",
+  "qid": "Q283497",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Igbira Tribal Union",
+  "titleZh": null,
+  "description": "political party in Nigeria",
+  "descriptionZh": null,
+  "extract": "Igbira Tribal Union was a political organization formed by educated servicemen from Igbira Native Administration of Northern Nigeria, headed by George Ohikere. The union was one of the non Hausa–Fulani organizations that was affiliated with the dominant Northern People's Congress during the elections of the 1950s. However, there were strains in the political alliance with NPC in 1958–1959, with both parties presenting candidates for the 1959 parliamentary election.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from June 2023",
+    "Articles with short description",
+    "CS1 errors: ISBN date",
+    "Defunct political parties in Nigeria",
+    "Nigerian government stubs",
+    "Nigerian organization stubs",
+    "Political parties of minorities in Nigeria",
+    "Short description matches Wikidata",
+    "West Africa political party stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Nigeria"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 965,
+  "articleTitle": "Igbira Tribal Union",
+  "wikipedia": "https://en.wikipedia.org/wiki/Igbira_Tribal_Union",
+  "thumbnail": null,
+  "slug": "organisation-igbira-tribal-union-q283497",
+  "collectedAt": "2026-12-23T08:02:40.814Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-igbira-tribal-union-q283497.html",
+  "cite": "Rare Atlas. \"Igbira Tribal Union.\" Entry Q283497, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/organisation-igbira-tribal-union-q283497.html. Sources: Wikidata Q283497; Wikipedia, \"Igbira Tribal Union\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q283497",
+      "url": "https://www.wikidata.org/wiki/Q283497",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Igbira Tribal Union",
+      "url": "https://en.wikipedia.org/wiki/Igbira_Tribal_Union",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

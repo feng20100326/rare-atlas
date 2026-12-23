@@ -1,0 +1,74 @@
+{
+  "id": "newspaper/Q987234",
+  "qid": "Q987234",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Dörmögő Dömötör",
+  "titleZh": null,
+  "description": "children's magazine",
+  "descriptionZh": null,
+  "extract": "Dörmögő Dömötör (lit. Brumming Demetrius) is a fictional bear, created by Hungarian novelist Zsigmond Sebők in 1902 and comparable to Winnie the Pooh. Dörmögő Dömötör is also a children's magazine established in 1957 by state-owned Ifjúsági Lapkiadó. The magazine's mascot is the aforementioned bear, but it presents many different kinds of stories, comics, puzzles, and others not related to the bear. The magazine is one of the best-selling magazines of publisher Drize Publishing Ltd.",
+  "categories": [
+    "1957 establishments in Hungary",
+    "All articles needing additional references",
+    "All stub articles",
+    "Anthropomorphic bears",
+    "Articles needing additional references from July 2026",
+    "Articles with Hungarian-language sources (hu)",
+    "Articles with short description",
+    "Bear mascots",
+    "Children's magazines",
+    "Comics about anthropomorphic bears",
+    "Comics about talking animals",
+    "European culture stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1957-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Drize Kiadói Kft."
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Hungarian"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 7,
+  "articleChars": 1806,
+  "articleTitle": "Dörmögő Dömötör",
+  "wikipedia": "https://en.wikipedia.org/wiki/D%C3%B6rm%C3%B6g%C5%91_D%C3%B6m%C3%B6t%C3%B6r",
+  "thumbnail": null,
+  "slug": "newspaper-dormogo-domotor-q987234",
+  "collectedAt": "2026-12-23T08:02:22.807Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-dormogo-domotor-q987234.html",
+  "cite": "Rare Atlas. \"Dörmögő Dömötör.\" Entry Q987234, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/newspaper-dormogo-domotor-q987234.html. Sources: Wikidata Q987234; Wikipedia, \"Dörmögő Dömötör\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q987234",
+      "url": "https://www.wikidata.org/wiki/Q987234",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dörmögő Dömötör",
+      "url": "https://en.wikipedia.org/wiki/D%C3%B6rm%C3%B6g%C5%91_D%C3%B6m%C3%B6t%C3%B6r",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

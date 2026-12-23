@@ -1,0 +1,62 @@
+{
+  "id": "book/Q109667638",
+  "qid": "Q109667638",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Yaar",
+  "titleZh": null,
+  "description": "autobiographical book of a Nepali writer",
+  "descriptionZh": null,
+  "extract": "Yaar is an autobiographical book by Nepali writer Nayan Raj Pandey. It is the first autobiographical work of the writer whose previous books, Loo and Ulaar have been widely popular among Nepali readers. The book was published on January 13, 2018 by FinePrint Publication. The author had been prominent in Nepali literature field for three decades at the time of publication of the book.",
+  "categories": [
+    "2018 non-fiction books",
+    "21st-century Nepalese books",
+    "21st-century Nepalese literature",
+    "Articles containing Nepali (macrolanguage)-language text",
+    "Articles with short description",
+    "Books by Nayan Raj Pandey",
+    "Nepalese autobiographies",
+    "Nepalese books",
+    "Padmashree Sahitya Puraskar–winning works",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Nayan Raj Pandey"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Nepali"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 269,
+  "articleChars": 4662,
+  "articleTitle": "Yaar (book)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yaar_(book)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/3d/Yaar-Nayan-Raj-Pandey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-yaar-q109667638",
+  "collectedAt": "2026-12-23T08:02:00.065Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-yaar-q109667638.html",
+  "cite": "Rare Atlas. \"Yaar.\" Entry Q109667638, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/book-yaar-q109667638.html. Sources: Wikidata Q109667638; Wikipedia, \"Yaar (book)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109667638",
+      "url": "https://www.wikidata.org/wiki/Q109667638",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Yaar (book)",
+      "url": "https://en.wikipedia.org/wiki/Yaar_(book)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

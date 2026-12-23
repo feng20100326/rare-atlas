@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q996029",
+  "qid": "Q996029",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Bridge at Oinoanda",
+  "titleZh": null,
+  "description": "bridge in Muğla, Turkey",
+  "descriptionZh": null,
+  "extract": "The Bridge at Oinoanda, or Bridge of Kemerarası, is an Ottoman arch bridge over the Xanthos river close to the Lycian site of Oinoanda in modern-day Turkey. It stands on or near the spot of a Roman bridge, whose existence became known in the 1990s through the find of an ancient bridge inscription.",
+  "categories": [
+    "1st-century inscriptions",
+    "Arch bridges in Turkey",
+    "Articles with short description",
+    "Buildings and structures in Muğla Province",
+    "Coordinates on Wikidata",
+    "Deck arch bridges",
+    "Latin inscriptions",
+    "Ottoman bridges in Turkey",
+    "Pages using gadget WikiMiniAtlas",
+    "Roman bridges in Turkey",
+    "Short description matches Wikidata",
+    "Stone bridges in Turkey"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Turkey"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Seydikemer district"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "36.8253°, 29.5619°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 176,
+  "articleChars": 3967,
+  "articleTitle": "Bridge at Oinoanda",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bridge_at_Oinoanda",
+  "thumbnail": null,
+  "slug": "bridge-bridge-at-oinoanda-q996029",
+  "collectedAt": "2026-12-23T08:03:11.803Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-at-oinoanda-q996029.html",
+  "cite": "Rare Atlas. \"Bridge at Oinoanda.\" Entry Q996029, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/bridge-bridge-at-oinoanda-q996029.html. Sources: Wikidata Q996029; Wikipedia, \"Bridge at Oinoanda\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q996029",
+      "url": "https://www.wikidata.org/wiki/Q996029",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bridge at Oinoanda",
+      "url": "https://en.wikipedia.org/wiki/Bridge_at_Oinoanda",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

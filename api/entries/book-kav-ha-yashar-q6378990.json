@@ -1,0 +1,68 @@
+{
+  "id": "book/Q6378990",
+  "qid": "Q6378990",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Kav ha-Yashar",
+  "titleZh": null,
+  "description": "Jewish philosophical and ethical text",
+  "descriptionZh": null,
+  "extract": "Kav ha-Yashar ,\nauthored by Tzvi Hirsch Kaidanover, a rabbi at Frankfurt and son of Aaron Samuel Kaidanover,\nis an \"ethical-kabbalistic collection of stories, moral guidance, and customs\",\nand one of the most popular works of musar literature. It serves as a guide to \"God-fearing piety and to preserving the norms of the community\", framing its teachings in the context of \"individual providence and the reckoning of sins and merits\".\nThe title of the work alludes to the number of chapters it contains, as well as the author's middle name.",
+  "categories": [
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles with short description",
+    "Articles with unsourced statements from November 2022",
+    "Articles with unsourced statements from November 2024",
+    "Ethics book stubs",
+    "Hebrew-language religious books",
+    "Jewish philosophical and ethical texts",
+    "Judaism book stubs",
+    "Short description matches Wikidata",
+    "Sifrei Kodesh"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Tsevi Hirsh Ḳaidanoṿer"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1706-01-01"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "morality"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 15,
+  "articleChars": 3216,
+  "articleTitle": "Kav ha-Yashar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kav_ha-Yashar",
+  "thumbnail": null,
+  "slug": "book-kav-ha-yashar-q6378990",
+  "collectedAt": "2026-12-23T08:02:30.467Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-kav-ha-yashar-q6378990.html",
+  "cite": "Rare Atlas. \"Kav ha-Yashar.\" Entry Q6378990, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/book-kav-ha-yashar-q6378990.html. Sources: Wikidata Q6378990; Wikipedia, \"Kav ha-Yashar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6378990",
+      "url": "https://www.wikidata.org/wiki/Q6378990",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kav ha-Yashar",
+      "url": "https://en.wikipedia.org/wiki/Kav_ha-Yashar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

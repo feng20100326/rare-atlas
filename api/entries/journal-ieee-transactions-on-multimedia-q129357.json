@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q129357",
+  "qid": "Q129357",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "IEEE Transactions on Multimedia",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "IEEE Transactions on Multimedia is a bimonthly peer-reviewed scientific journal covering multimedia technology and applications. It was established in 1999 and is published by the IEEE Computer Society, IEEE Communications Society, IEEE Circuits and Systems Society, and IEEE Signal Processing Society. The editor-in-chief is Honggang Wang. According to the Journal Citation Reports, the journal has a 2024 impact factor of 9.7.",
+  "categories": [
+    "Academic journals established in 1999",
+    "All stub articles",
+    "Articles with outdated impact factors from 2024",
+    "Articles with short description",
+    "Bimonthly journals",
+    "Bimonthly journals (infobox)",
+    "Computer science journal stubs",
+    "Computer science journals",
+    "Engineering journals",
+    "English-language journals",
+    "IEEE academic journals",
+    "Official website different in Wikidata and Wikipedia"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Institute of Electrical and Electronics Engineers"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1941-0077"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 31,
+  "articleChars": 1959,
+  "articleTitle": "IEEE Transactions on Multimedia",
+  "wikipedia": "https://en.wikipedia.org/wiki/IEEE_Transactions_on_Multimedia",
+  "thumbnail": null,
+  "slug": "journal-ieee-transactions-on-multimedia-q129357",
+  "collectedAt": "2026-12-23T08:02:39.060Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-ieee-transactions-on-multimedia-q129357.html",
+  "cite": "Rare Atlas. \"IEEE Transactions on Multimedia.\" Entry Q129357, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/journal-ieee-transactions-on-multimedia-q129357.html. Sources: Wikidata Q129357; Wikipedia, \"IEEE Transactions on Multimedia\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q129357",
+      "url": "https://www.wikidata.org/wiki/Q129357",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "IEEE Transactions on Multimedia",
+      "url": "https://en.wikipedia.org/wiki/IEEE_Transactions_on_Multimedia",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

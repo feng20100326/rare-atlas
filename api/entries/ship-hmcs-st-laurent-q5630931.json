@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q5630931",
+  "qid": "Q5630931",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMCS St. Laurent",
+  "titleZh": null,
+  "description": "destroyer of the Royal Canadian Navy",
+  "descriptionZh": null,
+  "extract": "HMCS St. Laurent was a St. Laurent-class destroyer that served in the Royal Canadian Navy and later the Canadian Forces from 1955–1974. She was the lead ship of her class, the first modern warship designed and built in Canada.",
+  "categories": [
+    "1951 ships",
+    "All Wikipedia articles written in Canadian English",
+    "Articles with short description",
+    "CS1 errors: ISBN date",
+    "Cold War destroyers of Canada",
+    "Commons category link is on Wikidata",
+    "Maritime incidents in 1980",
+    "Naval ships commissioned in 1955",
+    "Naval ships decommissioned in 1974",
+    "Ships built in Montreal",
+    "Shipwrecks of the Carolina coast",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Canadian Vickers"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 62,
+  "articleChars": 18898,
+  "articleTitle": "HMCS St. Laurent (DDH 205)",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMCS_St._Laurent_(DDH_205)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/HMCS_St._Laurent_in_the_Irish_Sea%2C_1966.jpg/330px-HMCS_St._Laurent_in_the_Irish_Sea%2C_1966.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-hmcs-st-laurent-q5630931",
+  "collectedAt": "2026-12-23T08:03:44.588Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hmcs-st-laurent-q5630931.html",
+  "cite": "Rare Atlas. \"HMCS St. Laurent.\" Entry Q5630931, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/ship-hmcs-st-laurent-q5630931.html. Sources: Wikidata Q5630931; Wikipedia, \"HMCS St. Laurent (DDH 205)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5630931",
+      "url": "https://www.wikidata.org/wiki/Q5630931",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HMCS St. Laurent (DDH 205)",
+      "url": "https://en.wikipedia.org/wiki/HMCS_St._Laurent_(DDH_205)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

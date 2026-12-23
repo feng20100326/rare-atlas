@@ -1,0 +1,77 @@
+{
+  "id": "painting/Q3205326",
+  "qid": "Q3205326",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Enigma",
+  "titleZh": null,
+  "description": "painting by Gustave Doré",
+  "descriptionZh": null,
+  "extract": "The Enigma is an oil-on-canvas painting executed in 1871 by French artist Gustave Doré. It is held in the Musée d'Orsay, in Paris.",
+  "categories": [
+    "1871 paintings",
+    "Allegorical paintings by French artists",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Gustave Doré",
+    "Paintings in the Musée d'Orsay",
+    "Short description matches Wikidata",
+    "War paintings"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Gustave Doré"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1871-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "theater of war"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Musée d'Orsay"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "RF 1982 68"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 199,
+  "articleChars": 3841,
+  "articleTitle": "The Enigma (Doré)",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Enigma_(Dor%C3%A9)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/L%27Enigme_de_Gustave_Dor%C3%A9.jpg/330px-L%27Enigme_de_Gustave_Dor%C3%A9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-enigma-q3205326",
+  "collectedAt": "2026-12-23T08:03:28.393Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-enigma-q3205326.html",
+  "cite": "Rare Atlas. \"Enigma.\" Entry Q3205326, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/painting-enigma-q3205326.html. Sources: Wikidata Q3205326; Wikipedia, \"The Enigma (Doré)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3205326",
+      "url": "https://www.wikidata.org/wiki/Q3205326",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Enigma (Doré)",
+      "url": "https://en.wikipedia.org/wiki/The_Enigma_(Dor%C3%A9)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

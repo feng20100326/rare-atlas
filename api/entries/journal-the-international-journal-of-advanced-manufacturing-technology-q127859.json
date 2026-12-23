@@ -1,0 +1,68 @@
+{
+  "id": "journal/Q127859",
+  "qid": "Q127859",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "The International Journal of Advanced Manufacturing Technology",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "The International Journal of Advanced Manufacturing Technology is a peer-reviewed scientific journal published by Springer Science+Business Media in 18 issues per year. It covers all aspects of advanced manufacturing technology, such as robotics, artificial intelligence, vision and tactile sensing, grippers, programmable controllers, lasers and other advanced processes, programmable assembly, flexible manufacturing systems, computer integrated manufacturing, inspection, automatic test equipment, simulation, motors, controls and drives, local area networking, production planning and control, logistics and supply chain management, human factors, and economics. The editor-in-chief is A.Y.C. Nee.",
+  "categories": [
+    "18 times per year journals (infobox)",
+    "Academic journals established in 1985",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "Engineering journals",
+    "English-language journals",
+    "Journals published between 13 and 25 times per year",
+    "Official website different in Wikidata and Wikipedia",
+    "Robotics journals",
+    "Short description is different from Wikidata",
+    "Springer Science+Business Media academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Springer Science+Business Media"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1433-3015"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 16,
+  "articleChars": 2472,
+  "articleTitle": "The International Journal of Advanced Manufacturing Technology",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_International_Journal_of_Advanced_Manufacturing_Technology",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/bb/The_International_Journal_of_Advanced_Manufacturing_Technology.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-the-international-journal-of-advanced-manufacturing-technology-q127859",
+  "collectedAt": "2026-12-23T08:02:09.741Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-the-international-journal-of-advanced-manufacturing-technology-q127859.html",
+  "cite": "Rare Atlas. \"The International Journal of Advanced Manufacturing Technology.\" Entry Q127859, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/journal-the-international-journal-of-advanced-manufacturing-technology-q127859.html. Sources: Wikidata Q127859; Wikipedia, \"The International Journal of Advanced Manufacturing Technology\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q127859",
+      "url": "https://www.wikidata.org/wiki/Q127859",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The International Journal of Advanced Manufacturing Technology",
+      "url": "https://en.wikipedia.org/wiki/The_International_Journal_of_Advanced_Manufacturing_Technology",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

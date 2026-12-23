@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q1782816",
+  "qid": "Q1782816",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Constantine's Bridge",
+  "titleZh": "君士坦丁橋",
+  "description": "bridge in Karacabey District",
+  "descriptionZh": null,
+  "extract": "Constantine's Bridge was a late antique bridge in Mysia, modern-day Turkey.",
+  "categories": [
+    "Arch bridges in Turkey",
+    "Articles with short description",
+    "Bridges completed in the 3rd century",
+    "Buildings and structures in Bursa Province",
+    "Coordinates on Wikidata",
+    "Deck arch bridges",
+    "Mysia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Roman bridges in Turkey",
+    "Short description is different from Wikidata",
+    "Stone bridges in Turkey"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Turkey"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Karacabey"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.2041°, 28.4415°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 176,
+  "articleChars": 2735,
+  "articleTitle": "Constantine's Bridge (Mysia)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Constantine%27s_Bridge_(Mysia)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Konstantin_K%C3%B6pr%C3%BCs%C3%BC%2C_Uluabat%2C_1888.jpg/330px-Konstantin_K%C3%B6pr%C3%BCs%C3%BC%2C_Uluabat%2C_1888.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-constantine-s-bridge-q1782816",
+  "collectedAt": "2026-12-23T08:03:29.824Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-constantine-s-bridge-q1782816.html",
+  "cite": "Rare Atlas. \"Constantine's Bridge.\" Entry Q1782816, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/bridge-constantine-s-bridge-q1782816.html. Sources: Wikidata Q1782816; Wikipedia, \"Constantine's Bridge (Mysia)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1782816",
+      "url": "https://www.wikidata.org/wiki/Q1782816",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Constantine's Bridge (Mysia)",
+      "url": "https://en.wikipedia.org/wiki/Constantine%27s_Bridge_(Mysia)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

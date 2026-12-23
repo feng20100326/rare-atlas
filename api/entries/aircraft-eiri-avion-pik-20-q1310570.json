@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q1310570",
+  "qid": "Q1310570",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Eiri-Avion PIK-20",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The PIK-20 sailplane was designed at the Helsinki University of Technology by Pekka Tammi, with advice from Ilkka Rantasalo and Raimo Nurminen. The prototype first flew on 10 October 1973. It was produced initially by Molino Oy who were taken over by Eiri-Avion Oy between 1974 and 1980. Later, production was taken over by the French company, Siren SA, under the name Siren PIK-20.",
+  "categories": [
+    "1970s Finnish sailplanes",
+    "Aircraft first flown in 1973",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2024",
+    "CS1 French-language sources (fr)",
+    "Commons category link is on Wikidata",
+    "Glider aircraft",
+    "Mid-wing aircraft",
+    "Motor gliders",
+    "PIK aircraft",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Eiri-Avion"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 54,
+  "articleChars": 9186,
+  "articleTitle": "Eiri-Avion PIK-20",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eiri-Avion_PIK-20",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Pik20E_NASA.jpg/330px-Pik20E_NASA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-eiri-avion-pik-20-q1310570",
+  "collectedAt": "2026-12-23T08:02:33.378Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-eiri-avion-pik-20-q1310570.html",
+  "cite": "Rare Atlas. \"Eiri-Avion PIK-20.\" Entry Q1310570, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/aircraft-eiri-avion-pik-20-q1310570.html. Sources: Wikidata Q1310570; Wikipedia, \"Eiri-Avion PIK-20\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1310570",
+      "url": "https://www.wikidata.org/wiki/Q1310570",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Eiri-Avion PIK-20",
+      "url": "https://en.wikipedia.org/wiki/Eiri-Avion_PIK-20",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

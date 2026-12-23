@@ -1,0 +1,59 @@
+{
+  "id": "instrument/Q7649196",
+  "qid": "Q7649196",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "suspended cymbal",
+  "titleZh": "吊钹",
+  "description": "unpitched percussion instrument",
+  "descriptionZh": null,
+  "extract": "A suspended cymbal is any single cymbal played with a stick or beater rather than struck against another cymbal. Common abbreviations used are \"sus. cym.,\" or \"sus. cymb.\".",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from February 2024",
+    "Articles with short description",
+    "Cymbals",
+    "Music stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "cymbal"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 194,
+  "articleChars": 3299,
+  "articleTitle": "Suspended cymbal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Suspended_cymbal",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Drums_schematic.svg/330px-Drums_schematic.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-suspended-cymbal-q7649196",
+  "collectedAt": "2026-12-23T08:04:17.746Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-suspended-cymbal-q7649196.html",
+  "cite": "Rare Atlas. \"suspended cymbal.\" Entry Q7649196, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/instrument-suspended-cymbal-q7649196.html. Sources: Wikidata Q7649196; Wikipedia, \"Suspended cymbal\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7649196",
+      "url": "https://www.wikidata.org/wiki/Q7649196",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Suspended cymbal",
+      "url": "https://en.wikipedia.org/wiki/Suspended_cymbal",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

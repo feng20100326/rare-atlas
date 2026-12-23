@@ -1,0 +1,63 @@
+{
+  "id": "aircraft/Q1529460",
+  "qid": "Q1529460",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Glasflügel BS-1",
+  "titleZh": null,
+  "description": "West German open class sailplane, 1962",
+  "descriptionZh": null,
+  "extract": "The Glasflügel BS-1, sometimes called the Björn Stender BS-1 or the Stender BS-1, is a West German, high-wing, single seat, T-tailed, FAI Open Class glider that was designed by Björn Stender and produced by Glasflügel.",
+  "categories": [
+    "1960s German sailplanes",
+    "Aircraft first flown in 1962",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "CS1 errors: missing title",
+    "Commons category link is on Wikidata",
+    "Glasflügel aircraft",
+    "Short description matches Wikidata",
+    "T-tail aircraft",
+    "Use American English from May 2021",
+    "Use dmy dates from May 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Glasflügel"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 35,
+  "articleChars": 7779,
+  "articleTitle": "Glasflügel BS-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Glasfl%C3%BCgel_BS-1",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Glasfluegel_BS-1_D-9415.jpg/330px-Glasfluegel_BS-1_D-9415.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-glasflugel-bs-1-q1529460",
+  "collectedAt": "2026-12-23T08:02:14.000Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-glasflugel-bs-1-q1529460.html",
+  "cite": "Rare Atlas. \"Glasflügel BS-1.\" Entry Q1529460, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/aircraft-glasflugel-bs-1-q1529460.html. Sources: Wikidata Q1529460; Wikipedia, \"Glasflügel BS-1\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1529460",
+      "url": "https://www.wikidata.org/wiki/Q1529460",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Glasflügel BS-1",
+      "url": "https://en.wikipedia.org/wiki/Glasfl%C3%BCgel_BS-1",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

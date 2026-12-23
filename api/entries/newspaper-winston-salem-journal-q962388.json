@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q962388",
+  "qid": "Q962388",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Winston-Salem Journal",
+  "titleZh": "溫斯頓－塞勒姆日報",
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "The Winston-Salem Journal is an American, English language daily newspaper primarily serving Winston-Salem and Forsyth County, North Carolina. It also covers Northwestern North Carolina.",
+  "categories": [
+    "1897 establishments in North Carolina",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Daily newspapers published in North Carolina",
+    "Lee Enterprises publications",
+    "Mass media in Winston-Salem, North Carolina",
+    "Newspapers established in 1897",
+    "Pulitzer Prize for Public Service winners",
+    "Pulitzer Prize–winning newspapers",
+    "Short description is different from Wikidata",
+    "Use American English from December 2015",
+    "Use mdy dates from December 2015"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1897-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 500,
+  "articleChars": 17007,
+  "articleTitle": "Winston-Salem Journal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Winston-Salem_Journal",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Winston-Salem_Journal_logo.png/330px-Winston-Salem_Journal_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-winston-salem-journal-q962388",
+  "collectedAt": "2026-12-23T08:03:55.823Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-winston-salem-journal-q962388.html",
+  "cite": "Rare Atlas. \"Winston-Salem Journal.\" Entry Q962388, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/newspaper-winston-salem-journal-q962388.html. Sources: Wikidata Q962388; Wikipedia, \"Winston-Salem Journal\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q962388",
+      "url": "https://www.wikidata.org/wiki/Q962388",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Winston-Salem Journal",
+      "url": "https://en.wikipedia.org/wiki/Winston-Salem_Journal",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

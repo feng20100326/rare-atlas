@@ -1,0 +1,63 @@
+{
+  "id": "spacecraft/Q99076662",
+  "qid": "Q99076662",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Lunar Cruiser",
+  "titleZh": "月球巡洋舰",
+  "description": "lunar exploration vehicle by Toyota aña",
+  "descriptionZh": null,
+  "extract": "The Lunar Cruiser is the nickname of a crewed pressurized lunar rover being developed jointly by JAXA and Toyota that astronauts can drive and live in on the Moon. Designed for the US-led Artemis Program, its name is inspired by a Toyota off-road vehicle, the Land Cruiser.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Japanese-language text",
+    "Articles with short description",
+    "CS1 Chinese (China)-language sources (zh-cn)",
+    "Commons category link from Wikidata",
+    "Japanese missions to the Moon",
+    "Japanese space probes",
+    "Official website different in Wikidata and Wikipedia",
+    "Proposed lunar rovers",
+    "Short description is different from Wikidata",
+    "Spacecraft stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "fuel cell vehicle"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Toyota"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 500,
+  "articleChars": 4795,
+  "articleTitle": "Lunar Cruiser",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lunar_Cruiser",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Toyota_JAXA_LUNA_CRUISER_Model_at_Japan_Mobility_Show_2023.jpg/330px-Toyota_JAXA_LUNA_CRUISER_Model_at_Japan_Mobility_Show_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-lunar-cruiser-q99076662",
+  "collectedAt": "2026-12-23T08:03:49.199Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-lunar-cruiser-q99076662.html",
+  "cite": "Rare Atlas. \"Lunar Cruiser.\" Entry Q99076662, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/spacecraft-lunar-cruiser-q99076662.html. Sources: Wikidata Q99076662; Wikipedia, \"Lunar Cruiser\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q99076662",
+      "url": "https://www.wikidata.org/wiki/Q99076662",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lunar Cruiser",
+      "url": "https://en.wikipedia.org/wiki/Lunar_Cruiser",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

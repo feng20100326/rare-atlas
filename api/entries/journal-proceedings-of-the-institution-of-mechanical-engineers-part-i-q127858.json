@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q127858",
+  "qid": "Q127858",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Proceedings of the Institution of Mechanical Engineers, Part I",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "The Proceedings of the Institution of Mechanical Engineers, Part I: Journal of Systems and Control Engineering is a peer-reviewed scientific journal established 1991 which covers systems and control studies. It is published by SAGE Publications on behalf of the Institution of Mechanical Engineers.",
+  "categories": [
+    "1991 establishments in the United Kingdom",
+    "8 times per year journals",
+    "8 times per year journals (infobox)",
+    "Academic journals established in 1991",
+    "All stub articles",
+    "Articles with outdated impact factors from 2018",
+    "Articles with short description",
+    "Engineering journals",
+    "Engineering stubs",
+    "English-language journals",
+    "Institution of Mechanical Engineers academic journals",
+    "Sage Publishing academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Sage Publishing"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0959-6518"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 8,
+  "articleChars": 2336,
+  "articleTitle": "Proceedings of the Institution of Mechanical Engineers, Part I",
+  "wikipedia": "https://en.wikipedia.org/wiki/Proceedings_of_the_Institution_of_Mechanical_Engineers,_Part_I",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/14/Proceedings_of_the_IMechE_-_I_-_journal_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-proceedings-of-the-institution-of-mechanical-engineers-part-i-q127858",
+  "collectedAt": "2026-12-23T08:02:19.860Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-proceedings-of-the-institution-of-mechanical-engineers-part-i-q127858.html",
+  "cite": "Rare Atlas. \"Proceedings of the Institution of Mechanical Engineers, Part I.\" Entry Q127858, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/journal-proceedings-of-the-institution-of-mechanical-engineers-part-i-q127858.html. Sources: Wikidata Q127858; Wikipedia, \"Proceedings of the Institution of Mechanical Engineers, Part I\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q127858",
+      "url": "https://www.wikidata.org/wiki/Q127858",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Proceedings of the Institution of Mechanical Engineers, Part I",
+      "url": "https://en.wikipedia.org/wiki/Proceedings_of_the_Institution_of_Mechanical_Engineers,_Part_I",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

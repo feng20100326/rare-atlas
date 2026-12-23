@@ -1,0 +1,74 @@
+{
+  "id": "film/Q59391",
+  "qid": "Q59391",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Barbara Frietchie",
+  "titleZh": null,
+  "description": "1924 film directed by Lambert Hillyer",
+  "descriptionZh": null,
+  "extract": "Barbara Frietchie is a 1924 American silent war drama film about an old woman who helps out soldiers during the American Civil War. The film was adapted from the play of the same name by Clyde Fitch that had starred Julia Marlowe at the turn of the century which in turn was taken from the real-life story of Barbara Fritchie. Director Lambert Hillyer and Agnes Christine Johnston wrote the adaptation.",
+  "categories": [
+    "1920s silent drama film stubs",
+    "1920s war drama films",
+    "1924 American films",
+    "1924 English-language films",
+    "1924 drama films",
+    "1924 films",
+    "1924 war films",
+    "All stub articles",
+    "American Civil War film stubs",
+    "American black-and-white films",
+    "American silent feature films",
+    "American silent war drama films"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Lambert Hillyer"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1924-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Florence Vidor"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "85"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 164,
+  "articleChars": 4922,
+  "articleTitle": "Barbara Frietchie (1924 film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barbara_Frietchie_(1924_film)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Barbara_Frietchie_-_film_poster.jpg/330px-Barbara_Frietchie_-_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "film-barbara-frietchie-q59391",
+  "collectedAt": "2026-12-23T08:02:54.856Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-barbara-frietchie-q59391.html",
+  "cite": "Rare Atlas. \"Barbara Frietchie.\" Entry Q59391, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/film-barbara-frietchie-q59391.html. Sources: Wikidata Q59391; Wikipedia, \"Barbara Frietchie (1924 film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q59391",
+      "url": "https://www.wikidata.org/wiki/Q59391",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barbara Frietchie (1924 film)",
+      "url": "https://en.wikipedia.org/wiki/Barbara_Frietchie_(1924_film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

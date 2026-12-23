@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q2130051",
+  "qid": "Q2130051",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Nieuws van den Dag voor Nederlandsch-Indië",
+  "titleZh": null,
+  "description": "former newspaper in Dutch East Indies",
+  "descriptionZh": null,
+  "extract": "Het Nieuws van den Dag voor Nederlandsch-Indië was a Dutch-language newspaper published on the island of Java in the Dutch East Indies. Originally called De Indische Courant, it was published in Batavia from 1895 or 1896 to 1900 until it was renamed. One of the paper's contributors was Dutch author and critic of the colonial system Multatuli.",
+  "categories": [
+    "1895 establishments in the Dutch East Indies",
+    "1950s disestablishments in the Dutch Empire",
+    "1952 disestablishments",
+    "20th-century disestablishments in the Dutch East Indies",
+    "Articles with short description",
+    "CS1 Dutch-language sources (nl)",
+    "Defunct newspapers published in Jakarta",
+    "Defunct newspapers published in the Netherlands",
+    "Dutch-language newspapers published in the Dutch East Indies",
+    "Right-wing newspapers",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 19,
+  "articleChars": 3534,
+  "articleTitle": "Nieuws van den Dag voor Nederlandsch-Indië",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nieuws_van_den_Dag_voor_Nederlandsch-Indi%C3%AB",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Het_nieuws_van_den_dag_voor_Nederlandsch-Indi%C3%AB_November_1_1918.png/330px-Het_nieuws_van_den_dag_voor_Nederlandsch-Indi%C3%AB_November_1_1918.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-nieuws-van-den-dag-voor-nederlandsch-indie-q2130051",
+  "collectedAt": "2026-12-23T08:02:12.594Z",
+  "day": "2026-12-23",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-nieuws-van-den-dag-voor-nederlandsch-indie-q2130051.html",
+  "cite": "Rare Atlas. \"Nieuws van den Dag voor Nederlandsch-Indië.\" Entry Q2130051, published 2026-12-23. https://feng20100326.github.io/rare-atlas/entries/newspaper-nieuws-van-den-dag-voor-nederlandsch-indie-q2130051.html. Sources: Wikidata Q2130051; Wikipedia, \"Nieuws van den Dag voor Nederlandsch-Indië\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2130051",
+      "url": "https://www.wikidata.org/wiki/Q2130051",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nieuws van den Dag voor Nederlandsch-Indië",
+      "url": "https://en.wikipedia.org/wiki/Nieuws_van_den_Dag_voor_Nederlandsch-Indi%C3%AB",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
