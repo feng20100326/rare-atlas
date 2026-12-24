@@ -1,0 +1,71 @@
+{
+  "id": "journal/Q1709830",
+  "qid": "Q1709830",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Journal of Business Logistics",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "The Journal of Business Logistics is a peer-reviewed academic journal published by Wiley-Blackwell on behalf of the Council of Supply Chain Management Professionals (CSCMP), covering research and best practices in logistics and supply chain management. In October 2025, Terry Esper The Ohio State University Fischer College of Business, Christian Hofer University of Arkansas Sam M. Walton College of Business, and Rodney Thomas University of Arkansas Sam M. Walton College of Business were appointed as the incoming editors-in-chief, taking over from Glenn Richey and Beth-Davis-Sramek. According to the Journal Citation Reports, its 2020 impact factor is 6.677 and its 5-year impact factor is 7.362, ranking it 48th out of 226 journals in the category \"Management\".",
+  "categories": [
+    "Academic journals established in 1979",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "Business and management journals",
+    "English-language journals",
+    "Quarterly journals",
+    "Quarterly journals (infobox)",
+    "Short description is different from Wikidata",
+    "Wiley-Blackwell academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Wiley-Blackwell"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "2158-1592"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 30,
+  "articleChars": 7274,
+  "articleTitle": "Journal of Business Logistics",
+  "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Business_Logistics",
+  "thumbnail": null,
+  "slug": "journal-journal-of-business-logistics-q1709830",
+  "collectedAt": "2026-12-24T08:05:54.280Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-business-logistics-q1709830.html",
+  "cite": "Rare Atlas. \"Journal of Business Logistics.\" Entry Q1709830, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-business-logistics-q1709830.html. Sources: Wikidata Q1709830; Wikipedia, \"Journal of Business Logistics\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1709830",
+      "url": "https://www.wikidata.org/wiki/Q1709830",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Journal of Business Logistics",
+      "url": "https://en.wikipedia.org/wiki/Journal_of_Business_Logistics",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

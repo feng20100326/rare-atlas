@@ -1,0 +1,69 @@
+{
+  "id": "building/Q580726",
+  "qid": "Q580726",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Tagore Theatre",
+  "titleZh": null,
+  "description": "building in Chandigarh, India",
+  "descriptionZh": null,
+  "extract": "\nTagore Theatre, Chandigarh is a center for cultural performances located in Sector 18, Chandigarh. It was designed by architect Aditya Prakash, who was part of Chandigarh Capital Project Team, headed by Le Corbusier. Aditya Prakash was the principal of Chandigarh College of Architecture. Aditya Prakash has also designed a few residences in the city, one of which is in the same sector and is called Kailash Bhavan.",
+  "categories": [
+    "All Wikipedia articles written in Indian English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from January 2017",
+    "Buildings and structures in Chandigarh",
+    "Coordinates on Wikidata",
+    "Indian building and structure stubs",
+    "Indian theatre stubs",
+    "Memorials to Rabindranath Tagore",
+    "Pages using gadget WikiMiniAtlas",
+    "Theatre (structure) stubs",
+    "Theatres in India"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "India"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Chandigarh"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "brutalist architecture"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 15,
+  "articleChars": 2204,
+  "articleTitle": "Tagore Theatre",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tagore_Theatre",
+  "thumbnail": null,
+  "slug": "building-tagore-theatre-q580726",
+  "collectedAt": "2026-12-24T08:07:40.709Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-tagore-theatre-q580726.html",
+  "cite": "Rare Atlas. \"Tagore Theatre.\" Entry Q580726, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/building-tagore-theatre-q580726.html. Sources: Wikidata Q580726; Wikipedia, \"Tagore Theatre\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q580726",
+      "url": "https://www.wikidata.org/wiki/Q580726",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tagore Theatre",
+      "url": "https://en.wikipedia.org/wiki/Tagore_Theatre",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

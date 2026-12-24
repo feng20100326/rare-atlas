@@ -1,33 +1,33 @@
 {
  "site": "Rare Atlas",
  "baseUrl": "https://feng20100326.github.io/rare-atlas",
- "generatedAt": "2026-12-23T08:04:38.455Z",
- "totalEntries": 1499,
+ "generatedAt": "2026-12-24T08:09:17.528Z",
+ "totalEntries": 1599,
  "types": [
   {
    "type": "organisation",
    "label": "Organisation",
-   "count": 98
+   "count": 106
   },
   {
    "type": "newspaper",
    "label": "Newspaper",
-   "count": 110
+   "count": 118
   },
   {
    "type": "spacecraft",
    "label": "Spacecraft",
-   "count": 96
+   "count": 102
   },
   {
    "type": "ship",
    "label": "Ship",
-   "count": 109
+   "count": 117
   },
   {
    "type": "bridge",
    "label": "Bridge",
-   "count": 107
+   "count": 114
   },
   {
    "type": "instrument",
@@ -37,37 +37,37 @@
   {
    "type": "village",
    "label": "Village",
-   "count": 50
+   "count": 57
   },
   {
    "type": "person",
    "label": "Person",
-   "count": 63
+   "count": 68
   },
   {
    "type": "book",
    "label": "Book",
-   "count": 111
+   "count": 119
   },
   {
    "type": "species",
    "label": "Species",
-   "count": 13
+   "count": 15
   },
   {
    "type": "castle",
    "label": "Castle",
-   "count": 108
+   "count": 116
   },
   {
    "type": "aircraft",
    "label": "Aircraft",
-   "count": 113
+   "count": 119
   },
   {
    "type": "journal",
    "label": "Academic journal",
-   "count": 45
+   "count": 47
   },
   {
    "type": "compound",
@@ -77,37 +77,37 @@
   {
    "type": "building",
    "label": "Building",
-   "count": 103
+   "count": 111
   },
   {
    "type": "film",
    "label": "Film",
-   "count": 25
+   "count": 26
   },
   {
    "type": "video-game",
    "label": "Video game",
-   "count": 49
+   "count": 51
   },
   {
    "type": "church",
    "label": "Church building",
-   "count": 94
+   "count": 102
   },
   {
    "type": "protected-area",
    "label": "Protected area",
-   "count": 35
+   "count": 38
   },
   {
    "type": "mountain",
    "label": "Mountain",
-   "count": 57
+   "count": 59
   },
   {
    "type": "painting",
    "label": "Painting",
-   "count": 27
+   "count": 28
   },
   {
    "type": "telescope",
@@ -175,7 +175,11 @@
   {
    "day": "2026-12-23",
    "count": 100
+  },
+  {
+   "day": "2026-12-24",
+   "count": 100
   }
  ],
- "latestDay": "2026-12-23"
+ "latestDay": "2026-12-24"
 }

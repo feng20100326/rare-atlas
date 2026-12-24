@@ -1,0 +1,68 @@
+{
+  "id": "castle/Q1012413",
+  "qid": "Q1012413",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Hohenfreyberg Castle",
+  "titleZh": null,
+  "description": "castle ruin in Germany",
+  "descriptionZh": null,
+  "extract": "Hohenfreyberg Castle, together with Eisenberg Castle directly opposite, forms a castle group in the southern Allgäu that is visible from a long way off. It is located about four kilometres north of Pfronten in the county of Ostallgäu. The late mediaeval hilltop castle was abandoned during the Thirty Years' War and set on fire. From 1995 to 2006 the former aristocratic seat was comprehensively made safe and conserved as part of a closely observed \"example of renovation\".",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Ostallgäu",
+    "Castles in Bavaria",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in Bavaria",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Eisenberg"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1418-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 13850,
+  "articleTitle": "Hohenfreyberg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hohenfreyberg_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Hohenfreyberg_bild.jpg/330px-Hohenfreyberg_bild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-hohenfreyberg-castle-q1012413",
+  "collectedAt": "2026-12-24T08:08:36.796Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-hohenfreyberg-castle-q1012413.html",
+  "cite": "Rare Atlas. \"Hohenfreyberg Castle.\" Entry Q1012413, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/castle-hohenfreyberg-castle-q1012413.html. Sources: Wikidata Q1012413; Wikipedia, \"Hohenfreyberg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012413",
+      "url": "https://www.wikidata.org/wiki/Q1012413",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hohenfreyberg Castle",
+      "url": "https://en.wikipedia.org/wiki/Hohenfreyberg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

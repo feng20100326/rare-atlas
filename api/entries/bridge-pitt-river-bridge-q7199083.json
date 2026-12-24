@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q7199083",
+  "qid": "Q7199083",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Pitt River Bridge",
+  "titleZh": "匹特河大橋",
+  "description": "bridge in British Columbia, Canada",
+  "descriptionZh": null,
+  "extract": "The Pitt River Bridge is a cable-stayed bridge that spans the Pitt River between Port Coquitlam and Pitt Meadows in British Columbia, Canada. The bridge is part of Highway 7, carrying Lougheed Highway across the river. The current bridge opened on October 4, 2009. The bridge includes a 380-metre (1,250 ft) cable-stay bridge structure, 126 metres (413 ft) of multi-span approaches, a 50-metre (160 ft) interchange structure, and approximately 2 kilometres (1.2 mi) of grade construction. Total project cost for the bridge was $200 million.",
+  "categories": [
+    "All Wikipedia articles in need of updating",
+    "All Wikipedia articles written in Canadian English",
+    "Articles with short description",
+    "Bridges completed in 1957",
+    "Bridges completed in 2009",
+    "Bridges in Greater Vancouver",
+    "Cable-stayed bridges in Canada",
+    "Coordinates on Wikidata",
+    "Demolished buildings and structures in British Columbia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "British Columbia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2009-10-04"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "49.2482°, -122.7300°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 152,
+  "articleChars": 9857,
+  "articleTitle": "Pitt River Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pitt_River_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Pitt_River_Bridge_2016.jpg/330px-Pitt_River_Bridge_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-pitt-river-bridge-q7199083",
+  "collectedAt": "2026-12-24T08:07:59.888Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-pitt-river-bridge-q7199083.html",
+  "cite": "Rare Atlas. \"Pitt River Bridge.\" Entry Q7199083, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/bridge-pitt-river-bridge-q7199083.html. Sources: Wikidata Q7199083; Wikipedia, \"Pitt River Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7199083",
+      "url": "https://www.wikidata.org/wiki/Q7199083",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pitt River Bridge",
+      "url": "https://en.wikipedia.org/wiki/Pitt_River_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

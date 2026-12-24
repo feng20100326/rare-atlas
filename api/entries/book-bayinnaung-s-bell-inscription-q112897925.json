@@ -1,0 +1,53 @@
+{
+  "id": "book/Q112897925",
+  "qid": "Q112897925",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Bayinnaung's Bell Inscription",
+  "titleZh": null,
+  "description": "Burmese/Mon language inscription",
+  "descriptionZh": null,
+  "extract": "Bayinnaung's Bell Inscription is a bilingual inscription found on a bell which was cast by Emperor Bayinnaung of Toungoo dynasty and hung in the middle of a road in Bago, Burma (Myanmar), during the rule of king Bayinnaung from 1554 to 1581. It is written in Burmese and Mon. The bell was first taken to Mrauk U, Arakan, Burma. In 1825 it was taken to India by Bheem Singh and it was later hanged in a Hindu temple, Bhim Ghanta, QJJ9+J77, Bakner, Uttar Pradesh 207123, India. This bell is one attributed to King Bayinnaung. Another known example is the bell at Shwezigon Pagoda, which bears inscriptions in Burmese, Mon, and Pāli.",
+  "categories": [
+    "16th-century inscriptions",
+    "Articles with short description",
+    "First Toungoo Empire",
+    "Individual bells in Myanmar",
+    "Inscriptions of Myanmar",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Burmese"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 4,
+  "articleChars": 23280,
+  "articleTitle": "Bayinnaung's Bell Inscription",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bayinnaung%27s_Bell_Inscription",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bayinnaung%27s_Bell_inscription.jpg/330px-Bayinnaung%27s_Bell_inscription.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-bayinnaung-s-bell-inscription-q112897925",
+  "collectedAt": "2026-12-24T08:07:01.165Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-bayinnaung-s-bell-inscription-q112897925.html",
+  "cite": "Rare Atlas. \"Bayinnaung's Bell Inscription.\" Entry Q112897925, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/book-bayinnaung-s-bell-inscription-q112897925.html. Sources: Wikidata Q112897925; Wikipedia, \"Bayinnaung's Bell Inscription\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q112897925",
+      "url": "https://www.wikidata.org/wiki/Q112897925",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bayinnaung's Bell Inscription",
+      "url": "https://en.wikipedia.org/wiki/Bayinnaung%27s_Bell_Inscription",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

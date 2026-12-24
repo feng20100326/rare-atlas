@@ -1,0 +1,74 @@
+{
+  "id": "film/Q25519",
+  "qid": "Q25519",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Merry-Go-Round",
+  "titleZh": "絕路回旋",
+  "description": "1981 film by Jacques Rivette",
+  "descriptionZh": null,
+  "extract": "Merry-Go-Round is a 1981 French experimental mystery directed by Jacques Rivette, starring Maria Schneider and Joe Dallesandro. The film, which revolves around a kidnapping plot, follows a structure similar to that of a crime drama. The script was written by Rivette in collaboration with Eduardo de Gregorio and Suzanne Schiffman, with dialogue by de Gregorio. Filming took place in 1977, but the film remained unreleased until 1981.",
+  "categories": [
+    "1981 English-language films",
+    "1981 French-language films",
+    "1981 French films",
+    "1981 crime drama films",
+    "1981 films",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "English-language crime drama films",
+    "Films directed by Jacques Rivette",
+    "French avant-garde and experimental films",
+    "French crime drama films",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Jacques Rivette"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1981-10-09"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Danièle Gégauff"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "160"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 43,
+  "articleChars": 10093,
+  "articleTitle": "Merry-Go-Round (1981 film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Merry-Go-Round_(1981_film)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/6a/Merry-Go-Round_1981_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-merry-go-round-q25519",
+  "collectedAt": "2026-12-24T08:08:53.191Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-merry-go-round-q25519.html",
+  "cite": "Rare Atlas. \"Merry-Go-Round.\" Entry Q25519, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/film-merry-go-round-q25519.html. Sources: Wikidata Q25519; Wikipedia, \"Merry-Go-Round (1981 film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25519",
+      "url": "https://www.wikidata.org/wiki/Q25519",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Merry-Go-Round (1981 film)",
+      "url": "https://en.wikipedia.org/wiki/Merry-Go-Round_(1981_film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "spacecraft/Q1166030",
+  "qid": "Q1166030",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Explorer 16",
+  "titleZh": null,
+  "description": "NASA satellite of the Explorer program",
+  "descriptionZh": null,
+  "extract": "Explorer 16, also called S-55B, was a NASA satellite launched as part of the Explorer program. Explorer 16 was launched on 16 December 1962, at 14:33:04 GMT, from Wallops Flight Facility, Virginia, with a Scout X-3.",
+  "categories": [
+    "1962 in spaceflight",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Explorers Program",
+    "Short description matches Wikidata",
+    "Source attribution",
+    "Use American English from November 2021",
+    "Use dmy dates from November 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 193,
+  "articleChars": 10725,
+  "articleTitle": "Explorer 16",
+  "wikipedia": "https://en.wikipedia.org/wiki/Explorer_16",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Explorer-13.jpg/330px-Explorer-13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-explorer-16-q1166030",
+  "collectedAt": "2026-12-24T08:07:39.289Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-16-q1166030.html",
+  "cite": "Rare Atlas. \"Explorer 16.\" Entry Q1166030, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-16-q1166030.html. Sources: Wikidata Q1166030; Wikipedia, \"Explorer 16\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1166030",
+      "url": "https://www.wikidata.org/wiki/Q1166030",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Explorer 16",
+      "url": "https://en.wikipedia.org/wiki/Explorer_16",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

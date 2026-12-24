@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q4736905",
+  "qid": "Q4736905",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Alton Observer",
+  "titleZh": null,
+  "description": "Newspaper in Alton, Illinois",
+  "descriptionZh": null,
+  "extract": "The Alton Observer (1837) was an abolitionist newspaper established in Alton, Illinois, by the journalist and newspaper editor Elijah Lovejoy after he was forced to flee St. Louis, Missouri. Lovejoy left St. Louis, where he edited the St. Louis Observer, after his printing press was destroyed for the third time.",
+  "categories": [
+    "1837 disestablishments in Illinois",
+    "1837 establishments in Illinois",
+    "Abolitionism in Illinois",
+    "Abolitionist newspapers published in the United States",
+    "All stub articles",
+    "Articles with short description",
+    "Defunct newspapers published in Illinois",
+    "Newspapers established in 1837",
+    "Newspapers published in Illinois",
+    "Newspapers published in Illinois stubs",
+    "Publications disestablished in 1837",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1837-01-01"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 14,
+  "articleChars": 3355,
+  "articleTitle": "Alton Observer",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alton_Observer",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Lovejoyat1837AltonIllinoisRiot.JPG/330px-Lovejoyat1837AltonIllinoisRiot.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-alton-observer-q4736905",
+  "collectedAt": "2026-12-24T08:04:49.517Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-alton-observer-q4736905.html",
+  "cite": "Rare Atlas. \"Alton Observer.\" Entry Q4736905, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/newspaper-alton-observer-q4736905.html. Sources: Wikidata Q4736905; Wikipedia, \"Alton Observer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4736905",
+      "url": "https://www.wikidata.org/wiki/Q4736905",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alton Observer",
+      "url": "https://en.wikipedia.org/wiki/Alton_Observer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

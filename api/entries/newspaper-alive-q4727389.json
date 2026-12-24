@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q4727389",
+  "qid": "Q4727389",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Alive!",
+  "titleZh": null,
+  "description": "free monthly publication in Ireland",
+  "descriptionZh": null,
+  "extract": "Alive! is a free monthly publication in the style of a newspaper which has been produced since its first edition in 1996 by Alive Group, an organisation with an address at the Dominican Order St Mary's Priory, Tallaght in Dublin, Ireland. The editor is a Catholic priest, Fr Brian McKevitt, who refers to the publication as a 'newszine'. It is printed by Datascope, an independent publishing company in Enniscorthy and contains an appeal in each issue for donations totalling €160,000 annually to remain in circulation.",
+  "categories": [
+    "1996 establishments in Ireland",
+    "All Wikipedia articles written in Hiberno-English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2024",
+    "CS1 maint: deprecated archival service",
+    "Catholic newspapers",
+    "Conservatism in Ireland",
+    "Newspapers established in 1996",
+    "Newspapers published in Ireland",
+    "Short description is different from Wikidata",
+    "Use Hiberno-English from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1996-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 22,
+  "articleChars": 7601,
+  "articleTitle": "Alive! (newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alive!_(newspaper)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/64/Alive_newspaper.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-alive-q4727389",
+  "collectedAt": "2026-12-24T08:03:56.972Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-alive-q4727389.html",
+  "cite": "Rare Atlas. \"Alive!.\" Entry Q4727389, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/newspaper-alive-q4727389.html. Sources: Wikidata Q4727389; Wikipedia, \"Alive! (newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4727389",
+      "url": "https://www.wikidata.org/wiki/Q4727389",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alive! (newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Alive!_(newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

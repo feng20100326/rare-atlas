@@ -1,0 +1,68 @@
+{
+  "id": "castle/Q1013891",
+  "qid": "Q1013891",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Schlossberg Castle",
+  "titleZh": null,
+  "description": "castle in La Neuveville in the canton of Bern, Switzerland",
+  "descriptionZh": null,
+  "extract": "Schlossberg Castle is a castle in the municipality of La Neuveville of the canton of Bern in Switzerland.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with French-language sources (fr)",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Castles in the canton of Bern",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "HDS different on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "La Neuveville"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1283-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 73,
+  "articleChars": 3854,
+  "articleTitle": "Schlossberg Castle (La Neuveville)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Schlossberg_Castle_(La_Neuveville)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/B-La-Neuveville-Schlossberg.jpg/330px-B-La-Neuveville-Schlossberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-schlossberg-castle-q1013891",
+  "collectedAt": "2026-12-24T08:08:29.536Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-schlossberg-castle-q1013891.html",
+  "cite": "Rare Atlas. \"Schlossberg Castle.\" Entry Q1013891, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/castle-schlossberg-castle-q1013891.html. Sources: Wikidata Q1013891; Wikipedia, \"Schlossberg Castle (La Neuveville)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013891",
+      "url": "https://www.wikidata.org/wiki/Q1013891",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Schlossberg Castle (La Neuveville)",
+      "url": "https://en.wikipedia.org/wiki/Schlossberg_Castle_(La_Neuveville)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

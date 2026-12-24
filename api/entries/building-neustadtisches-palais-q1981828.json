@@ -1,0 +1,59 @@
+{
+  "id": "building/Q1981828",
+  "qid": "Q1981828",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Neustädtisches Palais",
+  "titleZh": null,
+  "description": "building in Schwerin, Germany",
+  "descriptionZh": null,
+  "extract": "Neustadt Palace (also: Marienpalais) is a representative, magnificent building in the Schwerin Schelfstadt from the 18th century. The house at Puschkinstrasse 19 is a listed building. Since June 2006 it has been the headquarters for the Ministry of Justice of the state of Mecklenburg-Western Pomerania.",
+  "categories": [
+    "1779 establishments in the Holy Roman Empire",
+    "All articles with dead external links",
+    "Articles containing German-language text",
+    "Articles with dead external links from May 2019",
+    "Buildings and structures in Schwerin",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Schwerin"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 6381,
+  "articleTitle": "Neustadt Palace",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neustadt_Palace",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Schwerin_Neustaedtisches_Palais_2008-07-26_032a.jpg/330px-Schwerin_Neustaedtisches_Palais_2008-07-26_032a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-neustadtisches-palais-q1981828",
+  "collectedAt": "2026-12-24T08:07:29.307Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-neustadtisches-palais-q1981828.html",
+  "cite": "Rare Atlas. \"Neustädtisches Palais.\" Entry Q1981828, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/building-neustadtisches-palais-q1981828.html. Sources: Wikidata Q1981828; Wikipedia, \"Neustadt Palace\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1981828",
+      "url": "https://www.wikidata.org/wiki/Q1981828",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Neustadt Palace",
+      "url": "https://en.wikipedia.org/wiki/Neustadt_Palace",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

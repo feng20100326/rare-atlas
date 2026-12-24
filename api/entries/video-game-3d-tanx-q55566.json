@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q55566",
+  "qid": "Q55566",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "3D Tanx",
+  "titleZh": null,
+  "description": "1982 video game",
+  "descriptionZh": null,
+  "extract": "3D Tanx is a shoot 'em up video game written by Don Priestley and published by DK'Tronics in 1982 for the ZX Spectrum, Commodore 64, and BBC Micro.",
+  "categories": [
+    "1982 video games",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from October 2017",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "BBC Micro and Acorn Electron games",
+    "CS1 maint: deprecated archival service",
+    "Commodore 64 games",
+    "DK'Tronics games",
+    "Shoot 'em up stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Don Priestley"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1982-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "shoot 'em up"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 16,
+  "articleChars": 1983,
+  "articleTitle": "3D Tanx",
+  "wikipedia": "https://en.wikipedia.org/wiki/3D_Tanx",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9e/3D_Tanx_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-3d-tanx-q55566",
+  "collectedAt": "2026-12-24T08:08:01.355Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-3d-tanx-q55566.html",
+  "cite": "Rare Atlas. \"3D Tanx.\" Entry Q55566, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/video-game-3d-tanx-q55566.html. Sources: Wikidata Q55566; Wikipedia, \"3D Tanx\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55566",
+      "url": "https://www.wikidata.org/wiki/Q55566",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "3D Tanx",
+      "url": "https://en.wikipedia.org/wiki/3D_Tanx",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

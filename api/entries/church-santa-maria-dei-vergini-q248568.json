@@ -1,0 +1,66 @@
+{
+  "id": "church/Q248568",
+  "qid": "Q248568",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Santa Maria dei Vergini",
+  "titleZh": null,
+  "description": "church in Naples",
+  "descriptionZh": null,
+  "extract": "Santa Maria dei Vergini is a church in central Naples, Italy, in the Rione of the Sanità.",
+  "categories": [
+    "18th-century Roman Catholic church buildings in Italy",
+    "Articles with short description",
+    "Baroque architecture in Naples",
+    "Churches in Naples",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Rione Sanità",
+    "Roman Catholic churches completed in 1788",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Naples"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 2,
+  "articleChars": 2115,
+  "articleTitle": "Santa Maria dei Vergini",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santa_Maria_dei_Vergini",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/EsternoMariaVergini2.jpg/330px-EsternoMariaVergini2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-santa-maria-dei-vergini-q248568",
+  "collectedAt": "2026-12-24T08:08:35.348Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-dei-vergini-q248568.html",
+  "cite": "Rare Atlas. \"Santa Maria dei Vergini.\" Entry Q248568, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-dei-vergini-q248568.html. Sources: Wikidata Q248568; Wikipedia, \"Santa Maria dei Vergini\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q248568",
+      "url": "https://www.wikidata.org/wiki/Q248568",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Santa Maria dei Vergini",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_dei_Vergini",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

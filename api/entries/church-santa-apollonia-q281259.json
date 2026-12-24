@@ -1,0 +1,73 @@
+{
+  "id": "church/Q281259",
+  "qid": "Q281259",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Santa Apollonia",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "Santa Apollonia is a church in Pisa, Italy.",
+  "categories": [
+    "18th-century Roman Catholic church buildings in Italy",
+    "All stub articles",
+    "Articles with short description",
+    "Baroque architecture in Pisa",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Roman Catholic church buildings in Pisa",
+    "Roman Catholic churches completed in 1777",
+    "Short description is different from Wikidata",
+    "Tuscany Roman Catholic church building stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pisa"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1777-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 44,
+  "articleChars": 2235,
+  "articleTitle": "Santa Apollonia, Pisa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santa_Apollonia,_Pisa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Sant%27apollonia_pisa_12.JPG/330px-Sant%27apollonia_pisa_12.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-santa-apollonia-q281259",
+  "collectedAt": "2026-12-24T08:08:33.893Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-santa-apollonia-q281259.html",
+  "cite": "Rare Atlas. \"Santa Apollonia.\" Entry Q281259, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/church-santa-apollonia-q281259.html. Sources: Wikidata Q281259; Wikipedia, \"Santa Apollonia, Pisa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q281259",
+      "url": "https://www.wikidata.org/wiki/Q281259",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Santa Apollonia, Pisa",
+      "url": "https://en.wikipedia.org/wiki/Santa_Apollonia,_Pisa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

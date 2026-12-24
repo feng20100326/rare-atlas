@@ -1,0 +1,66 @@
+{
+  "id": "organisation/Q618968",
+  "qid": "Q618968",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Apollo",
+  "titleZh": null,
+  "description": "German automobile",
+  "descriptionZh": null,
+  "extract": "\n\nThe Apollo was a German automobile manufactured by Ruppe & Son of Apolda in Thuringia from 1910 to 1927. The first Apollo was called the \"Mobbel\" and featured an air-cooled 624 cc single-cylinder IOE engine. The company also offered air-cooled 1608 cc in-line fours and a 1575 cc V-4. The company had also previously made a vehicle called the Piccolo.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from June 2025",
+    "Brass auto stubs",
+    "Cars discontinued in 1927",
+    "Cars introduced in 1910",
+    "Cars of Germany",
+    "Defunct motor vehicle manufacturers of Germany",
+    "Vintage vehicles"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1904-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Apolda"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 7,
+  "articleChars": 2082,
+  "articleTitle": "Apollo (1910 automobile)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apollo_(1910_automobile)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Apollo_4-14_%281921-1925%29.jpg/330px-Apollo_4-14_%281921-1925%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-apollo-q618968",
+  "collectedAt": "2026-12-24T08:08:54.612Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-apollo-q618968.html",
+  "cite": "Rare Atlas. \"Apollo.\" Entry Q618968, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/organisation-apollo-q618968.html. Sources: Wikidata Q618968; Wikipedia, \"Apollo (1910 automobile)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q618968",
+      "url": "https://www.wikidata.org/wiki/Q618968",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Apollo (1910 automobile)",
+      "url": "https://en.wikipedia.org/wiki/Apollo_(1910_automobile)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "species/Q6946904",
+  "qid": "Q6946904",
+  "type": "species",
+  "typeLabel": "Species",
+  "title": "Mycena olida",
+  "titleZh": null,
+  "description": "species of fungus",
+  "descriptionZh": "小菇科小菇属真菌",
+  "extract": "Mycena olida, commonly known as the rancid bonnet, is a species of mushroom in the family Mycenaceae. It was first described in 1887 by Italian mycologist Giacomo Bresadola.",
+  "categories": [
+    "Articles with 'species' microformats",
+    "Articles with short description",
+    "Fungi described in 1887",
+    "Fungi of Europe",
+    "Fungus species",
+    "Mycena",
+    "Short description matches Wikidata",
+    "Taxa named by Giacomo Bresadola"
+  ],
+  "facts": [
+    {
+      "prop": "P171",
+      "label": "taxon parent",
+      "value": "Mycena"
+    },
+    {
+      "prop": "P225",
+      "label": "taxon name",
+      "value": "Mycena olida"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 10,
+  "articleChars": 1832,
+  "articleTitle": "Mycena olida",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mycena_olida",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mycena_olida_-_Lindsey.jpg/330px-Mycena_olida_-_Lindsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "species-mycena-olida-q6946904",
+  "collectedAt": "2026-12-24T08:08:56.372Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/species-mycena-olida-q6946904.html",
+  "cite": "Rare Atlas. \"Mycena olida.\" Entry Q6946904, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/species-mycena-olida-q6946904.html. Sources: Wikidata Q6946904; Wikipedia, \"Mycena olida\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6946904",
+      "url": "https://www.wikidata.org/wiki/Q6946904",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mycena olida",
+      "url": "https://en.wikipedia.org/wiki/Mycena_olida",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

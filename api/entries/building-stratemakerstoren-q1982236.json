@@ -1,0 +1,59 @@
+{
+  "id": "building/Q1982236",
+  "qid": "Q1982236",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Stratemakerstoren",
+  "titleZh": null,
+  "description": "historic structure in the Netherlands",
+  "descriptionZh": null,
+  "extract": "The Stratemakerstoren is an early 16th-century bastion on the Waalkade in the Dutch town Nijmegen. It is a rijksmonument and since 1995, it housed a museum. This was closed in April 2015, for major reconstruction.\nThe Stratemakerstoren is located on the edge of the river Waal, at the foot of the Valkhof at Nijmegen. This bastion was a part of the fortifications of Nijmegen, built in or before 1526. The current name, which means \"Road Workers Tower\", was already in use in 1569 - the reason for this name is still not exactly known.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from January 2017",
+    "Coordinates on Wikidata",
+    "History of Nijmegen",
+    "Museums in Nijmegen",
+    "Pages using gadget WikiMiniAtlas",
+    "Rijksmonuments in Nijmegen"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nijmegen"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 3,
+  "articleChars": 2777,
+  "articleTitle": "Stratemakerstoren",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stratemakerstoren",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Nijmegen_Rijksmonument_31188_Stratemakerstoren_Waalkade_84.JPG/330px-Nijmegen_Rijksmonument_31188_Stratemakerstoren_Waalkade_84.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-stratemakerstoren-q1982236",
+  "collectedAt": "2026-12-24T08:07:15.984Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-stratemakerstoren-q1982236.html",
+  "cite": "Rare Atlas. \"Stratemakerstoren.\" Entry Q1982236, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/building-stratemakerstoren-q1982236.html. Sources: Wikidata Q1982236; Wikipedia, \"Stratemakerstoren\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1982236",
+      "url": "https://www.wikidata.org/wiki/Q1982236",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Stratemakerstoren",
+      "url": "https://en.wikipedia.org/wiki/Stratemakerstoren",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

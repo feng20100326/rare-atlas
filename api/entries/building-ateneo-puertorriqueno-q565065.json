@@ -1,0 +1,59 @@
+{
+  "id": "building/Q565065",
+  "qid": "Q565065",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Ateneo Puertorriqueño",
+  "titleZh": null,
+  "description": "cultural institution in San Juan, Puerto Rico",
+  "descriptionZh": null,
+  "extract": "The Ateneo Puertorriqueño is a cultural institution in Puerto Rico. Founded on April 30, 1876, it has been called Puerto Rico's oldest cultural institution, however, it is actually its third oldest overall and second culturally, after the Bar Association of Puerto Rico, and the Casino of Mayagüez.",
+  "categories": [
+    "1876 establishments in Puerto Rico",
+    "All articles lacking reliable references",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles lacking reliable references from May 2020",
+    "Articles needing additional references from May 2020",
+    "Articles with short description",
+    "Articles with unsourced statements from May 2020",
+    "CS1: unfit URL",
+    "CS1 European Spanish-language sources (es-es)",
+    "CS1 Spanish-language sources (es)",
+    "CS1 maint: numeric names: authors list"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 80,
+  "articleChars": 25209,
+  "articleTitle": "Ateneo Puertorriqueño",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ateneo_Puertorrique%C3%B1o",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ateneo_Puertorrique%C3%B1o_logo_1876.jpg/330px-Ateneo_Puertorrique%C3%B1o_logo_1876.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-ateneo-puertorriqueno-q565065",
+  "collectedAt": "2026-12-24T08:07:36.153Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-ateneo-puertorriqueno-q565065.html",
+  "cite": "Rare Atlas. \"Ateneo Puertorriqueño.\" Entry Q565065, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/building-ateneo-puertorriqueno-q565065.html. Sources: Wikidata Q565065; Wikipedia, \"Ateneo Puertorriqueño\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q565065",
+      "url": "https://www.wikidata.org/wiki/Q565065",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ateneo Puertorriqueño",
+      "url": "https://en.wikipedia.org/wiki/Ateneo_Puertorrique%C3%B1o",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

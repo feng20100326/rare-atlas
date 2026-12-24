@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q622695",
+  "qid": "Q622695",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Soyuzivka",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "Soyuzivka Heritage Center, also known as Soyuzivka, Suzi-Q, or the Q, is a Ukrainian cultural center located in the hamlet of Kerhonkson, New York, in Ulster County, in the Shawangunk Ridge area south of the Catskill Mountains. Soyuzivka hosts children's heritage camps, Ukrainian dance camps, workshops, seminars, festivals, concerts, dance recitals and art exhibits for those interested in learning about Ukraine and its culture.",
+  "categories": [
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from July 2023",
+    "Commons category link is on Wikidata",
+    "Coordinates not on Wikidata",
+    "Cultural centers in the United States",
+    "Pages using gadget WikiMiniAtlas",
+    "Shawangunks",
+    "Short description is different from Wikidata",
+    "Ukrainian-American culture in New York (state)",
+    "Ukrainian National Association",
+    "Ukrainian communities in the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1952-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Wawarsing"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 22,
+  "articleChars": 11365,
+  "articleTitle": "Soyuzivka",
+  "wikipedia": "https://en.wikipedia.org/wiki/Soyuzivka",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Soyuzivka_Troubadour.jpg/330px-Soyuzivka_Troubadour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-soyuzivka-q622695",
+  "collectedAt": "2026-12-24T08:07:42.140Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-soyuzivka-q622695.html",
+  "cite": "Rare Atlas. \"Soyuzivka.\" Entry Q622695, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/organisation-soyuzivka-q622695.html. Sources: Wikidata Q622695; Wikipedia, \"Soyuzivka\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q622695",
+      "url": "https://www.wikidata.org/wiki/Q622695",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Soyuzivka",
+      "url": "https://en.wikipedia.org/wiki/Soyuzivka",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

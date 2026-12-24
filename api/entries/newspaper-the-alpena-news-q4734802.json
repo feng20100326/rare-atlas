@@ -1,0 +1,65 @@
+{
+  "id": "newspaper/Q4734802",
+  "qid": "Q4734802",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "The Alpena News",
+  "titleZh": null,
+  "description": "American local newspaper of Alpena, Michigan",
+  "descriptionZh": null,
+  "extract": "The Alpena News is a general daily newspaper in the city of Alpena, Michigan in the United States. It is published by Ogden Newspapers Inc. News reports are available on line. The paper was founded in 1899.\n The paper currently has between 20 and 50 employees.",
+  "categories": [
+    "1899 establishments in Michigan",
+    "All stub articles",
+    "Alpena, Michigan",
+    "Alpena County, Michigan",
+    "Newspapers established in 1899",
+    "Newspapers published in Michigan",
+    "Newspapers published in Michigan stubs",
+    "Use mdy dates from February 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1899-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 80,
+  "articleChars": 4337,
+  "articleTitle": "The Alpena News",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Alpena_News",
+  "thumbnail": null,
+  "slug": "newspaper-the-alpena-news-q4734802",
+  "collectedAt": "2026-12-24T08:03:07.904Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-the-alpena-news-q4734802.html",
+  "cite": "Rare Atlas. \"The Alpena News.\" Entry Q4734802, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/newspaper-the-alpena-news-q4734802.html. Sources: Wikidata Q4734802; Wikipedia, \"The Alpena News\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4734802",
+      "url": "https://www.wikidata.org/wiki/Q4734802",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Alpena News",
+      "url": "https://en.wikipedia.org/wiki/The_Alpena_News",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

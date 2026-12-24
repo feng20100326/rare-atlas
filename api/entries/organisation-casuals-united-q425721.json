@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q425721",
+  "qid": "Q425721",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Casuals United",
+  "titleZh": null,
+  "description": "subsidiary of Tommy Robinson's European Defence League organization",
+  "descriptionZh": null,
+  "extract": "Casuals United was a far-right British protest group. The group was closely affiliated with the English Defence League. The group described itself as \"Uniting the UK's Football Tribes against the Jihadists\", and as \"an alliance of British Football Casuals of various colours/races who have come together in order to create a massive, but peaceful protest group to force our Government to get their act in gear.\"",
+  "categories": [
+    "2009 establishments in England",
+    "2014 disestablishments in England",
+    "All Wikipedia articles written in British English",
+    "All articles with unsourced statements",
+    "Anti-Islam sentiment in the United Kingdom",
+    "Articles with short description",
+    "Articles with unsourced statements from November 2019",
+    "English Defence League",
+    "Far-right politics in the United Kingdom",
+    "Football hooliganism in the United Kingdom",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2009-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 500,
+  "articleChars": 7832,
+  "articleTitle": "Casuals United",
+  "wikipedia": "https://en.wikipedia.org/wiki/Casuals_United",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/ee/CasualsUnited1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-casuals-united-q425721",
+  "collectedAt": "2026-12-24T08:07:34.305Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-casuals-united-q425721.html",
+  "cite": "Rare Atlas. \"Casuals United.\" Entry Q425721, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/organisation-casuals-united-q425721.html. Sources: Wikidata Q425721; Wikipedia, \"Casuals United\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q425721",
+      "url": "https://www.wikidata.org/wiki/Q425721",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Casuals United",
+      "url": "https://en.wikipedia.org/wiki/Casuals_United",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

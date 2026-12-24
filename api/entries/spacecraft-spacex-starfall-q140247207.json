@@ -1,0 +1,56 @@
+{
+  "id": "spacecraft/Q140247207",
+  "qid": "Q140247207",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "SpaceX Starfall",
+  "titleZh": null,
+  "description": "space capsule type for cargo delivery from space",
+  "descriptionZh": null,
+  "extract": "Starfall is a space capsule designed to return payloads to Earth from orbit/near orbit, developed by SpaceX. The vehicle intends to provide uncrewed, point-to-point cargo delivery of earth and space-manufactured products by providing atmospheric reentry and recovery. Starfall builds on SpaceX experience with Dragon capsules and Starship reentry technologies.",
+  "categories": [
+    "2026 in spaceflight",
+    "Articles with short description",
+    "CS1 Spanish-language sources (es)",
+    "Short description matches Wikidata",
+    "SpaceX",
+    "Space technology",
+    "Spacecraft",
+    "Use dmy dates from October 2026",
+    "Wikipedia articles needing clarification from October 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 356,
+  "articleChars": 8906,
+  "articleTitle": "SpaceX Starfall",
+  "wikipedia": "https://en.wikipedia.org/wiki/SpaceX_Starfall",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Starfall_capsule.png/330px-Starfall_capsule.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-spacex-starfall-q140247207",
+  "collectedAt": "2026-12-24T08:07:37.822Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-spacex-starfall-q140247207.html",
+  "cite": "Rare Atlas. \"SpaceX Starfall.\" Entry Q140247207, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/spacecraft-spacex-starfall-q140247207.html. Sources: Wikidata Q140247207; Wikipedia, \"SpaceX Starfall\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q140247207",
+      "url": "https://www.wikidata.org/wiki/Q140247207",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SpaceX Starfall",
+      "url": "https://en.wikipedia.org/wiki/SpaceX_Starfall",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

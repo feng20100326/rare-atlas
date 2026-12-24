@@ -1,0 +1,60 @@
+{
+  "id": "aircraft/Q259099",
+  "qid": "Q259099",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Stearman XBT-17",
+  "titleZh": "XBT-17教練機",
+  "description": "1940s American prototype trainer aircraft",
+  "descriptionZh": null,
+  "extract": "The Stearman XBT-17 was a prototype 1940s American two-seat low-wing monoplane primary trainer designed and built by Stearman Aircraft. It was evaluated by the United States Army Air Force in 1942 as the XBT-17.",
+  "categories": [
+    "1940s United States military trainer aircraft",
+    "Aircraft first flown in 1940",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Low-wing aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft",
+    "Stearman aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Stearman Aircraft"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 112,
+  "articleChars": 7424,
+  "articleTitle": "Stearman XBT-17",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stearman_XBT-17",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Stearman_XBT-17.jpg/330px-Stearman_XBT-17.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-stearman-xbt-17-q259099",
+  "collectedAt": "2026-12-24T08:09:11.925Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-stearman-xbt-17-q259099.html",
+  "cite": "Rare Atlas. \"Stearman XBT-17.\" Entry Q259099, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/aircraft-stearman-xbt-17-q259099.html. Sources: Wikidata Q259099; Wikipedia, \"Stearman XBT-17\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q259099",
+      "url": "https://www.wikidata.org/wiki/Q259099",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Stearman XBT-17",
+      "url": "https://en.wikipedia.org/wiki/Stearman_XBT-17",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

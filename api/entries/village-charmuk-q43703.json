@@ -1,0 +1,71 @@
+{
+  "id": "village/Q43703",
+  "qid": "Q43703",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Charmuk",
+  "titleZh": null,
+  "description": "village in Iran",
+  "descriptionZh": null,
+  "extract": "Charmuk is a village in Tashan Rural District, Riz District, Jam County, Bushehr Province, Iran. At the 2006 census, its population was 63, in 15 families.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Jam County geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Jam County",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Tashan Rural District"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "126"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "27.9739°, 52.2253°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 81,
+  "articleChars": 1804,
+  "articleTitle": "Charmuk",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charmuk",
+  "thumbnail": null,
+  "slug": "village-charmuk-q43703",
+  "collectedAt": "2026-12-24T08:09:00.738Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-charmuk-q43703.html",
+  "cite": "Rare Atlas. \"Charmuk.\" Entry Q43703, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/village-charmuk-q43703.html. Sources: Wikidata Q43703; Wikipedia, \"Charmuk\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43703",
+      "url": "https://www.wikidata.org/wiki/Q43703",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Charmuk",
+      "url": "https://en.wikipedia.org/wiki/Charmuk",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

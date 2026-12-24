@@ -1,0 +1,58 @@
+{
+  "id": "book/Q109283514",
+  "qid": "Q109283514",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Sahi Shabda",
+  "titleZh": null,
+  "description": "Nepali thesaurus by Fr. William Bourke SJ",
+  "descriptionZh": null,
+  "extract": "Sahi Shabda is a 1995 Nepali language thesaurus written by Canadian Jesuit Father William Bourke SJ. It is the first comprehensive Nepali thesaurus. It was published 1995 and won the Madan Puraskar, 2051 B.S.; the highest literary honor of Nepal.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Nepali (macrolanguage)-language text",
+    "Articles with short description",
+    "Dictionaries",
+    "Linguistics book stubs",
+    "Madan Puraskar–winning works",
+    "Nepalese books",
+    "Nepalese culture stubs",
+    "Nepalese non-fiction books",
+    "Nepali language",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Nepali"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 3371,
+  "articleTitle": "Sahi Shabda",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sahi_Shabda",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/53/Sahi_Shabda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-sahi-shabda-q109283514",
+  "collectedAt": "2026-12-24T08:06:57.405Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-sahi-shabda-q109283514.html",
+  "cite": "Rare Atlas. \"Sahi Shabda.\" Entry Q109283514, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/book-sahi-shabda-q109283514.html. Sources: Wikidata Q109283514; Wikipedia, \"Sahi Shabda\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109283514",
+      "url": "https://www.wikidata.org/wiki/Q109283514",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sahi Shabda",
+      "url": "https://en.wikipedia.org/wiki/Sahi_Shabda",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

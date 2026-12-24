@@ -1,0 +1,67 @@
+{
+  "id": "organisation/Q429197",
+  "qid": "Q429197",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Order of the Hop",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Order of the Hop was a medieval Flandrian order of chivalry instituted c. 1406 by John the Fearless, Duke of Burgundy (1371–1419).",
+  "categories": [
+    "Articles with short description",
+    "Beer culture",
+    "CS1 German-language sources (de)",
+    "CS1 Latin-language sources (la)",
+    "CS1 errors: ISBN date",
+    "History of beer",
+    "Humulus",
+    "Infoboxes without native name language parameter",
+    "Orders, decorations, and medals of France",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Duchy of Burgundy"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "John the Fearless"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 3591,
+  "articleTitle": "Order of the Hop",
+  "wikipedia": "https://en.wikipedia.org/wiki/Order_of_the_Hop",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Order_of_the_Hop.png/330px-Order_of_the_Hop.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-order-of-the-hop-q429197",
+  "collectedAt": "2026-12-24T08:07:32.561Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-order-of-the-hop-q429197.html",
+  "cite": "Rare Atlas. \"Order of the Hop.\" Entry Q429197, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/organisation-order-of-the-hop-q429197.html. Sources: Wikidata Q429197; Wikipedia, \"Order of the Hop\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q429197",
+      "url": "https://www.wikidata.org/wiki/Q429197",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Order of the Hop",
+      "url": "https://en.wikipedia.org/wiki/Order_of_the_Hop",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

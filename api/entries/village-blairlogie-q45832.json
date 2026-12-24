@@ -1,0 +1,69 @@
+{
+  "id": "village/Q45832",
+  "qid": "Q45832",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Blairlogie",
+  "titleZh": null,
+  "description": "village in Stirling, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "Blairlogie is a village in the Stirling council area of Scotland, situated at the base of the great southern rock-face of Dumyat between Stirling and Menstrie.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles containing Scottish Gaelic-language text",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Hillfoots Villages",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Stirling (council area) geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Stirling"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "56.1495°, -3.8865°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 107,
+  "articleChars": 4156,
+  "articleTitle": "Blairlogie",
+  "wikipedia": "https://en.wikipedia.org/wiki/Blairlogie",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Blairlogie_House_-_geograph.org.uk_-_321333.jpg/330px-Blairlogie_House_-_geograph.org.uk_-_321333.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-blairlogie-q45832",
+  "collectedAt": "2026-12-24T08:08:45.828Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-blairlogie-q45832.html",
+  "cite": "Rare Atlas. \"Blairlogie.\" Entry Q45832, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/village-blairlogie-q45832.html. Sources: Wikidata Q45832; Wikipedia, \"Blairlogie\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q45832",
+      "url": "https://www.wikidata.org/wiki/Q45832",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Blairlogie",
+      "url": "https://en.wikipedia.org/wiki/Blairlogie",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

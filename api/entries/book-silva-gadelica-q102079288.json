@@ -1,0 +1,51 @@
+{
+  "id": "book/Q102079288",
+  "qid": "Q102079288",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Silva Gadelica",
+  "titleZh": null,
+  "description": "medieval literature",
+  "descriptionZh": null,
+  "extract": "The Silva Gadelica are two volumes of medieval tales taken from Irish folklore, translated into modern English by Standish Hayes O'Grady and published in 1892. The volumes contain many stories that together comprise the Fenian Cycle.",
+  "categories": [
+    "1892 books",
+    "Articles with Internet Archive links",
+    "Articles with short description",
+    "Collections of fairy tales",
+    "Cultural depictions of Saint Patrick",
+    "Fenian Cycle",
+    "Irish books",
+    "Irish folklore",
+    "Short description matches Wikidata",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [],
+  "sitelinks": 3,
+  "inboundLinks": 22,
+  "articleChars": 3943,
+  "articleTitle": "Silva Gadelica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Silva_Gadelica",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Finn_Mccool_Comes_to_Aid_the_Fianna.png/330px-Finn_Mccool_Comes_to_Aid_the_Fianna.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-silva-gadelica-q102079288",
+  "collectedAt": "2026-12-24T08:07:04.299Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-silva-gadelica-q102079288.html",
+  "cite": "Rare Atlas. \"Silva Gadelica.\" Entry Q102079288, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/book-silva-gadelica-q102079288.html. Sources: Wikidata Q102079288; Wikipedia, \"Silva Gadelica\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q102079288",
+      "url": "https://www.wikidata.org/wiki/Q102079288",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Silva Gadelica",
+      "url": "https://en.wikipedia.org/wiki/Silva_Gadelica",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

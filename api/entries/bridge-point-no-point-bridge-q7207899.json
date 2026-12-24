@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7207899",
+  "qid": "Q7207899",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Point-No-Point Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "Point-No-Point Bridge is a railroad bridge crossing the Passaic River between Newark and Kearny, New Jersey, United States, in the New Jersey Meadowlands. Originally a swing bridge built by the Pennsylvania Railroad in 1901, a replacement bascule bridge was built closely upstream and opened in 2025. The bridge is owned by Conrail as part of its North Jersey Shared Assets and carries the Passaic and Harsimus Line used by CSX Transportation and Norfolk Southern. River Subdivision accesses the line via Marion Junction. The bridge is the fourth from the river's mouth at Newark Bay and is approximately 2.6 miles (4.2 km) upstream from it.",
+  "categories": [
+    "1901 establishments in New Jersey",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Bridges in Hudson County, New Jersey",
+    "Bridges over the Passaic River",
+    "CSX Transportation bridges",
+    "Commons category link from Wikidata",
+    "Conrail",
+    "Coordinates on Wikidata",
+    "Kearny, New Jersey",
+    "Norfolk Southern Railway bridges",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New Jersey"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.7415°, -74.1214°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 19,
+  "articleChars": 11319,
+  "articleTitle": "Point-No-Point Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Point-No-Point_Bridge",
+  "thumbnail": null,
+  "slug": "bridge-point-no-point-bridge-q7207899",
+  "collectedAt": "2026-12-24T08:07:52.634Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-point-no-point-bridge-q7207899.html",
+  "cite": "Rare Atlas. \"Point-No-Point Bridge.\" Entry Q7207899, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/bridge-point-no-point-bridge-q7207899.html. Sources: Wikidata Q7207899; Wikipedia, \"Point-No-Point Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7207899",
+      "url": "https://www.wikidata.org/wiki/Q7207899",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Point-No-Point Bridge",
+      "url": "https://en.wikipedia.org/wiki/Point-No-Point_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

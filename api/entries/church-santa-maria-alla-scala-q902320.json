@@ -1,0 +1,69 @@
+{
+  "id": "church/Q902320",
+  "qid": "Q902320",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Santa Maria alla Scala",
+  "titleZh": null,
+  "description": "church in Milan",
+  "descriptionZh": null,
+  "extract": "Santa Maria della Scala was a church dedicated to the Assumption of the Virgin Mary and located in the center of Milan. It was erected in Gothic style in the 14th century and is the namesake of Beatrice Regina della Scala, wife of the Lord of Milan Bernabò Visconti, and demolished in the 18th century to make way for a new theatre called Teatro alla Scala after her name.",
+  "categories": [
+    "14th-century Roman Catholic church buildings in Italy",
+    "1776 disestablishments",
+    "Articles with short description",
+    "Buildings and structures completed in 1381",
+    "Buildings and structures demolished in 1776",
+    "CS1: long volume value",
+    "CS1 Italian-language sources (it)",
+    "Churches completed in the 1380s",
+    "Coordinates on Wikidata",
+    "Demolished buildings and structures in Italy",
+    "Former Roman Catholic church buildings in Italy",
+    "Gothic architecture in Milan"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Milan"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 78,
+  "articleChars": 8840,
+  "articleTitle": "Santa Maria della Scala, Milan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santa_Maria_della_Scala,_Milan",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Dal_Re%2C_Marc%27Antonio_%281697-1766%29_-_Vedute_di_Milano_-_71_-_S._Maria_alla_Scala_-_ca._1745.jpg/330px-Dal_Re%2C_Marc%27Antonio_%281697-1766%29_-_Vedute_di_Milano_-_71_-_S._Maria_alla_Scala_-_ca._1745.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-santa-maria-alla-scala-q902320",
+  "collectedAt": "2026-12-24T08:08:24.630Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-alla-scala-q902320.html",
+  "cite": "Rare Atlas. \"Santa Maria alla Scala.\" Entry Q902320, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-alla-scala-q902320.html. Sources: Wikidata Q902320; Wikipedia, \"Santa Maria della Scala, Milan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q902320",
+      "url": "https://www.wikidata.org/wiki/Q902320",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Santa Maria della Scala, Milan",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Scala,_Milan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

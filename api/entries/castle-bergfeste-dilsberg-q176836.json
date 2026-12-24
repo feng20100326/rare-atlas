@@ -1,0 +1,67 @@
+{
+  "id": "castle/Q176836",
+  "qid": "Q176836",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Bergfeste Dilsberg",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Dilsberg Castle is a ruined castle located in Neckargemünd, Germany. It was built by the counts of Lauffen in the 12th century, but in the 14th century became part of the Electorate of the Palatinate. The castle became an administrative center for the Electoral Palatinate and thus a target in the wars of the 17th and 18th centuries. In the 19th century, the castle fell into ruin and was used as a quarry. American writer Mark Twain visited the castle in the 1870s and wrote about it in A Tramp Abroad. As of 2020, Dilsberg Castle is administered by the heritage agency Staatliche Schlösser und Gärten Baden-Württemberg.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Castles in Rhein-Neckar-Kreis",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Germany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Neckargemünd"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1150-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 24,
+  "articleChars": 9772,
+  "articleTitle": "Dilsberg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dilsberg_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/14_Burgfeste_Dilsberg.jpg/330px-14_Burgfeste_Dilsberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-bergfeste-dilsberg-q176836",
+  "collectedAt": "2026-12-24T08:08:12.329Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-bergfeste-dilsberg-q176836.html",
+  "cite": "Rare Atlas. \"Bergfeste Dilsberg.\" Entry Q176836, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/castle-bergfeste-dilsberg-q176836.html. Sources: Wikidata Q176836; Wikipedia, \"Dilsberg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q176836",
+      "url": "https://www.wikidata.org/wiki/Q176836",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dilsberg Castle",
+      "url": "https://en.wikipedia.org/wiki/Dilsberg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

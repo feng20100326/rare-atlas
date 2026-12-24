@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1945881",
+  "qid": "Q1945881",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MV Monte Penedo",
+  "titleZh": null,
+  "description": "cargo vessel",
+  "descriptionZh": null,
+  "extract": "Monte Penedo was the first German sea-going motor ship. Howaldtswerke in Kiel built her for Hamburg Südamerikanische DG. Sulzer Brothers of Winterthur in Switzerland supplied her engines.",
+  "categories": [
+    "1912 ships",
+    "Articles containing German-language text",
+    "Articles containing Portuguese-language text",
+    "Articles containing Spanish-language text",
+    "Articles with short description",
+    "CS1: long volume value",
+    "Cargo ships of Brazil",
+    "Cargo ships of Germany",
+    "Ships built in Kiel",
+    "Short description is different from Wikidata",
+    "Use dmy dates from May 2023",
+    "World War II merchant ships of Brazil"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Howaldtswerke-Deutsche Werft"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 13690,
+  "articleTitle": "MV Monte Penedo",
+  "wikipedia": "https://en.wikipedia.org/wiki/MV_Monte_Penedo",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Monte_Penedo_1912_HSDG.jpg/330px-Monte_Penedo_1912_HSDG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-mv-monte-penedo-q1945881",
+  "collectedAt": "2026-12-24T08:07:46.857Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mv-monte-penedo-q1945881.html",
+  "cite": "Rare Atlas. \"MV Monte Penedo.\" Entry Q1945881, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/ship-mv-monte-penedo-q1945881.html. Sources: Wikidata Q1945881; Wikipedia, \"MV Monte Penedo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1945881",
+      "url": "https://www.wikidata.org/wiki/Q1945881",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MV Monte Penedo",
+      "url": "https://en.wikipedia.org/wiki/MV_Monte_Penedo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ship/Q1968461",
+  "qid": "Q1968461",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "TCG Ağ-6 (P-306)",
+  "titleZh": null,
+  "description": "water vessel",
+  "descriptionZh": null,
+  "extract": "TCG Ağ-6 (P-306) was a net laying ship of the Royal Netherlands Navy. Currently serving in the Turkish Navy.",
+  "categories": [
+    "1952 ships",
+    "Articles with short description",
+    "Auxiliary gateship classes",
+    "Auxiliary ships of the Turkish Navy",
+    "CS1 Dutch-language sources (nl)",
+    "Diving support vessels of the Royal Netherlands Navy",
+    "Naval ships commissioned in 1970",
+    "Ships built in Staten Island",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 107,
+  "articleChars": 6444,
+  "articleTitle": "TCG Ağ-6",
+  "wikipedia": "https://en.wikipedia.org/wiki/TCG_A%C4%9F-6",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Vlootdagen_in_Den_Helder._Duikers_aan_boord_van_duikvaartuig_%28boegnummer_A895%29%2C_Bestanddeelnr_919-4262.jpg/330px-Vlootdagen_in_Den_Helder._Duikers_aan_boord_van_duikvaartuig_%28boegnummer_A895%29%2C_Bestanddeelnr_919-4262.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-tcg-ag-6-p-306-q1968461",
+  "collectedAt": "2026-12-24T08:04:26.458Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-tcg-ag-6-p-306-q1968461.html",
+  "cite": "Rare Atlas. \"TCG Ağ-6 (P-306).\" Entry Q1968461, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/ship-tcg-ag-6-p-306-q1968461.html. Sources: Wikidata Q1968461; Wikipedia, \"TCG Ağ-6\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1968461",
+      "url": "https://www.wikidata.org/wiki/Q1968461",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "TCG Ağ-6",
+      "url": "https://en.wikipedia.org/wiki/TCG_A%C4%9F-6",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

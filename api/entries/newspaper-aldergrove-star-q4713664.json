@@ -1,0 +1,55 @@
+{
+  "id": "newspaper/Q4713664",
+  "qid": "Q4713664",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Aldergrove Star",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "The Aldergrove Star is a weekly newspaper in Aldergrove, British Columbia. It publishes Friday and is owned by Black Press.",
+  "categories": [
+    "1957 establishments in British Columbia",
+    "All stub articles",
+    "Articles with short description",
+    "Black Press newspapers",
+    "Newspapers established in 1957",
+    "Newspapers published in Canada stubs",
+    "Short description is different from Wikidata",
+    "Weekly newspapers published in British Columbia"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 25,
+  "articleChars": 2779,
+  "articleTitle": "Aldergrove Star",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aldergrove_Star",
+  "thumbnail": null,
+  "slug": "newspaper-aldergrove-star-q4713664",
+  "collectedAt": "2026-12-24T08:06:24.817Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-aldergrove-star-q4713664.html",
+  "cite": "Rare Atlas. \"Aldergrove Star.\" Entry Q4713664, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/newspaper-aldergrove-star-q4713664.html. Sources: Wikidata Q4713664; Wikipedia, \"Aldergrove Star\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4713664",
+      "url": "https://www.wikidata.org/wiki/Q4713664",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aldergrove Star",
+      "url": "https://en.wikipedia.org/wiki/Aldergrove_Star",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

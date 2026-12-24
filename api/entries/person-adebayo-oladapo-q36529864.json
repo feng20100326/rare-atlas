@@ -1,0 +1,74 @@
+{
+  "id": "person/Q36529864",
+  "qid": "Q36529864",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Adebayo Oladapo",
+  "titleZh": null,
+  "description": "Nigerian athletics competitor",
+  "descriptionZh": null,
+  "extract": "Adebayo Oladapo is a Nigerian sprinter. He competed in the men's 4 × 100 metres relay at the 1960 Summer Olympics.",
+  "categories": [
+    "1940 births",
+    "20th-century Nigerian sportsmen",
+    "All stub articles",
+    "Articles with short description",
+    "Athletes (track and field) at the 1958 British Empire and Commonwealth Games",
+    "Athletes (track and field) at the 1960 Summer Olympics",
+    "Commonwealth Games athletes for Nigeria",
+    "Living people",
+    "Nigerian athletics biography stubs",
+    "Nigerian men sprinters",
+    "Olympic athletes for Nigeria",
+    "Olympic men sprinters"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1940-08-28"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Ibadan"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "athletics competitor"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Nigeria"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 15,
+  "articleChars": 1812,
+  "articleTitle": "Adebayo Oladapo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adebayo_Oladapo",
+  "thumbnail": null,
+  "slug": "person-adebayo-oladapo-q36529864",
+  "collectedAt": "2026-12-24T08:07:26.171Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-adebayo-oladapo-q36529864.html",
+  "cite": "Rare Atlas. \"Adebayo Oladapo.\" Entry Q36529864, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/person-adebayo-oladapo-q36529864.html. Sources: Wikidata Q36529864; Wikipedia, \"Adebayo Oladapo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q36529864",
+      "url": "https://www.wikidata.org/wiki/Q36529864",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Adebayo Oladapo",
+      "url": "https://en.wikipedia.org/wiki/Adebayo_Oladapo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

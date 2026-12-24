@@ -1,0 +1,64 @@
+{
+  "id": "book/Q115972696",
+  "qid": "Q115972696",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Aromanian Missal",
+  "titleZh": null,
+  "description": "18th-century Aromanian-language liturgical book",
+  "descriptionZh": null,
+  "extract": "\nThe Aromanian Missal is an anonymous Aromanian-language instructive liturgical book (missal) variously referred to as dating from the beginning, the first half, the middle and the second half of the 18th century. It is the first extensive text in Aromanian, and includes translations of sermons and other religious texts into Aromanian. The Aromanian Missal is believed to have been written in Moscopole, once a prosperous Aromanian city, and uses the Greek alphabet due to archaic forms of Greek being considered the appropriate language for high and literary functions in those times within the Balkans. In recent times, the text of the liturgy has begun to circulate more actively among the Aromanians in Albania with support from the Aromanian diaspora. In a 2002 study on the Aromanians, German researcher Thede Kahl stated that priest Thoma sang this Aromanian-language liturgy at the St. Nicholas Church of Moscopole.",
+  "categories": [
+    "18th-century Christian texts",
+    "18th-century manuscripts",
+    "Anonymous works",
+    "Aromanian-language manuscripts",
+    "Aromanian studies",
+    "Articles containing Albanian-language text",
+    "Articles containing Aromanian-language text",
+    "Articles containing Greek-language text",
+    "Articles with Aromanian-language sources (rup)",
+    "Articles with short description",
+    "CS1 Romanian-language sources (ro)",
+    "Eastern Orthodox liturgical books"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1800-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Aromanian"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 83,
+  "articleChars": 5879,
+  "articleTitle": "Aromanian Missal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aromanian_Missal",
+  "thumbnail": null,
+  "slug": "book-aromanian-missal-q115972696",
+  "collectedAt": "2026-12-24T08:07:31.099Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-aromanian-missal-q115972696.html",
+  "cite": "Rare Atlas. \"Aromanian Missal.\" Entry Q115972696, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/book-aromanian-missal-q115972696.html. Sources: Wikidata Q115972696; Wikipedia, \"Aromanian Missal\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q115972696",
+      "url": "https://www.wikidata.org/wiki/Q115972696",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aromanian Missal",
+      "url": "https://en.wikipedia.org/wiki/Aromanian_Missal",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

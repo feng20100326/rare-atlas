@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q7207886",
+  "qid": "Q7207886",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Poinsett Bridge",
+  "titleZh": null,
+  "description": "historic bridge in South Carolina, United States",
+  "descriptionZh": null,
+  "extract": "Poinsett Bridge is the oldest bridge in South Carolina and perhaps in the entire southeastern United States. Named for Joel Roberts Poinsett, it was built in 1820 as part of the Old Buncombe Road from Columbia, South Carolina, to Saluda Mountain. The stone bridge, which includes a 14-foot (4.3 m) Gothic arch and stretches 130 feet (40 m) over Little Gap Creek, may have been designed by Robert Mills, architect of the Washington Monument. Though no longer in use, the bridge remains largely intact and is part of the 400-acre (161.9 ha) Poinsett Bridge Heritage Preserve. There is a nature trail a few hundred yards from the bridge. The bridge, about which ghost stories have been told for decades, is located off U.S. Highway 25 north of Greenville, South Carolina. The bridge was added to the National Register of Historic Places in 1970.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1820",
+    "Buildings and structures in Greenville County, South Carolina",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Historic American Engineering Record in South Carolina",
+    "National Register of Historic Places in Greenville County, South Carolina",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with clearance",
+    "Pages using infobox bridge with empty coordinates parameter"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Greenville County"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1820-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "35.1295°, -82.3843°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 114,
+  "articleChars": 5458,
+  "articleTitle": "Poinsett Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Poinsett_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Poinsett_Bridge_in_Greenville_County_South_Carolina.jpg/330px-Poinsett_Bridge_in_Greenville_County_South_Carolina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-poinsett-bridge-q7207886",
+  "collectedAt": "2026-12-24T08:02:44.944Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-poinsett-bridge-q7207886.html",
+  "cite": "Rare Atlas. \"Poinsett Bridge.\" Entry Q7207886, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/bridge-poinsett-bridge-q7207886.html. Sources: Wikidata Q7207886; Wikipedia, \"Poinsett Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7207886",
+      "url": "https://www.wikidata.org/wiki/Q7207886",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Poinsett Bridge",
+      "url": "https://en.wikipedia.org/wiki/Poinsett_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

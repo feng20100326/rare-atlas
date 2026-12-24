@@ -1,0 +1,72 @@
+{
+  "id": "mountain/Q139831",
+  "qid": "Q139831",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Wila Qullu",
+  "titleZh": "維拉科柳山",
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Wila Qullu is a 4,730-metre-high (15,518 ft) mountain in the Cordillera Occidental in the Andes of Bolivia. It is located in the Oruro Department, Sajama Province, Turco Municipality, Chachacomani Canton. The mountain is situated east of the volcanoes Capurata, Acotango and Wallatiri and north-east of the mountain Ari Qullu Phujru. It lies south of the Bolivian Route 4 that leads to Tambo Quemado on the border with Chile.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Four-thousanders of the Andes",
+    "Mountains of Oruro Department",
+    "Oruro Department geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Bolivia"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "4730"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-18.3833°, -68.9667°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Andes"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 10,
+  "articleChars": 2902,
+  "articleTitle": "Wila Qullu (Turco)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wila_Qullu_(Turco)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Txu-oclc-224571178-se19-10.jpg/330px-Txu-oclc-224571178-se19-10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-wila-qullu-q139831",
+  "collectedAt": "2026-12-24T08:09:03.620Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-wila-qullu-q139831.html",
+  "cite": "Rare Atlas. \"Wila Qullu.\" Entry Q139831, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/mountain-wila-qullu-q139831.html. Sources: Wikidata Q139831; Wikipedia, \"Wila Qullu (Turco)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q139831",
+      "url": "https://www.wikidata.org/wiki/Q139831",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wila Qullu (Turco)",
+      "url": "https://en.wikipedia.org/wiki/Wila_Qullu_(Turco)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

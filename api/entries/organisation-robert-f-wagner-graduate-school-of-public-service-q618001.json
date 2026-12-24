@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q618001",
+  "qid": "Q618001",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Robert F. Wagner Graduate School of Public Service",
+  "titleZh": null,
+  "description": "school within New York University",
+  "descriptionZh": null,
+  "extract": "The Robert F. Wagner Graduate School of Public Service is the public policy school of New York University in New York City, United States. The school was named after New York City former mayor Robert F. Wagner Jr. in 1989.",
+  "categories": [
+    "1938 establishments in New York City",
+    "All articles needing additional references",
+    "Articles needing additional references from April 2024",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "CS1 errors: bare URL",
+    "CS1 errors: missing title",
+    "CS1 maint: numeric names: authors list",
+    "Coordinates on Wikidata",
+    "Educational institutions in the United States established in 1938",
+    "New York University schools",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1938-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 226,
+  "articleChars": 17696,
+  "articleTitle": "Wagner Graduate School of Public Service",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wagner_Graduate_School_of_Public_Service",
+  "thumbnail": null,
+  "slug": "organisation-robert-f-wagner-graduate-school-of-public-service-q618001",
+  "collectedAt": "2026-12-24T08:07:10.175Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-robert-f-wagner-graduate-school-of-public-service-q618001.html",
+  "cite": "Rare Atlas. \"Robert F. Wagner Graduate School of Public Service.\" Entry Q618001, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/organisation-robert-f-wagner-graduate-school-of-public-service-q618001.html. Sources: Wikidata Q618001; Wikipedia, \"Wagner Graduate School of Public Service\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q618001",
+      "url": "https://www.wikidata.org/wiki/Q618001",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wagner Graduate School of Public Service",
+      "url": "https://en.wikipedia.org/wiki/Wagner_Graduate_School_of_Public_Service",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

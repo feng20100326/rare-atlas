@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q55561",
+  "qid": "Q55561",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "3D Construction Kit",
+  "titleZh": null,
+  "description": "utility for creating 3D worlds in Freescape",
+  "descriptionZh": null,
+  "extract": "3D Construction Kit, also known as 3D Virtual Studio, is a utility for creating 3D worlds in Freescape. Developed by Incentive Software and published by Domark, it was released in 1991 on multiple platforms. The game originally retailed for £24.99 for the 8-bit version, and £49.99 for 16-bit version and the 32-bit Acorn Archimedes version, in the United Kingdom. A sequel, 3D Construction Kit II, was released in 1992, but only available on Amiga, Atari ST and MS-DOS.",
+  "categories": [
+    "1991 video games",
+    "Acorn Archimedes games",
+    "All Wikipedia articles written in British English",
+    "Amiga games",
+    "Amstrad CPC games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Atari ST games",
+    "Commodore 64 games",
+    "DOS games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Incentive Software"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1991-06-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "DOS"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "3D computer graphics software"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 51,
+  "articleChars": 9632,
+  "articleTitle": "3D Construction Kit",
+  "wikipedia": "https://en.wikipedia.org/wiki/3D_Construction_Kit",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7f/3D_Construction_Kit_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-3d-construction-kit-q55561",
+  "collectedAt": "2026-12-24T08:08:13.770Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-3d-construction-kit-q55561.html",
+  "cite": "Rare Atlas. \"3D Construction Kit.\" Entry Q55561, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/video-game-3d-construction-kit-q55561.html. Sources: Wikidata Q55561; Wikipedia, \"3D Construction Kit\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55561",
+      "url": "https://www.wikidata.org/wiki/Q55561",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "3D Construction Kit",
+      "url": "https://en.wikipedia.org/wiki/3D_Construction_Kit",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

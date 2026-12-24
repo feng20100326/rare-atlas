@@ -1,0 +1,69 @@
+{
+  "id": "church/Q224922",
+  "qid": "Q224922",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Unionskirche",
+  "titleZh": null,
+  "description": "church at Idstein, Germany",
+  "descriptionZh": null,
+  "extract": "The Unionskirche is the active Protestant parish church of Idstein, a town in the Rheingau-Taunus district in the German state of Hesse. Idstein was a residence of the counts of Nassau. The church building in the center of the historic Altstadt dates back to the 14th century when it was built as a collegiate church. It became Lutheran during the Reformation. Its interior was adapted in the 17th century to become a Lutheran Predigt- und Hofkirche. The most prominent decoration in the church is the series of 38 paintings by the Flemish painter Michael Angelo Immenraedt, an exponent of Flemish Baroque painting, and others. They follow a program of biblical scenes.",
+  "categories": [
+    "14th-century churches in Germany",
+    "1677 establishments in the Holy Roman Empire",
+    "17th-century Protestant churches",
+    "All articles with dead external links",
+    "Articles with dead external links from October 2025",
+    "Articles with short description",
+    "Buildings and structures completed in 1350",
+    "Buildings and structures in Rheingau-Taunus-Kreis",
+    "Burial sites of the House of Nassau",
+    "CS1 German-language sources (de)",
+    "Churches completed in 1677",
+    "Churches completed in the 1350s"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Idstein"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1335-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 163,
+  "articleChars": 26338,
+  "articleTitle": "Unionskirche, Idstein",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unionskirche,_Idstein",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Idstein%2C_Unytsjerke._Oersjoch_ynterieur.jpg/330px-Idstein%2C_Unytsjerke._Oersjoch_ynterieur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-unionskirche-q224922",
+  "collectedAt": "2026-12-24T08:08:39.798Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-unionskirche-q224922.html",
+  "cite": "Rare Atlas. \"Unionskirche.\" Entry Q224922, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/church-unionskirche-q224922.html. Sources: Wikidata Q224922; Wikipedia, \"Unionskirche, Idstein\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q224922",
+      "url": "https://www.wikidata.org/wiki/Q224922",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Unionskirche, Idstein",
+      "url": "https://en.wikipedia.org/wiki/Unionskirche,_Idstein",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

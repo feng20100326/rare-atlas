@@ -1,0 +1,69 @@
+{
+  "id": "village/Q45853",
+  "qid": "Q45853",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Riccarton",
+  "titleZh": null,
+  "description": "village in East Ayrshire, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "Riccarton is a village and parish in East Ayrshire, Scotland. It lies across the River Irvine from Kilmarnock, this river forming the boundary between Riccarton and Kilmarnock parishes, and also between the historical districts of Kyle and Cunningham. The name is a corruption of 'Richard's town', traditionally said to refer to Richard Wallace, the uncle of Sir William Wallace. The parish also contains the village of Hurlford.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles containing Scots-language text",
+    "Articles containing Scottish Gaelic-language text",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Buildings and structures in East Ayrshire",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use British English from June 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "East Ayrshire"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "55.5830°, -4.4840°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 105,
+  "articleChars": 27343,
+  "articleTitle": "Riccarton, East Ayrshire",
+  "wikipedia": "https://en.wikipedia.org/wiki/Riccarton,_East_Ayrshire",
+  "thumbnail": null,
+  "slug": "village-riccarton-q45853",
+  "collectedAt": "2026-12-24T08:08:59.294Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-riccarton-q45853.html",
+  "cite": "Rare Atlas. \"Riccarton.\" Entry Q45853, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/village-riccarton-q45853.html. Sources: Wikidata Q45853; Wikipedia, \"Riccarton, East Ayrshire\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q45853",
+      "url": "https://www.wikidata.org/wiki/Q45853",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Riccarton, East Ayrshire",
+      "url": "https://en.wikipedia.org/wiki/Riccarton,_East_Ayrshire",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

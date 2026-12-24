@@ -1,0 +1,42 @@
+{
+  "id": "organisation/Q427108",
+  "qid": "Q427108",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "NATO Communications and Information Systems Agency",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "\nThe NATO Consultation, Command and Control Agency (NC3A) was formed in 1996 by merging the SHAPE Technical Centre (STC) in The Hague, Netherlands; and the NATO Communications and Information Systems Agency (NACISA) in Brussels, Belgium. NC3A was part of the NATO Consultation, Command and Control Organization (NC3O) and reported to the NATO Consultation, Command and Control Board (NC3B). In July 2012, NC3A was merged into the NATO Communications and Information Agency (NCIA).",
+  "categories": [
+    "Redirects connected to a Wikidata item"
+  ],
+  "facts": [],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 59,
+  "articleTitle": "NATO Communications and Information Systems Agency",
+  "wikipedia": "https://en.wikipedia.org/wiki/NATO_Communications_and_Information_Systems_Agency",
+  "thumbnail": null,
+  "slug": "organisation-nato-communications-and-information-systems-agency-q427108",
+  "collectedAt": "2026-12-24T08:07:21.801Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-nato-communications-and-information-systems-agency-q427108.html",
+  "cite": "Rare Atlas. \"NATO Communications and Information Systems Agency.\" Entry Q427108, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/organisation-nato-communications-and-information-systems-agency-q427108.html. Sources: Wikidata Q427108; Wikipedia, \"NATO Communications and Information Systems Agency\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q427108",
+      "url": "https://www.wikidata.org/wiki/Q427108",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "NATO Communications and Information Systems Agency",
+      "url": "https://en.wikipedia.org/wiki/NATO_Communications_and_Information_Systems_Agency",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

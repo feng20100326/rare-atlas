@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q1993992",
+  "qid": "Q1993992",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "A902 MOV Van Kinsbergen",
+  "titleZh": null,
+  "description": "training ship",
+  "descriptionZh": null,
+  "extract": "HNLMS  Van Kinsbergen, or MOV  Van Kinsbergen is a naval training ship of the Royal Netherlands Navy.",
+  "categories": [
+    "Articles containing Dutch-language text",
+    "Articles containing explicitly cited English-language text",
+    "Articles with short description",
+    "CS1 Dutch-language sources (nl)",
+    "Commons category link is on Wikidata",
+    "IMO numbers",
+    "Naval ships commissioned in 1999",
+    "Ships articles with undated status",
+    "Short description matches Wikidata",
+    "Training ships of the Royal Netherlands Navy"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Damen Shipyards Gorinchem"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 109,
+  "articleChars": 5883,
+  "articleTitle": "HNLMS Van Kinsbergen (A902)",
+  "wikipedia": "https://en.wikipedia.org/wiki/HNLMS_Van_Kinsbergen_(A902)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/A902_MOV_Van_Kinsbergen.jpg/330px-A902_MOV_Van_Kinsbergen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-a902-mov-van-kinsbergen-q1993992",
+  "collectedAt": "2026-12-24T08:08:04.285Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-a902-mov-van-kinsbergen-q1993992.html",
+  "cite": "Rare Atlas. \"A902 MOV Van Kinsbergen.\" Entry Q1993992, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/ship-a902-mov-van-kinsbergen-q1993992.html. Sources: Wikidata Q1993992; Wikipedia, \"HNLMS Van Kinsbergen (A902)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1993992",
+      "url": "https://www.wikidata.org/wiki/Q1993992",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HNLMS Van Kinsbergen (A902)",
+      "url": "https://en.wikipedia.org/wiki/HNLMS_Van_Kinsbergen_(A902)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

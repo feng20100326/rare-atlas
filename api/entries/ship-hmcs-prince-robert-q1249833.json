@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1249833",
+  "qid": "Q1249833",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMCS Prince Robert",
+  "titleZh": "羅拔王子號",
+  "description": "Canadian merchant ship and armed cruiser",
+  "descriptionZh": null,
+  "extract": "HMCS Prince Robert was the first of three refrigerated passenger and cargo ships constructed at Birkenhead for Canadian National for operation along the British Columbia Coast during the 1930s. The ship's arrival during the Great Depression led to the vessel's financial failure and by 1935, the ship was in limited use. With the onset of World War II, the Royal Canadian Navy acquired the vessel for use as an armed merchant cruiser for protection of western coast of Canada. Upon completion, Prince Robert and her sister ships were the most powerful ships operated by the Canadians until the arrival of larger cruisers later in the war. Converted at Esquimalt, British Columbia and commissioned into the Royal Canadian Navy in September 1940, Prince Robert saw its first action along the Mexican coast, capturing the German freighter Weser later that month. Prince Robert then continued patrolling along the Pacific coast of North America, then being sent to Australia to escort troop convoys across the Pacific.",
+  "categories": [
+    "1930 ships",
+    "All Wikipedia articles written in Canadian English",
+    "Articles with short description",
+    "Cruisers of the Royal Canadian Navy",
+    "Naval ships commissioned in 1940",
+    "Naval ships decommissioned in 1945",
+    "Ship infoboxes without an image",
+    "Short description matches Wikidata",
+    "Steamships of Canada",
+    "Use Canadian English from January 2023",
+    "Webarchive template wayback links",
+    "World War II cruisers of Canada"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Cammell Laird"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 35,
+  "articleChars": 32833,
+  "articleTitle": "HMCS Prince Robert",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMCS_Prince_Robert",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Pasenger-ship-CNSS-Prince-R.jpg/330px-Pasenger-ship-CNSS-Prince-R.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-hmcs-prince-robert-q1249833",
+  "collectedAt": "2026-12-24T08:07:51.207Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hmcs-prince-robert-q1249833.html",
+  "cite": "Rare Atlas. \"HMCS Prince Robert.\" Entry Q1249833, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/ship-hmcs-prince-robert-q1249833.html. Sources: Wikidata Q1249833; Wikipedia, \"HMCS Prince Robert\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1249833",
+      "url": "https://www.wikidata.org/wiki/Q1249833",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HMCS Prince Robert",
+      "url": "https://en.wikipedia.org/wiki/HMCS_Prince_Robert",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

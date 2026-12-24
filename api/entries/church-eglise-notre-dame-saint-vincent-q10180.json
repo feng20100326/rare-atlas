@@ -1,0 +1,69 @@
+{
+  "id": "church/Q10180",
+  "qid": "Q10180",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Église Notre Dame Saint-Vincent",
+  "titleZh": "聖文森特聖母教堂",
+  "description": "church in Lyon, France",
+  "descriptionZh": null,
+  "extract": "The Église Notre Dame Saint-Vincent is a Roman Catholic church located in Lyon, on the banks of the Saône, quai Saint-Vincent, in the 1st arrondissement of Lyon. In 1984, it was classified as monument historique.",
+  "categories": [
+    "1759 establishments in France",
+    "1st arrondissement of Lyon",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Churches completed in 1789",
+    "Monuments historiques of Lyon",
+    "Pages including recorded pronunciations",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages using the Phonos extension",
+    "Pages with French IPA"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "1st arrondissement of Lyon"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1861-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 45,
+  "articleChars": 4635,
+  "articleTitle": "Église Notre Dame Saint-Vincent",
+  "wikipedia": "https://en.wikipedia.org/wiki/%C3%89glise_Notre_Dame_Saint-Vincent",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lyon_ND_St_Vincent.JPG/330px-Lyon_ND_St_Vincent.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-eglise-notre-dame-saint-vincent-q10180",
+  "collectedAt": "2026-12-24T08:08:38.281Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-eglise-notre-dame-saint-vincent-q10180.html",
+  "cite": "Rare Atlas. \"Église Notre Dame Saint-Vincent.\" Entry Q10180, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/church-eglise-notre-dame-saint-vincent-q10180.html. Sources: Wikidata Q10180; Wikipedia, \"Église Notre Dame Saint-Vincent\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q10180",
+      "url": "https://www.wikidata.org/wiki/Q10180",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Église Notre Dame Saint-Vincent",
+      "url": "https://en.wikipedia.org/wiki/%C3%89glise_Notre_Dame_Saint-Vincent",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

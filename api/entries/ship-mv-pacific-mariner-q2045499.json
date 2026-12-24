@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q2045499",
+  "qid": "Q2045499",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MV Pacific Mariner",
+  "titleZh": "太平洋冒險者號",
+  "description": "ship built in 1990",
+  "descriptionZh": null,
+  "extract": "MV Pacific Mariner, formerly MV Pacific Adventurer, is a 1123 TEU geared multi-purpose container ship that gained notoriety after causing Queensland's largest oil spill on the east coast of Australia in March 2009. The ship is owned by Swire Shipping and registered in Hong Kong. She has also sailed under the names, Pacific Challenger, and Changsa.",
+  "categories": [
+    "1991 ships",
+    "2000s in Queensland",
+    "2009 disasters in Australia",
+    "CS1 errors: missing periodical",
+    "IMO numbers",
+    "Maritime incidents in 2009",
+    "Merchant ships of Hong Kong",
+    "Ship infoboxes without an image",
+    "Use dmy dates from August 2019",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Minaminippon Shipbuilding"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 8,
+  "articleChars": 5747,
+  "articleTitle": "MV Pacific Mariner",
+  "wikipedia": "https://en.wikipedia.org/wiki/MV_Pacific_Mariner",
+  "thumbnail": null,
+  "slug": "ship-mv-pacific-mariner-q2045499",
+  "collectedAt": "2026-12-24T08:07:05.771Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mv-pacific-mariner-q2045499.html",
+  "cite": "Rare Atlas. \"MV Pacific Mariner.\" Entry Q2045499, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/ship-mv-pacific-mariner-q2045499.html. Sources: Wikidata Q2045499; Wikipedia, \"MV Pacific Mariner\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2045499",
+      "url": "https://www.wikidata.org/wiki/Q2045499",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MV Pacific Mariner",
+      "url": "https://en.wikipedia.org/wiki/MV_Pacific_Mariner",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

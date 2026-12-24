@@ -1,0 +1,64 @@
+{
+  "id": "building/Q860063",
+  "qid": "Q860063",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Bikini-Berlin",
+  "titleZh": "比基尼大楼",
+  "description": "architectural structure",
+  "descriptionZh": null,
+  "extract": "The Bikini-Berlin complex, formerly Centre at the Zoo, is a building complex on Budapest street in the Charlottenburg locality of west Berlin. Bikini Berlin includes the Bikini-Haus shopping centre, the Huthmacher-Haus, the Zoo Palast, the Kaiser Wilhelm Memorial Church, a multi-storey car park, and the 25hours Hotel. Every building in the complex is a listed building.",
+  "categories": [
+    "Art Deco architecture in Germany",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures completed in 1957",
+    "Buildings and structures completed in 2014",
+    "Buildings and structures in Charlottenburg-Wilmersdorf",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Romanesque Revival architecture",
+    "Short description is different from Wikidata",
+    "Skyscrapers in Berlin"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Berlin"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 16,
+  "articleChars": 21747,
+  "articleTitle": "Bikini-Berlin",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bikini-Berlin",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Bikini_Berlin_Stra%C3%9Fenansicht_2014.jpg/330px-Bikini_Berlin_Stra%C3%9Fenansicht_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-bikini-berlin-q860063",
+  "collectedAt": "2026-12-24T08:07:20.327Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-bikini-berlin-q860063.html",
+  "cite": "Rare Atlas. \"Bikini-Berlin.\" Entry Q860063, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/building-bikini-berlin-q860063.html. Sources: Wikidata Q860063; Wikipedia, \"Bikini-Berlin\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q860063",
+      "url": "https://www.wikidata.org/wiki/Q860063",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bikini-Berlin",
+      "url": "https://en.wikipedia.org/wiki/Bikini-Berlin",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

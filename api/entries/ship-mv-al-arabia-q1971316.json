@@ -1,0 +1,58 @@
+{
+  "id": "ship/Q1971316",
+  "qid": "Q1971316",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MV Al Arabia",
+  "titleZh": null,
+  "description": "ship built in 1975",
+  "descriptionZh": null,
+  "extract": "The MV Al Arabia was a roro-ferry which has seen service on several routes. The ship was built for the Belgium state-owner operator Regie voor Maritiem Transport België as the Prinses Maria Esmeralda. She sailed on the Ostend-Dover route.",
+  "categories": [
+    "1975 ships",
+    "Articles with short description",
+    "Ferries of Belgium",
+    "IMO numbers",
+    "Short description matches Wikidata",
+    "Transeuropa Ferries"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Cockerill-Ougrée"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 3250,
+  "articleTitle": "MV Al Arabia",
+  "wikipedia": "https://en.wikipedia.org/wiki/MV_Al_Arabia",
+  "thumbnail": null,
+  "slug": "ship-mv-al-arabia-q1971316",
+  "collectedAt": "2026-12-24T08:07:49.752Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mv-al-arabia-q1971316.html",
+  "cite": "Rare Atlas. \"MV Al Arabia.\" Entry Q1971316, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/ship-mv-al-arabia-q1971316.html. Sources: Wikidata Q1971316; Wikipedia, \"MV Al Arabia\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1971316",
+      "url": "https://www.wikidata.org/wiki/Q1971316",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MV Al Arabia",
+      "url": "https://en.wikipedia.org/wiki/MV_Al_Arabia",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

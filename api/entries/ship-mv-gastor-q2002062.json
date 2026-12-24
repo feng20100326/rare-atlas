@@ -1,0 +1,61 @@
+{
+  "id": "ship/Q2002062",
+  "qid": "Q2002062",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MV Gastor",
+  "titleZh": null,
+  "description": "(former) LNG carrier",
+  "descriptionZh": null,
+  "extract": "Gastor and Nestor were two LNG carriers built at the French shipyard Chantiers de l'Atlantique in Saint-Nazaire. Although delivered in 1976 both ships only entered real service in 1993, after their sale to Bonny Gas Transport Bermuda Shell, a subsidiary of Nigeria LNG Limited. Under their original names, the ships never transported any cargo.",
+  "categories": [
+    "1975 ships",
+    "All articles with vague or ambiguous time",
+    "Articles with short description",
+    "IMO numbers",
+    "LNG tankers",
+    "Ships built by Chantiers de l'Atlantique",
+    "Short description is different from Wikidata",
+    "Vague or ambiguous time from July 2020",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Chantiers de l'Atlantique"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 15,
+  "articleChars": 9103,
+  "articleTitle": "MV Gastor",
+  "wikipedia": "https://en.wikipedia.org/wiki/MV_Gastor",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/LNG_Port_Harcourt_at_Inverkip_Power_Station_jetty_-_geograph.org.uk_-_1068720.jpg/330px-LNG_Port_Harcourt_at_Inverkip_Power_Station_jetty_-_geograph.org.uk_-_1068720.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-mv-gastor-q2002062",
+  "collectedAt": "2026-12-24T08:07:48.268Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mv-gastor-q2002062.html",
+  "cite": "Rare Atlas. \"MV Gastor.\" Entry Q2002062, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/ship-mv-gastor-q2002062.html. Sources: Wikidata Q2002062; Wikipedia, \"MV Gastor\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2002062",
+      "url": "https://www.wikidata.org/wiki/Q2002062",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MV Gastor",
+      "url": "https://en.wikipedia.org/wiki/MV_Gastor",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

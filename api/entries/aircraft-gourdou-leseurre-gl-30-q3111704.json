@@ -1,0 +1,63 @@
+{
+  "id": "aircraft/Q3111704",
+  "qid": "Q3111704",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Gourdou-Leseurre GL.30",
+  "titleZh": null,
+  "description": "racing aircraft",
+  "descriptionZh": null,
+  "extract": "The Gourdou-Leseurre GL.30 was a racing aircraft built in France in 1920 which formed the basis for a highly successful family of fighter aircraft based on the same design.",
+  "categories": [
+    "1920s French fighter aircraft",
+    "Aircraft first flown in 1920",
+    "Articles with short description",
+    "Carrier-based aircraft",
+    "Commons category link is on Wikidata",
+    "Gourdou-Leseurre aircraft",
+    "Parasol-wing aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined piston aircraft",
+    "Single-engined tractor aircraft",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Gourdou-Leseurre"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 77,
+  "articleChars": 11637,
+  "articleTitle": "Gourdou-Leseurre GL.30",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gourdou-Leseurre_GL.30",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/LGL.32_C.1_L%27A%C3%A9ronautique_January%2C1926.jpg/330px-LGL.32_C.1_L%27A%C3%A9ronautique_January%2C1926.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-gourdou-leseurre-gl-30-q3111704",
+  "collectedAt": "2026-12-24T08:09:13.381Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-gourdou-leseurre-gl-30-q3111704.html",
+  "cite": "Rare Atlas. \"Gourdou-Leseurre GL.30.\" Entry Q3111704, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/aircraft-gourdou-leseurre-gl-30-q3111704.html. Sources: Wikidata Q3111704; Wikipedia, \"Gourdou-Leseurre GL.30\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3111704",
+      "url": "https://www.wikidata.org/wiki/Q3111704",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gourdou-Leseurre GL.30",
+      "url": "https://en.wikipedia.org/wiki/Gourdou-Leseurre_GL.30",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

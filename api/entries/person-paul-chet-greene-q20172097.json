@@ -1,0 +1,69 @@
+{
+  "id": "person/Q20172097",
+  "qid": "Q20172097",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Paul Chet Greene",
+  "titleZh": "保羅·切特·格林",
+  "description": "Antiguan politician and former association football player",
+  "descriptionZh": null,
+  "extract": "E. Paul Chet Greene is a Member of the Antigua and Barbuda House of Representatives, and a Cabinet Minister.",
+  "categories": [
+    "1964 births",
+    "Antigua and Barbuda Labour Party politicians",
+    "Articles with short description",
+    "Education, sports and creative industries ministers of Antigua and Barbuda",
+    "Foreign ministers of Antigua and Barbuda",
+    "Living people",
+    "Members of the 14th legislature of Antigua and Barbuda",
+    "Members of the 15th legislature of Antigua and Barbuda",
+    "Members of the 16th legislature of Antigua and Barbuda",
+    "Members of the 17th legislature of Antigua and Barbuda",
+    "Members of the House of Representatives (Antigua and Barbuda)",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1964-01-15"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Liberta"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "association football player"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 128,
+  "articleChars": 6699,
+  "articleTitle": "Paul Chet Greene",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paul_Chet_Greene",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Head_of_the_Antiguan_And_Barbudan_Delegation_to_the_12th_World_Trade_Organization_Ministerial_Conference_Paul_Chet_Greene.jpg/330px-Head_of_the_Antiguan_And_Barbudan_Delegation_to_the_12th_World_Trade_Organization_Ministerial_Conference_Paul_Chet_Greene.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-paul-chet-greene-q20172097",
+  "collectedAt": "2026-12-24T08:07:23.276Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-paul-chet-greene-q20172097.html",
+  "cite": "Rare Atlas. \"Paul Chet Greene.\" Entry Q20172097, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/person-paul-chet-greene-q20172097.html. Sources: Wikidata Q20172097; Wikipedia, \"Paul Chet Greene\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q20172097",
+      "url": "https://www.wikidata.org/wiki/Q20172097",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Paul Chet Greene",
+      "url": "https://en.wikipedia.org/wiki/Paul_Chet_Greene",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

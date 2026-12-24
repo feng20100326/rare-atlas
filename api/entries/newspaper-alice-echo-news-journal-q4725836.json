@@ -1,0 +1,67 @@
+{
+  "id": "newspaper/Q4725836",
+  "qid": "Q4725836",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Alice Echo-News Journal",
+  "titleZh": null,
+  "description": "newspaper in Alice, Texas",
+  "descriptionZh": null,
+  "extract": "Alice Echo-News Journal is a newspaper based in Alice, Texas, covering the Jim Wells County area of South Texas and published Wednesday, Friday and Sunday.",
+  "categories": [
+    "1894 establishments in Texas",
+    "Alice, Texas",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles with short description",
+    "Articles with unsourced statements from March 2026",
+    "Daily newspapers published in Texas",
+    "Newspapers established in 1894",
+    "Newspapers published in Texas stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1894-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 16,
+  "articleChars": 4881,
+  "articleTitle": "Alice Echo-News Journal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alice_Echo-News_Journal",
+  "thumbnail": null,
+  "slug": "newspaper-alice-echo-news-journal-q4725836",
+  "collectedAt": "2026-12-24T08:05:13.542Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-alice-echo-news-journal-q4725836.html",
+  "cite": "Rare Atlas. \"Alice Echo-News Journal.\" Entry Q4725836, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/newspaper-alice-echo-news-journal-q4725836.html. Sources: Wikidata Q4725836; Wikipedia, \"Alice Echo-News Journal\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4725836",
+      "url": "https://www.wikidata.org/wiki/Q4725836",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alice Echo-News Journal",
+      "url": "https://en.wikipedia.org/wiki/Alice_Echo-News_Journal",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

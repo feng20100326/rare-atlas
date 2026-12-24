@@ -1,0 +1,72 @@
+{
+  "id": "journal/Q1709835",
+  "qid": "Q1709835",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Journal of Comparative Physiology",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": "英语期刊",
+  "extract": "Journal of Comparative Physiology was a journal that split into Journal of Comparative Physiology A and Journal of Comparative Physiology B in 1984. It was the continuation of Zeitschrift für vergleichende Physiologie published from 1924 to 1972.",
+  "categories": [
+    "16 times per year journals (infobox)",
+    "Academic journals established in 1972",
+    "All stub articles",
+    "Articles with short description",
+    "Medical journal stubs",
+    "Pages calling infobox journal with no website parameter",
+    "Physiology journals",
+    "Publications disestablished in 1983",
+    "Short description is different from Wikidata",
+    "Springer Science+Business Media academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Springer Science+Business Media"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "multiple languages"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0340-7594"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 37,
+  "articleChars": 1924,
+  "articleTitle": "Journal of Comparative Physiology",
+  "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Comparative_Physiology",
+  "thumbnail": null,
+  "slug": "journal-journal-of-comparative-physiology-q1709835",
+  "collectedAt": "2026-12-24T08:03:33.932Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-comparative-physiology-q1709835.html",
+  "cite": "Rare Atlas. \"Journal of Comparative Physiology.\" Entry Q1709835, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-comparative-physiology-q1709835.html. Sources: Wikidata Q1709835; Wikipedia, \"Journal of Comparative Physiology\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1709835",
+      "url": "https://www.wikidata.org/wiki/Q1709835",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Journal of Comparative Physiology",
+      "url": "https://en.wikipedia.org/wiki/Journal_of_Comparative_Physiology",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

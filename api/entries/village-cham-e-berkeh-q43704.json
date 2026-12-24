@@ -1,0 +1,71 @@
+{
+  "id": "village/Q43704",
+  "qid": "Q43704",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Cham-e Berkeh",
+  "titleZh": null,
+  "description": "village in Iran",
+  "descriptionZh": null,
+  "extract": "Cham-e Berkeh is a village in Jam Rural District, in the Central District of Jam County, Bushehr Province, Iran. At the 2006 census, its population was 23, in 6 families.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Jam County geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Jam County",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Jam Rural District"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "10"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "27.8472°, 52.3139°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 80,
+  "articleChars": 1783,
+  "articleTitle": "Cham-e Berkeh",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cham-e_Berkeh",
+  "thumbnail": null,
+  "slug": "village-cham-e-berkeh-q43704",
+  "collectedAt": "2026-12-24T08:08:47.323Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-cham-e-berkeh-q43704.html",
+  "cite": "Rare Atlas. \"Cham-e Berkeh.\" Entry Q43704, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/village-cham-e-berkeh-q43704.html. Sources: Wikidata Q43704; Wikipedia, \"Cham-e Berkeh\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43704",
+      "url": "https://www.wikidata.org/wiki/Q43704",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cham-e Berkeh",
+      "url": "https://en.wikipedia.org/wiki/Cham-e_Berkeh",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

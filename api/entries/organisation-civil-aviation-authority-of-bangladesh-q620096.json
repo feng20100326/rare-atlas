@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q620096",
+  "qid": "Q620096",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Civil Aviation Authority of Bangladesh",
+  "titleZh": "孟加拉民用航空管理局",
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Civil Aviation Authority of Bangladesh (CAAB) functions as the regulatory body for all aviation related activities in Bangladesh. It is the civil aviation authority operating under the Ministry of Civil Aviation & Tourism. All nine operational airports are operated by the CAAB. A member of International Civil Aviation Organization, it has signed bilateral air transport agreement with 52 states. It is headquartered in Kurmitola, Dhaka.",
+  "categories": [
+    "1985 establishments in Bangladesh",
+    "Air navigation service providers",
+    "All articles lacking reliable references",
+    "All articles needing additional references",
+    "Articles containing Bengali-language text",
+    "Articles lacking reliable references from August 2021",
+    "Articles needing additional references from October 2026",
+    "Articles with short description",
+    "Civil aviation authorities in Asia",
+    "Civil aviation in Bangladesh",
+    "Commons category link is on Wikidata",
+    "Government agencies established in 1985"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Bangladesh"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1985-01-01"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Civil Air Navigation Services Organisation"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 95,
+  "articleChars": 15759,
+  "articleTitle": "Civil Aviation Authority of Bangladesh",
+  "wikipedia": "https://en.wikipedia.org/wiki/Civil_Aviation_Authority_of_Bangladesh",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BF%E0%A6%95_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8_%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2_%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%83%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/330px-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BF%E0%A6%95_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8_%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2_%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%83%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-civil-aviation-authority-of-bangladesh-q620096",
+  "collectedAt": "2026-12-24T08:09:07.560Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-civil-aviation-authority-of-bangladesh-q620096.html",
+  "cite": "Rare Atlas. \"Civil Aviation Authority of Bangladesh.\" Entry Q620096, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/organisation-civil-aviation-authority-of-bangladesh-q620096.html. Sources: Wikidata Q620096; Wikipedia, \"Civil Aviation Authority of Bangladesh\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q620096",
+      "url": "https://www.wikidata.org/wiki/Q620096",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Civil Aviation Authority of Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/Civil_Aviation_Authority_of_Bangladesh",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

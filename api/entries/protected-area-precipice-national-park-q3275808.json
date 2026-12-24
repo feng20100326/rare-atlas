@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q3275808",
+  "qid": "Q3275808",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Precipice National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Precipice is a national park in Queensland, Australia, 377 km northwest of Brisbane.",
+  "categories": [
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Central Queensland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1998",
+    "Queensland protected area stubs",
+    "Short description is different from Wikidata",
+    "Use Australian English from September 2014"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1998-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-25.3128°, 150.1043°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "105.344150390625"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 309,
+  "articleChars": 2311,
+  "articleTitle": "Precipice National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Precipice_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-precipice-national-park-q3275808",
+  "collectedAt": "2026-12-24T08:08:28.072Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-precipice-national-park-q3275808.html",
+  "cite": "Rare Atlas. \"Precipice National Park.\" Entry Q3275808, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/protected-area-precipice-national-park-q3275808.html. Sources: Wikidata Q3275808; Wikipedia, \"Precipice National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3275808",
+      "url": "https://www.wikidata.org/wiki/Q3275808",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Precipice National Park",
+      "url": "https://en.wikipedia.org/wiki/Precipice_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

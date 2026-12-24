@@ -1,0 +1,73 @@
+{
+  "id": "newspaper/Q4736468",
+  "qid": "Q4736468",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Alternative Press in Nigeria",
+  "titleZh": null,
+  "description": "Alternative Press in Nigeria is news paper company that publish magazine news and events",
+  "descriptionZh": null,
+  "extract": "\nThe Alternative press in Nigeria or the press of the third kind is made up of writers who use militant approaches or viewpoints in news coverage. This usually encompasses guerrilla journalism, a term credited to some Nigerian news magazines for their radical and militant rhetoric and writings usually against the military regimes of the 1990s. The magazines consider themselves to be the last vestige of the common man and viewed certain military governments as usurpers of the people's dreams and yearnings. These magazines are known for their belligerent assault on national leadership and use of secret offices, sometimes called bush offices to print their publications. Some critics have raised ethnic nationalism and cultural coloration as key factors which provided the impetus for most of the rhetoric.",
+  "categories": [
+    "All Wikipedia articles written in Nigerian English",
+    "All articles lacking in-text citations",
+    "All stub articles",
+    "Articles lacking in-text citations from June 2026",
+    "CS1: unfit URL",
+    "Mass media in Nigeria stubs",
+    "Newspapers published in Africa stubs",
+    "Newspapers published in Nigeria",
+    "Nigerian company stubs",
+    "Use Nigerian English from June 2026",
+    "Use dmy dates from June 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Nigeria"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1990-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "George Alfred Williams"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 2,
+  "articleChars": 3458,
+  "articleTitle": "Alternative press in Nigeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alternative_press_in_Nigeria",
+  "thumbnail": null,
+  "slug": "newspaper-alternative-press-in-nigeria-q4736468",
+  "collectedAt": "2026-12-24T08:08:08.707Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-alternative-press-in-nigeria-q4736468.html",
+  "cite": "Rare Atlas. \"Alternative Press in Nigeria.\" Entry Q4736468, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/newspaper-alternative-press-in-nigeria-q4736468.html. Sources: Wikidata Q4736468; Wikipedia, \"Alternative press in Nigeria\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4736468",
+      "url": "https://www.wikidata.org/wiki/Q4736468",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alternative press in Nigeria",
+      "url": "https://en.wikipedia.org/wiki/Alternative_press_in_Nigeria",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "building/Q581182",
+  "qid": "Q581182",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Casa Lamm Cultural Center",
+  "titleZh": null,
+  "description": "cultural center and school of Mexico City",
+  "descriptionZh": null,
+  "extract": "The Casa Lamm Cultural Center was built in the early 20th century when Colonia Roma was a new neighborhood for the wealthy leaving the historic center of Mexico City. In the 1990s the house was restored, and since 1994 it hosts exhibits as well as offering classes in art and literature.",
+  "categories": [
+    "20th-century architecture in Mexico",
+    "Arts in Mexico City",
+    "CS1 Spanish-language sources (es)",
+    "Coordinates on Wikidata",
+    "Cultural centers in Mexico City",
+    "Houses in Mexico City",
+    "Museums in Colonia Roma",
+    "Museums in Mexico City",
+    "Neoclassical architecture in Mexico",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Mexico"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mexico City"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 61,
+  "articleChars": 9345,
+  "articleTitle": "Casa Lamm",
+  "wikipedia": "https://en.wikipedia.org/wiki/Casa_Lamm",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/ArtGalleryRomaDF.JPG/330px-ArtGalleryRomaDF.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-casa-lamm-cultural-center-q581182",
+  "collectedAt": "2026-12-24T08:09:10.452Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-casa-lamm-cultural-center-q581182.html",
+  "cite": "Rare Atlas. \"Casa Lamm Cultural Center.\" Entry Q581182, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/building-casa-lamm-cultural-center-q581182.html. Sources: Wikidata Q581182; Wikipedia, \"Casa Lamm\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q581182",
+      "url": "https://www.wikidata.org/wiki/Q581182",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Casa Lamm",
+      "url": "https://en.wikipedia.org/wiki/Casa_Lamm",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

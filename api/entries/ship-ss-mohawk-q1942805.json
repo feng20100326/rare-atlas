@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1942805",
+  "qid": "Q1942805",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Mohawk",
+  "titleZh": null,
+  "description": "American ship",
+  "descriptionZh": null,
+  "extract": "Mohawk was a passenger cargo steam turbine-powered ship built in 1925–1926 by Newport News Ship Building & Drydock Co. of Newport News for Clyde Steamship Company with intention of operating between New York and Jacksonville. She was luxuriously equipped, and regularly carried celebrity passengers. In 1929, her schedule was extended to Galveston, and she also operated winter cruises to various Caribbean destinations. On 24 January 1935, after leaving New York City on one of her regularly scheduled trips, she suffered a failure of her automatic steering gear and collided with Norwegian cargo ship Talisman. Mohawk sank after about an hour with a loss of 31 crew and 16 passengers.",
+  "categories": [
+    "1925 ships",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Maritime incidents in 1928",
+    "Maritime incidents in 1935",
+    "Pages using gadget WikiMiniAtlas",
+    "Passenger ships of the United States",
+    "Ships built in Newport News, Virginia",
+    "Ships sunk in collisions",
+    "Shipwrecks in the Atlantic Ocean",
+    "Shipwrecks of the New York (state) coast",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Newport News Shipbuilding"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 17,
+  "articleChars": 23541,
+  "articleTitle": "SS Mohawk (1925)",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Mohawk_(1925)",
+  "thumbnail": null,
+  "slug": "ship-ss-mohawk-q1942805",
+  "collectedAt": "2026-12-24T08:05:36.589Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-mohawk-q1942805.html",
+  "cite": "Rare Atlas. \"SS Mohawk.\" Entry Q1942805, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/ship-ss-mohawk-q1942805.html. Sources: Wikidata Q1942805; Wikipedia, \"SS Mohawk (1925)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1942805",
+      "url": "https://www.wikidata.org/wiki/Q1942805",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Mohawk (1925)",
+      "url": "https://en.wikipedia.org/wiki/SS_Mohawk_(1925)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

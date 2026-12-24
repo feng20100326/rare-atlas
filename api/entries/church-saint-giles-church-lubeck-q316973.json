@@ -1,0 +1,71 @@
+{
+  "id": "church/Q316973",
+  "qid": "Q316973",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Saint Giles church (Lübeck)",
+  "titleZh": "圣阿吉迪教堂",
+  "description": "church in Lübeck (Schleswig-Holstein, Germany)",
+  "descriptionZh": null,
+  "extract": "The St.-Aegidien-Kirche or Aegidienkirche is a church building in the north German city of Lübeck, dedicated to saint Giles. It is the smallest and easternmost church in the city centre. It is first mentioned as dedicated to St Giles in 1227; this is unusual for a north German and may link it to an earlier 1172–1182 wooden church built under bishop Henry I, formerly the abbot of the abbey dedicated to the same saint in Braunschweig. The church's coat of arms includes a \"T\", short for \"Tilgenkark\", the Low German form of the church's name, and \"St Tilgen\" or \"St. Illigen\", the Low German forms of the saint's name.",
+  "categories": [
+    "12th-century churches in Germany",
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from January 2017",
+    "Brick Gothic",
+    "Churches in Lübeck",
+    "Coordinates on Wikidata",
+    "Gothic architecture in Germany",
+    "Lutheran churches in Schleswig-Holstein",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Lübeck's Old City"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Brick Gothic"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1227-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 11,
+  "articleChars": 2614,
+  "articleTitle": "Aegidienkirche, Lübeck",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aegidienkirche,_L%C3%BCbeck",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Aegiedienkirche_L%C3%BCbeck1.jpg/330px-Aegiedienkirche_L%C3%BCbeck1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-saint-giles-church-lubeck-q316973",
+  "collectedAt": "2026-12-24T08:08:20.620Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-saint-giles-church-lubeck-q316973.html",
+  "cite": "Rare Atlas. \"Saint Giles church (Lübeck).\" Entry Q316973, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/church-saint-giles-church-lubeck-q316973.html. Sources: Wikidata Q316973; Wikipedia, \"Aegidienkirche, Lübeck\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q316973",
+      "url": "https://www.wikidata.org/wiki/Q316973",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aegidienkirche, Lübeck",
+      "url": "https://en.wikipedia.org/wiki/Aegidienkirche,_L%C3%BCbeck",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

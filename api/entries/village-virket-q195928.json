@@ -1,0 +1,67 @@
+{
+  "id": "village/Q195928",
+  "qid": "Q195928",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Virket",
+  "titleZh": null,
+  "description": "village in Guldborgsund Municipality, Denmark",
+  "descriptionZh": null,
+  "extract": "Virket is a village in central Falster, Denmark. It belongs to Falkerslev Parish in Guldborgsund Municipality, in Region Zealand. It is located approximately 14 kilometres (8.7 mi) northeast of Nykøbing Falster. To the northwest is Falster Golf Club. The village lies along a road named Virketvej, which connects it to Kraghave, about 10 kilometres (6.2 mi) to the southwest.",
+  "categories": [
+    "All stub articles",
+    "Articles with Danish-language sources (da)",
+    "Articles with short description",
+    "Falster",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Region Zealand stubs",
+    "Short description is different from Wikidata",
+    "Villages in Guldborgsund Municipality",
+    "Villages in Region Zealand"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Denmark"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Guldborgsund Municipality"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.8348°, 11.9769°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 97,
+  "articleChars": 4292,
+  "articleTitle": "Virket",
+  "wikipedia": "https://en.wikipedia.org/wiki/Virket",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Virket-parti-fra-1916.jpg/330px-Virket-parti-fra-1916.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-virket-q195928",
+  "collectedAt": "2026-12-24T08:07:27.850Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-virket-q195928.html",
+  "cite": "Rare Atlas. \"Virket.\" Entry Q195928, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/village-virket-q195928.html. Sources: Wikidata Q195928; Wikipedia, \"Virket\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q195928",
+      "url": "https://www.wikidata.org/wiki/Q195928",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Virket",
+      "url": "https://en.wikipedia.org/wiki/Virket",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

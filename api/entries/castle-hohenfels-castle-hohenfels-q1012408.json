@@ -1,0 +1,61 @@
+{
+  "id": "castle/Q1012408",
+  "qid": "Q1012408",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Hohenfels Castle (Hohenfels)",
+  "titleZh": null,
+  "description": "castle in Germany",
+  "descriptionZh": null,
+  "extract": "Hohenfels Castle, also called Schloss Hohenfels or New Hohenfels (Neu-Hohenfels) is a mediaeval spur castle in which a boarding school was housed until July 2017. The castle stands within the parish of Kalkofen, over a kilometre south of the village itself, which is part of the municipality of Hohenfels in the county of Konstanz in Germany. The castle gave its name to the municipality of Hohenfels which was created in 1973.",
+  "categories": [
+    "Articles containing German-language text",
+    "Baroque architecture in Baden-Württemberg",
+    "CS1 German-language sources (de)",
+    "Castles in Konstanz (district)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Schools in Baden-Württemberg"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hohenfels"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 266,
+  "articleChars": 6478,
+  "articleTitle": "Hohenfels Castle (Hohenfels)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hohenfels_Castle_(Hohenfels)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Aerial_image_of_the_Hohenfels_Castle_%28view_from_the_southwest%29.jpg/330px-Aerial_image_of_the_Hohenfels_Castle_%28view_from_the_southwest%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-hohenfels-castle-hohenfels-q1012408",
+  "collectedAt": "2026-12-24T08:08:10.782Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-hohenfels-castle-hohenfels-q1012408.html",
+  "cite": "Rare Atlas. \"Hohenfels Castle (Hohenfels).\" Entry Q1012408, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/castle-hohenfels-castle-hohenfels-q1012408.html. Sources: Wikidata Q1012408; Wikipedia, \"Hohenfels Castle (Hohenfels)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012408",
+      "url": "https://www.wikidata.org/wiki/Q1012408",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hohenfels Castle (Hohenfels)",
+      "url": "https://en.wikipedia.org/wiki/Hohenfels_Castle_(Hohenfels)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

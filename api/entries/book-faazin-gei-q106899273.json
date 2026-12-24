@@ -1,0 +1,59 @@
+{
+  "id": "book/Q106899273",
+  "qid": "Q106899273",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Faazin Gei",
+  "titleZh": null,
+  "description": "19th century Chinese ballad",
+  "descriptionZh": null,
+  "extract": "The Flowery Paper or Faazin Gei, also translated as The Flowery Scroll, is a Chinese mukjyusyu style ballad written in the late Ming era. It is the earliest known work containing elements of written Cantonese. This book was also of particular interest to early European Sinology. Along with Iu-Kiao-Li, it is regarded as one of the most influential Chinese books for 19th century European writers.",
+  "categories": [
+    "Articles containing Chinese-language text",
+    "Articles containing traditional Chinese-language text",
+    "Articles with short description",
+    "Ballads",
+    "CS1 Chinese-language sources (zh)",
+    "Cantonese-language songs",
+    "Cantonese literature",
+    "Cantonese poetry",
+    "Chinese romance novels",
+    "Classical Chinese poetry",
+    "Ming dynasty novels",
+    "Novels adapted into operas"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Classical Chinese"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 14266,
+  "articleTitle": "The Flowery Paper",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Flowery_Paper",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Faazin_Gei_20-21.jpg/330px-Faazin_Gei_20-21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-faazin-gei-q106899273",
+  "collectedAt": "2026-12-24T08:07:11.626Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-faazin-gei-q106899273.html",
+  "cite": "Rare Atlas. \"Faazin Gei.\" Entry Q106899273, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/book-faazin-gei-q106899273.html. Sources: Wikidata Q106899273; Wikipedia, \"The Flowery Paper\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q106899273",
+      "url": "https://www.wikidata.org/wiki/Q106899273",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Flowery Paper",
+      "url": "https://en.wikipedia.org/wiki/The_Flowery_Paper",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

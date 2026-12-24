@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7201636",
+  "qid": "Q7201636",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Planter Road – Jackson Creek Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Planter Road – Jackson Creek Bridge is a bridge located on Planter Road over Jackson Creek in Wakefield Township, Michigan. It was listed on the National Register of Historic Places in 1999.",
+  "categories": [
+    "1923 establishments in Michigan",
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1923",
+    "Buildings and structures in Gogebic County, Michigan",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "National Register of Historic Places in Gogebic County, Michigan",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Plate girder bridges in the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Michigan"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.5133°, -89.9700°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 20,
+  "articleChars": 4248,
+  "articleTitle": "Planter Road–Jackson Creek Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Planter_Road%E2%80%93Jackson_Creek_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2013-07-13_Planter_Road_Jackson_Creek_Bridge_from_Bank.jpg/330px-2013-07-13_Planter_Road_Jackson_Creek_Bridge_from_Bank.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-planter-road-jackson-creek-bridge-q7201636",
+  "collectedAt": "2026-12-24T08:07:56.980Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-planter-road-jackson-creek-bridge-q7201636.html",
+  "cite": "Rare Atlas. \"Planter Road – Jackson Creek Bridge.\" Entry Q7201636, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/bridge-planter-road-jackson-creek-bridge-q7201636.html. Sources: Wikidata Q7201636; Wikipedia, \"Planter Road–Jackson Creek Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7201636",
+      "url": "https://www.wikidata.org/wiki/Q7201636",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Planter Road–Jackson Creek Bridge",
+      "url": "https://en.wikipedia.org/wiki/Planter_Road%E2%80%93Jackson_Creek_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

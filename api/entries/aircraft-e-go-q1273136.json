@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q1273136",
+  "qid": "Q1273136",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "E-Go",
+  "titleZh": null,
+  "description": "aircraft model",
+  "descriptionZh": null,
+  "extract": "The e-Go Aeroplanes e-Go, originally known as the E-Plane, is a British ultralight and light-sport aircraft that was designed by Giotto Castelli, that was being developed by e-Go Aeroplanes of Cambridge and since May 2017, by GioCAS Aeronautical Consultancy, also located in Cambridge.",
+  "categories": [
+    "2010s British ultralight aircraft",
+    "Aircraft first flown in 2013",
+    "All Wikipedia articles written in British English",
+    "All articles containing potentially dated statements",
+    "Articles containing potentially dated statements from October 2025",
+    "Articles with short description",
+    "Canard aircraft",
+    "Commons category link is on Wikidata",
+    "Homebuilt aircraft",
+    "Light-sport aircraft",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 9,
+  "articleChars": 11589,
+  "articleTitle": "E-Go Aeroplanes e-Go",
+  "wikipedia": "https://en.wikipedia.org/wiki/E-Go_Aeroplanes_e-Go",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/E-Go_flying2_edited.jpg/330px-E-Go_flying2_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-e-go-q1273136",
+  "collectedAt": "2026-12-24T08:08:02.817Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-e-go-q1273136.html",
+  "cite": "Rare Atlas. \"E-Go.\" Entry Q1273136, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/aircraft-e-go-q1273136.html. Sources: Wikidata Q1273136; Wikipedia, \"E-Go Aeroplanes e-Go\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1273136",
+      "url": "https://www.wikidata.org/wiki/Q1273136",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "E-Go Aeroplanes e-Go",
+      "url": "https://en.wikipedia.org/wiki/E-Go_Aeroplanes_e-Go",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

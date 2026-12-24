@@ -1,0 +1,52 @@
+{
+  "id": "book/Q16905801",
+  "qid": "Q16905801",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Goguryeo Bigi",
+  "titleZh": null,
+  "description": "lost Korean esoteric book",
+  "descriptionZh": null,
+  "extract": "Koguryŏ pigi is a theorized Korean prophetic book that predicted the downfall of the Korean state Goguryeo. The book is attested to in other records, although it is some uncertainty that it exists. Its contents are mostly unknown; all that is known of it is that it predicted Goguryeo's downfall within a 900 years by an 80-year-old military commander.",
+  "categories": [
+    "All orphaned articles",
+    "All stub articles",
+    "Articles containing Korean-language text",
+    "Articles with short description",
+    "Asian history book stubs",
+    "CS1 Korean-language sources (ko)",
+    "Goguryeo",
+    "History books about Korea",
+    "Korean history stubs",
+    "Orphaned articles from January 2026",
+    "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 1119,
+  "articleTitle": "Koguryŏ pigi",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kogury%C5%8F_pigi",
+  "thumbnail": null,
+  "slug": "book-goguryeo-bigi-q16905801",
+  "collectedAt": "2026-12-24T08:07:02.867Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-goguryeo-bigi-q16905801.html",
+  "cite": "Rare Atlas. \"Goguryeo Bigi.\" Entry Q16905801, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/book-goguryeo-bigi-q16905801.html. Sources: Wikidata Q16905801; Wikipedia, \"Koguryŏ pigi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q16905801",
+      "url": "https://www.wikidata.org/wiki/Q16905801",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Koguryŏ pigi",
+      "url": "https://en.wikipedia.org/wiki/Kogury%C5%8F_pigi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

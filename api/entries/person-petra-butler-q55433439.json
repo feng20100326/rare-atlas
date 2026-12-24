@@ -1,0 +1,74 @@
+{
+  "id": "person/Q55433439",
+  "qid": "Q55433439",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Petra Butler",
+  "titleZh": null,
+  "description": "New Zealand law academic",
+  "descriptionZh": null,
+  "extract": "Petra Butler is a New Zealand law academic who serves as Dean of Law at the University of Canterbury. She was formerly a full professor at the Victoria University of Wellington. She is a scholar in international commercial law and human rights law.",
+  "categories": [
+    "1966 births",
+    "21st-century New Zealand lawyers",
+    "Academic staff of Victoria University of Wellington",
+    "All Wikipedia articles written in New Zealand English",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Living people",
+    "New Zealand women academics",
+    "People from Braunschweig",
+    "Short description matches Wikidata",
+    "University of Göttingen alumni",
+    "Use New Zealand English from July 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1966-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Brunswick"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "jurist"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 8,
+  "articleChars": 9299,
+  "articleTitle": "Petra Butler",
+  "wikipedia": "https://en.wikipedia.org/wiki/Petra_Butler",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Petra_Photo.jpg/330px-Petra_Photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-petra-butler-q55433439",
+  "collectedAt": "2026-12-24T08:07:08.712Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-petra-butler-q55433439.html",
+  "cite": "Rare Atlas. \"Petra Butler.\" Entry Q55433439, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/person-petra-butler-q55433439.html. Sources: Wikidata Q55433439; Wikipedia, \"Petra Butler\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55433439",
+      "url": "https://www.wikidata.org/wiki/Q55433439",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Petra Butler",
+      "url": "https://en.wikipedia.org/wiki/Petra_Butler",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

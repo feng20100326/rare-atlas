@@ -1,0 +1,54 @@
+{
+  "id": "spacecraft/Q4409030",
+  "qid": "Q4409030",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Satcom",
+  "titleZh": "Satcom衛星",
+  "description": "family of communications satellites",
+  "descriptionZh": null,
+  "extract": "Satcom, a portmanteau of satellite communications, was a brand of artificial geo-stationary communications satellites originally developed and operated by RCA American Communications that facilitated wide-area telecommunications by receiving radio signals from Earth, amplifying them, and relaying them back down to terrestrial receivers.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Communications satellites",
+    "RCA brands",
+    "Short description matches Wikidata",
+    "Use American English from June 2019",
+    "Use dmy dates from April 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 146,
+  "articleChars": 7810,
+  "articleTitle": "Satcom (satellite)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Satcom_(satellite)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/STS-61-C_SATCOM_Ku-1_deployment.jpg/330px-STS-61-C_SATCOM_Ku-1_deployment.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-satcom-q4409030",
+  "collectedAt": "2026-12-24T08:08:48.835Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-satcom-q4409030.html",
+  "cite": "Rare Atlas. \"Satcom.\" Entry Q4409030, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/spacecraft-satcom-q4409030.html. Sources: Wikidata Q4409030; Wikipedia, \"Satcom (satellite)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4409030",
+      "url": "https://www.wikidata.org/wiki/Q4409030",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Satcom (satellite)",
+      "url": "https://en.wikipedia.org/wiki/Satcom_(satellite)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

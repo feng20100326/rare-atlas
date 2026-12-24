@@ -1,0 +1,57 @@
+{
+  "id": "book/Q112665803",
+  "qid": "Q112665803",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Interpretatio Alcorani",
+  "titleZh": null,
+  "description": "translation and commentary of the Quran",
+  "descriptionZh": null,
+  "extract": "Interpretatio Alcorani litteralis is a Latin translation and commentary of the Quran completed by Dominicus Germanus de Silesia in 1669. The original manuscript contains 528 folios and is kept at El Escorial.",
+  "categories": [
+    "All orphaned articles",
+    "Arabic-language manuscripts",
+    "Articles with short description",
+    "Books with missing cover",
+    "Latin-language manuscripts",
+    "Orphaned articles from June 2022",
+    "Quran translations",
+    "Quranic exegesis",
+    "Short description matches Wikidata",
+    "Translations into Latin"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Latin"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 0,
+  "articleChars": 3982,
+  "articleTitle": "Interpretatio Alcorani",
+  "wikipedia": "https://en.wikipedia.org/wiki/Interpretatio_Alcorani",
+  "thumbnail": null,
+  "slug": "book-interpretatio-alcorani-q112665803",
+  "collectedAt": "2026-12-24T08:06:59.678Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-interpretatio-alcorani-q112665803.html",
+  "cite": "Rare Atlas. \"Interpretatio Alcorani.\" Entry Q112665803, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/book-interpretatio-alcorani-q112665803.html. Sources: Wikidata Q112665803; Wikipedia, \"Interpretatio Alcorani\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q112665803",
+      "url": "https://www.wikidata.org/wiki/Q112665803",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Interpretatio Alcorani",
+      "url": "https://en.wikipedia.org/wiki/Interpretatio_Alcorani",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

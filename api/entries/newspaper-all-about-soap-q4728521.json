@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q4728521",
+  "qid": "Q4728521",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "All About Soap",
+  "titleZh": null,
+  "description": "British magazine",
+  "descriptionZh": null,
+  "extract": "All About Soap was a fortnightly UK magazine founded in October 1999. It was released on Tuesdays. Storylines of the shows it covered were from soap operas shown in the United Kingdom and from Australia, including EastEnders, Coronation Street, Emmerdale, Doctors, Hollyoaks, Neighbours and Home and Away.",
+  "categories": [
+    "1999 establishments in the United Kingdom",
+    "2016 disestablishments in the United Kingdom",
+    "All articles needing additional references",
+    "All articles with dead external links",
+    "All stub articles",
+    "Articles needing additional references from June 2019",
+    "Articles with dead external links from November 2026",
+    "Articles with short description",
+    "Biweekly magazines published in the United Kingdom",
+    "Cultural magazines published in the United Kingdom stubs",
+    "Defunct magazines published in the United Kingdom",
+    "Entertainment magazines published in Europe stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1999-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 381,
+  "articleChars": 3286,
+  "articleTitle": "All About Soap",
+  "wikipedia": "https://en.wikipedia.org/wiki/All_About_Soap",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/67/AllAboutSoap.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-all-about-soap-q4728521",
+  "collectedAt": "2026-12-24T08:07:43.878Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-all-about-soap-q4728521.html",
+  "cite": "Rare Atlas. \"All About Soap.\" Entry Q4728521, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/newspaper-all-about-soap-q4728521.html. Sources: Wikidata Q4728521; Wikipedia, \"All About Soap\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4728521",
+      "url": "https://www.wikidata.org/wiki/Q4728521",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "All About Soap",
+      "url": "https://en.wikipedia.org/wiki/All_About_Soap",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

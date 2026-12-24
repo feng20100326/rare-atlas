@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q3275815",
+  "qid": "Q3275815",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Palmerston Rocks National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Palmerston Rocks is a national park in Queensland, Australia, 1,321 km northwest of Brisbane.",
+  "categories": [
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Far North Queensland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Queensland protected area stubs",
+    "Short description matches Wikidata",
+    "Use Australian English from September 2014",
+    "Use dmy dates from September 2014"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1967-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-17.5700°, 145.8981°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "0.0951708507537842"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 307,
+  "articleChars": 1682,
+  "articleTitle": "Palmerston Rocks National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Palmerston_Rocks_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-palmerston-rocks-national-park-q3275815",
+  "collectedAt": "2026-12-24T08:08:23.164Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-palmerston-rocks-national-park-q3275815.html",
+  "cite": "Rare Atlas. \"Palmerston Rocks National Park.\" Entry Q3275815, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/protected-area-palmerston-rocks-national-park-q3275815.html. Sources: Wikidata Q3275815; Wikipedia, \"Palmerston Rocks National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3275815",
+      "url": "https://www.wikidata.org/wiki/Q3275815",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Palmerston Rocks National Park",
+      "url": "https://en.wikipedia.org/wiki/Palmerston_Rocks_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

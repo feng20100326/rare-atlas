@@ -1,0 +1,62 @@
+{
+  "id": "person/Q55628347",
+  "qid": "Q55628347",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Paddy Bourke",
+  "titleZh": null,
+  "description": "Irish politician",
+  "descriptionZh": "愛爾蘭政治人物",
+  "extract": "Patrick Bourke is an Irish Independent politician.",
+  "categories": [
+    "All Wikipedia articles written in Hiberno-English",
+    "Articles with short description",
+    "Independent local councillors in the Republic of Ireland",
+    "Labour Party (Ireland) local councillors",
+    "Living people",
+    "Lord mayors of Dublin",
+    "Short description matches Wikidata",
+    "Use Hiberno-English from June 2024",
+    "Use dmy dates from June 2024",
+    "Year of birth missing (living people)"
+  ],
+  "facts": [
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Dublin"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 13,
+  "articleChars": 3783,
+  "articleTitle": "Paddy Bourke (politician)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paddy_Bourke_(politician)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Paddy_Bourke%2C_2008_%28cropped%29.jpg/330px-Paddy_Bourke%2C_2008_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-paddy-bourke-q55628347",
+  "collectedAt": "2026-12-24T08:02:22.280Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-paddy-bourke-q55628347.html",
+  "cite": "Rare Atlas. \"Paddy Bourke.\" Entry Q55628347, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/person-paddy-bourke-q55628347.html. Sources: Wikidata Q55628347; Wikipedia, \"Paddy Bourke (politician)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55628347",
+      "url": "https://www.wikidata.org/wiki/Q55628347",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Paddy Bourke (politician)",
+      "url": "https://en.wikipedia.org/wiki/Paddy_Bourke_(politician)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

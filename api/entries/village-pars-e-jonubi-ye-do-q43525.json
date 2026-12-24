@@ -1,0 +1,64 @@
+{
+  "id": "village/Q43525",
+  "qid": "Q43525",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Pars-e Jonubi-ye Do",
+  "titleZh": null,
+  "description": "human settlement",
+  "descriptionZh": null,
+  "extract": "Pars-e Jonubi-ye Do is a village in Central District, Asaluyeh County, Bushehr Province, Iran. At the 2006 census, its population was 14,006, in 952 families.",
+  "categories": [
+    "All articles needing coordinates",
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Bushehr province articles missing geocoordinate data",
+    "Bushehr province geography stubs",
+    "Pages using infobox mapframe with missing coordinates",
+    "Pages using infobox settlement with no coordinates",
+    "Pages using infobox settlement with no map",
+    "Populated places in Asaluyeh County",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Asaluyeh Rural District"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 37,
+  "articleChars": 1789,
+  "articleTitle": "Pars-e Jonubi-ye Do",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pars-e_Jonubi-ye_Do",
+  "thumbnail": null,
+  "slug": "village-pars-e-jonubi-ye-do-q43525",
+  "collectedAt": "2026-12-24T08:08:57.799Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-pars-e-jonubi-ye-do-q43525.html",
+  "cite": "Rare Atlas. \"Pars-e Jonubi-ye Do.\" Entry Q43525, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/village-pars-e-jonubi-ye-do-q43525.html. Sources: Wikidata Q43525; Wikipedia, \"Pars-e Jonubi-ye Do\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43525",
+      "url": "https://www.wikidata.org/wiki/Q43525",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pars-e Jonubi-ye Do",
+      "url": "https://en.wikipedia.org/wiki/Pars-e_Jonubi-ye_Do",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

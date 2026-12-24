@@ -1,0 +1,56 @@
+{
+  "id": "spacecraft/Q9257135",
+  "qid": "Q9257135",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Explorer 28",
+  "titleZh": null,
+  "description": "NASA satellite of the Explorer program",
+  "descriptionZh": null,
+  "extract": "Explorer 28, also called IMP-C, IMP-3 and Interplanetary Monitoring Platform-3, was a NASA satellite launched on 29 May 1965 to study space physics, and was the third spacecraft launched in the Interplanetary Monitoring Platform program. It was powered by chemical batteries and solar panels. There were 7 experiments on board, all devoted to particle studies. Performance was normal until late April 1967, when intermittent problems began. It stayed in contact until 12 May 1967, when contact was lost. The orbit decayed until it re-entered the atmosphere on 4 July 1968. The spacecraft design was similar to its predecessors Explorer 18 (IMP-A), launched in November 1963, and Explorer 21 (IMP-B), launched in October 1964, though this satellite was a few kilograms lighter. The successor Explorer 33 (IMP-D) began the use of a new design.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Explorers Program",
+    "Interplanetary Monitoring Platform",
+    "Short description matches Wikidata",
+    "Source attribution",
+    "Spacecraft launched in 1965",
+    "Use American English from November 2021",
+    "Use dmy dates from November 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 216,
+  "articleChars": 12964,
+  "articleTitle": "Explorer 28",
+  "wikipedia": "https://en.wikipedia.org/wiki/Explorer_28",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Explorer_28.jpg/330px-Explorer_28.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-explorer-28-q9257135",
+  "collectedAt": "2026-12-24T08:08:51.735Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-28-q9257135.html",
+  "cite": "Rare Atlas. \"Explorer 28.\" Entry Q9257135, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-28-q9257135.html. Sources: Wikidata Q9257135; Wikipedia, \"Explorer 28\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q9257135",
+      "url": "https://www.wikidata.org/wiki/Q9257135",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Explorer 28",
+      "url": "https://en.wikipedia.org/wiki/Explorer_28",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

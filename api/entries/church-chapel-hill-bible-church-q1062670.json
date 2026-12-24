@@ -1,0 +1,74 @@
+{
+  "id": "church/Q1062670",
+  "qid": "Q1062670",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Chapel Hill Bible Church",
+  "titleZh": null,
+  "description": "church near Marlboro, New York, United States",
+  "descriptionZh": null,
+  "extract": "Chapel Hill Bible Church, formerly Amity Baptist Church, is a Baptist house of worship located off Bingham Road near Marlboro, New York, United States. It is a small wooden building in the Picturesque mode of the Gothic Revival architectural style dating to the mid-19th century. In 2005 it was listed on the National Register of Historic Places. It is the southernmost property on the Register in Ulster County.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Baptist churches in New York (state)",
+    "Christian organizations established in 1973",
+    "Churches completed in 1860",
+    "Churches in Ulster County, New York",
+    "Churches on the National Register of Historic Places in New York (state)",
+    "Gothic Revival church buildings in New York (state)",
+    "Infobox religious building with unknown affiliation",
+    "National Register of Historic Places in Ulster County, New York",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ulster County"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic Revival"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1973-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 23,
+  "articleChars": 16443,
+  "articleTitle": "Chapel Hill Bible Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chapel_Hill_Bible_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Chapel_Hill_Bible_Church%2C_Marlboro%2C_NY.jpg/330px-Chapel_Hill_Bible_Church%2C_Marlboro%2C_NY.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-chapel-hill-bible-church-q1062670",
+  "collectedAt": "2026-12-24T08:07:54.075Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-chapel-hill-bible-church-q1062670.html",
+  "cite": "Rare Atlas. \"Chapel Hill Bible Church.\" Entry Q1062670, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/church-chapel-hill-bible-church-q1062670.html. Sources: Wikidata Q1062670; Wikipedia, \"Chapel Hill Bible Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1062670",
+      "url": "https://www.wikidata.org/wiki/Q1062670",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Chapel Hill Bible Church",
+      "url": "https://en.wikipedia.org/wiki/Chapel_Hill_Bible_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

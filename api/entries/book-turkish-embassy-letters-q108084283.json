@@ -1,0 +1,53 @@
+{
+  "id": "book/Q108084283",
+  "qid": "Q108084283",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Turkish Embassy Letters",
+  "titleZh": null,
+  "description": "letter collection by Lady Mary Wortley Montagu",
+  "descriptionZh": null,
+  "extract": "The Turkish Embassy Letters, or Letters from the Levant During the Embassy to Constantinople are a letter collection of Lady Mary Wortley Montagu's reflections on her travels through Europe and the Ottoman Empire between 1716 and 1718. She collected and revised them throughout her life, circulating the manuscripts among friends, and they were first published in 1763 after her death.",
+  "categories": [
+    "1716 documents",
+    "1717 documents",
+    "1718 documents",
+    "1763 non-fiction books",
+    "18th century in Istanbul",
+    "Articles with short description",
+    "Books about the Ottoman Empire",
+    "Books published posthumously",
+    "CS1 maint: location missing publisher",
+    "Collections of letters",
+    "Constantinople",
+    "History of Edirne"
+  ],
+  "facts": [],
+  "sitelinks": 3,
+  "inboundLinks": 12,
+  "articleChars": 6482,
+  "articleTitle": "Turkish Embassy Letters",
+  "wikipedia": "https://en.wikipedia.org/wiki/Turkish_Embassy_Letters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Montagu_Turkish_Embassy_Letters_1763.png/330px-Montagu_Turkish_Embassy_Letters_1763.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-turkish-embassy-letters-q108084283",
+  "collectedAt": "2026-12-24T08:07:17.440Z",
+  "day": "2026-12-24",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-turkish-embassy-letters-q108084283.html",
+  "cite": "Rare Atlas. \"Turkish Embassy Letters.\" Entry Q108084283, published 2026-12-24. https://feng20100326.github.io/rare-atlas/entries/book-turkish-embassy-letters-q108084283.html. Sources: Wikidata Q108084283; Wikipedia, \"Turkish Embassy Letters\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q108084283",
+      "url": "https://www.wikidata.org/wiki/Q108084283",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Turkish Embassy Letters",
+      "url": "https://en.wikipedia.org/wiki/Turkish_Embassy_Letters",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
