@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q43160",
+  "qid": "Q43160",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Mittaggüpfi",
+  "titleZh": "米塔居普菲山",
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "The Mittaggüpfi is a mountain of the Emmental Alps, located west of the mountain of Pilatus on the border between the Swiss cantons of Lucerne and Obwalden.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Emmental Alps",
+    "Lucerne–Obwalden border",
+    "Mountains of Obwalden",
+    "Mountains of Switzerland",
+    "Mountains of the Alps",
+    "Mountains of the canton of Lucerne",
+    "Obwalden geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Lucerne"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1916.6"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.9717°, 8.1875°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Luzern Prealps"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 8,
+  "articleChars": 1550,
+  "articleTitle": "Mittaggüpfi",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mittagg%C3%BCpfi",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Mittagguepfi.JPG/330px-Mittagguepfi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-mittaggupfi-q43160",
+  "collectedAt": "2026-12-25T08:05:58.676Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-mittaggupfi-q43160.html",
+  "cite": "Rare Atlas. \"Mittaggüpfi.\" Entry Q43160, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/mountain-mittaggupfi-q43160.html. Sources: Wikidata Q43160; Wikipedia, \"Mittaggüpfi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43160",
+      "url": "https://www.wikidata.org/wiki/Q43160",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mittaggüpfi",
+      "url": "https://en.wikipedia.org/wiki/Mittagg%C3%BCpfi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

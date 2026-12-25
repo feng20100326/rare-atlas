@@ -1,0 +1,71 @@
+{
+  "id": "organisation/Q44334",
+  "qid": "Q44334",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Aid and Rescue Committee",
+  "titleZh": null,
+  "description": "small committee of Zionists based in Budapest in 1944–45",
+  "descriptionZh": null,
+  "extract": "The Aid and Rescue Committee, or Va'adat Ha-Ezrah ve-ha-Hatzalah be-Budapesht was a small committee of Zionists in Budapest, Hungary, in 1944–1945, who helped Hungarian Jews escape the Holocaust during the German occupation of that country. The Committee was also known as the Rescue and Relief Committee, and the Budapest Rescue Committee.",
+  "categories": [
+    "Articles containing Hebrew-language text",
+    "Articles with short description",
+    "Blood for goods",
+    "Jewish emigration from Nazi Germany",
+    "Jewish resistance during the Holocaust",
+    "Organizations which rescued Jews during the Holocaust",
+    "Short description matches Wikidata",
+    "The Holocaust in Hungary",
+    "Zionism in Hungary"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Kingdom of Hungary"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1944-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Budapest"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Joel Brand"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 372,
+  "articleChars": 2886,
+  "articleTitle": "Aid and Rescue Committee",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aid_and_Rescue_Committee",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6f/Auschwitz_entrance.JPG/330px-Auschwitz_entrance.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-aid-and-rescue-committee-q44334",
+  "collectedAt": "2026-12-25T08:04:42.764Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-aid-and-rescue-committee-q44334.html",
+  "cite": "Rare Atlas. \"Aid and Rescue Committee.\" Entry Q44334, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/organisation-aid-and-rescue-committee-q44334.html. Sources: Wikidata Q44334; Wikipedia, \"Aid and Rescue Committee\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q44334",
+      "url": "https://www.wikidata.org/wiki/Q44334",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aid and Rescue Committee",
+      "url": "https://en.wikipedia.org/wiki/Aid_and_Rescue_Committee",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

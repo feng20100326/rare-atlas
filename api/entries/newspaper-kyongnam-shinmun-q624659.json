@@ -1,0 +1,65 @@
+{
+  "id": "newspaper/Q624659",
+  "qid": "Q624659",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Kyongnam Shinmun",
+  "titleZh": "慶南新聞",
+  "description": "South Korean daily regional newspaper",
+  "descriptionZh": null,
+  "extract": "The Kyongnam Shinmun (Korean: 경남신문) is one of two daily newspapers covering the South Korean province of Gyeongsangnam-do. Its headquarters are in Changwon. Like most of the country's newspapers, it publishes entirely in Korean and does not publish on Sunday. Its competitor is the Gyeongnam Ilbo.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Korean-language text",
+    "Articles with short description",
+    "Daily newspapers published in South Korea",
+    "Mass media in Changwon",
+    "Short description matches Wikidata",
+    "South Gyeongsang Province",
+    "South Korean company stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "South Korea"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1946-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Korean"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 49,
+  "articleChars": 1197,
+  "articleTitle": "Kyongnam Shinmun",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kyongnam_Shinmun",
+  "thumbnail": null,
+  "slug": "newspaper-kyongnam-shinmun-q624659",
+  "collectedAt": "2026-12-25T08:05:04.580Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-kyongnam-shinmun-q624659.html",
+  "cite": "Rare Atlas. \"Kyongnam Shinmun.\" Entry Q624659, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/newspaper-kyongnam-shinmun-q624659.html. Sources: Wikidata Q624659; Wikipedia, \"Kyongnam Shinmun\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q624659",
+      "url": "https://www.wikidata.org/wiki/Q624659",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kyongnam Shinmun",
+      "url": "https://en.wikipedia.org/wiki/Kyongnam_Shinmun",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

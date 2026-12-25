@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q5630364",
+  "qid": "Q5630364",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMAS HDML 1324",
+  "titleZh": null,
+  "description": "Australian naval vessel",
+  "descriptionZh": null,
+  "extract": "HMAS HDML 1324, also known as Nepean, was a 58-ton Harbour Defence Motor Launch of the Royal Australian Navy (RAN). Built by A.McFarlane and Sons, Birkenhead, South Australia and commissioned into the RAN on 12 June 1944. She was at the Timor surrender of the Japanese occupying forces in 1945. She was later reclassified as a Seaward Defence Boat. Parts from HDML 1324 were used to refit SDB 1325.",
+  "categories": [
+    "1944 ships",
+    "All Wikipedia articles written in Australian English",
+    "All articles needing additional references",
+    "Articles needing additional references from August 2020",
+    "Articles with short description",
+    "Naval ships commissioned in 1944",
+    "Naval ships decommissioned in 1982",
+    "Patrol boats of the Royal Australian Navy",
+    "Ship infoboxes without an image",
+    "Ships built in South Australia",
+    "Short description matches Wikidata",
+    "Use Australian English from April 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 1765,
+  "articleTitle": "HMAS HDML 1324",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMAS_HDML_1324",
+  "thumbnail": null,
+  "slug": "ship-hmas-hdml-1324-q5630364",
+  "collectedAt": "2026-12-25T08:03:20.128Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hmas-hdml-1324-q5630364.html",
+  "cite": "Rare Atlas. \"HMAS HDML 1324.\" Entry Q5630364, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/ship-hmas-hdml-1324-q5630364.html. Sources: Wikidata Q5630364; Wikipedia, \"HMAS HDML 1324\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5630364",
+      "url": "https://www.wikidata.org/wiki/Q5630364",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HMAS HDML 1324",
+      "url": "https://en.wikipedia.org/wiki/HMAS_HDML_1324",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

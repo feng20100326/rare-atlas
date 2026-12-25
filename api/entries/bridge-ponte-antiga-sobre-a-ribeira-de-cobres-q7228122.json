@@ -1,0 +1,71 @@
+{
+  "id": "bridge/Q7228122",
+  "qid": "Q7228122",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte antiga sobre a ribeira de Cobres",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "The Ponte da Ribeira de Cobres is a bridge in the civil parish, in the municipality of Almodôvar in the Portuguese district of Beja.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bridges in Beja District",
+    "CS1 Portuguese-language sources (pt)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Portuguese bridge (structure) stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Almodôvar e Graça dos Padrões"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1200-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "37.5117°, -8.0550°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 3970,
+  "articleTitle": "Ponte da Ribeira de Cobres",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_da_Ribeira_de_Cobres",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Almod%C3%B4var_%282407861332%29.jpg/330px-Almod%C3%B4var_%282407861332%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-antiga-sobre-a-ribeira-de-cobres-q7228122",
+  "collectedAt": "2026-12-25T08:05:30.061Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-antiga-sobre-a-ribeira-de-cobres-q7228122.html",
+  "cite": "Rare Atlas. \"Ponte antiga sobre a ribeira de Cobres.\" Entry Q7228122, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-antiga-sobre-a-ribeira-de-cobres-q7228122.html. Sources: Wikidata Q7228122; Wikipedia, \"Ponte da Ribeira de Cobres\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228122",
+      "url": "https://www.wikidata.org/wiki/Q7228122",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte da Ribeira de Cobres",
+      "url": "https://en.wikipedia.org/wiki/Ponte_da_Ribeira_de_Cobres",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

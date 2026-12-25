@@ -1,0 +1,57 @@
+{
+  "id": "ship/Q5630363",
+  "qid": "Q5630363",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HMAS HDML 1321",
+  "titleZh": null,
+  "description": "Australian harbour defence motor launch",
+  "descriptionZh": null,
+  "extract": "HMAS HDML 1321, also known as Rushcutter, was a 58-ton Harbour Defence Motor Launch (HMDL) of the Royal Australian Navy (RAN). Built by Purdon & Featherstone, Battery Point, Hobart, Tasmania and commissioned into the RAN on 11 November 1943, being the first Australian-built HDML to be commissioned and the last HDML in RAN service. She was assigned to Z Special Unit and delivered commandos for the 1945 ill-fated raid on Muschu Island. She was later reclassified as a Seaward Defence Boat and put into reserve after the war. She was recommissioned as HMAS Rushcutter in 1953 and used as an unarmed training vessel for the Royal Australian Naval Reserve and Australian Navy Cadets until 1970. Paid off in August 1971, she was converted to pleasure craft MV Rushcutter and is now based in Darwin.",
+  "categories": [
+    "1943 ships",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Naval ships commissioned in 1943",
+    "Naval ships decommissioned in 1971",
+    "Patrol boats of the Royal Australian Navy",
+    "Ships built in Tasmania",
+    "Short description matches Wikidata",
+    "Use Australian English from April 2018",
+    "Use dmy dates from April 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 13,
+  "articleChars": 4181,
+  "articleTitle": "HMAS HDML 1321",
+  "wikipedia": "https://en.wikipedia.org/wiki/HMAS_HDML_1321",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/AWM_P03953_004.jpg/330px-AWM_P03953_004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-hmas-hdml-1321-q5630363",
+  "collectedAt": "2026-12-25T08:02:26.972Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hmas-hdml-1321-q5630363.html",
+  "cite": "Rare Atlas. \"HMAS HDML 1321.\" Entry Q5630363, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/ship-hmas-hdml-1321-q5630363.html. Sources: Wikidata Q5630363; Wikipedia, \"HMAS HDML 1321\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5630363",
+      "url": "https://www.wikidata.org/wiki/Q5630363",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HMAS HDML 1321",
+      "url": "https://en.wikipedia.org/wiki/HMAS_HDML_1321",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

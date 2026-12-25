@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q388946",
+  "qid": "Q388946",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "The New Orleans Bee",
+  "titleZh": null,
+  "description": "newspaper in New Orleans that published in French, English, Spanish",
+  "descriptionZh": null,
+  "extract": "The New Orleans Bee was an American broadsheet newspaper in New Orleans, Louisiana, founded on September 1, 1827, by François Delaup and originally located at 94 St. Peter Street, between Royal and Bourbon. The newspaper ceased publication on December 27, 1923.",
+  "categories": [
+    "1827 establishments in Louisiana",
+    "1925 disestablishments in Louisiana",
+    "All Wikipedia articles written in American English",
+    "Articles containing French-language text",
+    "Articles with short description",
+    "Bilingual newspapers",
+    "Commons category link is on Wikidata",
+    "Defunct French-language newspapers published in the United States",
+    "Defunct newspapers published in Louisiana",
+    "French-language newspapers published in Louisiana",
+    "Newspapers disestablished in 1925",
+    "Newspapers established in 1827"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1827-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 26,
+  "articleChars": 5516,
+  "articleTitle": "The New Orleans Bee",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_New_Orleans_Bee",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/New_Orleans_Bee_1917_04_07_frontpage.png/330px-New_Orleans_Bee_1917_04_07_frontpage.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-the-new-orleans-bee-q388946",
+  "collectedAt": "2026-12-25T08:04:45.005Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-the-new-orleans-bee-q388946.html",
+  "cite": "Rare Atlas. \"The New Orleans Bee.\" Entry Q388946, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/newspaper-the-new-orleans-bee-q388946.html. Sources: Wikidata Q388946; Wikipedia, \"The New Orleans Bee\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q388946",
+      "url": "https://www.wikidata.org/wiki/Q388946",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The New Orleans Bee",
+      "url": "https://en.wikipedia.org/wiki/The_New_Orleans_Bee",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

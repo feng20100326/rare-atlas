@@ -1,0 +1,69 @@
+{
+  "id": "village/Q203953",
+  "qid": "Q203953",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Douglastown",
+  "titleZh": null,
+  "description": "village in Angus, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "Douglastown is a hamlet in Kinnettles in Angus, Scotland, three miles south-west of Forfar. It takes its name from the landowner who in about 1789 provided land for James Ivory & Co. to build a flax mill to spin yarn for heavy linen cloth called osnaburgs (named from the German town of Osnabrück, where it was originally made. The hamlet of Douglastown was built to house the workers. The mill closed in 1834. It used flax-spinning technology invented by John Kendrew and Thomas Porthouse of Darlington, patented in 1787.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages with Scots IPA",
+    "Short description is different from Wikidata",
+    "Use British English from July 2025",
+    "Use dmy dates from October 2019",
+    "Villages in Angus, Scotland"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Angus"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "56.6139°, -2.9515°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 122,
+  "articleChars": 1845,
+  "articleTitle": "Douglastown",
+  "wikipedia": "https://en.wikipedia.org/wiki/Douglastown",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Douglastown_near_Forfar.jpg/330px-Douglastown_near_Forfar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-douglastown-q203953",
+  "collectedAt": "2026-12-25T08:07:02.393Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-douglastown-q203953.html",
+  "cite": "Rare Atlas. \"Douglastown.\" Entry Q203953, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/village-douglastown-q203953.html. Sources: Wikidata Q203953; Wikipedia, \"Douglastown\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q203953",
+      "url": "https://www.wikidata.org/wiki/Q203953",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Douglastown",
+      "url": "https://en.wikipedia.org/wiki/Douglastown",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

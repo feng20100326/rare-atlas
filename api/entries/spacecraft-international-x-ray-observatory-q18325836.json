@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q18325836",
+  "qid": "Q18325836",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "International X-ray Observatory",
+  "titleZh": "国际X射线天文台",
+  "description": "cancelled American-ESA-Japanese space telescope project",
+  "descriptionZh": null,
+  "extract": "The International X-ray Observatory (IXO) was a cancelled X-ray telescope that was to be launched in 2021 as a joint effort by NASA, the European Space Agency (ESA), and the Japan Aerospace Exploration Agency (JAXA). In May 2008, ESA and NASA established a coordination group involving all three agencies, with the intent of exploring a joint mission merging the ongoing XEUS and Constellation-X Observatory (Con-X) projects. This proposed the start of a joint study for IXO. NASA was forced to cancel the observatory due to budget constraints in fiscal year 2012. ESA, however, decided to reboot the mission on its own developing Advanced Telescope for High Energy Astrophysics as a part of Cosmic Vision program.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "CS1 maint: deprecated archival service",
+    "Cancelled NASA satellites",
+    "Cancelled space telescopes",
+    "Commons category link is on Wikidata",
+    "Short description is different from Wikidata",
+    "Source attribution",
+    "Use American English from March 2021",
+    "Use dmy dates from September 2021",
+    "Webarchive template wayback links",
+    "X-ray telescopes"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 227,
+  "articleChars": 24423,
+  "articleTitle": "International X-ray Observatory",
+  "wikipedia": "https://en.wikipedia.org/wiki/International_X-ray_Observatory",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/IXOFlyby1Large.jpg/330px-IXOFlyby1Large.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-international-x-ray-observatory-q18325836",
+  "collectedAt": "2026-12-25T08:07:11.337Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-international-x-ray-observatory-q18325836.html",
+  "cite": "Rare Atlas. \"International X-ray Observatory.\" Entry Q18325836, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/spacecraft-international-x-ray-observatory-q18325836.html. Sources: Wikidata Q18325836; Wikipedia, \"International X-ray Observatory\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q18325836",
+      "url": "https://www.wikidata.org/wiki/Q18325836",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "International X-ray Observatory",
+      "url": "https://en.wikipedia.org/wiki/International_X-ray_Observatory",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

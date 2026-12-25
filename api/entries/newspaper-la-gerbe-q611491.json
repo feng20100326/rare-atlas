@@ -1,0 +1,61 @@
+{
+  "id": "newspaper/Q611491",
+  "qid": "Q611491",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "La Gerbe",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "La Gerbe was a weekly newspaper of the French collaboration with Nazi Germany during World War II that appeared in Paris from July 1940 till August 1944. Its political-literary line was modeled after Candide and Gringoire, two right-wing newspapers founded in the interwar period.",
+  "categories": [
+    "1940 establishments in France",
+    "All articles with unsourced statements",
+    "Articles with unsourced statements from September 2015",
+    "Defunct weekly newspapers",
+    "Newspapers established in 1940",
+    "Newspapers of the Vichy regime",
+    "Newspapers published in Paris",
+    "Pages with French IPA",
+    "Use dmy dates from January 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1940-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 11,
+  "articleChars": 5829,
+  "articleTitle": "La Gerbe",
+  "wikipedia": "https://en.wikipedia.org/wiki/La_Gerbe",
+  "thumbnail": null,
+  "slug": "newspaper-la-gerbe-q611491",
+  "collectedAt": "2026-12-25T08:04:35.507Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-la-gerbe-q611491.html",
+  "cite": "Rare Atlas. \"La Gerbe.\" Entry Q611491, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/newspaper-la-gerbe-q611491.html. Sources: Wikidata Q611491; Wikipedia, \"La Gerbe\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q611491",
+      "url": "https://www.wikidata.org/wiki/Q611491",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "La Gerbe",
+      "url": "https://en.wikipedia.org/wiki/La_Gerbe",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

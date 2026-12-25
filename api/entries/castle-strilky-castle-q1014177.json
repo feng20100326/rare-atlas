@@ -1,0 +1,59 @@
+{
+  "id": "castle/Q1014177",
+  "qid": "Q1014177",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Střílky Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Střílky is a municipality and village in Kroměříž District in the Zlín Region of the Czech Republic. It has about 600 inhabitants.",
+  "categories": [
+    "Redirects connected to a Wikidata item",
+    "Redirects to sections"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Czech Republic"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Střílky"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1300-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 1,
+  "articleChars": 80,
+  "articleTitle": "Střílky Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/St%C5%99%C3%ADlky_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/St%C5%99%C3%ADlky%2C_centrum_%282026%29.jpg/330px-St%C5%99%C3%ADlky%2C_centrum_%282026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-strilky-castle-q1014177",
+  "collectedAt": "2026-12-25T08:06:13.916Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-strilky-castle-q1014177.html",
+  "cite": "Rare Atlas. \"Střílky Castle.\" Entry Q1014177, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/castle-strilky-castle-q1014177.html. Sources: Wikidata Q1014177; Wikipedia, \"Střílky Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014177",
+      "url": "https://www.wikidata.org/wiki/Q1014177",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Střílky Castle",
+      "url": "https://en.wikipedia.org/wiki/St%C5%99%C3%ADlky_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

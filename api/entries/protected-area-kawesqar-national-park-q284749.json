@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q284749",
+  "qid": "Q284749",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Kawésqar National Park",
+  "titleZh": null,
+  "description": "national park in Chile",
+  "descriptionZh": null,
+  "extract": "Kawésqar National Park, formerly Alacalufes National Reserve, is the second largest national park in Chile and one of the largest in the world with an area of 7,023,542 acres. It is located between Canal Concepción and the open Pacific Ocean, on both sides of Strait of Magellan in Chile. Its area covers parts of two of the four provinces of Magallanes and Chilean Antártica Region: Magallanes Province and Última Esperanza Province.",
+  "categories": [
+    "1969 establishments in Chile",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles containing Spanish-language text",
+    "Articles with short description",
+    "Articles with unsourced statements from December 2025",
+    "CS1 Spanish-language sources (es)",
+    "Coordinates on Wikidata",
+    "IUCN Category IV",
+    "Magallanes y la Antártica Chilena Region geography stubs",
+    "Magellanic subpolar forests",
+    "National parks of Chile"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Chile"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Última Esperanza Province"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1969-07-22"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-51.8500°, -74.3200°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "2842329.1"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 57,
+  "articleChars": 4408,
+  "articleTitle": "Kawésqar National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kaw%C3%A9sqar_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Alacalufes_NR_Magallanes_Chile_Dec_2018_Ale_Gallo.jpg/330px-Alacalufes_NR_Magallanes_Chile_Dec_2018_Ale_Gallo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-kawesqar-national-park-q284749",
+  "collectedAt": "2026-12-25T08:07:18.542Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-kawesqar-national-park-q284749.html",
+  "cite": "Rare Atlas. \"Kawésqar National Park.\" Entry Q284749, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/protected-area-kawesqar-national-park-q284749.html. Sources: Wikidata Q284749; Wikipedia, \"Kawésqar National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q284749",
+      "url": "https://www.wikidata.org/wiki/Q284749",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kawésqar National Park",
+      "url": "https://en.wikipedia.org/wiki/Kaw%C3%A9sqar_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

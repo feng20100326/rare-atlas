@@ -1,0 +1,60 @@
+{
+  "id": "newspaper/Q616165",
+  "qid": "Q616165",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Vas Népe",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Vas Népe is a Hungarian daily newspaper, published in Vas County. It usually has between 16 and 28 pages, and has a print run of 60,000 and a readership of around 185,000.",
+  "categories": [
+    "All articles with unsourced statements",
+    "Articles containing Hungarian-language text",
+    "Articles containing explicitly cited English-language text",
+    "Articles with short description",
+    "Articles with unsourced statements from July 2013",
+    "Daily newspapers published in Hungary",
+    "Short description is different from Wikidata",
+    "Vas County"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Hungary"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Hungarian"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 8,
+  "articleChars": 2962,
+  "articleTitle": "Vas Népe",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vas_N%C3%A9pe",
+  "thumbnail": null,
+  "slug": "newspaper-vas-nepe-q616165",
+  "collectedAt": "2026-12-25T08:04:29.447Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-vas-nepe-q616165.html",
+  "cite": "Rare Atlas. \"Vas Népe.\" Entry Q616165, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/newspaper-vas-nepe-q616165.html. Sources: Wikidata Q616165; Wikipedia, \"Vas Népe\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q616165",
+      "url": "https://www.wikidata.org/wiki/Q616165",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Vas Népe",
+      "url": "https://en.wikipedia.org/wiki/Vas_N%C3%A9pe",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

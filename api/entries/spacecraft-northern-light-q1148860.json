@@ -1,0 +1,54 @@
+{
+  "id": "spacecraft/Q1148860",
+  "qid": "Q1148860",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Northern Light",
+  "titleZh": "北極光",
+  "description": "cancelled Canadian Mars lander and rover mission",
+  "descriptionZh": null,
+  "extract": "Northern Light was a concept mission for a robotic mission to Mars that would consist of a lander and a rover, being studied by a consortium of Canadian universities, companies and organisations. The primary contractor for the spacecraft was Thoth Technology Inc.",
+  "categories": [
+    "Articles with short description",
+    "Cancelled Mars landers",
+    "Cancelled Mars rovers",
+    "Cancelled astrobiology space missions",
+    "Cancelled missions to Mars",
+    "Short description matches Wikidata",
+    "Space program of Canada"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 461,
+  "articleChars": 12028,
+  "articleTitle": "Northern Light (spacecraft)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Northern_Light_(spacecraft)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Northern_Light_Lander_Mars1.jpg/330px-Northern_Light_Lander_Mars1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-northern-light-q1148860",
+  "collectedAt": "2026-12-25T08:07:22.107Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-northern-light-q1148860.html",
+  "cite": "Rare Atlas. \"Northern Light.\" Entry Q1148860, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/spacecraft-northern-light-q1148860.html. Sources: Wikidata Q1148860; Wikipedia, \"Northern Light (spacecraft)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1148860",
+      "url": "https://www.wikidata.org/wiki/Q1148860",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Northern Light (spacecraft)",
+      "url": "https://en.wikipedia.org/wiki/Northern_Light_(spacecraft)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

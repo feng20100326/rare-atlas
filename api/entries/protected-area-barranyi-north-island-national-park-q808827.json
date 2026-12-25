@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q808827",
+  "qid": "Q808827",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Barranyi (North Island) National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Barranyi National Park is in the Gulf of Carpentaria in the Northern Territory of Australia, 737 km southeast of Darwin. Part of the Sir Edward Pellew island group found north of Borroloola, the park is on lands that are home to the Yanyuwa Aboriginal people.",
+  "categories": [
+    "1991 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Australian protected area stubs",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of the Northern Territory",
+    "Northern Territory geography stubs",
+    "Official website not in Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Northern Territory"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1991-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-15.5694°, 136.8690°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "53.811259765625"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 67,
+  "articleChars": 3007,
+  "articleTitle": "Barranyi (North Island) National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barranyi_(North_Island)_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-barranyi-north-island-national-park-q808827",
+  "collectedAt": "2026-12-25T08:05:24.670Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-barranyi-north-island-national-park-q808827.html",
+  "cite": "Rare Atlas. \"Barranyi (North Island) National Park.\" Entry Q808827, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/protected-area-barranyi-north-island-national-park-q808827.html. Sources: Wikidata Q808827; Wikipedia, \"Barranyi (North Island) National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q808827",
+      "url": "https://www.wikidata.org/wiki/Q808827",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barranyi (North Island) National Park",
+      "url": "https://en.wikipedia.org/wiki/Barranyi_(North_Island)_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

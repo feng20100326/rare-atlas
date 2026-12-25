@@ -1,0 +1,69 @@
+{
+  "id": "church/Q46883",
+  "qid": "Q46883",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Nanortalik Church",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "Nanortalik Church is a wooden, Danish Lutheran church in the town of Nanortalik in southern Greenland in the Arctic. The church was built and consecrated in 1916, and is currently the only church serving the Nanortalik congregation. The church is located in the old colonial quarter of the town. The church is deemed culturally significant and has enjoyed protected status since 2004.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Danish-language sources (da)",
+    "Churches in the Diocese of Greenland",
+    "Coordinates on Wikidata",
+    "Danish church stubs",
+    "Greenland stubs",
+    "Kujalleq",
+    "Lutheran church stubs",
+    "North American building and structure stubs",
+    "North American church stubs",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Greenland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kujalleq"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1916-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 7,
+  "articleChars": 2603,
+  "articleTitle": "Nanortalik Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nanortalik_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nanortalik_church.jpg/330px-Nanortalik_church.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-nanortalik-church-q46883",
+  "collectedAt": "2026-12-25T08:07:24.673Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-nanortalik-church-q46883.html",
+  "cite": "Rare Atlas. \"Nanortalik Church.\" Entry Q46883, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/church-nanortalik-church-q46883.html. Sources: Wikidata Q46883; Wikipedia, \"Nanortalik Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q46883",
+      "url": "https://www.wikidata.org/wiki/Q46883",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nanortalik Church",
+      "url": "https://en.wikipedia.org/wiki/Nanortalik_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

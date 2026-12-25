@@ -1,0 +1,58 @@
+{
+  "id": "ship/Q7394307",
+  "qid": "Q7394307",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Rusinga",
+  "titleZh": null,
+  "description": "Lake Victoria ferry in East Africa",
+  "descriptionZh": null,
+  "extract": "SS Rusinga is a cargo and passenger Lake Victoria ferry in East Africa.",
+  "categories": [
+    "1913 ships",
+    "All stub articles",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Ferry stubs",
+    "Kenya stubs",
+    "Lake Victoria",
+    "Ship infoboxes without an image",
+    "Ships built on the River Clyde",
+    "Short description matches Wikidata",
+    "Use dmy dates from May 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 388,
+  "articleChars": 4081,
+  "articleTitle": "SS Rusinga",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Rusinga",
+  "thumbnail": null,
+  "slug": "ship-ss-rusinga-q7394307",
+  "collectedAt": "2026-12-25T08:04:26.021Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-rusinga-q7394307.html",
+  "cite": "Rare Atlas. \"SS Rusinga.\" Entry Q7394307, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/ship-ss-rusinga-q7394307.html. Sources: Wikidata Q7394307; Wikipedia, \"SS Rusinga\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7394307",
+      "url": "https://www.wikidata.org/wiki/Q7394307",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Rusinga",
+      "url": "https://en.wikipedia.org/wiki/SS_Rusinga",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

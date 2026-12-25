@@ -1,0 +1,64 @@
+{
+  "id": "bridge/Q7228004",
+  "qid": "Q7228004",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Pont Marengo",
+  "titleZh": "马伦哥桥",
+  "description": "bridge in France",
+  "descriptionZh": null,
+  "extract": "The Pont Marengo crosses the Canal du Midi and links Carcassonne to the local railway station.",
+  "categories": [
+    "All articles lacking sources",
+    "All stub articles",
+    "Articles lacking sources from April 2026",
+    "Articles with short description",
+    "Bridges completed in 1800",
+    "Bridges in Occitania (administrative region)",
+    "Buildings and structures in Aude",
+    "Coordinates on Wikidata",
+    "French bridge (structure) stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata",
+    "Transport in Aude"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.2175°, 2.3519°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 1299,
+  "articleTitle": "Pont Marengo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pont_Marengo",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Carcassonne_-_Pont_Marengo_-_View_East.jpg/330px-Carcassonne_-_Pont_Marengo_-_View_East.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-pont-marengo-q7228004",
+  "collectedAt": "2026-12-25T08:03:24.009Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-pont-marengo-q7228004.html",
+  "cite": "Rare Atlas. \"Pont Marengo.\" Entry Q7228004, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/bridge-pont-marengo-q7228004.html. Sources: Wikidata Q7228004; Wikipedia, \"Pont Marengo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228004",
+      "url": "https://www.wikidata.org/wiki/Q7228004",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pont Marengo",
+      "url": "https://en.wikipedia.org/wiki/Pont_Marengo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "book/Q106995049",
+  "qid": "Q106995049",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Constantinian Excerpts",
+  "titleZh": "君士坦丁摘录",
+  "description": "53 volume Greek anthology",
+  "descriptionZh": null,
+  "extract": "The Constantinian Excerpts was a 53-volume Greek anthology of excerpts from at least 25 historians. It was commissioned by the Byzantine emperor Constantine VII (945–959), but probably not completed until after his death. Today only four volumes survive in various states of completeness. The titles of 21 other volumes are known. The volumes are typically known by their Latin titles. The title of the whole, Excerpts, is also conventional.",
+  "categories": [
+    "10th-century books",
+    "10th century in the Byzantine Empire",
+    "Articles with short description",
+    "Byzantine literature",
+    "Constantine VII",
+    "Greek-language medieval texts",
+    "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 8,
+  "inboundLinks": 20,
+  "articleChars": 8021,
+  "articleTitle": "Constantinian Excerpts",
+  "wikipedia": "https://en.wikipedia.org/wiki/Constantinian_Excerpts",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fb/Codex_Peirescianus_%28Turonensis_980%29%2C_folio_64r.jpg/330px-Codex_Peirescianus_%28Turonensis_980%29%2C_folio_64r.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-constantinian-excerpts-q106995049",
+  "collectedAt": "2026-12-25T08:07:49.365Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-constantinian-excerpts-q106995049.html",
+  "cite": "Rare Atlas. \"Constantinian Excerpts.\" Entry Q106995049, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/book-constantinian-excerpts-q106995049.html. Sources: Wikidata Q106995049; Wikipedia, \"Constantinian Excerpts\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q106995049",
+      "url": "https://www.wikidata.org/wiki/Q106995049",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Constantinian Excerpts",
+      "url": "https://en.wikipedia.org/wiki/Constantinian_Excerpts",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

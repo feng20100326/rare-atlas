@@ -1,0 +1,64 @@
+{
+  "id": "building/Q1639796",
+  "qid": "Q1639796",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Forum am Wall",
+  "titleZh": null,
+  "description": "building in Bremen, Germany",
+  "descriptionZh": null,
+  "extract": "The Forum am Wall building in Bremen, Germany, dates from 1908 when it was constructed in the Neo-Renaissance style as the municipal police headquarters (Polizeihaus). While the building still houses a small police station, it is now home to the city's central library. In addition to a restaurant and some small cafés, the building is also a venue for concerts and exhibitions.",
+  "categories": [
+    "1908 establishments in Germany",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Buildings and structures completed in 1908",
+    "Buildings and structures in Bremen (city)",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Culture in Bremen (city)",
+    "Pages using gadget WikiMiniAtlas",
+    "Police stations in Germany",
+    "Renaissance Revival architecture in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mitte"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 73,
+  "articleChars": 3430,
+  "articleTitle": "Forum am Wall",
+  "wikipedia": "https://en.wikipedia.org/wiki/Forum_am_Wall",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Zentralbibliothek_Bremen.jpg/330px-Zentralbibliothek_Bremen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-forum-am-wall-q1639796",
+  "collectedAt": "2026-12-25T08:03:39.710Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-forum-am-wall-q1639796.html",
+  "cite": "Rare Atlas. \"Forum am Wall.\" Entry Q1639796, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/building-forum-am-wall-q1639796.html. Sources: Wikidata Q1639796; Wikipedia, \"Forum am Wall\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1639796",
+      "url": "https://www.wikidata.org/wiki/Q1639796",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Forum am Wall",
+      "url": "https://en.wikipedia.org/wiki/Forum_am_Wall",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

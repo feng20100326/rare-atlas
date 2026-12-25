@@ -1,0 +1,67 @@
+{
+  "id": "newspaper/Q2147518",
+  "qid": "Q2147518",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Rhein-Zeitung",
+  "titleZh": "莱茵报",
+  "description": "German daily broadsheet newspaper",
+  "descriptionZh": null,
+  "extract": "The Rhein-Zeitung (RZ) is a regional German daily broadsheet newspaper published in Koblenz by Mittelrhein-Verlag GmbH and distributed across Rhineland-Palatinate. In five districts, the editions are unchanged for the respective district; in the districts of Altenkirchen, Neuwied, Mayen-Koblenz and the Rhein-Lahn district, the Rhein-Zeitung appears in two spatially differentiated versions.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Daily newspapers published in Germany",
+    "German-language newspapers",
+    "German news websites",
+    "Newspapers published in Germany",
+    "Newspapers published in Germany stubs",
+    "Short description matches Wikidata",
+    "Use dmy dates from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1946-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 89,
+  "articleChars": 3482,
+  "articleTitle": "Rhein-Zeitung",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rhein-Zeitung",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9f/Rhein-Zeitung_%28German_newspaper%29_front_page.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-rhein-zeitung-q2147518",
+  "collectedAt": "2026-12-25T08:04:53.061Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-rhein-zeitung-q2147518.html",
+  "cite": "Rare Atlas. \"Rhein-Zeitung.\" Entry Q2147518, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/newspaper-rhein-zeitung-q2147518.html. Sources: Wikidata Q2147518; Wikipedia, \"Rhein-Zeitung\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2147518",
+      "url": "https://www.wikidata.org/wiki/Q2147518",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rhein-Zeitung",
+      "url": "https://en.wikipedia.org/wiki/Rhein-Zeitung",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

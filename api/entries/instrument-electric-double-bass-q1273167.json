@@ -1,0 +1,63 @@
+{
+  "id": "instrument/Q1273167",
+  "qid": "Q1273167",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "electric double bass",
+  "titleZh": "NS電子低音提琴",
+  "description": "the electric version of a double bass",
+  "descriptionZh": null,
+  "extract": "The electric upright bass (EUB) is an instrument that can perform the musical function of a double bass. \nIt requires only a minimal or 'skeleton' body to produce sound because it uses a pickup and electronic amplifier and loudspeaker. Therefore, a large resonating structure is not required to project the sound into the air. This minimal body greatly reduces the bulk and weight of the instrument. EUBs must always be connected to an amplifier and speaker cabinet to produce an adequate audible sound. The EUB retains enough of the features of the double bass so that double bass players are able to perform on it.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "All articles needing additional references",
+    "Amplified instruments",
+    "Articles lacking in-text citations from January 2010",
+    "Articles needing additional references from April 2021",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Continuous pitch instruments",
+    "Double basses",
+    "Electric musical instruments",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "electro-acoustic chordophone"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 256,
+  "articleChars": 17559,
+  "articleTitle": "Electric upright bass",
+  "wikipedia": "https://en.wikipedia.org/wiki/Electric_upright_bass",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Range_contrabass.png/330px-Range_contrabass.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-electric-double-bass-q1273167",
+  "collectedAt": "2026-12-25T08:06:34.964Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-electric-double-bass-q1273167.html",
+  "cite": "Rare Atlas. \"electric double bass.\" Entry Q1273167, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/instrument-electric-double-bass-q1273167.html. Sources: Wikidata Q1273167; Wikipedia, \"Electric upright bass\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1273167",
+      "url": "https://www.wikidata.org/wiki/Q1273167",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Electric upright bass",
+      "url": "https://en.wikipedia.org/wiki/Electric_upright_bass",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q7394309",
+  "qid": "Q7394309",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Ruth Kellogg",
+  "titleZh": null,
+  "description": "tanker",
+  "descriptionZh": null,
+  "extract": "Ruth Kellogg was a 5,037 GRT tanker that was built in 1920 as the Design 1025 Hog Islander Calaumet by American International Shipbuilding, Hog Island, Philadelphia, Pennsylvania, United States for the United States Shipping Board (USSB). Completed as Vaba, she was converted to a tanker in 1921. A sale in 1929 saw her renamed Ruth Kellogg. In 1940, she was transferred to the British Ministry of War Transport (MoWT). Renamed Empire Dolphin in 1941, she served until 1947 when she was scrapped.",
+  "categories": [
+    "1920 ships",
+    "Articles with short description",
+    "Design 1025 ships",
+    "Empire ships",
+    "Hog Islanders",
+    "Maritime incidents in 1931",
+    "Maritime incidents in 1935",
+    "Maritime incidents in March 1942",
+    "Merchant ships of the United States",
+    "Ministry of War Transport ships",
+    "Ship fires",
+    "Ship infoboxes without an image"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 207,
+  "articleChars": 12409,
+  "articleTitle": "SS Ruth Kellogg",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Ruth_Kellogg",
+  "thumbnail": null,
+  "slug": "ship-ss-ruth-kellogg-q7394309",
+  "collectedAt": "2026-12-25T08:03:11.062Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-ruth-kellogg-q7394309.html",
+  "cite": "Rare Atlas. \"SS Ruth Kellogg.\" Entry Q7394309, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/ship-ss-ruth-kellogg-q7394309.html. Sources: Wikidata Q7394309; Wikipedia, \"SS Ruth Kellogg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7394309",
+      "url": "https://www.wikidata.org/wiki/Q7394309",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Ruth Kellogg",
+      "url": "https://en.wikipedia.org/wiki/SS_Ruth_Kellogg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

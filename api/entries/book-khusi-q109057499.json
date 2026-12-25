@@ -1,0 +1,64 @@
+{
+  "id": "book/Q109057499",
+  "qid": "Q109057499",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Khusi",
+  "titleZh": null,
+  "description": "Autobiography by Vijay Kumar",
+  "descriptionZh": null,
+  "extract": "Khusi is an autobiographical book by Vijay Kumar Pandey. It was published in 2014 by FinePrint Publications and won the Madan Puraskar. The title of the book means happiness in Nepali language.",
+  "categories": [
+    "2010s novel stubs",
+    "21st-century Nepalese books",
+    "All stub articles",
+    "Articles containing Nepali (macrolanguage)-language text",
+    "Articles with short description",
+    "Madan Puraskar–winning works",
+    "Nepalese books",
+    "Nepalese culture stubs",
+    "Nepalese non-fiction books",
+    "Nepalese non-fiction literature",
+    "Novel stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Vijay Kumar Pandey"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Nepali"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 267,
+  "articleChars": 2567,
+  "articleTitle": "Khusi",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khusi",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c0/Khusi-cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-khusi-q109057499",
+  "collectedAt": "2026-12-25T08:05:14.612Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-khusi-q109057499.html",
+  "cite": "Rare Atlas. \"Khusi.\" Entry Q109057499, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/book-khusi-q109057499.html. Sources: Wikidata Q109057499; Wikipedia, \"Khusi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109057499",
+      "url": "https://www.wikidata.org/wiki/Q109057499",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Khusi",
+      "url": "https://en.wikipedia.org/wiki/Khusi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

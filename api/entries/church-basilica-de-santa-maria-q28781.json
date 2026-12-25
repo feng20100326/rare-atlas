@@ -1,0 +1,67 @@
+{
+  "id": "church/Q28781",
+  "qid": "Q28781",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Basilica de Santa Maria",
+  "titleZh": null,
+  "description": "church in Castelló d'Empúries",
+  "descriptionZh": null,
+  "extract": "The Santa Maria Basilica, located in the municipality of Castelló d'Empúries in Girona, Catalonia, Spain, has for centuries been regarded as the Empordà Cathedral, although papal authorities have never granted it this rank. The building is the second largest in the Costa Brava, after the Girona Cathedral, and is big enough to justify cathedral status. It is a Gothic building begun in the thirteenth century that replaced a primitive Romanesque church from the tenth century. A few vestiges of this building remain, such as the first floors of the bell tower and the grant baptismal. It was completed in the fifteenth century, when the marble facade and the alabaster altarpiece of the main altar were finished. It contains a museum known as El Tresor, which contains a large collection of religious jewelry.",
+  "categories": [
+    "Articles containing Catalan-language text",
+    "Articles with Catalan-language sources (ca)",
+    "Articles with short description",
+    "Bien de Interés Cultural landmarks in the Province of Girona",
+    "Buildings and structures in Girona",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Romanesque church buildings",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Castelló d'Empúries"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 7,
+  "articleChars": 7036,
+  "articleTitle": "Basílica de Santa Maria de Castelló d'Empúries",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Maria_de_Castell%C3%B3_d%27Emp%C3%BAries",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Santa_Maria_de_Castell%C3%B3_d%27Emp%C3%BAries_-_Fa%C3%A7ana.JPG/330px-Santa_Maria_de_Castell%C3%B3_d%27Emp%C3%BAries_-_Fa%C3%A7ana.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-basilica-de-santa-maria-q28781",
+  "collectedAt": "2026-12-25T08:07:39.960Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-basilica-de-santa-maria-q28781.html",
+  "cite": "Rare Atlas. \"Basilica de Santa Maria.\" Entry Q28781, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/church-basilica-de-santa-maria-q28781.html. Sources: Wikidata Q28781; Wikipedia, \"Basílica de Santa Maria de Castelló d'Empúries\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q28781",
+      "url": "https://www.wikidata.org/wiki/Q28781",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Basílica de Santa Maria de Castelló d'Empúries",
+      "url": "https://en.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Maria_de_Castell%C3%B3_d%27Emp%C3%BAries",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

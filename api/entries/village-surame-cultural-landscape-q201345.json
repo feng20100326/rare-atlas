@@ -1,0 +1,69 @@
+{
+  "id": "village/Q201345",
+  "qid": "Q201345",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Surame Cultural Landscape",
+  "titleZh": null,
+  "description": "Archaeological Tourist site",
+  "descriptionZh": null,
+  "extract": "The ancient city of Surame is a Nigerian national monument located in the Sokoto State of northwestern Nigeria. It was created in the 16th century by Muhammadu Kanta of Kebbi, who controlled an empire in the region. The town was abandoned in about 1700 when the capital moved to Birnin Kebbi.",
+  "categories": [
+    "All Wikipedia articles written in Nigerian English",
+    "All stub articles",
+    "Archaeological sites in Nigeria",
+    "Articles with short description",
+    "Capitals of former countries",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Former populated places in Nigeria",
+    "Hausa history",
+    "North West Nigeria geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Nigeria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kebbi State"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "13.0875°, 4.8986°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 29,
+  "articleChars": 2275,
+  "articleTitle": "Surame",
+  "wikipedia": "https://en.wikipedia.org/wiki/Surame",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Surame_Ancient_City_Wall_%284%29.jpg/330px-Surame_Ancient_City_Wall_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-surame-cultural-landscape-q201345",
+  "collectedAt": "2026-12-25T08:07:04.953Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-surame-cultural-landscape-q201345.html",
+  "cite": "Rare Atlas. \"Surame Cultural Landscape.\" Entry Q201345, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/village-surame-cultural-landscape-q201345.html. Sources: Wikidata Q201345; Wikipedia, \"Surame\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q201345",
+      "url": "https://www.wikidata.org/wiki/Q201345",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Surame",
+      "url": "https://en.wikipedia.org/wiki/Surame",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

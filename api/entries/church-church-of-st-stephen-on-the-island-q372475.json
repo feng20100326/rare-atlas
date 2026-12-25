@@ -1,0 +1,64 @@
+{
+  "id": "church/Q372475",
+  "qid": "Q372475",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Church of St. Stephen on the Island",
+  "titleZh": null,
+  "description": "church building in Croatia",
+  "descriptionZh": null,
+  "extract": "Church of Saint Stephen was a 10th-century church in Salona, currently an archaeological site located in today's Solin, Croatia. Its atrium served as a mausoleum of Croatian medieval rulers. It is one of the two medieval churches on the site, the other being dedicated to the Virgin Mary.",
+  "categories": [
+    "Articles containing Croatian-language text",
+    "Articles with short description",
+    "CS1 Croatian-language sources (hr)",
+    "CS1 maint: multiple names: editors list",
+    "Catholic church buildings in Croatia",
+    "Churches in Split-Dalmatia County",
+    "Destroyed churches in Croatia",
+    "Former capitals of Croatia",
+    "Mausoleums in Croatia",
+    "Medieval sites in Croatia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Croatia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Solin"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 6,
+  "articleChars": 6890,
+  "articleTitle": "Church of Saint Stephen at Otok",
+  "wikipedia": "https://en.wikipedia.org/wiki/Church_of_Saint_Stephen_at_Otok",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Gospin_otok_plan_0807.jpg/330px-Gospin_otok_plan_0807.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-church-of-st-stephen-on-the-island-q372475",
+  "collectedAt": "2026-12-25T08:06:31.783Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-church-of-st-stephen-on-the-island-q372475.html",
+  "cite": "Rare Atlas. \"Church of St. Stephen on the Island.\" Entry Q372475, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/church-church-of-st-stephen-on-the-island-q372475.html. Sources: Wikidata Q372475; Wikipedia, \"Church of Saint Stephen at Otok\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q372475",
+      "url": "https://www.wikidata.org/wiki/Q372475",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Church of Saint Stephen at Otok",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Saint_Stephen_at_Otok",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

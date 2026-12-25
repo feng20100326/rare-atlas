@@ -1,0 +1,69 @@
+{
+  "id": "castle/Q1014465",
+  "qid": "Q1014465",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Waldmannshausen Castle",
+  "titleZh": null,
+  "description": "castle in Germany",
+  "descriptionZh": null,
+  "extract": "Waldmannshausen Castle is a water castle built from 1486 to 1488 by Thebus of Waldmannshausen in the village of Elbgrund in the municipality of Elbtal) in the county of Limburg-Weilburg in the German state of Hesse. It is located about 18 kilometres north of the town of Limburg an der Lahn. The castle was once a single unit with the neighbouring estate of Waldmannshausen. On the land of the estate is another, ruined, water castle, the Alte Burg. The property is on the edge of the municipality on the road to Frickhofen. The castle and its associated schloss, built in 1790, have been used as a Schullandheim - a country educational facility used to enhance normal schools - since 1935. The castle is owned by Schullandheim Burg Waldmannshausen with its headquarters in Westphalian Hagen.",
+  "categories": [
+    "1480s in the Holy Roman Empire",
+    "All orphaned articles",
+    "Articles containing German-language text",
+    "Buildings and structures in Limburg-Weilburg",
+    "Castles in Hesse",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Lowland castles",
+    "Middle Hesse",
+    "Orphaned articles from February 2024",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Elbtal"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1486-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 5,
+  "articleChars": 4863,
+  "articleTitle": "Waldmannshausen Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Waldmannshausen_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Burg_Waldmannshausen_Front.jpg/330px-Burg_Waldmannshausen_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-waldmannshausen-castle-q1014465",
+  "collectedAt": "2026-12-25T08:05:47.337Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-waldmannshausen-castle-q1014465.html",
+  "cite": "Rare Atlas. \"Waldmannshausen Castle.\" Entry Q1014465, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/castle-waldmannshausen-castle-q1014465.html. Sources: Wikidata Q1014465; Wikipedia, \"Waldmannshausen Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014465",
+      "url": "https://www.wikidata.org/wiki/Q1014465",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Waldmannshausen Castle",
+      "url": "https://en.wikipedia.org/wiki/Waldmannshausen_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

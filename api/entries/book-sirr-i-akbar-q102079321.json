@@ -1,0 +1,59 @@
+{
+  "id": "book/Q102079321",
+  "qid": "Q102079321",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Sirr-i-Akbar",
+  "titleZh": null,
+  "description": "book",
+  "descriptionZh": null,
+  "extract": "The Sirr-i-Akbar is a version of the Upanishads authored by the Mughal-Shahzada Dara Shukoh, translated from Sanskrit into Persian, c. 1657. After years of Sufi learning, Dara Shukoh sought to uncover a common mystical language between Islam and Hinduism, boldly stating that the Kitab al-Maknun, or \"Hidden Book\", mentioned in the Qur'an is none other than the Upanishads.",
+  "categories": [
+    "1657 in India",
+    "17th-century Indian books",
+    "17th-century Persian books",
+    "Akbar",
+    "Articles containing French-language text",
+    "Articles containing Latin-language text",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Books about the Upanishads",
+    "Culture of India",
+    "Early modern literature",
+    "Hinduism and Islam"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Persian"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 9,
+  "articleChars": 7607,
+  "articleTitle": "Sirr-i-Akbar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sirr-i-Akbar",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/D%C3%A1r%C3%A1_Shik%C3%BAh_with_three_sages_with_inscription.jpg/330px-D%C3%A1r%C3%A1_Shik%C3%BAh_with_three_sages_with_inscription.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "book-sirr-i-akbar-q102079321",
+  "collectedAt": "2026-12-25T08:05:11.772Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-sirr-i-akbar-q102079321.html",
+  "cite": "Rare Atlas. \"Sirr-i-Akbar.\" Entry Q102079321, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/book-sirr-i-akbar-q102079321.html. Sources: Wikidata Q102079321; Wikipedia, \"Sirr-i-Akbar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q102079321",
+      "url": "https://www.wikidata.org/wiki/Q102079321",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sirr-i-Akbar",
+      "url": "https://en.wikipedia.org/wiki/Sirr-i-Akbar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

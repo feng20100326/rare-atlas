@@ -1,0 +1,64 @@
+{
+  "id": "building/Q1686402",
+  "qid": "Q1686402",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Jefferson Hall",
+  "titleZh": null,
+  "description": "building at the University of Virginia, in Charlottesville, Virginia",
+  "descriptionZh": null,
+  "extract": "Jefferson Hall – more formally known as \"Hotel C\" of Thomas Jefferson's original \"Academical Village\" – is a building on the West Range of the University of Virginia. It is the traditional home of the Jefferson Literary and Debating Society. The term \"Jefferson Hall\" is often used for the building.",
+  "categories": [
+    "1825 establishments in Virginia",
+    "All Wikipedia articles written in American English",
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "Articles with dead external links from January 2026",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2025",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Student debating societies",
+    "Thomas Jefferson buildings"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Charlottesville"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 333,
+  "articleChars": 11557,
+  "articleTitle": "Jefferson Hall (University of Virginia)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jefferson_Hall_(University_of_Virginia)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/University_of_Virginia%2C_Pavilions_and_Hotels%2C_University_Avenue_and_Rugby_Road%2C_Charlottesville%2C_Charlottesville%2C_VA_HABS_VA%2C2-CHAR%2C1B-3.tif/lossy-page1-330px-University_of_Virginia%2C_Pavilions_and_Hotels%2C_University_Avenue_and_Rugby_Road%2C_Charlottesville%2C_Charlottesville%2C_VA_HABS_VA%2C2-CHAR%2C1B-3.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-jefferson-hall-q1686402",
+  "collectedAt": "2026-12-25T08:02:20.079Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-jefferson-hall-q1686402.html",
+  "cite": "Rare Atlas. \"Jefferson Hall.\" Entry Q1686402, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/building-jefferson-hall-q1686402.html. Sources: Wikidata Q1686402; Wikipedia, \"Jefferson Hall (University of Virginia)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1686402",
+      "url": "https://www.wikidata.org/wiki/Q1686402",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jefferson Hall (University of Virginia)",
+      "url": "https://en.wikipedia.org/wiki/Jefferson_Hall_(University_of_Virginia)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

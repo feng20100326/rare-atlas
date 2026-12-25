@@ -1,0 +1,52 @@
+{
+  "id": "aircraft/Q7323533",
+  "qid": "Q7323533",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Richard 150 Commuter",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Richard 150 Commuter is an American two-seat cabin monoplane designed and built by The C.H. Richard Company of Lancaster, California to be sold in kit form or as plans for amateur construction.",
+  "categories": [
+    "1970s United States civil utility aircraft",
+    "Aircraft first flown in 1972",
+    "C. H. Richard aircraft",
+    "High-wing aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 3997,
+  "articleTitle": "Richard 150 Commuter",
+  "wikipedia": "https://en.wikipedia.org/wiki/Richard_150_Commuter",
+  "thumbnail": null,
+  "slug": "aircraft-richard-150-commuter-q7323533",
+  "collectedAt": "2026-12-25T08:03:55.286Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-richard-150-commuter-q7323533.html",
+  "cite": "Rare Atlas. \"Richard 150 Commuter.\" Entry Q7323533, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/aircraft-richard-150-commuter-q7323533.html. Sources: Wikidata Q7323533; Wikipedia, \"Richard 150 Commuter\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7323533",
+      "url": "https://www.wikidata.org/wiki/Q7323533",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Richard 150 Commuter",
+      "url": "https://en.wikipedia.org/wiki/Richard_150_Commuter",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

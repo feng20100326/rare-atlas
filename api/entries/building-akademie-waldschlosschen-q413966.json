@@ -1,0 +1,60 @@
+{
+  "id": "building/Q413966",
+  "qid": "Q413966",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Akademie Waldschlösschen",
+  "titleZh": null,
+  "description": "Educational institution in Lower Saxony with focus on LGBT*I issues",
+  "descriptionZh": null,
+  "extract": "The Akademie Waldschlösschen is an education and conference center near Reinhausen in Lower Saxony, between Göttingen and Heiligenstadt.",
+  "categories": [
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "LGBTQ culture in Germany",
+    "LGBTQ history in Germany",
+    "LGBTQ organisations based in Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Schools in Lower Saxony",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gleichen"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 2,
+  "articleChars": 17050,
+  "articleTitle": "Akademie Waldschlösschen",
+  "wikipedia": "https://en.wikipedia.org/wiki/Akademie_Waldschl%C3%B6sschen",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Waldschl%C3%B6sschen_Lehrertreffen.jpg/330px-Waldschl%C3%B6sschen_Lehrertreffen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-akademie-waldschlosschen-q413966",
+  "collectedAt": "2026-12-25T08:04:55.065Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-akademie-waldschlosschen-q413966.html",
+  "cite": "Rare Atlas. \"Akademie Waldschlösschen.\" Entry Q413966, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/building-akademie-waldschlosschen-q413966.html. Sources: Wikidata Q413966; Wikipedia, \"Akademie Waldschlösschen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q413966",
+      "url": "https://www.wikidata.org/wiki/Q413966",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Akademie Waldschlösschen",
+      "url": "https://en.wikipedia.org/wiki/Akademie_Waldschl%C3%B6sschen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

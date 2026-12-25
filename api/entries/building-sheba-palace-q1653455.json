@@ -1,0 +1,58 @@
+{
+  "id": "building/Q1653455",
+  "qid": "Q1653455",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Sheba Palace",
+  "titleZh": null,
+  "description": "building in Aden, Yemen",
+  "descriptionZh": null,
+  "extract": "Saba' Palace is a palace in Aden, Yemen. It overlooks the Arabian Sea.",
+  "categories": [
+    "All stub articles",
+    "Buildings and structures in Aden",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Palaces in Yemen",
+    "Yemen geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Yemen"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Aden"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 704,
+  "articleTitle": "Saba' Palace",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saba%27_Palace",
+  "thumbnail": null,
+  "slug": "building-sheba-palace-q1653455",
+  "collectedAt": "2026-12-25T08:03:49.367Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-sheba-palace-q1653455.html",
+  "cite": "Rare Atlas. \"Sheba Palace.\" Entry Q1653455, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/building-sheba-palace-q1653455.html. Sources: Wikidata Q1653455; Wikipedia, \"Saba' Palace\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1653455",
+      "url": "https://www.wikidata.org/wiki/Q1653455",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Saba' Palace",
+      "url": "https://en.wikipedia.org/wiki/Saba%27_Palace",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

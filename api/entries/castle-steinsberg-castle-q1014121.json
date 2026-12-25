@@ -1,0 +1,67 @@
+{
+  "id": "castle/Q1014121",
+  "qid": "Q1014121",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Steinsberg Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Steinsberg Castle is a castle in the village of Weiler, a suburb of Sinsheim in the German state of Baden-Württemberg.",
+  "categories": [
+    "All articles lacking sources",
+    "All stub articles",
+    "Articles lacking sources from April 2026",
+    "Baden-Württemberg building and structure stubs",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Castles in Rhein-Neckar-Kreis",
+    "Coordinates on Wikidata",
+    "German castle stubs",
+    "Landmarks in Germany",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Weiler"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1109-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 25,
+  "articleChars": 1584,
+  "articleTitle": "Steinsberg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steinsberg_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Aerial_image_of_Steinsberg_Castle_%28view_from_the_southeast%29.jpg/330px-Aerial_image_of_Steinsberg_Castle_%28view_from_the_southeast%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-steinsberg-castle-q1014121",
+  "collectedAt": "2026-12-25T08:05:40.952Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-steinsberg-castle-q1014121.html",
+  "cite": "Rare Atlas. \"Steinsberg Castle.\" Entry Q1014121, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/castle-steinsberg-castle-q1014121.html. Sources: Wikidata Q1014121; Wikipedia, \"Steinsberg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014121",
+      "url": "https://www.wikidata.org/wiki/Q1014121",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Steinsberg Castle",
+      "url": "https://en.wikipedia.org/wiki/Steinsberg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

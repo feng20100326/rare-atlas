@@ -1,0 +1,64 @@
+{
+  "id": "building/Q1667076",
+  "qid": "Q1667076",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "International Library La Vigna",
+  "titleZh": null,
+  "description": "building in Vicenza, Province of Vicenza, Italy",
+  "descriptionZh": null,
+  "extract": "Centro di Cultura e Civiltà Contadina - Biblioteca Internazionale La Vigna is an institute of documentation specialised in studies concerning agriculture and wine. It is considered as the most important reference point for ampelographic research worldwide.\nIt is situated in Vicenza in Contrà Porta Santa Croce n. 3 in Palazzo Brusarosco, then Galla. The palace is an eighteenth-century building, which was partially restored by the architect Carlo Scarpa.",
+  "categories": [
+    "18th-century architecture in Italy",
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from July 2026",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Houses completed in the 18th century",
+    "Libraries established in 1981",
+    "Libraries in Vicenza",
+    "Oenology",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Vicenza"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 10207,
+  "articleTitle": "International Library La Vigna",
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Library_La_Vigna",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Facciatapalazzobrusarosco.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "building-international-library-la-vigna-q1667076",
+  "collectedAt": "2026-12-25T08:03:22.101Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-international-library-la-vigna-q1667076.html",
+  "cite": "Rare Atlas. \"International Library La Vigna.\" Entry Q1667076, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/building-international-library-la-vigna-q1667076.html. Sources: Wikidata Q1667076; Wikipedia, \"International Library La Vigna\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1667076",
+      "url": "https://www.wikidata.org/wiki/Q1667076",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "International Library La Vigna",
+      "url": "https://en.wikipedia.org/wiki/International_Library_La_Vigna",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

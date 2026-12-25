@@ -1,0 +1,58 @@
+{
+  "id": "ship/Q7394308",
+  "qid": "Q7394308",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Russell A. Alger",
+  "titleZh": null,
+  "description": "world War II Liberty ship of the United States",
+  "descriptionZh": null,
+  "extract": "SS Russell A. Alger,, was a Liberty ship named after Russell A. Alger, a Michigan senator, governor and U.S. secretary of war.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Liberty ship stubs",
+    "Liberty ships",
+    "Ship infoboxes without an image",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Oregon Shipbuilding Corporation"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 11,
+  "articleChars": 3954,
+  "articleTitle": "SS Russell A. Alger",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Russell_A._Alger",
+  "thumbnail": null,
+  "slug": "ship-ss-russell-a-alger-q7394308",
+  "collectedAt": "2026-12-25T08:03:28.694Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-russell-a-alger-q7394308.html",
+  "cite": "Rare Atlas. \"SS Russell A. Alger.\" Entry Q7394308, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/ship-ss-russell-a-alger-q7394308.html. Sources: Wikidata Q7394308; Wikipedia, \"SS Russell A. Alger\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7394308",
+      "url": "https://www.wikidata.org/wiki/Q7394308",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Russell A. Alger",
+      "url": "https://en.wikipedia.org/wiki/SS_Russell_A._Alger",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

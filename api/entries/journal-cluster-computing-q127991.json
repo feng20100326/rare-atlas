@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q127991",
+  "qid": "Q127991",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Cluster Computing",
+  "titleZh": null,
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "Cluster Computing: the Journal of Networks, Software Tools and Applications is a peer-reviewed scientific journal on parallel processing, distributed computing systems, and computer communication networks. The journal was established in 1998.",
+  "categories": [
+    "Academic journals established in 1998",
+    "All stub articles",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "Cluster computing",
+    "Computer science journal stubs",
+    "Computer science journals",
+    "English-language journals",
+    "Official website different in Wikidata and Wikipedia",
+    "Quarterly journals",
+    "Short description is different from Wikidata",
+    "Springer Science+Business Media academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Springer Science+Business Media"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1573-7543"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Kingdom of the Netherlands"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 15,
+  "articleChars": 1826,
+  "articleTitle": "Cluster Computing (journal)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cluster_Computing_(journal)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f4/Cluster_Computing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-cluster-computing-q127991",
+  "collectedAt": "2026-12-25T08:03:16.347Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-cluster-computing-q127991.html",
+  "cite": "Rare Atlas. \"Cluster Computing.\" Entry Q127991, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/journal-cluster-computing-q127991.html. Sources: Wikidata Q127991; Wikipedia, \"Cluster Computing (journal)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q127991",
+      "url": "https://www.wikidata.org/wiki/Q127991",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cluster Computing (journal)",
+      "url": "https://en.wikipedia.org/wiki/Cluster_Computing_(journal)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

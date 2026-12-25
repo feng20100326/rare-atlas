@@ -1,0 +1,64 @@
+{
+  "id": "book/Q109546580",
+  "qid": "Q109546580",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Nepali Lok Katha",
+  "titleZh": null,
+  "description": "Nepalese folk tales collection",
+  "descriptionZh": null,
+  "extract": "Nepali Lok Katha is a Nepali-language folk tales collection by Tulasi Diwasa. It was published in 2031 BS by Nepali Rajakiya Pragya Pratisthan. It consists of folktales form various regions and languages across Nepal.",
+  "categories": [
+    "20th-century Nepalese books",
+    "Articles containing Nepali (macrolanguage)-language text",
+    "Articles with short description",
+    "CS1 Nepali-language sources (ne)",
+    "Collections of fairy tales",
+    "Culture of Nepal",
+    "Nepalese books",
+    "Nepalese folklore",
+    "Nepalese short story collections",
+    "Nepali-language books",
+    "Nepali short story collections",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P50",
+      "label": "author",
+      "value": "Tulasi Diwasa"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Nepali"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 266,
+  "articleChars": 3726,
+  "articleTitle": "Nepali Lok Katha",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nepali_Lok_Katha",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/48/NepaliLokKatha.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-nepali-lok-katha-q109546580",
+  "collectedAt": "2026-12-25T08:04:09.293Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-nepali-lok-katha-q109546580.html",
+  "cite": "Rare Atlas. \"Nepali Lok Katha.\" Entry Q109546580, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/book-nepali-lok-katha-q109546580.html. Sources: Wikidata Q109546580; Wikipedia, \"Nepali Lok Katha\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109546580",
+      "url": "https://www.wikidata.org/wiki/Q109546580",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nepali Lok Katha",
+      "url": "https://en.wikipedia.org/wiki/Nepali_Lok_Katha",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

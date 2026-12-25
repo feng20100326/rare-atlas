@@ -1,0 +1,74 @@
+{
+  "id": "organisation/Q118211",
+  "qid": "Q118211",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "digitalcourage",
+  "titleZh": null,
+  "description": "German privacy and digital rights organisation",
+  "descriptionZh": null,
+  "extract": "Digitalcourage – known until November 2012 as FoeBuD – is a German privacy and digital rights organisation. Under the motif of preserving \"a world worth living in the digital age\", Digitalcourage campaigns for civil and human rights, consumer protection, privacy, freedom of information and related issues. The group has links with organisations such as the German Working Group against Data Retention and the Chaos Computer Club, and it is a member of the umbrella organisation European Digital Rights.",
+  "categories": [
+    "1987 establishments in West Germany",
+    "Access to Knowledge movement",
+    "All articles with unsourced statements",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2019",
+    "Bielefeld",
+    "Civil liberties advocacy groups",
+    "Computer law organizations",
+    "Freedom of expression organizations",
+    "Intellectual property activism",
+    "Internet-related activism"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1987-05-31"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Bielefeld"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "European Digital Rights"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 17,
+  "articleChars": 9338,
+  "articleTitle": "Digitalcourage",
+  "wikipedia": "https://en.wikipedia.org/wiki/Digitalcourage",
+  "thumbnail": null,
+  "slug": "organisation-digitalcourage-q118211",
+  "collectedAt": "2026-12-25T08:04:39.052Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-digitalcourage-q118211.html",
+  "cite": "Rare Atlas. \"digitalcourage.\" Entry Q118211, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/organisation-digitalcourage-q118211.html. Sources: Wikidata Q118211; Wikipedia, \"Digitalcourage\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q118211",
+      "url": "https://www.wikidata.org/wiki/Q118211",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Digitalcourage",
+      "url": "https://en.wikipedia.org/wiki/Digitalcourage",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

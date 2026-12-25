@@ -1,0 +1,68 @@
+{
+  "id": "bridge/Q7228121",
+  "qid": "Q7228121",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte da Pica",
+  "titleZh": null,
+  "description": "bridge in Oliveira de Azeméis, Portugal",
+  "descriptionZh": null,
+  "extract": "Ponte da Pica is a bridge in Portugal. It is located in Oliveira de Azeméis, Aveiro District.",
+  "categories": [
+    "All articles lacking sources",
+    "All stub articles",
+    "Articles lacking sources from April 2026",
+    "Articles with short description",
+    "Bridges in Aveiro District",
+    "Coordinates on Wikidata",
+    "Oliveira de Azeméis",
+    "Pages using gadget WikiMiniAtlas",
+    "Portuguese bridge (structure) stubs",
+    "Properties of Public Interest in Portugal",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Vila de Cucujães"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.8700°, -8.4842°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 12,
+  "articleChars": 542,
+  "articleTitle": "Ponte da Pica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_da_Pica",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ponte_da_Pica.jpg/330px-Ponte_da_Pica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-da-pica-q7228121",
+  "collectedAt": "2026-12-25T08:03:05.903Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-da-pica-q7228121.html",
+  "cite": "Rare Atlas. \"Ponte da Pica.\" Entry Q7228121, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-da-pica-q7228121.html. Sources: Wikidata Q7228121; Wikipedia, \"Ponte da Pica\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228121",
+      "url": "https://www.wikidata.org/wiki/Q7228121",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte da Pica",
+      "url": "https://en.wikipedia.org/wiki/Ponte_da_Pica",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q3396501",
+  "qid": "Q3396501",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Fifth Bridge of Béja",
+  "titleZh": null,
+  "description": "bridge in Tunisia",
+  "descriptionZh": null,
+  "extract": "The Fifth Bridge of Béja is a railway bridge on the line connecting the Tunisian cities of Béja and Tunis. It is named in memory of the 5th Engineer Regiment which carried out the route between Béja and Mateur and built a temporary bridge over the Béja wadi to facilitate the construction of the viaduct. It is composed of twelve semicircular arches connecting the two banks of the valley. Before 1977, the line connected Béja and Bizerte before being diverted to Tunis due to the construction of the Sidi Salem Dam.",
+  "categories": [
+    "African bridge (structure) stubs",
+    "All stub articles",
+    "Arch bridges",
+    "Articles with short description",
+    "Bridges in Tunisia",
+    "Béja Governorate",
+    "CS1 French-language sources (fr)",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Tunisia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Béja Governorate"
+    },
+    {
+      "prop": "P2048",
+      "label": "height",
+      "value": "38"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "36.7608°, 9.1950°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 3728,
+  "articleTitle": "Fifth Bridge of Béja",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fifth_Bridge_of_B%C3%A9ja",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pont_Cinqui%C3%A8me_sur_l%27Oued_El_Endja.jpg/330px-Pont_Cinqui%C3%A8me_sur_l%27Oued_El_Endja.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-fifth-bridge-of-beja-q3396501",
+  "collectedAt": "2026-12-25T08:03:32.565Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-fifth-bridge-of-beja-q3396501.html",
+  "cite": "Rare Atlas. \"Fifth Bridge of Béja.\" Entry Q3396501, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/bridge-fifth-bridge-of-beja-q3396501.html. Sources: Wikidata Q3396501; Wikipedia, \"Fifth Bridge of Béja\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3396501",
+      "url": "https://www.wikidata.org/wiki/Q3396501",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Fifth Bridge of Béja",
+      "url": "https://en.wikipedia.org/wiki/Fifth_Bridge_of_B%C3%A9ja",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

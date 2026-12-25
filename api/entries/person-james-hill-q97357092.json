@@ -1,0 +1,79 @@
+{
+  "id": "person/Q97357092",
+  "qid": "Q97357092",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "James Hill",
+  "titleZh": null,
+  "description": "American politician (1846-1903)",
+  "descriptionZh": "美國政治人物 (1846-1903)",
+  "extract": "James Hill was a Republican politician and government official in the U.S. state of Mississippi. He served in the Mississippi House of Representatives, including as Sergeant at Arms and as Speaker, and was Secretary of State of Mississippi during the Reconstruction era.",
+  "categories": [
+    "1830s births",
+    "1903 deaths",
+    "19th-century members of the Mississippi Legislature",
+    "19th-century slaves in the United States",
+    "20th-century African-American politicians",
+    "African-American people in Mississippi politics",
+    "African-American politicians of the Reconstruction era",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Members of the Mississippi House of Representatives",
+    "Mississippi Republicans",
+    "Mississippi lawyers"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1846-07-25"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Holly Springs"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "Jackson"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 55,
+  "articleChars": 6487,
+  "articleTitle": "James Hill (Mississippi politician)",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_Hill_(Mississippi_politician)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/James_Hill_Secretary_of_State_of_Mississippi.jpg/330px-James_Hill_Secretary_of_State_of_Mississippi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-james-hill-q97357092",
+  "collectedAt": "2026-12-25T08:02:24.935Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-james-hill-q97357092.html",
+  "cite": "Rare Atlas. \"James Hill.\" Entry Q97357092, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/person-james-hill-q97357092.html. Sources: Wikidata Q97357092; Wikipedia, \"James Hill (Mississippi politician)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q97357092",
+      "url": "https://www.wikidata.org/wiki/Q97357092",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "James Hill (Mississippi politician)",
+      "url": "https://en.wikipedia.org/wiki/James_Hill_(Mississippi_politician)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

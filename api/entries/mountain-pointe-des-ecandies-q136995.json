@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q136995",
+  "qid": "Q136995",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Pointe des Ecandies",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "The Pointe des Ecandies is a mountain of the Mont Blanc Massif, located between Trient and Champex in the canton of Valais. It is located north of the Pointe d'Orny and east of the Trient Glacier.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from May 2023",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Mountains of Switzerland",
+    "Mountains of Valais",
+    "Mountains of the Alps",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Two-thousanders of Switzerland"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Valais"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2873"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.0151°, 7.0395°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Mont Blanc massif"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 4,
+  "articleChars": 1317,
+  "articleTitle": "Pointe des Ecandies",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pointe_des_Ecandies",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Trient.jpg/330px-Trient.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-pointe-des-ecandies-q136995",
+  "collectedAt": "2026-12-25T08:05:22.576Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-pointe-des-ecandies-q136995.html",
+  "cite": "Rare Atlas. \"Pointe des Ecandies.\" Entry Q136995, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/mountain-pointe-des-ecandies-q136995.html. Sources: Wikidata Q136995; Wikipedia, \"Pointe des Ecandies\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q136995",
+      "url": "https://www.wikidata.org/wiki/Q136995",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pointe des Ecandies",
+      "url": "https://en.wikipedia.org/wiki/Pointe_des_Ecandies",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

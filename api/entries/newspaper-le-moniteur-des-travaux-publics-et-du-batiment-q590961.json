@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q590961",
+  "qid": "Q590961",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Le Moniteur des travaux publics et du bâtiment",
+  "titleZh": "法国公众安全杂志",
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Le Moniteur des travaux publics et du bâtiment is a French weekly magazine covering construction systems and architecture. Founded in 1903 by Louis Dubois, it belongs to Groupe Moniteur along with other specialized publications such as L'Usine nouvelle, Les Cahiers techniques du bâtiment, Négoce, Le Moniteur des Artisans, Le Moniteur Matériels, and La Gazette des Communes.",
+  "categories": [
+    "1903 establishments in France",
+    "All stub articles",
+    "Architecture magazines",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "French-language magazines",
+    "Magazines established in 1903",
+    "Magazines published in France stubs",
+    "Magazines published in Paris",
+    "Professional and trade magazines",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1903-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 53,
+  "articleChars": 2470,
+  "articleTitle": "Le Moniteur des travaux publics et du bâtiment",
+  "wikipedia": "https://en.wikipedia.org/wiki/Le_Moniteur_des_travaux_publics_et_du_b%C3%A2timent",
+  "thumbnail": null,
+  "slug": "newspaper-le-moniteur-des-travaux-publics-et-du-batiment-q590961",
+  "collectedAt": "2026-12-25T08:04:49.977Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-le-moniteur-des-travaux-publics-et-du-batiment-q590961.html",
+  "cite": "Rare Atlas. \"Le Moniteur des travaux publics et du bâtiment.\" Entry Q590961, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/newspaper-le-moniteur-des-travaux-publics-et-du-batiment-q590961.html. Sources: Wikidata Q590961; Wikipedia, \"Le Moniteur des travaux publics et du bâtiment\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q590961",
+      "url": "https://www.wikidata.org/wiki/Q590961",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Le Moniteur des travaux publics et du bâtiment",
+      "url": "https://en.wikipedia.org/wiki/Le_Moniteur_des_travaux_publics_et_du_b%C3%A2timent",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

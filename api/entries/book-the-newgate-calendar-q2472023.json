@@ -1,0 +1,59 @@
+{
+  "id": "book/Q2472023",
+  "qid": "Q2472023",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Newgate Calendar",
+  "titleZh": "纽盖特记事",
+  "description": "18th & 19th century Popular bulletin depicting criminals",
+  "descriptionZh": null,
+  "extract": "The Newgate Calendar, subtitled The Malefactors' Bloody Register, was a popular collection of moralising stories about sin, crime, and criminals who commit them in England in the 18th and 19th centuries. Originally a monthly bulletin of executions, produced by the Keeper of Newgate Prison in London, the Calendar's title was appropriated by other publishers, who put out biographical chapbooks about notorious criminals such as Sawney Bean, Dick Turpin, and Moll Cutpurse.",
+  "categories": [
+    "1774 in England",
+    "1774 non-fiction books",
+    "All Wikipedia articles written in British English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from March 2017",
+    "Articles with LibriVox links",
+    "Articles with short description",
+    "Books about England",
+    "Books about crime",
+    "British biographies",
+    "Chapbooks"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 69,
+  "articleChars": 5997,
+  "articleTitle": "The Newgate Calendar",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Newgate_Calendar",
+  "thumbnail": null,
+  "slug": "book-the-newgate-calendar-q2472023",
+  "collectedAt": "2026-12-25T08:06:54.451Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-newgate-calendar-q2472023.html",
+  "cite": "Rare Atlas. \"The Newgate Calendar.\" Entry Q2472023, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/book-the-newgate-calendar-q2472023.html. Sources: Wikidata Q2472023; Wikipedia, \"The Newgate Calendar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2472023",
+      "url": "https://www.wikidata.org/wiki/Q2472023",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Newgate Calendar",
+      "url": "https://en.wikipedia.org/wiki/The_Newgate_Calendar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

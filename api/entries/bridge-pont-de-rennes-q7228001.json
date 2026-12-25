@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7228001",
+  "qid": "Q7228001",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Pont de Rennes",
+  "titleZh": null,
+  "description": "bridge in New York, United States",
+  "descriptionZh": null,
+  "extract": "The Pont de Rennes Bridge, originally the Platt Street Bridge, is a historic wrought iron pedestrian bridge spanning the Genesee River and Brown's Race in Rochester, New York. Built in 1891 by the Rochester Bridge and Iron Works to a design by engineer Leffert Lefferts Buck, the bridge is an 858-foot-long (262 m) metal 11-panel rivet-connected lattice deck truss bridge standing 114 feet (35 m) above the river. Originally carrying vehicular traffic of Platt Street,, it was closed to automobiles after being deemed structurally unsafe and sat unused for approximately two decades before being converted to a pedestrian bridge in 1982 and renamed for Rochester's sister city of Rennes, France.",
+  "categories": [
+    "1891 establishments in New York (state)",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Bridges completed in 1891",
+    "Bridges in Rochester, New York",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Former road bridges in the United States",
+    "Genesee River",
+    "Historic district contributing properties in Monroe County, New York",
+    "National Register of Historic Places in Rochester, New York",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Rochester"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.1628°, -77.6154°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 6,
+  "articleChars": 16906,
+  "articleTitle": "Pont de Rennes bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pont_de_Rennes_bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Pont_De_Rennes_Bridge_Rochester_NY.jpg/330px-Pont_De_Rennes_Bridge_Rochester_NY.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-pont-de-rennes-q7228001",
+  "collectedAt": "2026-12-25T08:02:30.851Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-pont-de-rennes-q7228001.html",
+  "cite": "Rare Atlas. \"Pont de Rennes.\" Entry Q7228001, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/bridge-pont-de-rennes-q7228001.html. Sources: Wikidata Q7228001; Wikipedia, \"Pont de Rennes bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228001",
+      "url": "https://www.wikidata.org/wiki/Q7228001",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pont de Rennes bridge",
+      "url": "https://en.wikipedia.org/wiki/Pont_de_Rennes_bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

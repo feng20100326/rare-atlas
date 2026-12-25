@@ -1,0 +1,57 @@
+{
+  "id": "aircraft/Q7284599",
+  "qid": "Q7284599",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Rainbow Cheetah",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Rainbow Cheetah is a South African ultralight and light-sport aircraft, designed by Vladimir Chechin and produced by Rainbow Aircraft. The aircraft is supplied as a kit for amateur construction or as a complete ready-to-fly-aircraft.",
+  "categories": [
+    "2000s South African ultralight aircraft",
+    "All Wikipedia articles written in South African English",
+    "Articles with short description",
+    "Commons category link is locally defined",
+    "Homebuilt aircraft",
+    "Light-sport aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft",
+    "Use South African English from December 2022",
+    "Use dmy dates from December 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 17,
+  "articleChars": 8913,
+  "articleTitle": "Rainbow Cheetah",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rainbow_Cheetah",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Rainbow_Cheetah_XLS_N150RC.jpg/330px-Rainbow_Cheetah_XLS_N150RC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-rainbow-cheetah-q7284599",
+  "collectedAt": "2026-12-25T08:03:08.666Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-rainbow-cheetah-q7284599.html",
+  "cite": "Rare Atlas. \"Rainbow Cheetah.\" Entry Q7284599, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/aircraft-rainbow-cheetah-q7284599.html. Sources: Wikidata Q7284599; Wikipedia, \"Rainbow Cheetah\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7284599",
+      "url": "https://www.wikidata.org/wiki/Q7284599",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rainbow Cheetah",
+      "url": "https://en.wikipedia.org/wiki/Rainbow_Cheetah",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

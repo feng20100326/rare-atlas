@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q22907583",
+  "qid": "Q22907583",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "CubeSat for Solar Particles",
+  "titleZh": null,
+  "description": "nanosatellite spacecraft",
+  "descriptionZh": null,
+  "extract": "CubeSat for Solar Particles (CuSP) was a low-cost 6U CubeSat to orbit the Sun to study the dynamic particles and magnetic fields. The principal investigator for CuSP is Mihir Desai, at the Southwest Research Institute (SwRI) in San Antonio, Texas. It was launched on the maiden flight of the Space Launch System (SLS), as a secondary payload of the Artemis 1 mission on 16 November 2022.",
+  "categories": [
+    "2022 in the United States",
+    "All Wikipedia articles written in American English",
+    "Artemis I secondary payloads",
+    "Articles with short description",
+    "CubeSats",
+    "Missions to the Sun",
+    "NASA space probes",
+    "Satellites deployed during the Artemis program",
+    "Short description is different from Wikidata",
+    "Source attribution",
+    "Spacecraft launched in 2022",
+    "Use American English from March 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 116,
+  "articleChars": 11361,
+  "articleTitle": "CubeSat for Solar Particles",
+  "wikipedia": "https://en.wikipedia.org/wiki/CubeSat_for_Solar_Particles",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Artemis_I_OSA_Secondary_Payloads_-_CuSP_and_LunaHMap_%28KSC-20210714-PH-KLS01_0071%29.jpg/330px-Artemis_I_OSA_Secondary_Payloads_-_CuSP_and_LunaHMap_%28KSC-20210714-PH-KLS01_0071%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-cubesat-for-solar-particles-q22907583",
+  "collectedAt": "2026-12-25T08:06:47.794Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-cubesat-for-solar-particles-q22907583.html",
+  "cite": "Rare Atlas. \"CubeSat for Solar Particles.\" Entry Q22907583, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/spacecraft-cubesat-for-solar-particles-q22907583.html. Sources: Wikidata Q22907583; Wikipedia, \"CubeSat for Solar Particles\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q22907583",
+      "url": "https://www.wikidata.org/wiki/Q22907583",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CubeSat for Solar Particles",
+      "url": "https://en.wikipedia.org/wiki/CubeSat_for_Solar_Particles",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

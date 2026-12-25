@@ -1,0 +1,65 @@
+{
+  "id": "telescope/Q369317",
+  "qid": "Q369317",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "(24691) 1990 RH3",
+  "titleZh": "小行星24691",
+  "description": "main-belt minor planet",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1990",
+    "Discoveries by Henry E. Holt",
+    "Eos asteroids",
+    "Minor planet object redirects (numbered)",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Henry E. Holt"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Palomar Observatory"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 7,
+  "articleChars": 239,
+  "articleTitle": "(24691) 1990 RH3",
+  "wikipedia": "https://en.wikipedia.org/wiki/(24691)_1990_RH3",
+  "thumbnail": null,
+  "slug": "telescope-24691-1990-rh3-q369317",
+  "collectedAt": "2026-12-25T08:06:25.396Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-24691-1990-rh3-q369317.html",
+  "cite": "Rare Atlas. \"(24691) 1990 RH3.\" Entry Q369317, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/telescope-24691-1990-rh3-q369317.html. Sources: Wikidata Q369317; Wikipedia, \"(24691) 1990 RH3\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q369317",
+      "url": "https://www.wikidata.org/wiki/Q369317",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "(24691) 1990 RH3",
+      "url": "https://en.wikipedia.org/wiki/(24691)_1990_RH3",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

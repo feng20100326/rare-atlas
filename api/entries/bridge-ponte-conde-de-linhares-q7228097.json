@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7228097",
+  "qid": "Q7228097",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte Conde de Linhares",
+  "titleZh": "林内雷斯伯爵大桥",
+  "description": "bridge in India",
+  "descriptionZh": null,
+  "extract": "The Ponte Conde de Linhares, often shortened to Ponte de Linhares is a 3.2 km (2.0 mi) long causeway connecting Ribandar to the main city of Panjim in Goa, India. It runs along the flood plains of the Mandovi River and is surrounded by various salt pans. There are ducts which act as tide controls. The Ponte Conde de Linhares was built in 1633–34 under the direction of the then Viceroy of Portuguese India, Miguel de Noronha, 4th Count of Linhares, after whom it is named. The bridge is often said to have been the longest in the world at 3.2 km (2.0 mi) when it was completed in 1634.",
+  "categories": [
+    "1630s establishments in Portuguese India",
+    "1634 establishments in India",
+    "1634 establishments in the Portuguese Empire",
+    "All Wikipedia articles written in Indian English",
+    "Articles containing explicitly cited English-language text",
+    "Articles with Portuguese-language sources (pt)",
+    "Articles with short description",
+    "Bridges completed in the 17th century",
+    "Bridges in Goa",
+    "Buildings and structures completed in 1634",
+    "Buildings and structures in North Goa district",
+    "Commons category link is on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "India"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Goa"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "15.5014°, 73.8483°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 24,
+  "articleChars": 7559,
+  "articleTitle": "Ponte Conde de Linhares",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_Conde_de_Linhares",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Ribandar_causeway.jpg/330px-Ribandar_causeway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-conde-de-linhares-q7228097",
+  "collectedAt": "2026-12-25T08:03:12.963Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-conde-de-linhares-q7228097.html",
+  "cite": "Rare Atlas. \"Ponte Conde de Linhares.\" Entry Q7228097, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-conde-de-linhares-q7228097.html. Sources: Wikidata Q7228097; Wikipedia, \"Ponte Conde de Linhares\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228097",
+      "url": "https://www.wikidata.org/wiki/Q7228097",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte Conde de Linhares",
+      "url": "https://en.wikipedia.org/wiki/Ponte_Conde_de_Linhares",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

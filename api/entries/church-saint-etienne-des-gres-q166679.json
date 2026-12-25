@@ -1,0 +1,64 @@
+{
+  "id": "church/Q166679",
+  "qid": "Q166679",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Saint-Étienne-des-Grès",
+  "titleZh": null,
+  "description": "church in Paris",
+  "descriptionZh": null,
+  "extract": "Saint-Étienne-des-Grès was a church and parish in Paris, France, formerly located in the Latin Quarter on the Rue Saint-Jacques.",
+  "categories": [
+    "All articles with unsourced statements",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Articles with unsourced statements from September 2026",
+    "Buildings and structures demolished in 1792",
+    "Coordinates on Wikidata",
+    "Demolished buildings and structures in Paris",
+    "Destroyed churches in France",
+    "Pages using gadget WikiMiniAtlas",
+    "Religion and the French Revolution",
+    "Roman Catholic church buildings in the 5th arrondissement of Paris",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Paris"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 28,
+  "articleChars": 5797,
+  "articleTitle": "Saint-Étienne-des-Grès, Paris",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saint-%C3%89tienne-des-Gr%C3%A8s,_Paris",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/68/Saint-%C3%89tienne-des-Gr%C3%A8s%2C_Paris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "church-saint-etienne-des-gres-q166679",
+  "collectedAt": "2026-12-25T08:05:27.580Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-saint-etienne-des-gres-q166679.html",
+  "cite": "Rare Atlas. \"Saint-Étienne-des-Grès.\" Entry Q166679, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/church-saint-etienne-des-gres-q166679.html. Sources: Wikidata Q166679; Wikipedia, \"Saint-Étienne-des-Grès, Paris\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q166679",
+      "url": "https://www.wikidata.org/wiki/Q166679",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Saint-Étienne-des-Grès, Paris",
+      "url": "https://en.wikipedia.org/wiki/Saint-%C3%89tienne-des-Gr%C3%A8s,_Paris",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

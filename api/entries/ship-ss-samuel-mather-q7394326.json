@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q7394326",
+  "qid": "Q7394326",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Samuel Mather",
+  "titleZh": null,
+  "description": "U.S. merchant ship that sank in Lake Superior",
+  "descriptionZh": null,
+  "extract": "SS Samuel Mather was the first of seven U.S. merchant ships to bear that name. The wooden Samuel Mather sank in 1891 after she was rammed by the steel freighter Brazil in heavy fog in Whitefish Bay 8 miles (13 km) from Point Iroquois, ending the Samuel Mather's 4-year career. Her intact wreck is a rare of example of wooden freighters that plied the Great Lakes and she is a popular scuba diving site. Although there was no loss of life when the Samuel Mather sank, her wreck claimed the lives of three scuba divers more than 100 years after she sank. Artifacts from her wreck were illegally removed in the 1980s by the Great Lakes Shipwreck Historical Society. The artifacts are now the property of the State of Michigan and are on display as a loan to the Great Lakes Shipwreck Museum. The wreck of the Samuel Mather is protected as part of an underwater museum in the Whitefish Point Underwater Preserve.",
+  "categories": [
+    "1887 ships",
+    "Articles with short description",
+    "Great Lakes freighters",
+    "Ignored ISBN errors",
+    "Maritime incidents in 1891",
+    "Merchant ships of the United States",
+    "Pages using gadget WikiMiniAtlas",
+    "Ships built in Cleveland",
+    "Ships sunk in collisions",
+    "Shipwrecks of Lake Superior",
+    "Short description matches Wikidata",
+    "Steamships of the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 500,
+  "articleChars": 9953,
+  "articleTitle": "SS Samuel Mather (1887)",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Samuel_Mather_(1887)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Samuel_Mather_%281887%29.jpg/330px-Samuel_Mather_%281887%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ss-samuel-mather-q7394326",
+  "collectedAt": "2026-12-25T08:03:43.934Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-samuel-mather-q7394326.html",
+  "cite": "Rare Atlas. \"SS Samuel Mather.\" Entry Q7394326, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/ship-ss-samuel-mather-q7394326.html. Sources: Wikidata Q7394326; Wikipedia, \"SS Samuel Mather (1887)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7394326",
+      "url": "https://www.wikidata.org/wiki/Q7394326",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Samuel Mather (1887)",
+      "url": "https://en.wikipedia.org/wiki/SS_Samuel_Mather_(1887)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

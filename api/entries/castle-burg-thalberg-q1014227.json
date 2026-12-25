@@ -1,0 +1,61 @@
+{
+  "id": "castle/Q1014227",
+  "qid": "Q1014227",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Thalberg",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Burg Thalberg is a high medieval castle in Styria, Austria. Burg Thalberg is 504 metres (1,654 ft) above sea level. It is probably the best preserved Romanesque fortification in the country.",
+  "categories": [
+    "Articles with short description",
+    "Building and structure articles needing translation from German Wikipedia",
+    "CS1 German-language sources (de)",
+    "Castles in Styria",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dechantskirchen"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 220,
+  "articleChars": 7315,
+  "articleTitle": "Burg Thalberg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burg_Thalberg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Thalberg_IMG_9814a.jpg/330px-Thalberg_IMG_9814a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-thalberg-q1014227",
+  "collectedAt": "2026-12-25T08:07:43.031Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-thalberg-q1014227.html",
+  "cite": "Rare Atlas. \"Burg Thalberg.\" Entry Q1014227, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/castle-burg-thalberg-q1014227.html. Sources: Wikidata Q1014227; Wikipedia, \"Burg Thalberg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014227",
+      "url": "https://www.wikidata.org/wiki/Q1014227",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burg Thalberg",
+      "url": "https://en.wikipedia.org/wiki/Burg_Thalberg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

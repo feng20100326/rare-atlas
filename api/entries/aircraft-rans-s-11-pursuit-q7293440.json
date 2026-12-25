@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q7293440",
+  "qid": "Q7293440",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Rans S-11 Pursuit",
+  "titleZh": null,
+  "description": "American homebuilt aircraft",
+  "descriptionZh": null,
+  "extract": "The Rans S-11 Pursuit is an American single-engined, tractor configuration, single-seat, low-wing aircraft, based on the lifting body principle, designed and built by Randy Schlitter. The Pursuit was listed as under development in 1998, but only prototypes were ever completed and the aircraft is not part of the present Rans aircraft line.",
+  "categories": [
+    "1990s United States civil utility aircraft",
+    "Aircraft first flown in 1991",
+    "All Wikipedia articles written in American English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from August 2013",
+    "CS1 errors: missing title",
+    "Homebuilt aircraft",
+    "Lifting bodies",
+    "Low-wing aircraft",
+    "Rans aircraft",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Rans Designs"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 29,
+  "articleChars": 8471,
+  "articleTitle": "Rans S-11 Pursuit",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rans_S-11_Pursuit",
+  "thumbnail": null,
+  "slug": "aircraft-rans-s-11-pursuit-q7293440",
+  "collectedAt": "2026-12-25T08:03:57.524Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-rans-s-11-pursuit-q7293440.html",
+  "cite": "Rare Atlas. \"Rans S-11 Pursuit.\" Entry Q7293440, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/aircraft-rans-s-11-pursuit-q7293440.html. Sources: Wikidata Q7293440; Wikipedia, \"Rans S-11 Pursuit\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7293440",
+      "url": "https://www.wikidata.org/wiki/Q7293440",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rans S-11 Pursuit",
+      "url": "https://en.wikipedia.org/wiki/Rans_S-11_Pursuit",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

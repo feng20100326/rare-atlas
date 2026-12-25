@@ -1,0 +1,66 @@
+{
+  "id": "village/Q205095",
+  "qid": "Q205095",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Killinchy",
+  "titleZh": null,
+  "description": "village in County Down, Northern Ireland",
+  "descriptionZh": null,
+  "extract": "Killinchy is a townland and small village in County Down, Northern Ireland. It is two miles inland from the western shores of Strangford Lough in the Borough of Ards and North Down. It is situated in the townland of the same name, the civil parish of Killinchy and the historic barony of Dufferin. It had a population of 539 people in the 2011 Census.",
+  "categories": [
+    "Articles containing Irish-language text",
+    "Articles with short description",
+    "Civil parish of Killinchy",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata",
+    "Townlands of County Down",
+    "Use dmy dates from April 2022",
+    "Villages in County Down"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Northern Ireland"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.4667°, -5.6667°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 284,
+  "articleChars": 2748,
+  "articleTitle": "Killinchy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Killinchy",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Church%2C_Killinchy_-_geograph.org.uk_-_281850.jpg/330px-Church%2C_Killinchy_-_geograph.org.uk_-_281850.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-killinchy-q205095",
+  "collectedAt": "2026-12-25T08:06:50.819Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-killinchy-q205095.html",
+  "cite": "Rare Atlas. \"Killinchy.\" Entry Q205095, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/village-killinchy-q205095.html. Sources: Wikidata Q205095; Wikipedia, \"Killinchy\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q205095",
+      "url": "https://www.wikidata.org/wiki/Q205095",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Killinchy",
+      "url": "https://en.wikipedia.org/wiki/Killinchy",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

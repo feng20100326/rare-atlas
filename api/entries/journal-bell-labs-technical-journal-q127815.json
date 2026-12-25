@@ -1,0 +1,69 @@
+{
+  "id": "journal/Q127815",
+  "qid": "Q127815",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Bell Labs Technical Journal",
+  "titleZh": "贝尔系统技术学报",
+  "description": "Academic journal",
+  "descriptionZh": null,
+  "extract": "The Bell Labs Technical Journal was the in-house scientific journal for scientists of Bell Labs, published yearly by the IEEE society.",
+  "categories": [
+    "Annual journals",
+    "Annual journals (infobox)",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "Bell Labs",
+    "Defunct journals of the United States",
+    "Engineering journals",
+    "English-language journals",
+    "House organs",
+    "Publications disestablished in 1983",
+    "Short description matches Wikidata",
+    "Telephony"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Wiley"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1538-7305"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 71,
+  "articleChars": 11862,
+  "articleTitle": "Bell Labs Technical Journal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bell_Labs_Technical_Journal",
+  "thumbnail": null,
+  "slug": "journal-bell-labs-technical-journal-q127815",
+  "collectedAt": "2026-12-25T08:04:06.569Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-bell-labs-technical-journal-q127815.html",
+  "cite": "Rare Atlas. \"Bell Labs Technical Journal.\" Entry Q127815, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/journal-bell-labs-technical-journal-q127815.html. Sources: Wikidata Q127815; Wikipedia, \"Bell Labs Technical Journal\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q127815",
+      "url": "https://www.wikidata.org/wiki/Q127815",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bell Labs Technical Journal",
+      "url": "https://en.wikipedia.org/wiki/Bell_Labs_Technical_Journal",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

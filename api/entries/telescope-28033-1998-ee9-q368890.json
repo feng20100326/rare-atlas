@@ -1,0 +1,65 @@
+{
+  "id": "telescope/Q368890",
+  "qid": "Q368890",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "(28033) 1998 EE9",
+  "titleZh": "小行星28033",
+  "description": "main-belt minor planet",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1998",
+    "Discoveries by SCAP",
+    "Eos asteroids",
+    "Minor planet object redirects (numbered)",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Beijing Schmidt CCD Asteroid Program"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Xinglong Station"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 8,
+  "articleChars": 238,
+  "articleTitle": "(28033) 1998 EE9",
+  "wikipedia": "https://en.wikipedia.org/wiki/(28033)_1998_EE9",
+  "thumbnail": null,
+  "slug": "telescope-28033-1998-ee9-q368890",
+  "collectedAt": "2026-12-25T08:07:57.661Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-28033-1998-ee9-q368890.html",
+  "cite": "Rare Atlas. \"(28033) 1998 EE9.\" Entry Q368890, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/telescope-28033-1998-ee9-q368890.html. Sources: Wikidata Q368890; Wikipedia, \"(28033) 1998 EE9\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q368890",
+      "url": "https://www.wikidata.org/wiki/Q368890",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "(28033) 1998 EE9",
+      "url": "https://en.wikipedia.org/wiki/(28033)_1998_EE9",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

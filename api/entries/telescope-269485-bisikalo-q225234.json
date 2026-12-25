@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q225234",
+  "qid": "Q225234",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "269485 Bisikalo",
+  "titleZh": "小行星269485",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 2009",
+    "Background asteroids",
+    "Discoveries by Timur Kryachko",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Timur Kryachko"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Astronomical station at North Caucasus ﻿of Kazan Federal University"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 10,
+  "articleChars": 281,
+  "articleTitle": "269485 Bisikalo",
+  "wikipedia": "https://en.wikipedia.org/wiki/269485_Bisikalo",
+  "thumbnail": null,
+  "slug": "telescope-269485-bisikalo-q225234",
+  "collectedAt": "2026-12-25T08:07:14.372Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-269485-bisikalo-q225234.html",
+  "cite": "Rare Atlas. \"269485 Bisikalo.\" Entry Q225234, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/telescope-269485-bisikalo-q225234.html. Sources: Wikidata Q225234; Wikipedia, \"269485 Bisikalo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q225234",
+      "url": "https://www.wikidata.org/wiki/Q225234",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "269485 Bisikalo",
+      "url": "https://en.wikipedia.org/wiki/269485_Bisikalo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

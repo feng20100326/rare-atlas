@@ -1,0 +1,64 @@
+{
+  "id": "church/Q46601",
+  "qid": "Q46601",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Ivanovsky Monastery, Pskov",
+  "titleZh": null,
+  "description": "nunnery in Pskov, Russia",
+  "descriptionZh": "教堂",
+  "extract": "The Convent of Nativity of Saint John the Baptist is a former Russian Orthodox nunnery in Pskov. It is notable for the katholikon, one of Russia's oldest churches, dating from the first half of the 12th century. The church is located at the city center, on the left bank of the Velikaya River, in the Zavelichye quarter. It currently belongs to Krypetsky Monastery. It is the second oldest building in Pskov after the katholikon of the Mirozhsky Monastery and was designated an architectural monument of federal significance (#6010016003). The Cathedral of Ioann Predtecha is part of the Churches of the Pskov School of Architecture, which became an World Heritage Site in 2019.",
+  "categories": [
+    "12th-century Eastern Orthodox church buildings",
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "CS1 Russian-language sources (ru)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Medieval Eastern Orthodox church buildings in Russia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pskov",
+    "Russian Orthodox monasteries in Russia",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pskov"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 8,
+  "articleChars": 4625,
+  "articleTitle": "Ivanovsky Monastery, Pskov",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ivanovsky_Monastery,_Pskov",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Pskov_asv07-2018_various75_John_the_Baptist_Cathedral.jpg/330px-Pskov_asv07-2018_various75_John_the_Baptist_Cathedral.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-ivanovsky-monastery-pskov-q46601",
+  "collectedAt": "2026-12-25T08:07:38.168Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-ivanovsky-monastery-pskov-q46601.html",
+  "cite": "Rare Atlas. \"Ivanovsky Monastery, Pskov.\" Entry Q46601, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/church-ivanovsky-monastery-pskov-q46601.html. Sources: Wikidata Q46601; Wikipedia, \"Ivanovsky Monastery, Pskov\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q46601",
+      "url": "https://www.wikidata.org/wiki/Q46601",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ivanovsky Monastery, Pskov",
+      "url": "https://en.wikipedia.org/wiki/Ivanovsky_Monastery,_Pskov",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q12688426",
+  "qid": "Q12688426",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Seri Perdana Bridge",
+  "titleZh": "斯里柏兰岭大桥",
+  "description": "bridge in Malaysia",
+  "descriptionZh": null,
+  "extract": "The Seri Perdana Bridge spans a length of 370 metres (1,210 ft) across the Putrajaya Lake in Putrajaya, Malaysia's federal administrative centre.",
+  "categories": [
+    "1999 establishments in Malaysia",
+    "20th-century architecture in Malaysia",
+    "All articles lacking sources",
+    "All articles with topics of unclear notability",
+    "All stub articles",
+    "Articles containing Malay (macrolanguage)-language text",
+    "Articles lacking sources from September 2022",
+    "Articles with short description",
+    "Articles with topics of unclear notability from November 2025",
+    "Bridges in Putrajaya",
+    "Coordinates on Wikidata",
+    "Malaysia bridge (structure) stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Malaysia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1999-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "2.9414°, 101.6894°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 8,
+  "articleChars": 1578,
+  "articleTitle": "Seri Perdana Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Seri_Perdana_Bridge",
+  "thumbnail": null,
+  "slug": "bridge-seri-perdana-bridge-q12688426",
+  "collectedAt": "2026-12-25T08:02:44.820Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-seri-perdana-bridge-q12688426.html",
+  "cite": "Rare Atlas. \"Seri Perdana Bridge.\" Entry Q12688426, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/bridge-seri-perdana-bridge-q12688426.html. Sources: Wikidata Q12688426; Wikipedia, \"Seri Perdana Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q12688426",
+      "url": "https://www.wikidata.org/wiki/Q12688426",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Seri Perdana Bridge",
+      "url": "https://en.wikipedia.org/wiki/Seri_Perdana_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

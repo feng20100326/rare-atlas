@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q620259",
+  "qid": "Q620259",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Bureau of Energy Efficiency",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Bureau of Energy Efficiency (BEE) is a statutory body under the Ministry of Power, Government of India, established on 1 March 2002 under the provisions of the Energy Conservation Act, 2001. Its primary objective is to promote efficient use of energy and its conservation across various sectors of the Indian economy.",
+  "categories": [
+    "2001 in Indian law",
+    "2002 establishments in Delhi",
+    "All Wikipedia articles written in Indian English",
+    "Articles with short description",
+    "Energy conservation in India",
+    "Energy efficiency",
+    "Energy efficiency policy",
+    "Government agencies established in 2002",
+    "Government agencies for energy (India)",
+    "Ministry of Power (India)",
+    "Organisations based in Delhi",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2002-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 225,
+  "articleChars": 9001,
+  "articleTitle": "Bureau of Energy Efficiency",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bureau_of_Energy_Efficiency",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c0/Bureau_of_Energy_Efficiency%2C_India_logo.svg/330px-Bureau_of_Energy_Efficiency%2C_India_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-bureau-of-energy-efficiency-q620259",
+  "collectedAt": "2026-12-25T08:05:08.328Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-bureau-of-energy-efficiency-q620259.html",
+  "cite": "Rare Atlas. \"Bureau of Energy Efficiency.\" Entry Q620259, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/organisation-bureau-of-energy-efficiency-q620259.html. Sources: Wikidata Q620259; Wikipedia, \"Bureau of Energy Efficiency\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q620259",
+      "url": "https://www.wikidata.org/wiki/Q620259",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bureau of Energy Efficiency",
+      "url": "https://en.wikipedia.org/wiki/Bureau_of_Energy_Efficiency",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

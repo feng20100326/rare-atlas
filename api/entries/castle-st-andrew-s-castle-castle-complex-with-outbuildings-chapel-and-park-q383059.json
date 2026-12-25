@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q383059",
+  "qid": "Q383059",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "St. Andrew's Castle (castle complex with outbuildings, chapel and park",
+  "titleZh": null,
+  "description": "castle with outbuildings in Cham on a headland in Lake Zug in the canton of Zug, Switzerland",
+  "descriptionZh": null,
+  "extract": "St. Andreas Castle is a privately owned castle located in Cham, in the Canton of Zug, Switzerland. It is a Swiss heritage site of national significance.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles needing additional references from May 2022",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Castles in the canton of Zug",
+    "Cham, Switzerland",
+    "Coordinates on Wikidata",
+    "Cultural property of national significance in the canton of Zug",
+    "Gothic architecture in Switzerland",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Cham"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 10,
+  "articleChars": 2595,
+  "articleTitle": "St. Andreas Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Andreas_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Schloss_St._Andreas01.JPG/330px-Schloss_St._Andreas01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-st-andrew-s-castle-castle-complex-with-outbuildings-chapel-and-park-q383059",
+  "collectedAt": "2026-12-25T08:04:14.616Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-st-andrew-s-castle-castle-complex-with-outbuildings-chapel-and-park-q383059.html",
+  "cite": "Rare Atlas. \"St. Andrew's Castle (castle complex with outbuildings, chapel and park.\" Entry Q383059, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/castle-st-andrew-s-castle-castle-complex-with-outbuildings-chapel-and-park-q383059.html. Sources: Wikidata Q383059; Wikipedia, \"St. Andreas Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q383059",
+      "url": "https://www.wikidata.org/wiki/Q383059",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Andreas Castle",
+      "url": "https://en.wikipedia.org/wiki/St._Andreas_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

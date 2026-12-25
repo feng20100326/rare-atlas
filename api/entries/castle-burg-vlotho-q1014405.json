@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q1014405",
+  "qid": "Q1014405",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Vlotho",
+  "titleZh": null,
+  "description": "German castle ruin",
+  "descriptionZh": null,
+  "extract": "Burg Vlotho is the ruin of a medieval hill castle above the town of Vlotho, Herford district, North Rhine-Westphalia, Germany. The ruins were reconstructed after archeological survey in 1936 to 1939.",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures demolished in 1709",
+    "Buildings and structures in Herford (district)",
+    "CS1 maint: location missing publisher",
+    "Castles in North Rhine-Westphalia",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Germany",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Vlotho"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 8,
+  "articleChars": 8550,
+  "articleTitle": "Burg Vlotho",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burg_Vlotho",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Vlotho-Burgruine.jpg/330px-Vlotho-Burgruine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-vlotho-q1014405",
+  "collectedAt": "2026-12-25T08:06:09.561Z",
+  "day": "2026-12-25",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-vlotho-q1014405.html",
+  "cite": "Rare Atlas. \"Burg Vlotho.\" Entry Q1014405, published 2026-12-25. https://feng20100326.github.io/rare-atlas/entries/castle-burg-vlotho-q1014405.html. Sources: Wikidata Q1014405; Wikipedia, \"Burg Vlotho\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1014405",
+      "url": "https://www.wikidata.org/wiki/Q1014405",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burg Vlotho",
+      "url": "https://en.wikipedia.org/wiki/Burg_Vlotho",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
