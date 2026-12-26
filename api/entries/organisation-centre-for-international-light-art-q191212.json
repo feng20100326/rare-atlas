@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q191212",
+  "qid": "Q191212",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Centre for International Light Art",
+  "titleZh": null,
+  "description": "museum in Unna, Germany",
+  "descriptionZh": null,
+  "extract": "The Centre for International Light Art is an art museum in Unna, Germany. It is the world's only museum which is exclusively dedicated to the collection and presentation of light art.",
+  "categories": [
+    "Art museums and galleries in Germany",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Modern art museums in Germany",
+    "Museums in North Rhine-Westphalia",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Unna"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2001-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 18,
+  "articleChars": 5713,
+  "articleTitle": "Centre for International Light Art",
+  "wikipedia": "https://en.wikipedia.org/wiki/Centre_for_International_Light_Art",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Unna_Lindenbrauerei_Kamin_Fibonacci_IMGP3086.jpg/330px-Unna_Lindenbrauerei_Kamin_Fibonacci_IMGP3086.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-centre-for-international-light-art-q191212",
+  "collectedAt": "2026-12-26T08:03:09.466Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-centre-for-international-light-art-q191212.html",
+  "cite": "Rare Atlas. \"Centre for International Light Art.\" Entry Q191212, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/organisation-centre-for-international-light-art-q191212.html. Sources: Wikidata Q191212; Wikipedia, \"Centre for International Light Art\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q191212",
+      "url": "https://www.wikidata.org/wiki/Q191212",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Centre for International Light Art",
+      "url": "https://en.wikipedia.org/wiki/Centre_for_International_Light_Art",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

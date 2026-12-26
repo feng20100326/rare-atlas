@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q5599324",
+  "qid": "Q5599324",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Great Hollow Road Stone Arch Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Great Hollow Road Stone Arch Bridge is a historic stone arch bridge carrying Great Hollow Road over Mink Brook in Hanover, New Hampshire. Built by the town in 1914, it is one of two stone bridges in the town, and a finely crafted and little-altered example of stone masonry of the period. The bridge was listed on the National Register of Historic Places in 1997.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges in Grafton County, New Hampshire",
+    "Buildings and structures in Hanover, New Hampshire",
+    "Coordinates on Wikidata",
+    "National Register of Historic Places in Grafton County, New Hampshire",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges on the National Register of Historic Places in New Hampshire",
+    "Short description is different from Wikidata",
+    "Stone arch bridges in the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Grafton County"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.6869°, -72.2333°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 84,
+  "articleChars": 3541,
+  "articleTitle": "Great Hollow Road Stone Arch Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Great_Hollow_Road_Stone_Arch_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/GtHollowHanover.jpg/330px-GtHollowHanover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-great-hollow-road-stone-arch-bridge-q5599324",
+  "collectedAt": "2026-12-26T08:01:14.822Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-great-hollow-road-stone-arch-bridge-q5599324.html",
+  "cite": "Rare Atlas. \"Great Hollow Road Stone Arch Bridge.\" Entry Q5599324, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/bridge-great-hollow-road-stone-arch-bridge-q5599324.html. Sources: Wikidata Q5599324; Wikipedia, \"Great Hollow Road Stone Arch Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5599324",
+      "url": "https://www.wikidata.org/wiki/Q5599324",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Great Hollow Road Stone Arch Bridge",
+      "url": "https://en.wikipedia.org/wiki/Great_Hollow_Road_Stone_Arch_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

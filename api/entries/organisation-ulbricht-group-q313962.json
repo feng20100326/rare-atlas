@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q313962",
+  "qid": "Q313962",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Ulbricht Group",
+  "titleZh": "烏布利希集團",
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Ulbricht Group was a secret political administration composed of exiled members of the Communist Party of Germany and the National Committee for a Free Germany, led by German politician Walter Ulbricht, who flew from the Soviet Union back to Allied-occupied Germany on April 30, 1945. Composed of functionaries from the KPD and ten anti-fascist German prisoners of war, their job was to seek out anti-fascist individuals and prepare the groundwork for the re-establishment of communist organizations and unions in post-war Berlin. There were two additional regional groups, the Ackermann Group in Saxony and the Sobottka Group in Mecklenburg. The Ulbricht Group was instrumental in the early development and establishment of the German Democratic Republic, and many of the Group's members later became high-level officials in the country's government.",
+  "categories": [
+    "Anti-fascist organisations in Germany",
+    "Articles containing German-language text",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Communist Party of Germany",
+    "Communist organisations in Germany",
+    "German resistance to Nazism",
+    "Germany–Soviet Union relations",
+    "History of East Germany",
+    "Political organizations established in 1945",
+    "Politics of East Germany",
+    "Politics of World War II"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1945-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 76,
+  "articleChars": 24799,
+  "articleTitle": "Ulbricht Group",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ulbricht_Group",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Bundesarchiv_Bild_183-08618-0005%2C_Berlin%2C_2._Volkskammersitzung%2C_Bildung_DDR-Regierung.jpg/330px-Bundesarchiv_Bild_183-08618-0005%2C_Berlin%2C_2._Volkskammersitzung%2C_Bildung_DDR-Regierung.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-ulbricht-group-q313962",
+  "collectedAt": "2026-12-26T08:03:26.804Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-ulbricht-group-q313962.html",
+  "cite": "Rare Atlas. \"Ulbricht Group.\" Entry Q313962, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/organisation-ulbricht-group-q313962.html. Sources: Wikidata Q313962; Wikipedia, \"Ulbricht Group\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q313962",
+      "url": "https://www.wikidata.org/wiki/Q313962",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ulbricht Group",
+      "url": "https://en.wikipedia.org/wiki/Ulbricht_Group",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

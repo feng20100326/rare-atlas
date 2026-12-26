@@ -1,0 +1,52 @@
+{
+  "id": "spacecraft/Q7389845",
+  "qid": "Q7389845",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "SERT-1",
+  "titleZh": null,
+  "description": "NASA experimental ion propulsion spacecraft",
+  "descriptionZh": null,
+  "extract": "SERT-1 was a NASA probe used to test electrostatic ion thruster design and was built by NASA's Lewis Research Center. SERT-1 was the first spacecraft to utilize ion engine design. It was launched on July 20, 1964 on a Scout rocket. It carried two electric propulsion engines; of the two, the first, an electron-bombardment ion engine was run for a total of 31 minutes and 16 seconds. This was the first time that an ion engine of any type had been operated in space, and demonstrated that the neutralizer worked as predicted.",
+  "categories": [
+    "Articles with short description",
+    "NASA space probes",
+    "Short description matches Wikidata",
+    "Spacecraft electric propulsion",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 29,
+  "articleChars": 4586,
+  "articleTitle": "SERT-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/SERT-1",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/SERT-1_spacecraft.jpg/330px-SERT-1_spacecraft.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-sert-1-q7389845",
+  "collectedAt": "2026-12-26T08:03:33.503Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-sert-1-q7389845.html",
+  "cite": "Rare Atlas. \"SERT-1.\" Entry Q7389845, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/spacecraft-sert-1-q7389845.html. Sources: Wikidata Q7389845; Wikipedia, \"SERT-1\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7389845",
+      "url": "https://www.wikidata.org/wiki/Q7389845",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SERT-1",
+      "url": "https://en.wikipedia.org/wiki/SERT-1",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

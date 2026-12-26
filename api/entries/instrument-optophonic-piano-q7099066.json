@@ -1,0 +1,55 @@
+{
+  "id": "instrument/Q7099066",
+  "qid": "Q7099066",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Optophonic Piano",
+  "titleZh": null,
+  "description": "electronic optical musical instrument",
+  "descriptionZh": null,
+  "extract": "The Optophonic Piano is an electronic optical instrument created by the Russian Futurist painter Vladimir Baranoff Rossiné.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from June 2024",
+    "Articles with short description",
+    "Russian electronic musical instruments",
+    "Russian inventions",
+    "Short description matches Wikidata",
+    "Synthesizers",
+    "Visual music"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 16,
+  "articleChars": 1934,
+  "articleTitle": "Optophonic Piano",
+  "wikipedia": "https://en.wikipedia.org/wiki/Optophonic_Piano",
+  "thumbnail": null,
+  "slug": "instrument-optophonic-piano-q7099066",
+  "collectedAt": "2026-12-26T08:01:40.892Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-optophonic-piano-q7099066.html",
+  "cite": "Rare Atlas. \"Optophonic Piano.\" Entry Q7099066, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/instrument-optophonic-piano-q7099066.html. Sources: Wikidata Q7099066; Wikipedia, \"Optophonic Piano\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7099066",
+      "url": "https://www.wikidata.org/wiki/Q7099066",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Optophonic Piano",
+      "url": "https://en.wikipedia.org/wiki/Optophonic_Piano",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

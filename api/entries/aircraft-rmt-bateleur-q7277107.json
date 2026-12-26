@@ -1,0 +1,57 @@
+{
+  "id": "aircraft/Q7277107",
+  "qid": "Q7277107",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "RMT Bateleur",
+  "titleZh": null,
+  "description": "German light-sport aircraft",
+  "descriptionZh": null,
+  "extract": "The RMT Bateleur is a German ultralight and light-sport aircraft, designed by Andre von Schoenebeck and produced by RMT Aviation of Bad Bocklet. The aircraft is supplied as a kit for amateur construction or as a complete ready-to-fly-aircraft.",
+  "categories": [
+    "2000s German ultralight aircraft",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Canard aircraft",
+    "Homebuilt aircraft",
+    "Light-sport aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined pusher aircraft",
+    "Use British English from January 2022",
+    "Use dmy dates from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 8,
+  "articleChars": 6946,
+  "articleTitle": "RMT Bateleur",
+  "wikipedia": "https://en.wikipedia.org/wiki/RMT_Bateleur",
+  "thumbnail": null,
+  "slug": "aircraft-rmt-bateleur-q7277107",
+  "collectedAt": "2026-12-26T08:01:19.290Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-rmt-bateleur-q7277107.html",
+  "cite": "Rare Atlas. \"RMT Bateleur.\" Entry Q7277107, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/aircraft-rmt-bateleur-q7277107.html. Sources: Wikidata Q7277107; Wikipedia, \"RMT Bateleur\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7277107",
+      "url": "https://www.wikidata.org/wiki/Q7277107",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "RMT Bateleur",
+      "url": "https://en.wikipedia.org/wiki/RMT_Bateleur",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "newspaper/Q4705815",
+  "qid": "Q4705815",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Alamance Gleaner",
+  "titleZh": null,
+  "description": "newspaper in Alamance County, North Carolina",
+  "descriptionZh": null,
+  "extract": "The Alamance Gleaner was a weekly newspaper based in Graham, North Carolina. The newspaper was published from February 9, 1875, through May 10, 1956. The first editor was E. S. Parker. Before it ceased publication, it was published by Parker & Johnson through 1881 and then by Eldridge & Kernodle until its closing.",
+  "categories": [
+    "1875 establishments in North Carolina",
+    "1956 disestablishments in North Carolina",
+    "Alamance County, North Carolina",
+    "All stub articles",
+    "Articles with short description",
+    "Defunct newspapers published in North Carolina",
+    "Newspapers published in North Carolina stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1875-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 3570,
+  "articleTitle": "Alamance Gleaner",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alamance_Gleaner",
+  "thumbnail": null,
+  "slug": "newspaper-alamance-gleaner-q4705815",
+  "collectedAt": "2026-12-26T08:01:50.088Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-alamance-gleaner-q4705815.html",
+  "cite": "Rare Atlas. \"Alamance Gleaner.\" Entry Q4705815, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/newspaper-alamance-gleaner-q4705815.html. Sources: Wikidata Q4705815; Wikipedia, \"Alamance Gleaner\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4705815",
+      "url": "https://www.wikidata.org/wiki/Q4705815",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alamance Gleaner",
+      "url": "https://en.wikipedia.org/wiki/Alamance_Gleaner",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q5655879",
+  "qid": "Q5655879",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Hardenburgh Avenue Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Hardenburgh Avenue Bridge is located in Demarest, Bergen County, United States. Constructed in 1875, the bridge crosses the Tenakill Brook and was added to the National Register of Historic Places on March 12, 2001.",
+  "categories": [
+    "1875 establishments in New Jersey",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1875",
+    "Bridges in Bergen County, New Jersey",
+    "Coordinates on Wikidata",
+    "Demarest, New Jersey",
+    "National Register of Historic Places in Bergen County, New Jersey",
+    "New Jersey Register of Historic Places",
+    "New Jersey Registered Historic Place stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New Jersey"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.9567°, -73.9633°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 272,
+  "articleChars": 2994,
+  "articleTitle": "Hardenburgh Avenue Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hardenburgh_Avenue_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/HARDENBURGH_AVENUE_BRIDGE%2C_DEMAREST%2C_BERGEN_COUNTY%2C_NJ.jpg/330px-HARDENBURGH_AVENUE_BRIDGE%2C_DEMAREST%2C_BERGEN_COUNTY%2C_NJ.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-hardenburgh-avenue-bridge-q5655879",
+  "collectedAt": "2026-12-26T08:01:28.194Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-hardenburgh-avenue-bridge-q5655879.html",
+  "cite": "Rare Atlas. \"Hardenburgh Avenue Bridge.\" Entry Q5655879, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/bridge-hardenburgh-avenue-bridge-q5655879.html. Sources: Wikidata Q5655879; Wikipedia, \"Hardenburgh Avenue Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5655879",
+      "url": "https://www.wikidata.org/wiki/Q5655879",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hardenburgh Avenue Bridge",
+      "url": "https://en.wikipedia.org/wiki/Hardenburgh_Avenue_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

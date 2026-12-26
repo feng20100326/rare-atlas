@@ -1,0 +1,66 @@
+{
+  "id": "castle/Q1013961",
+  "qid": "Q1013961",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Schönecken Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Schönecken Castle is a ruined hill castle at 467 m above sea level (NN) above the village of Schönecken in the Nims valley in the West Eifel mountains. It lies within the county of Bitburg-Prüm in the German state of Rhineland-Palatinate.\nThe castle stands on the lowest hill ridge in the middle of a valley bowl. The site is guarded on all sides by higher hills.",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Bitburg-Prüm",
+    "Castles in Rhineland-Palatinate",
+    "Castles in the Eifel",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in Rhineland-Palatinate",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Schönecken"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1230-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 10,
+  "articleChars": 5518,
+  "articleTitle": "Schönecken Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sch%C3%B6necken_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bellacosta05.jpg/330px-Bellacosta05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-schonecken-castle-q1013961",
+  "collectedAt": "2026-12-26T08:02:12.767Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-schonecken-castle-q1013961.html",
+  "cite": "Rare Atlas. \"Schönecken Castle.\" Entry Q1013961, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/castle-schonecken-castle-q1013961.html. Sources: Wikidata Q1013961; Wikipedia, \"Schönecken Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013961",
+      "url": "https://www.wikidata.org/wiki/Q1013961",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Schönecken Castle",
+      "url": "https://en.wikipedia.org/wiki/Sch%C3%B6necken_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

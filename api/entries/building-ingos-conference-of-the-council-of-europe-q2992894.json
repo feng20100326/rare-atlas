@@ -1,0 +1,58 @@
+{
+  "id": "building/Q2992894",
+  "qid": "Q2992894",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "INGOs Conference of the Council of Europe",
+  "titleZh": "欧洲委员会国际非政府组织会议",
+  "description": "building in Strasbourg, France",
+  "descriptionZh": null,
+  "extract": "The INGO Conference is the body representing civil society in the Council of Europe, a European organisation founded in 1949. The Council of Europe has 46 member states with some 700 million citizens and its seat is in Strasbourg, France. The current president is Gerhard Ermischer.",
+  "categories": [
+    "All articles lacking reliable references",
+    "All articles with dead external links",
+    "Articles lacking reliable references from October 2021",
+    "Articles with dead external links from June 2021",
+    "Council of Europe",
+    "Use dmy dates from August 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Strasbourg"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 14,
+  "articleChars": 17527,
+  "articleTitle": "INGOs Conference of the Council of Europe",
+  "wikipedia": "https://en.wikipedia.org/wiki/INGOs_Conference_of_the_Council_of_Europe",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG/330px-Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-ingos-conference-of-the-council-of-europe-q2992894",
+  "collectedAt": "2026-12-26T08:02:29.738Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-ingos-conference-of-the-council-of-europe-q2992894.html",
+  "cite": "Rare Atlas. \"INGOs Conference of the Council of Europe.\" Entry Q2992894, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/building-ingos-conference-of-the-council-of-europe-q2992894.html. Sources: Wikidata Q2992894; Wikipedia, \"INGOs Conference of the Council of Europe\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2992894",
+      "url": "https://www.wikidata.org/wiki/Q2992894",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "INGOs Conference of the Council of Europe",
+      "url": "https://en.wikipedia.org/wiki/INGOs_Conference_of_the_Council_of_Europe",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q191009",
+  "qid": "Q191009",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "14 Intelligence Company",
+  "titleZh": "第14情報連",
+  "description": "intelligence unite",
+  "descriptionZh": null,
+  "extract": "The Special Reconnaissance Unit, also known as the 14 Field Security and Intelligence Company, was a unit of the British Army's Intelligence Corps which conducted covert operations in Northern Ireland during the Troubles. It conducted undercover surveillance operations against suspected members of Irish republican and Ulster loyalist paramilitary groups. Members of the unit were recruited from regular Army battalions and trained in an eight-week course by the Special Air Service (SAS). The unit, then numbering 120 men, was deployed to Northern Ireland in November 1972. Their responsibilities included intelligence gathering and assessment and tracking down and neutralising suspected paramilitaries. Allegations of collusion with loyalist paramilitaries were made against the unit. In 1987, the unit became part of the newly formed United Kingdom Special Forces directorate, and formed the core of the new Special Reconnaissance Regiment in 2005.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "British Army in Operation Banner",
+    "Companies of the Intelligence Corps (United Kingdom)",
+    "Military counterterrorist organizations",
+    "Military intelligence",
+    "Military units and formations disestablished in 2005",
+    "Military units and formations established in 1972",
+    "Short description is different from Wikidata",
+    "Special forces of the United Kingdom",
+    "Use British English from September 2026",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1972-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 73,
+  "articleChars": 11719,
+  "articleTitle": "Special Reconnaissance Unit",
+  "wikipedia": "https://en.wikipedia.org/wiki/Special_Reconnaissance_Unit",
+  "thumbnail": null,
+  "slug": "organisation-14-intelligence-company-q191009",
+  "collectedAt": "2026-12-26T08:03:06.541Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-14-intelligence-company-q191009.html",
+  "cite": "Rare Atlas. \"14 Intelligence Company.\" Entry Q191009, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/organisation-14-intelligence-company-q191009.html. Sources: Wikidata Q191009; Wikipedia, \"Special Reconnaissance Unit\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q191009",
+      "url": "https://www.wikidata.org/wiki/Q191009",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Special Reconnaissance Unit",
+      "url": "https://en.wikipedia.org/wiki/Special_Reconnaissance_Unit",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

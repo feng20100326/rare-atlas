@@ -1,0 +1,71 @@
+{
+  "id": "painting/Q25207",
+  "qid": "Q25207",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "The Last Supper",
+  "titleZh": "最後的晚餐",
+  "description": "painting by Daniele Crespi",
+  "descriptionZh": null,
+  "extract": "The Last Supper is a painting by Daniele Crespi.",
+  "categories": [
+    "Articles with short description",
+    "Paintings in the Pinacoteca di Brera",
+    "Paintings of the Last Supper",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Daniele Crespi"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1624-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "man"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Pinacoteca di Brera"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "436"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 36,
+  "articleChars": 914,
+  "articleTitle": "The Last Supper (Crespi)",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Last_Supper_(Crespi)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dcrespi.jpg/330px-Dcrespi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-the-last-supper-q25207",
+  "collectedAt": "2026-12-26T08:02:05.491Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-the-last-supper-q25207.html",
+  "cite": "Rare Atlas. \"The Last Supper.\" Entry Q25207, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/painting-the-last-supper-q25207.html. Sources: Wikidata Q25207; Wikipedia, \"The Last Supper (Crespi)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25207",
+      "url": "https://www.wikidata.org/wiki/Q25207",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Last Supper (Crespi)",
+      "url": "https://en.wikipedia.org/wiki/The_Last_Supper_(Crespi)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

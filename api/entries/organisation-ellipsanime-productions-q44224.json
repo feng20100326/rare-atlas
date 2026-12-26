@@ -1,0 +1,71 @@
+{
+  "id": "organisation/Q44224",
+  "qid": "Q44224",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Ellipsanime Productions",
+  "titleZh": null,
+  "description": "French animation studio",
+  "descriptionZh": null,
+  "extract": "Ellipsanime Productions is a French animation studio that produces television programs and its part of entertainment production group Ellipse Animation, the animation production subsidiary of media conglomerate and publishing company Média Participations. It was founded in 1987. In February 2000 it merged with Expand SA; Expand sold the company to Dargaud in 2003, and it became Ellipsanime in 2004. In 2014, Ellipsanime bought the assets of Moonscoop SA.",
+  "categories": [
+    "2003 mergers and acquisitions",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Dargaud",
+    "French animation studios",
+    "Mass media companies established in 1987",
+    "Short description matches Wikidata",
+    "Television production companies of France",
+    "Use mdy dates from October 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1987-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Paris"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Philippe Gildas"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 151,
+  "articleChars": 39079,
+  "articleTitle": "Ellipsanime",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ellipsanime",
+  "thumbnail": null,
+  "slug": "organisation-ellipsanime-productions-q44224",
+  "collectedAt": "2026-12-26T08:03:01.445Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-ellipsanime-productions-q44224.html",
+  "cite": "Rare Atlas. \"Ellipsanime Productions.\" Entry Q44224, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/organisation-ellipsanime-productions-q44224.html. Sources: Wikidata Q44224; Wikipedia, \"Ellipsanime\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q44224",
+      "url": "https://www.wikidata.org/wiki/Q44224",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ellipsanime",
+      "url": "https://en.wikipedia.org/wiki/Ellipsanime",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q138100",
+  "qid": "Q138100",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Mariala National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Mariala National Park is a national park in South West Queensland, Australia, 810 km west of Brisbane. Mariala lies within the Mulga Lands bioregion and the Shire of Quilpie local government area. It is located with the water catchment areas of the Bulloo, Paroo and Warrego rivers. Mariala covers 269.2 km2 (104 sq mi).",
+  "categories": [
+    "1992 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Queensland",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1992",
+    "Queensland protected area stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1994-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-26.0294°, 145.0714°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "270.43619140625"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 267,
+  "articleChars": 3072,
+  "articleTitle": "Mariala National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mariala_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wild_shortbeak_echidna.jpg/330px-Wild_shortbeak_echidna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-mariala-national-park-q138100",
+  "collectedAt": "2026-12-26T08:02:54.152Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-mariala-national-park-q138100.html",
+  "cite": "Rare Atlas. \"Mariala National Park.\" Entry Q138100, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/protected-area-mariala-national-park-q138100.html. Sources: Wikidata Q138100; Wikipedia, \"Mariala National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q138100",
+      "url": "https://www.wikidata.org/wiki/Q138100",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mariala National Park",
+      "url": "https://en.wikipedia.org/wiki/Mariala_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

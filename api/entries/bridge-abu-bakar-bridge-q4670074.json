@@ -1,0 +1,64 @@
+{
+  "id": "bridge/Q4670074",
+  "qid": "Q4670074",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Abu Bakar Bridge",
+  "titleZh": null,
+  "description": "bridge in Malaysia",
+  "descriptionZh": null,
+  "extract": "The Abu Bakar Bridge is the main bridge on Pahang River near Pekan, Pahang, Malaysia. It is located at Jalan Kuantan-Pekan. Construction started in 1968 and was completed two years later, with the total cost of RM2.5 million. The bridge was opened on 28 February 1970 by Almarhum Sultan Abu Bakar of Pahang.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bridges completed in 1970",
+    "Bridges in Pahang",
+    "CS1 Malay-language sources (ms)",
+    "Coordinates on Wikidata",
+    "Former toll bridges in Malaysia",
+    "Malaysia bridge (structure) stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Malaysia"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "3.5055°, 103.3920°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 2023,
+  "articleTitle": "Abu Bakar Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Abu_Bakar_Bridge",
+  "thumbnail": null,
+  "slug": "bridge-abu-bakar-bridge-q4670074",
+  "collectedAt": "2026-12-26T08:01:33.544Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-abu-bakar-bridge-q4670074.html",
+  "cite": "Rare Atlas. \"Abu Bakar Bridge.\" Entry Q4670074, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/bridge-abu-bakar-bridge-q4670074.html. Sources: Wikidata Q4670074; Wikipedia, \"Abu Bakar Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4670074",
+      "url": "https://www.wikidata.org/wiki/Q4670074",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Abu Bakar Bridge",
+      "url": "https://en.wikipedia.org/wiki/Abu_Bakar_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

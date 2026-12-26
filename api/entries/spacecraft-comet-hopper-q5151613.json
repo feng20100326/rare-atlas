@@ -1,0 +1,55 @@
+{
+  "id": "spacecraft/Q5151613",
+  "qid": "Q5151613",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Comet Hopper",
+  "titleZh": "彗星跳跃者",
+  "description": "mission proposed to NASA and known as CHopper",
+  "descriptionZh": null,
+  "extract": "Comet Hopper (CHopper) was a proposed lander to NASA's Discovery Program that, had it been selected, would have orbited and landed multiple times on Comet Wirtanen as it approached the Sun. The proposed mission was led by Jessica Sunshine of the UMD, working with Lockheed Martin to build the spacecraft and the NASA Goddard Spaceflight Center to manage the mission.",
+  "categories": [
+    "Advanced Stirling radioisotope generator",
+    "Articles with short description",
+    "Cancelled space probes",
+    "Discovery program proposals",
+    "Hopping spacecraft",
+    "Missions to comets",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 142,
+  "articleChars": 6896,
+  "articleTitle": "Comet Hopper",
+  "wikipedia": "https://en.wikipedia.org/wiki/Comet_Hopper",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/543815main_comet-hopper_NASA.jpg/330px-543815main_comet-hopper_NASA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-comet-hopper-q5151613",
+  "collectedAt": "2026-12-26T08:03:28.229Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-comet-hopper-q5151613.html",
+  "cite": "Rare Atlas. \"Comet Hopper.\" Entry Q5151613, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/spacecraft-comet-hopper-q5151613.html. Sources: Wikidata Q5151613; Wikipedia, \"Comet Hopper\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5151613",
+      "url": "https://www.wikidata.org/wiki/Q5151613",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Comet Hopper",
+      "url": "https://en.wikipedia.org/wiki/Comet_Hopper",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

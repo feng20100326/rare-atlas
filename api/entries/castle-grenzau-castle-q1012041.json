@@ -1,0 +1,61 @@
+{
+  "id": "castle/Q1012041",
+  "qid": "Q1012041",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Grenzau Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Grenzau Castle is a ruined spur castle at 250 m above sea level (NN) near Höhr-Grenzhausen in the county of Westerwaldkreis in the state of Rhineland-Palatinate. It is the only castle in Germany with a triangular bergfried.",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Westerwaldkreis",
+    "Castles in Rhineland-Palatinate",
+    "Commons link from Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in Rhineland-Palatinate",
+    "House of Isenburg",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Höhr-Grenzhausen"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 14,
+  "articleChars": 5514,
+  "articleTitle": "Grenzau Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Grenzau_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Grenzau_Burg.jpg/330px-Grenzau_Burg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-grenzau-castle-q1012041",
+  "collectedAt": "2026-12-26T08:01:37.818Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-grenzau-castle-q1012041.html",
+  "cite": "Rare Atlas. \"Grenzau Castle.\" Entry Q1012041, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/castle-grenzau-castle-q1012041.html. Sources: Wikidata Q1012041; Wikipedia, \"Grenzau Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012041",
+      "url": "https://www.wikidata.org/wiki/Q1012041",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Grenzau Castle",
+      "url": "https://en.wikipedia.org/wiki/Grenzau_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

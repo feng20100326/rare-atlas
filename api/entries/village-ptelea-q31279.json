@@ -1,0 +1,74 @@
+{
+  "id": "village/Q31279",
+  "qid": "Q31279",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Ptelea",
+  "titleZh": null,
+  "description": "village in the northern part of the Evros regional unit, Greece",
+  "descriptionZh": null,
+  "extract": "Ptelea is a village in the northern part of the Evros regional unit, Greece. It is part of the municipal unit of Trigono. It is located on the right bank of the river Evros, where it forms the border with Bulgaria. It is bypassed by the Greek National Road 51/E85. The town was formerly known as Karagatsoudi (Καραγατσούδι) and El-Karakas (Ελ-Καράκας), its Turkish name was Karaagaç. The nearest villages are Dikaia to its east, and Ormenio to its northwest.",
+  "categories": [
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles containing Greek-language text",
+    "Articles with short description",
+    "Articles with unsourced statements from December 2011",
+    "CS1 Greek-language sources (el)",
+    "Coordinates on Wikidata",
+    "Eastern Macedonia and Thrace geography stubs",
+    "Orestiada",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Evros (regional unit)"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Greece"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Orestiada Municipality"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "572"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.7030°, 26.2408°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 48,
+  "articleChars": 2938,
+  "articleTitle": "Ptelea, Evros",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ptelea,_Evros",
+  "thumbnail": null,
+  "slug": "village-ptelea-q31279",
+  "collectedAt": "2026-12-26T08:02:44.869Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-ptelea-q31279.html",
+  "cite": "Rare Atlas. \"Ptelea.\" Entry Q31279, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/village-ptelea-q31279.html. Sources: Wikidata Q31279; Wikipedia, \"Ptelea, Evros\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q31279",
+      "url": "https://www.wikidata.org/wiki/Q31279",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ptelea, Evros",
+      "url": "https://en.wikipedia.org/wiki/Ptelea,_Evros",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

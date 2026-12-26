@@ -1,0 +1,57 @@
+{
+  "id": "spacecraft/Q1532229",
+  "qid": "Q1532229",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Mars Surveyor 2001",
+  "titleZh": "2001火星探勘者登陸艇",
+  "description": "cancelled NASA spaceflight mission in the Mars Exploration Program",
+  "descriptionZh": null,
+  "extract": "The Mars Surveyor 2001 project was a multi-part Mars exploration mission intended as a follow-up to Mars Surveyor '98. After the two probes of the 1998 project, Mars Climate Orbiter and Mars Polar Lander, were both lost, NASA's \"better, faster, cheaper\" exploration philosophy was re-evaluated, with a particular eye on the two 2001 project probes. As a result, the mission, along with the launch of its lander and rover, were canceled in May 2000, but the decision was made to continue development with its orbiter counterpart. The orbiter launched as 2001 Mars Odyssey in April 2001, in a mission independent of the Mars Surveyor project, and reached Mars in October 2001. After being placed in a cleanroom in 2001 and stored since, the nearly-completed lander component was eventually reused to fly the Phoenix mission, which launched in August 2007 and landed successfully on Mars in May 2008.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Cancelled Mars landers",
+    "Cancelled Mars rovers",
+    "Cancelled NASA space probes",
+    "Cancelled missions to Mars",
+    "Commons category link is on Wikidata",
+    "Short description matches Wikidata",
+    "Use American English from April 2020",
+    "Use mdy dates from April 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 175,
+  "articleChars": 8618,
+  "articleTitle": "Mars Surveyor 2001",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mars_Surveyor_2001",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mars_Odyssey_illustration_-_%22On_a_Trip_to_Cirrus_Minor%22.jpg/330px-Mars_Odyssey_illustration_-_%22On_a_Trip_to_Cirrus_Minor%22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-mars-surveyor-2001-q1532229",
+  "collectedAt": "2026-12-26T08:03:49.145Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-mars-surveyor-2001-q1532229.html",
+  "cite": "Rare Atlas. \"Mars Surveyor 2001.\" Entry Q1532229, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/spacecraft-mars-surveyor-2001-q1532229.html. Sources: Wikidata Q1532229; Wikipedia, \"Mars Surveyor 2001\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1532229",
+      "url": "https://www.wikidata.org/wiki/Q1532229",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mars Surveyor 2001",
+      "url": "https://en.wikipedia.org/wiki/Mars_Surveyor_2001",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

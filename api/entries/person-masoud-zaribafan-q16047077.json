@@ -1,0 +1,74 @@
+{
+  "id": "person/Q16047077",
+  "qid": "Q16047077",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Masoud Zaribafan",
+  "titleZh": "馬蘇德·扎里巴凡",
+  "description": "Iranian politician",
+  "descriptionZh": "伊朗政治人物",
+  "extract": "Masoud Zaribafan is an Iranian conservative politician. He was formerly a Tehran councilor, vice president and cabinet secretary during Presidency of Mahmoud Ahmadinejad.",
+  "categories": [
+    "1957 births",
+    "All stub articles",
+    "Alliance of Builders of Islamic Iran politicians",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Coalition of the Pleasant Scent of Servitude politicians",
+    "Heads of Foundation of Martyrs and Veterans Affairs",
+    "Iranian campaign managers",
+    "Iranian politician stubs",
+    "Living people",
+    "Short description is different from Wikidata",
+    "Society of Devotees of the Islamic Revolution politicians"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1957-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Tehran"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Iran"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 86,
+  "articleChars": 3337,
+  "articleTitle": "Masoud Zaribafan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Masoud_Zaribafan",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/22/Masoud_Zaribafan_13980616110515925183147510.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "person-masoud-zaribafan-q16047077",
+  "collectedAt": "2026-12-26T08:02:47.727Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-masoud-zaribafan-q16047077.html",
+  "cite": "Rare Atlas. \"Masoud Zaribafan.\" Entry Q16047077, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/person-masoud-zaribafan-q16047077.html. Sources: Wikidata Q16047077; Wikipedia, \"Masoud Zaribafan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q16047077",
+      "url": "https://www.wikidata.org/wiki/Q16047077",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Masoud Zaribafan",
+      "url": "https://en.wikipedia.org/wiki/Masoud_Zaribafan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

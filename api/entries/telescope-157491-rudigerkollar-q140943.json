@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q140943",
+  "qid": "Q140943",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "157491 Rüdigerkollar",
+  "titleZh": "小行星157491",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 2005",
+    "Background asteroids",
+    "Discoveries by Martin Fiedler",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Martin Fiedler"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Radebeul"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 11,
+  "articleChars": 286,
+  "articleTitle": "157491 Rüdigerkollar",
+  "wikipedia": "https://en.wikipedia.org/wiki/157491_R%C3%BCdigerkollar",
+  "thumbnail": null,
+  "slug": "telescope-157491-rudigerkollar-q140943",
+  "collectedAt": "2026-12-26T08:03:44.995Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-157491-rudigerkollar-q140943.html",
+  "cite": "Rare Atlas. \"157491 Rüdigerkollar.\" Entry Q140943, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/telescope-157491-rudigerkollar-q140943.html. Sources: Wikidata Q140943; Wikipedia, \"157491 Rüdigerkollar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q140943",
+      "url": "https://www.wikidata.org/wiki/Q140943",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "157491 Rüdigerkollar",
+      "url": "https://en.wikipedia.org/wiki/157491_R%C3%BCdigerkollar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

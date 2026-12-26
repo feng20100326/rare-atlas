@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q3389424",
+  "qid": "Q3389424",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Pittsburgh Business Times",
+  "titleZh": null,
+  "description": "newspaper in Pittsburgh, Pennsylvania",
+  "descriptionZh": null,
+  "extract": "American City Business Journals, Inc. (ACBJ) is an American newspaper publisher based in Charlotte, North Carolina. ACBJ publishes The Business Journals, which contain local business news for 44 markets in the United States, with each edition named after its respective market. The company also publishes Hemmings Motor News and Inside Lacrosse. Owned by Advance Publications, ACBJ receives revenue from weekly print display and classified advertisements, digital advertising, and a subscription business model.",
+  "categories": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1981-08-31"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 249,
+  "articleChars": 62,
+  "articleTitle": "Pittsburgh Business Times",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pittsburgh_Business_Times",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/American_City_Business_Journals.svg/330px-American_City_Business_Journals.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-pittsburgh-business-times-q3389424",
+  "collectedAt": "2026-12-26T08:01:42.715Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-pittsburgh-business-times-q3389424.html",
+  "cite": "Rare Atlas. \"Pittsburgh Business Times.\" Entry Q3389424, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/newspaper-pittsburgh-business-times-q3389424.html. Sources: Wikidata Q3389424; Wikipedia, \"Pittsburgh Business Times\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3389424",
+      "url": "https://www.wikidata.org/wiki/Q3389424",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pittsburgh Business Times",
+      "url": "https://en.wikipedia.org/wiki/Pittsburgh_Business_Times",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

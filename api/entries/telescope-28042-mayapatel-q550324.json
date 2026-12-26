@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q550324",
+  "qid": "Q550324",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "28042 Mayapatel",
+  "titleZh": "小行星28042",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1998",
+    "Discoveries by LINEAR",
+    "Flora asteroids",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Lincoln Near-Earth Asteroid Research"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Experimental Test Site"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 12,
+  "articleChars": 276,
+  "articleTitle": "28042 Mayapatel",
+  "wikipedia": "https://en.wikipedia.org/wiki/28042_Mayapatel",
+  "thumbnail": null,
+  "slug": "telescope-28042-mayapatel-q550324",
+  "collectedAt": "2026-12-26T08:03:30.687Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-28042-mayapatel-q550324.html",
+  "cite": "Rare Atlas. \"28042 Mayapatel.\" Entry Q550324, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/telescope-28042-mayapatel-q550324.html. Sources: Wikidata Q550324; Wikipedia, \"28042 Mayapatel\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q550324",
+      "url": "https://www.wikidata.org/wiki/Q550324",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "28042 Mayapatel",
+      "url": "https://en.wikipedia.org/wiki/28042_Mayapatel",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "film/Q45988",
+  "qid": "Q45988",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Pancho Villa",
+  "titleZh": "龐丘·維拉",
+  "description": "1972 film directed by Eugenio Martín",
+  "descriptionZh": null,
+  "extract": "Pancho Villa is a 1972 Italian-Spanish spaghetti western film directed by Eugenio Martín. It takes as its starting point the life and legend of the Mexican bandit-revolutionary of that name, but has no other basis in historical fact. The film features Telly Savalas, Clint Walker, Chuck Connors and Anne Francis. Shot in Spain, this \"brawling spectacle\" has an often-overlooked light-comedy satirical facet, which to this day often confuses viewers. The storyline was developed during the Vietnam War and reflected certain antiwar sentiments in an American society. The title song \"We All End Up the Same\", with music by John Cacavas and lyrics by Don Black, is sung by Savalas.",
+  "categories": [
+    "1972 English-language films",
+    "1972 Italian films",
+    "1972 Spanish films",
+    "1972 Western (genre) films",
+    "1972 films",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "English-language Italian films",
+    "English-language Spanish films",
+    "English-language Western (genre) films",
+    "Films about Pancho Villa",
+    "Films directed by Eugenio Martín"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Eugenio Martín"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1975-08-25"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Telly Savalas"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "92"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 35,
+  "articleChars": 5802,
+  "articleTitle": "Pancho Villa (film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pancho_Villa_(film)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/38/Pancho_villa_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-pancho-villa-q45988",
+  "collectedAt": "2026-12-26T08:03:13.972Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-pancho-villa-q45988.html",
+  "cite": "Rare Atlas. \"Pancho Villa.\" Entry Q45988, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/film-pancho-villa-q45988.html. Sources: Wikidata Q45988; Wikipedia, \"Pancho Villa (film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q45988",
+      "url": "https://www.wikidata.org/wiki/Q45988",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pancho Villa (film)",
+      "url": "https://en.wikipedia.org/wiki/Pancho_Villa_(film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

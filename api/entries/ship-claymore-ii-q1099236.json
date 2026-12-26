@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1099236",
+  "qid": "Q1099236",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Claymore II",
+  "titleZh": null,
+  "description": "Ship of New Zealand",
+  "descriptionZh": null,
+  "extract": "YWAM Koha is a New Zealand-registered Medical Aid Ship, built in 1968 as the buoy tender Konrad Meisel for the German Government and later owned in South Africa as Isibane. As the Claymore II she provided the essential transport links to the remote Pacific territory of Pitcairn Island from New Zealand and French Polynesia, part-funded by the British Government until 2018 when she was replaced by the Silver Supporter.",
+  "categories": [
+    "1968 ships",
+    "All articles containing potentially dated statements",
+    "Articles containing potentially dated statements from 2014",
+    "Articles containing potentially dated statements from 2016",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "CS1 maint: deprecated archival service",
+    "Cargo liners",
+    "IMO numbers",
+    "Merchant ships of Germany",
+    "Merchant ships of Panama",
+    "Merchant ships of South Africa"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Neue Jadewerft GmbH"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 5,
+  "articleChars": 14187,
+  "articleTitle": "YWAM Koha",
+  "wikipedia": "https://en.wikipedia.org/wiki/YWAM_Koha",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/M-v_%22Claymore_II%22_at_anchor%2C_Rikitea_-_panoramio.jpg/330px-M-v_%22Claymore_II%22_at_anchor%2C_Rikitea_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-claymore-ii-q1099236",
+  "collectedAt": "2026-12-26T08:02:36.809Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-claymore-ii-q1099236.html",
+  "cite": "Rare Atlas. \"Claymore II.\" Entry Q1099236, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/ship-claymore-ii-q1099236.html. Sources: Wikidata Q1099236; Wikipedia, \"YWAM Koha\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1099236",
+      "url": "https://www.wikidata.org/wiki/Q1099236",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "YWAM Koha",
+      "url": "https://en.wikipedia.org/wiki/YWAM_Koha",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

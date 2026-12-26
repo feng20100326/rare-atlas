@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q1013686",
+  "qid": "Q1013686",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Riom Castle",
+  "titleZh": null,
+  "description": "castle known as Raetia Ampla in Riom in the canton of Grisons, Switzerland",
+  "descriptionZh": null,
+  "extract": "Riom Castle is a castle in the village of Riom-Parsonz of the Canton of Graubünden in Switzerland. It is a Swiss heritage site of national significance.",
+  "categories": [
+    "Articles containing video clips",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Castles in the Grisons",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Cultural property of national significance in the Grisons",
+    "HDS not on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Surses"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 78,
+  "articleChars": 7173,
+  "articleTitle": "Riom Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Riom_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Riom_Lage.jpg/330px-Riom_Lage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-riom-castle-q1013686",
+  "collectedAt": "2026-12-26T08:02:32.632Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-riom-castle-q1013686.html",
+  "cite": "Rare Atlas. \"Riom Castle.\" Entry Q1013686, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/castle-riom-castle-q1013686.html. Sources: Wikidata Q1013686; Wikipedia, \"Riom Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013686",
+      "url": "https://www.wikidata.org/wiki/Q1013686",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Riom Castle",
+      "url": "https://en.wikipedia.org/wiki/Riom_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

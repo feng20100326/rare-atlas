@@ -1,0 +1,77 @@
+{
+  "id": "organisation/Q81204",
+  "qid": "Q81204",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Oberthur Technologies",
+  "titleZh": "法国欧贝特科技",
+  "description": "company",
+  "descriptionZh": null,
+  "extract": "Oberthur Technologies was a French digital security company, providing secure technology solutions for Smart Transactions, Mobile Financial Services, Machine-to-Machine, Digital Identity and Transport & Access Control. As of 2008, Oberthur's revenue was €882 million. Oberthur Technologies was the successor of the Oberthur printing which was founded in 1842 by the master printer and lithographer, François-Charles Oberthür. Oberthur merged with Morpho to form IDEMIA on 28 September 2017.",
+  "categories": [
+    "All articles with dead external links",
+    "Articles with dead external links from November 2025",
+    "Articles with short description",
+    "Banknote printing companies",
+    "CS1 French-language sources (fr)",
+    "Companies based in Bourgogne-Franche-Comté",
+    "Defunct technology companies of France",
+    "Publishing companies of France",
+    "Short description is different from Wikidata",
+    "Use dmy dates from December 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1852-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Paris"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "François-Charles Oberthür"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "FIDO Alliance"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 45,
+  "articleChars": 7619,
+  "articleTitle": "Oberthur Technologies",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oberthur_Technologies",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f4/Logo_Oberthur_Techologies.svg/330px-Logo_Oberthur_Techologies.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-oberthur-technologies-q81204",
+  "collectedAt": "2026-12-26T08:03:17.037Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-oberthur-technologies-q81204.html",
+  "cite": "Rare Atlas. \"Oberthur Technologies.\" Entry Q81204, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/organisation-oberthur-technologies-q81204.html. Sources: Wikidata Q81204; Wikipedia, \"Oberthur Technologies\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q81204",
+      "url": "https://www.wikidata.org/wiki/Q81204",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Oberthur Technologies",
+      "url": "https://en.wikipedia.org/wiki/Oberthur_Technologies",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q5890508",
+  "qid": "Q5890508",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Homestead Grays Bridge",
+  "titleZh": null,
+  "description": "bridge over the Monongahela River",
+  "descriptionZh": null,
+  "extract": "The Homestead Grays Bridge, also known as the (Homestead) High Level Bridge, was built in 1936 and spans the Monongahela River between Homestead Borough and the southernmost tip of Pittsburgh's Squirrel Hill neighborhood. It is notable as the first bridge to incorporate the Wichert Truss, which uses a quadrilateral shape over each support, into its design. This made the truss statically determinate, so that forces in the structural members could be calculated. There are very few surviving Wichert Truss bridges, including one other example in Pittsburgh, the Charles Anderson Memorial Bridge.",
+  "categories": [
+    "1937 establishments in Pennsylvania",
+    "All Wikipedia articles written in American English",
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "Articles using NRISref without a reference number",
+    "Articles with dead external links from November 2017",
+    "Articles with dead external links from September 2018",
+    "Articles with dead external links from September 2023",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2023",
+    "Bridges completed in 1937"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Homestead"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.4108°, -79.9189°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 94,
+  "articleChars": 8765,
+  "articleTitle": "Homestead Grays Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Homestead_Grays_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Homestead_Grays_Bridge_river_reflection.jpg/330px-Homestead_Grays_Bridge_river_reflection.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-homestead-grays-bridge-q5890508",
+  "collectedAt": "2026-12-26T08:01:56.858Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-homestead-grays-bridge-q5890508.html",
+  "cite": "Rare Atlas. \"Homestead Grays Bridge.\" Entry Q5890508, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/bridge-homestead-grays-bridge-q5890508.html. Sources: Wikidata Q5890508; Wikipedia, \"Homestead Grays Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5890508",
+      "url": "https://www.wikidata.org/wiki/Q5890508",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Homestead Grays Bridge",
+      "url": "https://en.wikipedia.org/wiki/Homestead_Grays_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

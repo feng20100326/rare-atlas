@@ -1,0 +1,66 @@
+{
+  "id": "newspaper/Q4705983",
+  "qid": "Q4705983",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Alamogordo Daily News",
+  "titleZh": "阿拉莫戈多每日新闻报",
+  "description": "newspaper in Alamogordo, New Mexico",
+  "descriptionZh": null,
+  "extract": "Alamogordo Daily News, founded in 1898, is a daily newspaper published in Alamogordo, New Mexico, United States.",
+  "categories": [
+    "1896 establishments in New Mexico Territory",
+    "Alamogordo, New Mexico",
+    "Articles with short description",
+    "Deprecated archive template links",
+    "Newspapers established in 1896",
+    "Newspapers published in New Mexico",
+    "Short description matches Wikidata",
+    "USA Today Co. publications",
+    "Use mdy dates from February 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1898-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 80,
+  "articleChars": 7500,
+  "articleTitle": "Alamogordo Daily News",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alamogordo_Daily_News",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e1/Alamogordo_Daily_News_front_page_2008-05-16.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-alamogordo-daily-news-q4705983",
+  "collectedAt": "2026-12-26T08:01:26.530Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-alamogordo-daily-news-q4705983.html",
+  "cite": "Rare Atlas. \"Alamogordo Daily News.\" Entry Q4705983, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/newspaper-alamogordo-daily-news-q4705983.html. Sources: Wikidata Q4705983; Wikipedia, \"Alamogordo Daily News\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4705983",
+      "url": "https://www.wikidata.org/wiki/Q4705983",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alamogordo Daily News",
+      "url": "https://en.wikipedia.org/wiki/Alamogordo_Daily_News",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

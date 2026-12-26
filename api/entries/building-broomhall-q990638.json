@@ -1,0 +1,64 @@
+{
+  "id": "building/Q990638",
+  "qid": "Q990638",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Broomhall",
+  "titleZh": null,
+  "description": "building in Fife, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "\n\nBroomhall House is the family seat of the Earls of Elgin, three miles south-west of Dunfermline, sitting above the village of Limekilns and near the village of Charlestown, in Fife, Scotland. The building was designated as a Category A listed building in 1971.",
+  "categories": [
+    "1702 establishments in Scotland",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Buildings and structures in Dunfermline",
+    "Category A listed buildings in Fife",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "House of Bruce",
+    "Houses completed in 1702",
+    "Houses in Fife",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Fife"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 26,
+  "articleChars": 7535,
+  "articleTitle": "Broomhall House",
+  "wikipedia": "https://en.wikipedia.org/wiki/Broomhall_House",
+  "thumbnail": null,
+  "slug": "building-broomhall-q990638",
+  "collectedAt": "2026-12-26T08:02:20.448Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-broomhall-q990638.html",
+  "cite": "Rare Atlas. \"Broomhall.\" Entry Q990638, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/building-broomhall-q990638.html. Sources: Wikidata Q990638; Wikipedia, \"Broomhall House\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q990638",
+      "url": "https://www.wikidata.org/wiki/Q990638",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Broomhall House",
+      "url": "https://en.wikipedia.org/wiki/Broomhall_House",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "newspaper/Q4704165",
+  "qid": "Q4704165",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Al Joumhouria",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Al Joumhouria is a Lebanese daily newspaper founded in 1924.",
+  "categories": [
+    "1924 establishments in Lebanon",
+    "Arabic-language newspapers",
+    "Articles containing Arabic-language text",
+    "Articles with short description",
+    "Daily newspapers published in Lebanon",
+    "Newspapers established in 1924",
+    "Newspapers published in Beirut",
+    "Short description is different from Wikidata",
+    "Use dmy dates from June 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Lebanon"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1924-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Arabic"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 55,
+  "articleChars": 6522,
+  "articleTitle": "Al Joumhouria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Al_Joumhouria",
+  "thumbnail": null,
+  "slug": "newspaper-al-joumhouria-q4704165",
+  "collectedAt": "2026-12-26T08:01:20.895Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-al-joumhouria-q4704165.html",
+  "cite": "Rare Atlas. \"Al Joumhouria.\" Entry Q4704165, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/newspaper-al-joumhouria-q4704165.html. Sources: Wikidata Q4704165; Wikipedia, \"Al Joumhouria\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4704165",
+      "url": "https://www.wikidata.org/wiki/Q4704165",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Al Joumhouria",
+      "url": "https://en.wikipedia.org/wiki/Al_Joumhouria",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

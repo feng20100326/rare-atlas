@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q130821",
+  "qid": "Q130821",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Deogyusan",
+  "titleZh": null,
+  "description": "mountain in South Korea",
+  "descriptionZh": null,
+  "extract": "Deogyusan (Korean: 덕유산), formerly spelled Togyusan, is a mountain in South Korea. Its highest peak is 1,614 meters above sea level.",
+  "categories": [
+    "All articles with dead external links",
+    "Articles containing Korean-language text",
+    "Articles with Korean-language sources (ko)",
+    "Articles with dead external links from March 2026",
+    "Articles with short description",
+    "CS1 Korean-language sources (ko)",
+    "CS1 uses Korean-language script (ko)",
+    "Coordinates on Wikidata",
+    "Geochang County",
+    "Hamyang County",
+    "Jangsu County",
+    "Mountains of North Jeolla Province"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "South Korea"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "South Gyeongsang"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1614"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "35.8606°, 127.7464°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 20,
+  "articleChars": 4393,
+  "articleTitle": "Deogyusan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Deogyusan",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Deogyusan_from_Hyangjeok_Peak.jpg/330px-Deogyusan_from_Hyangjeok_Peak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-deogyusan-q130821",
+  "collectedAt": "2026-12-26T08:03:12.531Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-deogyusan-q130821.html",
+  "cite": "Rare Atlas. \"Deogyusan.\" Entry Q130821, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/mountain-deogyusan-q130821.html. Sources: Wikidata Q130821; Wikipedia, \"Deogyusan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q130821",
+      "url": "https://www.wikidata.org/wiki/Q130821",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Deogyusan",
+      "url": "https://en.wikipedia.org/wiki/Deogyusan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

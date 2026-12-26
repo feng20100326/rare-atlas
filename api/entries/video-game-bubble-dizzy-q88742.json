@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q88742",
+  "qid": "Q88742",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Bubble Dizzy",
+  "titleZh": null,
+  "description": "1990 video game",
+  "descriptionZh": null,
+  "extract": "Bubble Dizzy is an arcade style action video game developed by the Oliver Twins and published in November 1990 by Codemasters for the Amstrad, Spectrum, MS-DOS, Atari ST, Commodore 64 and Amiga.",
+  "categories": [
+    "1990 video games",
+    "Action game stubs",
+    "All articles needing additional references",
+    "All stub articles",
+    "Amiga games",
+    "Amstrad CPC games",
+    "Articles needing additional references from November 2024",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Atari ST games",
+    "Codemasters games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Oliver Twins"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1992-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "action game"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 39,
+  "articleChars": 2452,
+  "articleTitle": "Bubble Dizzy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bubble_Dizzy",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/3f/Bubble_Dizzy_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-bubble-dizzy-q88742",
+  "collectedAt": "2026-12-26T08:01:34.983Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-bubble-dizzy-q88742.html",
+  "cite": "Rare Atlas. \"Bubble Dizzy.\" Entry Q88742, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/video-game-bubble-dizzy-q88742.html. Sources: Wikidata Q88742; Wikipedia, \"Bubble Dizzy\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q88742",
+      "url": "https://www.wikidata.org/wiki/Q88742",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bubble Dizzy",
+      "url": "https://en.wikipedia.org/wiki/Bubble_Dizzy",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

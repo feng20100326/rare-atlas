@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1282043",
+  "qid": "Q1282043",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS Patricia",
+  "titleZh": null,
+  "description": "United States troop transport ship",
+  "descriptionZh": null,
+  "extract": "USS Patricia was a transatlantic liner that was launched in Germany in 1899 and spent most of her career with Hamburg America Line (HAPAG). She was the last to be built of a class of four HAPAG sister ships that came from shipyards in the United Kingdom and Germany between 1896 and 1899.",
+  "categories": [
+    "1899 ships",
+    "All articles with dead external links",
+    "Articles with dead external links from July 2021",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Maritime incidents in 1910",
+    "Maritime incidents in 1919",
+    "Ocean liners",
+    "Passenger ships of Germany",
+    "Passenger ships of the United Kingdom",
+    "Ships built in Hamburg",
+    "Ships of the Hamburg America Line"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "AG Vulcan Stettin"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 18,
+  "articleChars": 13933,
+  "articleTitle": "USS Patricia",
+  "wikipedia": "https://en.wikipedia.org/wiki/USS_Patricia",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/USS_Patricia.jpg/330px-USS_Patricia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-uss-patricia-q1282043",
+  "collectedAt": "2026-12-26T08:02:26.596Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-patricia-q1282043.html",
+  "cite": "Rare Atlas. \"USS Patricia.\" Entry Q1282043, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/ship-uss-patricia-q1282043.html. Sources: Wikidata Q1282043; Wikipedia, \"USS Patricia\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1282043",
+      "url": "https://www.wikidata.org/wiki/Q1282043",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "USS Patricia",
+      "url": "https://en.wikipedia.org/wiki/USS_Patricia",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

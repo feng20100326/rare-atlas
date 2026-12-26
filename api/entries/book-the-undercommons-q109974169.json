@@ -1,0 +1,48 @@
+{
+  "id": "book/Q109974169",
+  "qid": "Q109974169",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "The Undercommons",
+  "titleZh": null,
+  "description": "2013 essay collection",
+  "descriptionZh": null,
+  "extract": "The Undercommons: Fugitive Planning & Black Study is a collection of essays by Fred Moten and Stefano Harney, published in 2013. The collection criticizes academia.",
+  "categories": [
+    "2013 non-fiction books",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from March 2026",
+    "Books about higher education",
+    "Essay collections",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 32,
+  "articleChars": 9658,
+  "articleTitle": "The Undercommons",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Undercommons",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/0d/The_Undercommons.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "book-the-undercommons-q109974169",
+  "collectedAt": "2026-12-26T08:01:13.382Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-the-undercommons-q109974169.html",
+  "cite": "Rare Atlas. \"The Undercommons.\" Entry Q109974169, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/book-the-undercommons-q109974169.html. Sources: Wikidata Q109974169; Wikipedia, \"The Undercommons\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q109974169",
+      "url": "https://www.wikidata.org/wiki/Q109974169",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Undercommons",
+      "url": "https://en.wikipedia.org/wiki/The_Undercommons",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

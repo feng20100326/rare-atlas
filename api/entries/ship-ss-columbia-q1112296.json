@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1112296",
+  "qid": "Q1112296",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Columbia",
+  "titleZh": null,
+  "description": "American cargo and passenger steamship (1880-1907)",
+  "descriptionZh": null,
+  "extract": "SS Columbia (1880–1907) was a cargo and passenger steamship that was owned by the Oregon Railway and Navigation Company and later the San Francisco and Portland Steamship Company. Columbia was constructed in 1880 by the John Roach & Sons shipyard in Chester, Pennsylvania for the Oregon Railway and Navigation Company.",
+  "categories": [
+    "1880 ships",
+    "All Wikipedia articles written in American English",
+    "All articles with dead external links",
+    "Articles with dead external links from July 2025",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "History of Humboldt County, California",
+    "Incandescent light bulbs",
+    "Maritime incidents in 1900",
+    "Maritime incidents in 1906",
+    "Maritime incidents in 1907"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Delaware River Iron Ship Building and Engine Works"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 182,
+  "articleChars": 49435,
+  "articleTitle": "SS Columbia (1880)",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Columbia_(1880)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/SS_Columbia_Undated_Photograph.png/330px-SS_Columbia_Undated_Photograph.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ss-columbia-q1112296",
+  "collectedAt": "2026-12-26T08:02:34.029Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-columbia-q1112296.html",
+  "cite": "Rare Atlas. \"SS Columbia.\" Entry Q1112296, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/ship-ss-columbia-q1112296.html. Sources: Wikidata Q1112296; Wikipedia, \"SS Columbia (1880)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1112296",
+      "url": "https://www.wikidata.org/wiki/Q1112296",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Columbia (1880)",
+      "url": "https://en.wikipedia.org/wiki/SS_Columbia_(1880)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

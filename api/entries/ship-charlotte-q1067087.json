@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1067087",
+  "qid": "Q1067087",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Charlotte",
+  "titleZh": null,
+  "description": "First Fleet transport ship",
+  "descriptionZh": null,
+  "extract": "Charlotte was an English merchant ship built on the River Thames in 1784, and chartered in 1786, to carry convicts as part of the First Fleet to New South Wales. She returned to Britain from Botany Bay via China, where she picked up a cargo for the British East India Company. Charlotte then spent much of the rest of her career as a West Indiaman in the London-Jamaica trade. She may have been lost off Newfoundland in 1818; in any case, she disappeared from the lists by 1821. Charlotte made an appearance in the movie National Treasure.",
+  "categories": [
+    "1784 ships",
+    "All Wikipedia articles written in British English",
+    "All articles lacking reliable references",
+    "All articles with unsourced statements",
+    "Articles lacking reliable references from June 2025",
+    "Articles with short description",
+    "Articles with unsourced statements from December 2024",
+    "Maritime incidents in 1818",
+    "Ship infoboxes without an image",
+    "Ships of the British East India Company",
+    "Ships of the First Fleet",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1784-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 74,
+  "articleChars": 12394,
+  "articleTitle": "Charlotte (1784 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charlotte_(1784_ship)",
+  "thumbnail": null,
+  "slug": "ship-charlotte-q1067087",
+  "collectedAt": "2026-12-26T08:02:41.399Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-charlotte-q1067087.html",
+  "cite": "Rare Atlas. \"Charlotte.\" Entry Q1067087, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/ship-charlotte-q1067087.html. Sources: Wikidata Q1067087; Wikipedia, \"Charlotte (1784 ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1067087",
+      "url": "https://www.wikidata.org/wiki/Q1067087",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Charlotte (1784 ship)",
+      "url": "https://en.wikipedia.org/wiki/Charlotte_(1784_ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

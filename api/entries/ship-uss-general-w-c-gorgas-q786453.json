@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q786453",
+  "qid": "Q786453",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS General W. C. Gorgas",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "SS Otsego was a cargo liner that was launched in Germany in 1901 as Prinz Eitel Friedrich. The USA seized her in 1917 and renamed her Otsego. In 1919 she served in the United States Navy as USS Otsego (ID-1628). She spent the 1920s and 30s in merchant service as Otsego. In 1941 she became the United States Army ship USAT Otsego. In 1945 she was transferred to the Soviet Union, which renamed her Ural. In 1947 she may have been renamed Dolinsk. She was either hulked or scrapped in 1955.",
+  "categories": [
+    "1901 ships",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "CS1: long volume value",
+    "Captured ships",
+    "Merchant ships of the Soviet Union",
+    "Merchant ships of the United States",
+    "Ships built in Hamburg",
+    "Ships of the Hamburg America Line",
+    "Short description is different from Wikidata",
+    "Steamships of Germany",
+    "Steamships of the Soviet Union"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Reiherstieg Schiffswerfte & Maschinenfabrik"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 34,
+  "articleChars": 47255,
+  "articleTitle": "SS Otsego",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Otsego",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Die_Prinz_Eitel_Friedrich_als_bewaffnete_USAT_Otsego.jpg/330px-Die_Prinz_Eitel_Friedrich_als_bewaffnete_USAT_Otsego.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-uss-general-w-c-gorgas-q786453",
+  "collectedAt": "2026-12-26T08:01:58.243Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-general-w-c-gorgas-q786453.html",
+  "cite": "Rare Atlas. \"USS General W. C. Gorgas.\" Entry Q786453, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/ship-uss-general-w-c-gorgas-q786453.html. Sources: Wikidata Q786453; Wikipedia, \"SS Otsego\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q786453",
+      "url": "https://www.wikidata.org/wiki/Q786453",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Otsego",
+      "url": "https://en.wikipedia.org/wiki/SS_Otsego",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

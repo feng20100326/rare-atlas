@@ -1,0 +1,53 @@
+{
+  "id": "building/Q1907262",
+  "qid": "Q1907262",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Masonic Temple, Monrovia",
+  "titleZh": null,
+  "description": "Building in Monrovia, Liberia",
+  "descriptionZh": null,
+  "extract": "The Masonic Temple, also known as the Grand Masonic Temple, is a Masonic building in central Monrovia, Liberia. It is one of the most prominent buildings associated with Freemasonry in the country and has long been regarded as the principal headquarters of Liberian Freemasonry.",
+  "categories": [
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from May 2026",
+    "Buildings and structures completed in 1967",
+    "Buildings and structures in Monrovia",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Freemasonry in Africa",
+    "Masonic buildings",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [],
+  "sitelinks": 2,
+  "inboundLinks": 1,
+  "articleChars": 6198,
+  "articleTitle": "Masonic Temple, Monrovia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Masonic_Temple,_Monrovia",
+  "thumbnail": null,
+  "slug": "building-masonic-temple-monrovia-q1907262",
+  "collectedAt": "2026-12-26T08:02:02.629Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-masonic-temple-monrovia-q1907262.html",
+  "cite": "Rare Atlas. \"Masonic Temple, Monrovia.\" Entry Q1907262, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/building-masonic-temple-monrovia-q1907262.html. Sources: Wikidata Q1907262; Wikipedia, \"Masonic Temple, Monrovia\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1907262",
+      "url": "https://www.wikidata.org/wiki/Q1907262",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Masonic Temple, Monrovia",
+      "url": "https://en.wikipedia.org/wiki/Masonic_Temple,_Monrovia",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

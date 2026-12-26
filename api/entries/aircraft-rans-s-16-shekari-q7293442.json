@@ -1,0 +1,58 @@
+{
+  "id": "aircraft/Q7293442",
+  "qid": "Q7293442",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Rans S-16 Shekari",
+  "titleZh": null,
+  "description": "light aircraft",
+  "descriptionZh": null,
+  "extract": "The Rans S-16 Shekari is an American single-engined, two-seat, low-wing, experimental amateur built aerobatic monoplane designed by Randy Schlitter, and produced by Rans Inc of Hays, Kansas, and sold as a kit for amateur construction.",
+  "categories": [
+    "1990s United States civil utility aircraft",
+    "Aerobatic aircraft",
+    "Aircraft first flown in 1994",
+    "Homebuilt aircraft",
+    "Low-wing aircraft",
+    "Rans aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Rans Designs"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 27,
+  "articleChars": 7100,
+  "articleTitle": "Rans S-16 Shekari",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rans_S-16_Shekari",
+  "thumbnail": null,
+  "slug": "aircraft-rans-s-16-shekari-q7293442",
+  "collectedAt": "2026-12-26T08:01:22.276Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-rans-s-16-shekari-q7293442.html",
+  "cite": "Rare Atlas. \"Rans S-16 Shekari.\" Entry Q7293442, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/aircraft-rans-s-16-shekari-q7293442.html. Sources: Wikidata Q7293442; Wikipedia, \"Rans S-16 Shekari\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7293442",
+      "url": "https://www.wikidata.org/wiki/Q7293442",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rans S-16 Shekari",
+      "url": "https://en.wikipedia.org/wiki/Rans_S-16_Shekari",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

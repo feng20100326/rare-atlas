@@ -1,0 +1,60 @@
+{
+  "id": "newspaper/Q4704676",
+  "qid": "Q4704676",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Al Rai",
+  "titleZh": null,
+  "description": "Kuwaiti daily newspaper",
+  "descriptionZh": null,
+  "extract": "Al Rai, which was published as Al Rai Alaam from 1995 to 2006, is a Kuwaiti daily newspaper. According to a 2007 survey by the Washington-based Intermedia group, Al Rai ranked one among Kuwaiti newspapers for the fifth year in a row.",
+  "categories": [
+    "1961 establishments in Kuwait",
+    "Articles containing Arabic-language text",
+    "Articles with short description",
+    "Mass media in Kuwait",
+    "Newspapers established in 1961",
+    "Newspapers published in Kuwait",
+    "Short description is different from Wikidata",
+    "Use dmy dates from September 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1961-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Arabic"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 72,
+  "articleChars": 4160,
+  "articleTitle": "Al Rai (Kuwaiti newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Al_Rai_(Kuwaiti_newspaper)",
+  "thumbnail": null,
+  "slug": "newspaper-al-rai-q4704676",
+  "collectedAt": "2026-12-26T08:02:15.575Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-al-rai-q4704676.html",
+  "cite": "Rare Atlas. \"Al Rai.\" Entry Q4704676, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/newspaper-al-rai-q4704676.html. Sources: Wikidata Q4704676; Wikipedia, \"Al Rai (Kuwaiti newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4704676",
+      "url": "https://www.wikidata.org/wiki/Q4704676",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Al Rai (Kuwaiti newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Al_Rai_(Kuwaiti_newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

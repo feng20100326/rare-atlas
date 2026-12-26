@@ -1,0 +1,73 @@
+{
+  "id": "journal/Q1238095",
+  "qid": "Q1238095",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "European Journal of Archaeology",
+  "titleZh": "欧洲考古学杂志",
+  "description": "academic journal",
+  "descriptionZh": null,
+  "extract": "European Journal of Archaeology is an international, peer-reviewed academic journal of the European Association of Archaeologists. Since 2017, it has been published by Cambridge University Press. The journal was entitled the Journal of European Archaeology (1993–1997). The journal publishes archaeological research in and around Europe. The journal was published previously by SAGE, Maney and Taylor & Francis. The Journal contains open access articles.",
+  "categories": [
+    "All stub articles",
+    "Archaeology journal stubs",
+    "Articles with short description",
+    "Cambridge University Press academic journals",
+    "English-language journals",
+    "European history journals",
+    "European studies journal stubs",
+    "Quarterly journals",
+    "Quarterly journals (infobox)",
+    "Short description matches Wikidata",
+    "Use dmy dates from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Cambridge University Press"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1461-9571"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 55,
+  "articleChars": 5065,
+  "articleTitle": "European Journal of Archaeology",
+  "wikipedia": "https://en.wikipedia.org/wiki/European_Journal_of_Archaeology",
+  "thumbnail": null,
+  "slug": "journal-european-journal-of-archaeology-q1238095",
+  "collectedAt": "2026-12-26T08:03:02.880Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-european-journal-of-archaeology-q1238095.html",
+  "cite": "Rare Atlas. \"European Journal of Archaeology.\" Entry Q1238095, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/journal-european-journal-of-archaeology-q1238095.html. Sources: Wikidata Q1238095; Wikipedia, \"European Journal of Archaeology\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1238095",
+      "url": "https://www.wikidata.org/wiki/Q1238095",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "European Journal of Archaeology",
+      "url": "https://en.wikipedia.org/wiki/European_Journal_of_Archaeology",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

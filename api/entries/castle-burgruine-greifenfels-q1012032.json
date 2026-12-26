@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q1012032",
+  "qid": "Q1012032",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burgruine Greifenfels",
+  "titleZh": null,
+  "description": "castle ruin in Carinthia",
+  "descriptionZh": null,
+  "extract": "Burgruine Greifenfels is a castle in Carinthia, Austria near Ebenthal.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from October 2025",
+    "Articles with short description",
+    "Austrian castle stubs",
+    "Building and structure articles needing translation from German Wikipedia",
+    "CS1 German-language sources (de)",
+    "Carinthia geography stubs",
+    "Castles in Carinthia",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ebenthal in Kärnten"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 210,
+  "articleChars": 1590,
+  "articleTitle": "Burgruine Greifenfels",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burgruine_Greifenfels",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ebenthal_Greifenfels_Ruine_02.jpg/330px-Ebenthal_Greifenfels_Ruine_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burgruine-greifenfels-q1012032",
+  "collectedAt": "2026-12-26T08:02:58.658Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burgruine-greifenfels-q1012032.html",
+  "cite": "Rare Atlas. \"Burgruine Greifenfels.\" Entry Q1012032, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/castle-burgruine-greifenfels-q1012032.html. Sources: Wikidata Q1012032; Wikipedia, \"Burgruine Greifenfels\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012032",
+      "url": "https://www.wikidata.org/wiki/Q1012032",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burgruine Greifenfels",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Greifenfels",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

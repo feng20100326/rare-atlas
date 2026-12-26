@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q1012085",
+  "qid": "Q1012085",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Grubenhagen Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Grubenhagen Castle is a ruined medieval castle in North Germany dating to the 13th century. It is not far from the town of Einbeck in southern Lower Saxony.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with German-language sources (de)",
+    "Articles with short description",
+    "Castles in Lower Saxony",
+    "Commons link is locally defined",
+    "Coordinates on Wikidata",
+    "Duchy of Brunswick-Lüneburg",
+    "Einbeck",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Germany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Einbeck"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 59,
+  "articleChars": 6079,
+  "articleTitle": "Grubenhagen Castle (Einbeck)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Grubenhagen_Castle_(Einbeck)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Grubenhagen_Turm_2.jpg/330px-Grubenhagen_Turm_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-grubenhagen-castle-q1012085",
+  "collectedAt": "2026-12-26T08:02:31.243Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-grubenhagen-castle-q1012085.html",
+  "cite": "Rare Atlas. \"Grubenhagen Castle.\" Entry Q1012085, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/castle-grubenhagen-castle-q1012085.html. Sources: Wikidata Q1012085; Wikipedia, \"Grubenhagen Castle (Einbeck)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012085",
+      "url": "https://www.wikidata.org/wiki/Q1012085",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Grubenhagen Castle (Einbeck)",
+      "url": "https://en.wikipedia.org/wiki/Grubenhagen_Castle_(Einbeck)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

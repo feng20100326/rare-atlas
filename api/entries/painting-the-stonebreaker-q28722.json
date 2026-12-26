@@ -1,0 +1,79 @@
+{
+  "id": "painting/Q28722",
+  "qid": "Q28722",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "The Stonebreaker",
+  "titleZh": null,
+  "description": "1857 oil-on-canvas painting by Henry Wallis",
+  "descriptionZh": null,
+  "extract": "The Stonebreaker is an 1857 oil-on-canvas painting by Henry Wallis. It depicts a manual labourer who appears to be asleep, worn out by his work, but may have been worked to death.",
+  "categories": [
+    "1857 paintings",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings about death",
+    "Paintings by Henry Wallis",
+    "Paintings in Birmingham Museum and Art Gallery",
+    "Paintings in the Walker Art Gallery",
+    "Short description is different from Wikidata",
+    "Use British English from December 2012",
+    "Use dmy dates from December 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Henry Wallis"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1857-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "man"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Birmingham Museum and Art Gallery"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "1936P506"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 16,
+  "articleChars": 6166,
+  "articleTitle": "The Stonebreaker",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Stonebreaker",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Wallis_The_Stonebreaker.jpg/330px-Wallis_The_Stonebreaker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-the-stonebreaker-q28722",
+  "collectedAt": "2026-12-26T08:01:52.304Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-the-stonebreaker-q28722.html",
+  "cite": "Rare Atlas. \"The Stonebreaker.\" Entry Q28722, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/painting-the-stonebreaker-q28722.html. Sources: Wikidata Q28722; Wikipedia, \"The Stonebreaker\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q28722",
+      "url": "https://www.wikidata.org/wiki/Q28722",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Stonebreaker",
+      "url": "https://en.wikipedia.org/wiki/The_Stonebreaker",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

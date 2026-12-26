@@ -1,0 +1,48 @@
+{
+  "id": "organisation/Q65079",
+  "qid": "Q65079",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Order of the Pug",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Order of the Pug  was a para-Masonic society founded by Roman Catholics. It is believed that it was founded in 1738 by Klemens August of Bavaria to bypass the crown's In eminenti apostolatus of 1738. The constitution of the Order of the Pug allowed women to become members as long as they were Catholic. The pug was chosen as a symbol of loyalty, trustworthiness and steadiness.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Catholic fraternal orders",
+    "Catholicism and Freemasonry",
+    "Short description is different from Wikidata",
+    "Use dmy dates from January 2015",
+    "Webarchive template wayback links"
+  ],
+  "facts": [],
+  "sitelinks": 7,
+  "inboundLinks": 16,
+  "articleChars": 5850,
+  "articleTitle": "Order of the Pug",
+  "wikipedia": "https://en.wikipedia.org/wiki/Order_of_the_Pug",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Loge_des_Mopses.png/330px-Loge_des_Mopses.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-order-of-the-pug-q65079",
+  "collectedAt": "2026-12-26T08:03:20.832Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-order-of-the-pug-q65079.html",
+  "cite": "Rare Atlas. \"Order of the Pug.\" Entry Q65079, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/organisation-order-of-the-pug-q65079.html. Sources: Wikidata Q65079; Wikipedia, \"Order of the Pug\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q65079",
+      "url": "https://www.wikidata.org/wiki/Q65079",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Order of the Pug",
+      "url": "https://en.wikipedia.org/wiki/Order_of_the_Pug",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

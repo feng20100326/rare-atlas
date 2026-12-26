@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q7282762",
+  "qid": "Q7282762",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "RagWing RW22 Tiger Moth",
+  "titleZh": null,
+  "description": "homebuilt aircraft",
+  "descriptionZh": null,
+  "extract": "The RagWing RW22 Tiger Moth is a two-seats-in-tandem, biplane, conventional landing gear, single engine homebuilt aircraft designed by Roger Mann and sold as plans by RagWing Aircraft Designs for amateur construction.",
+  "categories": [
+    "1990s United States sport aircraft",
+    "Aircraft first flown in 1999",
+    "Aircraft with fixed conventional landing gear",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Biplanes",
+    "Homebuilt aircraft",
+    "RagWing aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined piston aircraft",
+    "Single-engined tractor aircraft",
+    "Use American English from October 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 29,
+  "articleChars": 7203,
+  "articleTitle": "RagWing RW22 Tiger Moth",
+  "wikipedia": "https://en.wikipedia.org/wiki/RagWing_RW22_Tiger_Moth",
+  "thumbnail": null,
+  "slug": "aircraft-ragwing-rw22-tiger-moth-q7282762",
+  "collectedAt": "2026-12-26T08:01:17.739Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-ragwing-rw22-tiger-moth-q7282762.html",
+  "cite": "Rare Atlas. \"RagWing RW22 Tiger Moth.\" Entry Q7282762, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/aircraft-ragwing-rw22-tiger-moth-q7282762.html. Sources: Wikidata Q7282762; Wikipedia, \"RagWing RW22 Tiger Moth\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7282762",
+      "url": "https://www.wikidata.org/wiki/Q7282762",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "RagWing RW22 Tiger Moth",
+      "url": "https://en.wikipedia.org/wiki/RagWing_RW22_Tiger_Moth",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

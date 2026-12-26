@@ -1,0 +1,57 @@
+{
+  "id": "aircraft/Q7282760",
+  "qid": "Q7282760",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "RagWing RW1 Ultra-Piet",
+  "titleZh": null,
+  "description": "ultralight aircraft design",
+  "descriptionZh": null,
+  "extract": "The RagWing RW1 Ultra-Piet is a family of single seat, parasol wing, single engine ultralight aircraft designed by Roger Mann and sold as plans by RagWing Aircraft Designs for amateur construction.",
+  "categories": [
+    "1990s United States ultralight aircraft",
+    "Aircraft first flown in 1994",
+    "Aircraft with fixed conventional landing gear",
+    "Articles with short description",
+    "Official website different in Wikidata and Wikipedia",
+    "Parasol-wing aircraft",
+    "RagWing aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined piston aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 35,
+  "articleChars": 8789,
+  "articleTitle": "RagWing RW1 Ultra-Piet",
+  "wikipedia": "https://en.wikipedia.org/wiki/RagWing_RW1_Ultra-Piet",
+  "thumbnail": null,
+  "slug": "aircraft-ragwing-rw1-ultra-piet-q7282760",
+  "collectedAt": "2026-12-26T08:01:25.116Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-ragwing-rw1-ultra-piet-q7282760.html",
+  "cite": "Rare Atlas. \"RagWing RW1 Ultra-Piet.\" Entry Q7282760, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/aircraft-ragwing-rw1-ultra-piet-q7282760.html. Sources: Wikidata Q7282760; Wikipedia, \"RagWing RW1 Ultra-Piet\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7282760",
+      "url": "https://www.wikidata.org/wiki/Q7282760",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "RagWing RW1 Ultra-Piet",
+      "url": "https://en.wikipedia.org/wiki/RagWing_RW1_Ultra-Piet",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

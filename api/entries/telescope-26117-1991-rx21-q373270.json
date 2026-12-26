@@ -1,0 +1,65 @@
+{
+  "id": "telescope/Q373270",
+  "qid": "Q373270",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "(26117) 1991 RX21",
+  "titleZh": "小行星26117",
+  "description": "outer main-belt minor planet",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1991",
+    "Background asteroids",
+    "Discoveries by Henry E. Holt",
+    "Minor planet object redirects (numbered)",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Henry E. Holt"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Palomar Observatory"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 6,
+  "articleChars": 247,
+  "articleTitle": "(26117) 1991 RX21",
+  "wikipedia": "https://en.wikipedia.org/wiki/(26117)_1991_RX21",
+  "thumbnail": null,
+  "slug": "telescope-26117-1991-rx21-q373270",
+  "collectedAt": "2026-12-26T08:03:42.474Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-26117-1991-rx21-q373270.html",
+  "cite": "Rare Atlas. \"(26117) 1991 RX21.\" Entry Q373270, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/telescope-26117-1991-rx21-q373270.html. Sources: Wikidata Q373270; Wikipedia, \"(26117) 1991 RX21\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q373270",
+      "url": "https://www.wikidata.org/wiki/Q373270",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "(26117) 1991 RX21",
+      "url": "https://en.wikipedia.org/wiki/(26117)_1991_RX21",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

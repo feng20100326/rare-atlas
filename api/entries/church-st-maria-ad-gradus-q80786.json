@@ -1,0 +1,64 @@
+{
+  "id": "church/Q80786",
+  "qid": "Q80786",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St. Maria ad Gradus",
+  "titleZh": "聖馬林格萊登",
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "St. Maria ad Gradus is the name of a former church located East of the Cathedral of Cologne, Germany, situated between the cathedral and the Rhine.",
+  "categories": [
+    "1817 disestablishments",
+    "Burial sites of the Ezzonids",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Roman Catholic church buildings in Cologne",
+    "Romanesque architecture in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Altstadt-Nord"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1062-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 31,
+  "articleChars": 4596,
+  "articleTitle": "St. Maria ad Gradus",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Maria_ad_Gradus",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Sankt_Maria_ad_Gradus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "church-st-maria-ad-gradus-q80786",
+  "collectedAt": "2026-12-26T08:03:22.245Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-maria-ad-gradus-q80786.html",
+  "cite": "Rare Atlas. \"St. Maria ad Gradus.\" Entry Q80786, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/church-st-maria-ad-gradus-q80786.html. Sources: Wikidata Q80786; Wikipedia, \"St. Maria ad Gradus\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q80786",
+      "url": "https://www.wikidata.org/wiki/Q80786",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Maria ad Gradus",
+      "url": "https://en.wikipedia.org/wiki/St._Maria_ad_Gradus",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

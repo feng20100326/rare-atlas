@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1045928",
+  "qid": "Q1045928",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Carthaginian II",
+  "titleZh": null,
+  "description": "ship built in 1920",
+  "descriptionZh": null,
+  "extract": "Carthaginian II was a steel-hulled brig outfitted as a whaler, which served as a symbol of that industry in the harbor of the former whaling town Lahaina on the Hawaiian island of Maui. She replaced the original Carthaginian, a schooner converted into a barque to resemble a period whaler, which had initiated the role of museum ship there in 1967.",
+  "categories": [
+    "1920 ships",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "IMO numbers",
+    "Lahaina, Hawaii",
+    "Maui",
+    "Pages using gadget WikiMiniAtlas",
+    "Sailing ships of Germany",
+    "Ships built in Kiel",
+    "Ships sunk as artificial reefs",
+    "Ships sunk as dive sites"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Friedrich Krupp Germaniawerft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 500,
+  "articleChars": 11255,
+  "articleTitle": "Carthaginian II",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carthaginian_II",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Carthaginian_II_-_Flickr_-_exfordy.jpg/330px-Carthaginian_II_-_Flickr_-_exfordy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-carthaginian-ii-q1045928",
+  "collectedAt": "2026-12-26T08:01:59.708Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-carthaginian-ii-q1045928.html",
+  "cite": "Rare Atlas. \"Carthaginian II.\" Entry Q1045928, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/ship-carthaginian-ii-q1045928.html. Sources: Wikidata Q1045928; Wikipedia, \"Carthaginian II\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1045928",
+      "url": "https://www.wikidata.org/wiki/Q1045928",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Carthaginian II",
+      "url": "https://en.wikipedia.org/wiki/Carthaginian_II",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

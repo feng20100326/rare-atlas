@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q733428",
+  "qid": "Q733428",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SY Gondola",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "The steam yacht Gondola is a rebuilt Victorian, screw-propelled, steam-powered passenger vessel on Coniston Water, England. Originally launched in 1859, she was built for the steamer service carrying passengers from the Furness Railway and from the Coniston Railway. She was in commercial service until 1936 when she was retired, being converted to a houseboat in 1946. In 1979, by now derelict, she was given a new hull, engine, boiler and most of the superstructure. She is back in service as a passenger boat, still powered by steam and now operated by the National Trust.",
+  "categories": [
+    "1859 ships",
+    "All Wikipedia articles written in British English",
+    "All articles lacking in-text citations",
+    "All articles with failed verification",
+    "Articles lacking in-text citations from July 2022",
+    "Articles with failed verification from September 2025",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coniston, Cumbria",
+    "Coordinates on Wikidata",
+    "Individual yachts",
+    "National Trust properties in the Lake District"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 499,
+  "articleChars": 21018,
+  "articleTitle": "SY Gondola",
+  "wikipedia": "https://en.wikipedia.org/wiki/SY_Gondola",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/89/Gondola_coniston.jpg/330px-Gondola_coniston.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-sy-gondola-q733428",
+  "collectedAt": "2026-12-26T08:02:28.336Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-sy-gondola-q733428.html",
+  "cite": "Rare Atlas. \"SY Gondola.\" Entry Q733428, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/ship-sy-gondola-q733428.html. Sources: Wikidata Q733428; Wikipedia, \"SY Gondola\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q733428",
+      "url": "https://www.wikidata.org/wiki/Q733428",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SY Gondola",
+      "url": "https://en.wikipedia.org/wiki/SY_Gondola",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

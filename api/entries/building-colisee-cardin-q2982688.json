@@ -1,0 +1,64 @@
+{
+  "id": "building/Q2982688",
+  "qid": "Q2982688",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Colisée Cardin",
+  "titleZh": null,
+  "description": "building in Quebec, Canada",
+  "descriptionZh": null,
+  "extract": "The Colisée Cardin is an indoor arena located in Sorel-Tracy, Quebec. It was built in 1954 and has a capacity of 3,037 people. It once hosted the Sorel Éperviers of the QMJHL. The arena's primary tenant today are the Sorel-Tracy Éperviers of the LNAH.",
+  "categories": [
+    "1954 establishments in Quebec",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from June 2025",
+    "Articles with short description",
+    "Building and structure articles needing translation from French Wikipedia",
+    "Buildings and structures in Montérégie",
+    "Canadian ice hockey venue stubs",
+    "Canadian sports venue stubs",
+    "Coordinates on Wikidata",
+    "Ice hockey venues in Quebec",
+    "Indoor arenas in Quebec"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Quebec"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 21,
+  "articleChars": 1206,
+  "articleTitle": "Colisée Cardin",
+  "wikipedia": "https://en.wikipedia.org/wiki/Colis%C3%A9e_Cardin",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Colis%C3%A9e_Cardin-1.jpg/330px-Colis%C3%A9e_Cardin-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-colisee-cardin-q2982688",
+  "collectedAt": "2026-12-26T08:01:55.433Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-colisee-cardin-q2982688.html",
+  "cite": "Rare Atlas. \"Colisée Cardin.\" Entry Q2982688, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/building-colisee-cardin-q2982688.html. Sources: Wikidata Q2982688; Wikipedia, \"Colisée Cardin\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2982688",
+      "url": "https://www.wikidata.org/wiki/Q2982688",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Colisée Cardin",
+      "url": "https://en.wikipedia.org/wiki/Colis%C3%A9e_Cardin",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "church/Q429873",
+  "qid": "Q429873",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Santa Maria Maddalena de’ Pazzi, Naples",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "Santa Maria Maddalena de’ Pazzi, also known as the church dei Pazzi or dei Pazzi del Santissimo Sacramento, is a Roman Catholic church in central Naples, Italy; its baroque facade opens on via Salvator Rosa, near vico Nocelle.",
+  "categories": [
+    "17th-century Roman Catholic church buildings in Italy",
+    "All articles needing additional references",
+    "Articles needing additional references from July 2014",
+    "Articles with short description",
+    "Baroque architecture in Naples",
+    "Churches in Naples",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Naples"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 1,
+  "articleChars": 2762,
+  "articleTitle": "Santa Maria Maddalena de' Pazzi, Naples",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santa_Maria_Maddalena_de%27_Pazzi,_Naples",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/GeltrudeNa.jpg/330px-GeltrudeNa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-santa-maria-maddalena-de-pazzi-naples-q429873",
+  "collectedAt": "2026-12-26T08:02:39.736Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-maddalena-de-pazzi-naples-q429873.html",
+  "cite": "Rare Atlas. \"Santa Maria Maddalena de’ Pazzi, Naples.\" Entry Q429873, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-maddalena-de-pazzi-naples-q429873.html. Sources: Wikidata Q429873; Wikipedia, \"Santa Maria Maddalena de' Pazzi, Naples\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q429873",
+      "url": "https://www.wikidata.org/wiki/Q429873",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Santa Maria Maddalena de' Pazzi, Naples",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_Maddalena_de%27_Pazzi,_Naples",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

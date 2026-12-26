@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q5893873",
+  "qid": "Q5893873",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Shah-Ali Bridge",
+  "titleZh": null,
+  "description": "Iranian national heritage site",
+  "descriptionZh": null,
+  "extract": "Shah-Ali Bridge is a world heritage site, a part of the Shushtar Historical Hydraulic System, located in the island city of Shushtar, Khouzestan Province, Iran, and dating back to the Safavid era. It was registered on UNESCO's list of World Heritage Sites in 2009 and is Iran's 10th cultural heritage site. It is a part of Shushtar Historical Hydraulic System, which includes 12 other historical bridges, dams, canals, watermills and buildings. The bridge is located close to Lashkar Bridge.",
+  "categories": [
+    "All articles needing additional references",
+    "All orphaned articles",
+    "Articles containing Persian-language text",
+    "Articles needing additional references from January 2021",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Bridges in Iran",
+    "Building and structure articles needing translation from Persian Wikipedia",
+    "Buildings and structures in Khuzestan province",
+    "Coordinates on Wikidata",
+    "Orphaned articles from January 2021",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Shushtar County"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "32.0194°, 48.8347°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 3058,
+  "articleTitle": "Shah-Ali Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shah-Ali_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Shah_Ali_Bridge.jpg/330px-Shah_Ali_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-shah-ali-bridge-q5893873",
+  "collectedAt": "2026-12-26T08:01:44.129Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-shah-ali-bridge-q5893873.html",
+  "cite": "Rare Atlas. \"Shah-Ali Bridge.\" Entry Q5893873, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/bridge-shah-ali-bridge-q5893873.html. Sources: Wikidata Q5893873; Wikipedia, \"Shah-Ali Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5893873",
+      "url": "https://www.wikidata.org/wiki/Q5893873",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Shah-Ali Bridge",
+      "url": "https://en.wikipedia.org/wiki/Shah-Ali_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

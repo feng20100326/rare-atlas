@@ -1,0 +1,76 @@
+{
+  "id": "mountain/Q863346",
+  "qid": "Q863346",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Bilstein",
+  "titleZh": null,
+  "description": "mountain in Langenbergen, Hessen, Germany",
+  "descriptionZh": null,
+  "extract": "The Bilstein is a hill in the county of Schwalm-Eder-Kreis, Hesse, Germany. It lies within the Langenberge range.",
+  "categories": [
+    "All stub articles",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Hesse geography stubs",
+    "Hills of Hesse",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Schwalm-Eder-Kreis"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "460"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.2270°, 9.3545°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Langenberg (Habichtswald)"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 6,
+  "articleChars": 1288,
+  "articleTitle": "Bilstein (Langenberge)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bilstein_(Langenberge)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Blick_auf_den_Bilstein%2C_im_Vordergrund_liegt_Gro%C3%9Fenritte.jpg/330px-Blick_auf_den_Bilstein%2C_im_Vordergrund_liegt_Gro%C3%9Fenritte.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-bilstein-q863346",
+  "collectedAt": "2026-12-26T08:02:17.672Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-bilstein-q863346.html",
+  "cite": "Rare Atlas. \"Bilstein.\" Entry Q863346, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/mountain-bilstein-q863346.html. Sources: Wikidata Q863346; Wikipedia, \"Bilstein (Langenberge)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q863346",
+      "url": "https://www.wikidata.org/wiki/Q863346",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bilstein (Langenberge)",
+      "url": "https://en.wikipedia.org/wiki/Bilstein_(Langenberge)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

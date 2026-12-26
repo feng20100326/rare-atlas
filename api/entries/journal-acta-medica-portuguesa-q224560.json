@@ -1,0 +1,71 @@
+{
+  "id": "journal/Q224560",
+  "qid": "Q224560",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Acta Médica Portuguesa",
+  "titleZh": null,
+  "description": "periodical literature",
+  "descriptionZh": null,
+  "extract": "Acta Médica Portuguesa is a peer-reviewed medical journal covering all aspects of medicine that is published by the Portuguese Medical Association on behalf of the Portuguese Order of Physicians. Types of articles published include: original research, reviews, publishing, and medical imaging perspective. It is an open access journal published under a Creative Commons licence (BY-NC-ND).",
+  "categories": [
+    "Academic journals established in 1979",
+    "Articles with short description",
+    "Bimonthly journals",
+    "Bimonthly journals (infobox)",
+    "English-Portuguese multilingual journals",
+    "General medical journals",
+    "Open access journals (infobox)",
+    "Short description is different from Wikidata",
+    "Webarchive template other archives"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Portuguese Medical Association"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Portuguese"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0870-399X"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Portugal"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 21,
+  "articleChars": 3985,
+  "articleTitle": "Acta Médica Portuguesa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Acta_M%C3%A9dica_Portuguesa",
+  "thumbnail": null,
+  "slug": "journal-acta-medica-portuguesa-q224560",
+  "collectedAt": "2026-12-26T08:02:22.740Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-acta-medica-portuguesa-q224560.html",
+  "cite": "Rare Atlas. \"Acta Médica Portuguesa.\" Entry Q224560, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/journal-acta-medica-portuguesa-q224560.html. Sources: Wikidata Q224560; Wikipedia, \"Acta Médica Portuguesa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q224560",
+      "url": "https://www.wikidata.org/wiki/Q224560",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Acta Médica Portuguesa",
+      "url": "https://en.wikipedia.org/wiki/Acta_M%C3%A9dica_Portuguesa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

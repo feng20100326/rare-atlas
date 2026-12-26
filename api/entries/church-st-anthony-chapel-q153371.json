@@ -1,0 +1,64 @@
+{
+  "id": "church/Q153371",
+  "qid": "Q153371",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "St. Anthony-Chapel",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "St. Anthony's Chapel is located in Kornelimünster/Walheim, a district of the German city of Aachen.",
+  "categories": [
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Aachen",
+    "Catholic chapels in Germany",
+    "Commons link from Wikidata",
+    "Coordinates on Wikidata",
+    "Germany Roman Catholic church building stubs",
+    "North Rhine-Westphalia building and structure stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Roman Catholic church buildings in North Rhine-Westphalia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Aachen"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 2,
+  "articleChars": 1555,
+  "articleTitle": "St. Anthony's Chapel, Aachen",
+  "wikipedia": "https://en.wikipedia.org/wiki/St._Anthony%27s_Chapel,_Aachen",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Antoniuskapelle_%28Kornelim%C3%BCnster%29_30.jpg/330px-Antoniuskapelle_%28Kornelim%C3%BCnster%29_30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-st-anthony-chapel-q153371",
+  "collectedAt": "2026-12-26T08:03:11.135Z",
+  "day": "2026-12-26",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-st-anthony-chapel-q153371.html",
+  "cite": "Rare Atlas. \"St. Anthony-Chapel.\" Entry Q153371, published 2026-12-26. https://feng20100326.github.io/rare-atlas/entries/church-st-anthony-chapel-q153371.html. Sources: Wikidata Q153371; Wikipedia, \"St. Anthony's Chapel, Aachen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q153371",
+      "url": "https://www.wikidata.org/wiki/Q153371",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St. Anthony's Chapel, Aachen",
+      "url": "https://en.wikipedia.org/wiki/St._Anthony%27s_Chapel,_Aachen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
