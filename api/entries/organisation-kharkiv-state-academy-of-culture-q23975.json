@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q23975",
+  "qid": "Q23975",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Kharkiv State Academy of Culture",
+  "titleZh": "哈尔科夫文化学院",
+  "description": "Ukrainian university",
+  "descriptionZh": "乌克兰大学",
+  "extract": "Kharkiv State Academy of Culture is a former Ukrainian State Academy in Kharkiv.",
+  "categories": [
+    "1929 establishments in Ukraine",
+    "All articles needing additional references",
+    "Articles containing Ukrainian-language text",
+    "Articles needing additional references from January 2021",
+    "Articles needing translation from Ukrainian Wikipedia",
+    "Articles with short description",
+    "Buildings and structures destroyed during the Russian invasion of Ukraine",
+    "CS1 Ukrainian-language sources (uk)",
+    "Coordinates on Wikidata",
+    "Culture in Kharkiv",
+    "Culture universities in Ukraine",
+    "National universities in Ukraine"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Ukraine"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1929-09-10"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "ORCID, Inc."
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 57,
+  "articleChars": 8760,
+  "articleTitle": "Kharkiv State Academy of Culture",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kharkiv_State_Academy_of_Culture",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Culture_Academy_%28Kharkiv%29.jpg/330px-Culture_Academy_%28Kharkiv%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-kharkiv-state-academy-of-culture-q23975",
+  "collectedAt": "2026-12-27T08:03:44.342Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-kharkiv-state-academy-of-culture-q23975.html",
+  "cite": "Rare Atlas. \"Kharkiv State Academy of Culture.\" Entry Q23975, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/organisation-kharkiv-state-academy-of-culture-q23975.html. Sources: Wikidata Q23975; Wikipedia, \"Kharkiv State Academy of Culture\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23975",
+      "url": "https://www.wikidata.org/wiki/Q23975",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kharkiv State Academy of Culture",
+      "url": "https://en.wikipedia.org/wiki/Kharkiv_State_Academy_of_Culture",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

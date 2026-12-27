@@ -1,0 +1,66 @@
+{
+  "id": "bridge/Q7228126",
+  "qid": "Q7228126",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte da Varela",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "Ponte da Varela is a bridge in Aveiro District in Portugal. It was inaugurated on June 22, 1964, after a lengthy design phase. The bridge is constructed of concrete and steel, with the legs far enough apart to allow ships to pass beneath.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bridges in Aveiro District",
+    "Buildings and structures in Murtosa",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Portuguese bridge (structure) stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Murtosa"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.7894°, -8.6728°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 8,
+  "articleChars": 1824,
+  "articleTitle": "Ponte da Varela",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_da_Varela",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ponte_da_Varela_-_Murtosa_-_Portugal_%2829862156756%29.jpg/330px-Ponte_da_Varela_-_Murtosa_-_Portugal_%2829862156756%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-da-varela-q7228126",
+  "collectedAt": "2026-12-27T08:01:31.396Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-da-varela-q7228126.html",
+  "cite": "Rare Atlas. \"Ponte da Varela.\" Entry Q7228126, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-da-varela-q7228126.html. Sources: Wikidata Q7228126; Wikipedia, \"Ponte da Varela\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228126",
+      "url": "https://www.wikidata.org/wiki/Q7228126",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte da Varela",
+      "url": "https://en.wikipedia.org/wiki/Ponte_da_Varela",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

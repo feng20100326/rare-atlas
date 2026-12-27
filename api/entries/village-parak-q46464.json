@@ -1,0 +1,74 @@
+{
+  "id": "village/Q46464",
+  "qid": "Q46464",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Parak",
+  "titleZh": null,
+  "description": "village in Iran",
+  "descriptionZh": null,
+  "extract": "Parak is a village in, and the capital of, Taheri Rural District in Siraf District of Kangan County, Bushehr province, Iran. The previous capital of the rural district was the village of Taheri, now the city of Bandar Siraf.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Bushehr province geography stubs",
+    "CS1 Persian-language sources (fa)",
+    "CS1 uses Persian-language script (fa)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Kangan County",
+    "Short description is different from Wikidata",
+    "Use dmy dates from March 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Taheri Rural District"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "3582"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "27.6531°, 52.4142°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 25,
+  "articleChars": 8609,
+  "articleTitle": "Parak, Bushehr",
+  "wikipedia": "https://en.wikipedia.org/wiki/Parak,_Bushehr",
+  "thumbnail": null,
+  "slug": "village-parak-q46464",
+  "collectedAt": "2026-12-27T08:02:49.491Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-parak-q46464.html",
+  "cite": "Rare Atlas. \"Parak.\" Entry Q46464, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/village-parak-q46464.html. Sources: Wikidata Q46464; Wikipedia, \"Parak, Bushehr\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q46464",
+      "url": "https://www.wikidata.org/wiki/Q46464",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Parak, Bushehr",
+      "url": "https://en.wikipedia.org/wiki/Parak,_Bushehr",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

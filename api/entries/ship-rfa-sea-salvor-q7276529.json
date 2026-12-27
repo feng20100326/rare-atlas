@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q7276529",
+  "qid": "Q7276529",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "RFA Sea Salvor",
+  "titleZh": null,
+  "description": "king Salvor class salvage vessel of the Royal Fleet Auxiliary",
+  "descriptionZh": null,
+  "extract": "RFA Sea Salvor (A503) was a salvage vessel of the post-war Royal Fleet Auxiliary. She also served as a support ship for Mine Counter Measures vessels.",
+  "categories": [
+    "1944 ships",
+    "All Wikipedia articles written in British English",
+    "All articles with dead external links",
+    "All stub articles",
+    "Articles with dead external links from April 2018",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "King Salvor-class salvage vessels",
+    "Ships built in Goole",
+    "Short description matches Wikidata",
+    "United Kingdom naval auxiliary ship stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 19,
+  "articleChars": 4062,
+  "articleTitle": "RFA Sea Salvor",
+  "wikipedia": "https://en.wikipedia.org/wiki/RFA_Sea_Salvor",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Sea_Salvor_FL18883.jpg/330px-Sea_Salvor_FL18883.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-rfa-sea-salvor-q7276529",
+  "collectedAt": "2026-12-27T08:01:46.115Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-rfa-sea-salvor-q7276529.html",
+  "cite": "Rare Atlas. \"RFA Sea Salvor.\" Entry Q7276529, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/ship-rfa-sea-salvor-q7276529.html. Sources: Wikidata Q7276529; Wikipedia, \"RFA Sea Salvor\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7276529",
+      "url": "https://www.wikidata.org/wiki/Q7276529",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "RFA Sea Salvor",
+      "url": "https://en.wikipedia.org/wiki/RFA_Sea_Salvor",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

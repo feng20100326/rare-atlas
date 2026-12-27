@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q5696566",
+  "qid": "Q5696566",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Hector",
+  "titleZh": null,
+  "description": "fishing and tug boat",
+  "descriptionZh": null,
+  "extract": "Hector was a small steam vessel built in Roche Harbor, Washington in 1897. The vessel was worked as a cannery tender and a tug boat in the San Juan Islands and on Puget Sound from 1897 to 1913.",
+  "categories": [
+    "1897 ships",
+    "Articles with short description",
+    "Maritime incidents in 1913",
+    "Propeller-driven steamboats of Washington (state)",
+    "Ship fires",
+    "Ship infoboxes without an image",
+    "Ships built in Washington (state)",
+    "Shipwrecks of the Washington (state) coast",
+    "Short description is different from Wikidata",
+    "Steam tugs",
+    "Steam tugs of Washington (state)",
+    "Steamboats of Washington (state)"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 233,
+  "articleChars": 3283,
+  "articleTitle": "Hector (1897 steamboat)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hector_(1897_steamboat)",
+  "thumbnail": null,
+  "slug": "ship-hector-q5696566",
+  "collectedAt": "2026-12-27T08:01:25.233Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hector-q5696566.html",
+  "cite": "Rare Atlas. \"Hector.\" Entry Q5696566, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/ship-hector-q5696566.html. Sources: Wikidata Q5696566; Wikipedia, \"Hector (1897 steamboat)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5696566",
+      "url": "https://www.wikidata.org/wiki/Q5696566",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hector (1897 steamboat)",
+      "url": "https://en.wikipedia.org/wiki/Hector_(1897_steamboat)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

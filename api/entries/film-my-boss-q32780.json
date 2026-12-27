@@ -1,0 +1,69 @@
+{
+  "id": "film/Q32780",
+  "qid": "Q32780",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "My Boss",
+  "titleZh": null,
+  "description": "2012 film by Jeethu Joseph",
+  "descriptionZh": null,
+  "extract": "My Boss is a 2012 Indian Malayalam-language romantic comedy film written and directed by Jeethu Joseph. The film stars Dileep and Mamta Mohandas in the lead roles. The film is produced by East Coast Vijayan under the banner of East Coast Communications. It was filmed in Mumbai and various locations in Kerala.",
+  "categories": [
+    "2012 Indian films",
+    "2012 Malayalam-language films",
+    "2012 films",
+    "2012 romantic comedy films",
+    "Articles with short description",
+    "Films about sham marriage",
+    "Films directed by Jeethu Joseph",
+    "Films shot in Alappuzha",
+    "Films shot in Mumbai",
+    "Indian romantic comedy films",
+    "Short description matches Wikidata",
+    "Template film date with 1 release date"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Jeethu Joseph"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2012-12-13"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "K. B. Ganesh Kumar"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 70,
+  "articleChars": 13069,
+  "articleTitle": "My Boss",
+  "wikipedia": "https://en.wikipedia.org/wiki/My_Boss",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4f/My_Boss_movie_poster.jpg/330px-My_Boss_movie_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "film-my-boss-q32780",
+  "collectedAt": "2026-12-27T08:01:56.631Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-my-boss-q32780.html",
+  "cite": "Rare Atlas. \"My Boss.\" Entry Q32780, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/film-my-boss-q32780.html. Sources: Wikidata Q32780; Wikipedia, \"My Boss\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q32780",
+      "url": "https://www.wikidata.org/wiki/Q32780",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "My Boss",
+      "url": "https://en.wikipedia.org/wiki/My_Boss",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

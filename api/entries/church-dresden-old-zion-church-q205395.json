@@ -1,0 +1,64 @@
+{
+  "id": "church/Q205395",
+  "qid": "Q205395",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Dresden Old Zion Church",
+  "titleZh": "锡安堂",
+  "description": "Evangelical Lutheran church building in Dresden, Saxony, Germany; inaugurated in 1912, destroyed in 1945",
+  "descriptionZh": null,
+  "extract": "The Zionskirche is the name given to two Evangelical Lutheran church buildings in the Südvorstadt district of Dresden. The first, the Alte Zionskirche, was the result of a bequest by the mechanical engineering manufacturer Johann Hampel in 1896, which brought about the laying of a foundation stone in 1901. Eventually the church was built by Schilling & Graebner from 1908 to 1912. This building was hit and badly damaged by fire during the bombing in February 1945. A temporary roof was later added and it is now preserved as a ruin, housing a lapidarium with 3000 sculptures. The parish, meanwhile, was housed in a barracks next to the ruins until the first stone of a new building, the Neue Zionskirche, was laid on Bayreuther Straße on 5 June 1981, as a gift from the Church of Sweden. With its construction overseen by Eberhard Burger, the new building was inaugurated on 31 October 1982.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Art Nouveau church buildings in Germany",
+    "Articles needing additional references from December 2026",
+    "Articles with short description",
+    "Building and structure articles needing translation from German Wikipedia",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Former churches in Dresden",
+    "German church stubs",
+    "Lutheran church stubs",
+    "Lutheran churches in Dresden"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dresden"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 12,
+  "articleChars": 2925,
+  "articleTitle": "Zionskirche, Dresden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zionskirche,_Dresden",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/AlteZionskirche.jpg/330px-AlteZionskirche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-dresden-old-zion-church-q205395",
+  "collectedAt": "2026-12-27T08:02:14.755Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-dresden-old-zion-church-q205395.html",
+  "cite": "Rare Atlas. \"Dresden Old Zion Church.\" Entry Q205395, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/church-dresden-old-zion-church-q205395.html. Sources: Wikidata Q205395; Wikipedia, \"Zionskirche, Dresden\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q205395",
+      "url": "https://www.wikidata.org/wiki/Q205395",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zionskirche, Dresden",
+      "url": "https://en.wikipedia.org/wiki/Zionskirche,_Dresden",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

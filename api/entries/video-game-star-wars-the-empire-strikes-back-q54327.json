@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q54327",
+  "qid": "Q54327",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Star Wars: The Empire Strikes Back",
+  "titleZh": null,
+  "description": "1985 video game",
+  "descriptionZh": null,
+  "extract": "Star Wars: The Empire Strikes Back is a 1985 rail shooter video game developed and published by Atari Games for arcades. Based on the 1980 film The Empire Strikes Back, the game is a sequel to Atari, Inc.'s 1983 arcade game Star Wars, and was originally released as a conversion kit for said game. As in Star Wars, the player takes the role of Luke Skywalker in a set of battle sequences from a first-person perspective. The game features the Battle of Hoth and the subsequent escape of the Millennium Falcon through an asteroid field.",
+  "categories": [
+    "1985 video games",
+    "All articles needing additional references",
+    "All articles to be expanded",
+    "Amiga games",
+    "Amstrad CPC games",
+    "Arcade video games",
+    "Articles needing additional references from September 2025",
+    "Articles to be expanded from December 2025",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Vektor Grafix"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1985-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Q100047"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "shoot 'em up"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 197,
+  "articleChars": 9069,
+  "articleTitle": "Star Wars: The Empire Strikes Back (1985 video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars:_The_Empire_Strikes_Back_(1985_video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/09/Empire_arcade_flyer.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-star-wars-the-empire-strikes-back-q54327",
+  "collectedAt": "2026-12-27T08:03:04.841Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-the-empire-strikes-back-q54327.html",
+  "cite": "Rare Atlas. \"Star Wars: The Empire Strikes Back.\" Entry Q54327, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/video-game-star-wars-the-empire-strikes-back-q54327.html. Sources: Wikidata Q54327; Wikipedia, \"Star Wars: The Empire Strikes Back (1985 video game)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q54327",
+      "url": "https://www.wikidata.org/wiki/Q54327",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Star Wars: The Empire Strikes Back (1985 video game)",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Empire_Strikes_Back_(1985_video_game)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

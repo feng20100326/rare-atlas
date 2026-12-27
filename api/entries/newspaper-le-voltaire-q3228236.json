@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q3228236",
+  "qid": "Q3228236",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Le Voltaire",
+  "titleZh": null,
+  "description": "French newspaper",
+  "descriptionZh": null,
+  "extract": "\nLe Voltaire was a French daily newspaper first published on 5 July 1878. It ceased publication in the 1930s.",
+  "categories": [
+    "1878 establishments in France",
+    "1930 disestablishments in France",
+    "All stub articles",
+    "Daily newspapers published in France",
+    "Defunct daily newspapers",
+    "Defunct newspapers published in France",
+    "French Third Republic",
+    "Newspapers disestablished in 1930",
+    "Newspapers established in 1878",
+    "Newspapers published in France stubs",
+    "Newspapers published in Paris",
+    "Pages with French IPA"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1878-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 18,
+  "articleChars": 3236,
+  "articleTitle": "Le Voltaire (newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Le_Voltaire_(newspaper)",
+  "thumbnail": null,
+  "slug": "newspaper-le-voltaire-q3228236",
+  "collectedAt": "2026-12-27T08:02:04.640Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-le-voltaire-q3228236.html",
+  "cite": "Rare Atlas. \"Le Voltaire.\" Entry Q3228236, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/newspaper-le-voltaire-q3228236.html. Sources: Wikidata Q3228236; Wikipedia, \"Le Voltaire (newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3228236",
+      "url": "https://www.wikidata.org/wiki/Q3228236",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Le Voltaire (newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Le_Voltaire_(newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "building/Q907539",
+  "qid": "Q907539",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Bremen Exchange",
+  "titleZh": null,
+  "description": "building in Germany",
+  "descriptionZh": null,
+  "extract": "\nThe Bremen Exchange in Bremen was one of the eight German Regional stock exchanges until 2007. In 2000 it ceased to use the Open outcry method and in 2007 the last operative units were closed. The property of exchange's holding company went to the newly established Foundation of the Bremen Stock Exchange, a non-profit organisation which is intended to benefit scholarship, research, and culture.",
+  "categories": [
+    "Articles containing German-language text",
+    "Companies based in Bremen (city)",
+    "Defunct stock exchanges",
+    "Financial services companies disestablished in 2007",
+    "German companies disestablished in 2007",
+    "History of Bremen (city)",
+    "Stock exchanges in Germany",
+    "Use dmy dates from April 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mitte"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 75,
+  "articleChars": 11071,
+  "articleTitle": "Bremen Exchange",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bremen_Exchange",
+  "thumbnail": null,
+  "slug": "building-bremen-exchange-q907539",
+  "collectedAt": "2026-12-27T08:03:14.092Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-bremen-exchange-q907539.html",
+  "cite": "Rare Atlas. \"Bremen Exchange.\" Entry Q907539, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/building-bremen-exchange-q907539.html. Sources: Wikidata Q907539; Wikipedia, \"Bremen Exchange\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q907539",
+      "url": "https://www.wikidata.org/wiki/Q907539",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bremen Exchange",
+      "url": "https://en.wikipedia.org/wiki/Bremen_Exchange",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

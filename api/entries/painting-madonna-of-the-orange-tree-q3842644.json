@@ -1,0 +1,77 @@
+{
+  "id": "painting/Q3842644",
+  "qid": "Q3842644",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Madonna of the Orange Tree",
+  "titleZh": "橘樹下的聖母",
+  "description": "painting by Cima da Conegliano",
+  "descriptionZh": null,
+  "extract": "Madonna of the Orange Tree is a 1496–1498 oil painting on panel by Cima da Conegliano. It was originally produced for the church of Santa Chiara in Murano, from which it was confiscated for the Gallerie dell'Accademia in Venice, where it now hangs.",
+  "categories": [
+    "1490s paintings",
+    "15th-century painting stubs",
+    "All stub articles",
+    "Articles with Italian-language sources (it)",
+    "Articles with short description",
+    "Paintings in the Gallerie dell'Accademia",
+    "Paintings of Jerome",
+    "Paintings of Louis of Toulouse",
+    "Paintings of the Madonna and Child by Cima da Conegliano",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Giovanni Battista Cima da Conegliano"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1496-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "boy"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Gallerie dell'Accademia - Hall II"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "Cat. 815"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 57,
+  "articleChars": 2023,
+  "articleTitle": "Madonna of the Orange Tree",
+  "wikipedia": "https://en.wikipedia.org/wiki/Madonna_of_the_Orange_Tree",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Accademia_-_Madonna_dell%27arancio_tra_i_santi_Ludovico_da_Tolosa_e_Girolamo_by_Giambattista_Cima_da_Conegliano.jpg/330px-Accademia_-_Madonna_dell%27arancio_tra_i_santi_Ludovico_da_Tolosa_e_Girolamo_by_Giambattista_Cima_da_Conegliano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-madonna-of-the-orange-tree-q3842644",
+  "collectedAt": "2026-12-27T08:04:03.190Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-madonna-of-the-orange-tree-q3842644.html",
+  "cite": "Rare Atlas. \"Madonna of the Orange Tree.\" Entry Q3842644, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/painting-madonna-of-the-orange-tree-q3842644.html. Sources: Wikidata Q3842644; Wikipedia, \"Madonna of the Orange Tree\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3842644",
+      "url": "https://www.wikidata.org/wiki/Q3842644",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Madonna of the Orange Tree",
+      "url": "https://en.wikipedia.org/wiki/Madonna_of_the_Orange_Tree",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

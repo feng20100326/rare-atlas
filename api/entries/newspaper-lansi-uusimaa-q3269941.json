@@ -1,0 +1,70 @@
+{
+  "id": "newspaper/Q3269941",
+  "qid": "Q3269941",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Länsi-Uusimaa",
+  "titleZh": null,
+  "description": "Finnish newspaper published in Lohja",
+  "descriptionZh": null,
+  "extract": "Länsi-Uusimaa is a regional Finnish-language newspaper published six times per week, serving the western Uusimaa region of Finland. The Wednesday edition is distributed as a blanket delivery to all households within the newspaper's distribution area. The publication's headquarters are located in Lohja, although it was originally established in Hanko in 1915.",
+  "categories": [
+    "1915 establishments in Finland",
+    "CS1 Finnish-language sources (fi)",
+    "Daily newspapers published in Finland",
+    "Finnish-language newspapers",
+    "Lohja",
+    "Mass media in Uusimaa",
+    "Newspapers established in 1915",
+    "Use dmy dates from June 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Finland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1915-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Etelä-Suomen Media"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Finnish"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 14,
+  "articleChars": 2188,
+  "articleTitle": "Länsi-Uusimaa",
+  "wikipedia": "https://en.wikipedia.org/wiki/L%C3%A4nsi-Uusimaa",
+  "thumbnail": null,
+  "slug": "newspaper-lansi-uusimaa-q3269941",
+  "collectedAt": "2026-12-27T08:02:28.872Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-lansi-uusimaa-q3269941.html",
+  "cite": "Rare Atlas. \"Länsi-Uusimaa.\" Entry Q3269941, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/newspaper-lansi-uusimaa-q3269941.html. Sources: Wikidata Q3269941; Wikipedia, \"Länsi-Uusimaa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3269941",
+      "url": "https://www.wikidata.org/wiki/Q3269941",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Länsi-Uusimaa",
+      "url": "https://en.wikipedia.org/wiki/L%C3%A4nsi-Uusimaa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

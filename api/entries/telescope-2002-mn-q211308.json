@@ -1,0 +1,63 @@
+{
+  "id": "telescope/Q211308",
+  "qid": "Q211308",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "2002 MN",
+  "titleZh": null,
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "2002 MN is a 73-meter Apollo near-Earth asteroid that on 14 June 2002 passed Earth at a distance of 0.0008 AU, about one third the distance to the Moon (0.3 LD). The close approach was second only to the Earth approach by the 10-meter asteroid 1994 XM1. 2002 MN was discovered on 17 June 2002, three days after closest approach. Its mass and relative velocity were in the same general range as the object ascribed to the Tunguska event of 1908, which leveled over 2,100 km2 (800 mi2) of trees in Siberia.",
+  "categories": [
+    "All stub articles",
+    "Apollo asteroids",
+    "Articles with short description",
+    "JPL Small-Body Database ID same as Wikidata",
+    "Minor planet object articles (unnumbered)",
+    "Minor planets discovered in 2002",
+    "Near-Earth asteroid stubs",
+    "Near-Earth objects in 2002",
+    "Near-Earth objects removed from the Sentry Risk Table",
+    "Short description is different from Wikidata",
+    "Use dmy dates from February 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "MIT Lincoln Laboratory"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 26,
+  "articleChars": 4867,
+  "articleTitle": "2002 MN",
+  "wikipedia": "https://en.wikipedia.org/wiki/2002_MN",
+  "thumbnail": null,
+  "slug": "telescope-2002-mn-q211308",
+  "collectedAt": "2026-12-27T08:03:58.470Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-2002-mn-q211308.html",
+  "cite": "Rare Atlas. \"2002 MN.\" Entry Q211308, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/telescope-2002-mn-q211308.html. Sources: Wikidata Q211308; Wikipedia, \"2002 MN\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q211308",
+      "url": "https://www.wikidata.org/wiki/Q211308",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "2002 MN",
+      "url": "https://en.wikipedia.org/wiki/2002_MN",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

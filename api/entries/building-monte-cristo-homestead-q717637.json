@@ -1,0 +1,64 @@
+{
+  "id": "building/Q717637",
+  "qid": "Q717637",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Monte Cristo Homestead",
+  "titleZh": null,
+  "description": "building in Junee, New South Wales, Australia",
+  "descriptionZh": null,
+  "extract": "Monte Cristo Homestead is a historic homestead located in the town of Junee, New South Wales, Australia. Constructed by local pioneer Christopher William Crawley in 1885, it is a double-storey late-Victorian-style manor standing on a hill overlooking the town.",
+  "categories": [
+    "1885 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2026",
+    "Australian folklore",
+    "Houses completed in 1885",
+    "Houses in New South Wales",
+    "Junee, New South Wales",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Junee"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 31,
+  "articleChars": 7780,
+  "articleTitle": "Monte Cristo Homestead",
+  "wikipedia": "https://en.wikipedia.org/wiki/Monte_Cristo_Homestead",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Monte_Cristo_Homestead.jpg/330px-Monte_Cristo_Homestead.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-monte-cristo-homestead-q717637",
+  "collectedAt": "2026-12-27T08:02:40.478Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-monte-cristo-homestead-q717637.html",
+  "cite": "Rare Atlas. \"Monte Cristo Homestead.\" Entry Q717637, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/building-monte-cristo-homestead-q717637.html. Sources: Wikidata Q717637; Wikipedia, \"Monte Cristo Homestead\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q717637",
+      "url": "https://www.wikidata.org/wiki/Q717637",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Monte Cristo Homestead",
+      "url": "https://en.wikipedia.org/wiki/Monte_Cristo_Homestead",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

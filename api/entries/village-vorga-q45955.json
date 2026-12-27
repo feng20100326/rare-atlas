@@ -1,0 +1,78 @@
+{
+  "id": "village/Q45955",
+  "qid": "Q45955",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Vorga",
+  "titleZh": null,
+  "description": "human settlement in Yershichsky District, Smolensk Oblast, Russia",
+  "descriptionZh": null,
+  "extract": "Vorga is a rural locality in Yershichsky District of Smolensk Oblast, Russia. It lies 28 km south of the railway junction Roslavl. Population: 1,231 ; 2,400 (1968). Postal code: 216571. Dialing code: +7 48155.",
+  "categories": [
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles containing Russian-language text",
+    "Articles with Russian-language sources (ru)",
+    "Articles with short description",
+    "Articles with unsourced statements from January 2013",
+    "Central Russia geography stubs",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Rural localities in Smolensk Oblast",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Q16631696"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "773"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "53.7517°, 32.7631°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "5.77"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 3,
+  "articleChars": 865,
+  "articleTitle": "Vorga",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vorga",
+  "thumbnail": null,
+  "slug": "village-vorga-q45955",
+  "collectedAt": "2026-12-27T08:03:36.306Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-vorga-q45955.html",
+  "cite": "Rare Atlas. \"Vorga.\" Entry Q45955, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/village-vorga-q45955.html. Sources: Wikidata Q45955; Wikipedia, \"Vorga\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q45955",
+      "url": "https://www.wikidata.org/wiki/Q45955",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Vorga",
+      "url": "https://en.wikipedia.org/wiki/Vorga",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q7276524",
+  "qid": "Q7276524",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "RFA Salvictor",
+  "titleZh": null,
+  "description": "king Salvor class salvage vessel of the Royal Fleet Auxiliary",
+  "descriptionZh": null,
+  "extract": "RFA Salvictor (A500) was a salvage vessel of the Royal Fleet Auxiliary. She was deployed in 1951 as part of the effort to locate the missing submarine HMS Affray.",
+  "categories": [
+    "1944 ships",
+    "All Wikipedia articles written in British English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from June 2025",
+    "Articles with short description",
+    "King Salvor-class salvage vessels",
+    "Ships built on the River Clyde",
+    "Short description matches Wikidata",
+    "United Kingdom naval auxiliary ship stubs",
+    "Use British English from October 2017",
+    "Use dmy dates from October 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 16,
+  "articleChars": 2765,
+  "articleTitle": "RFA Salvictor",
+  "wikipedia": "https://en.wikipedia.org/wiki/RFA_Salvictor",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/HMS_Salvictor._25_November_1956._A14942A.jpg/330px-HMS_Salvictor._25_November_1956._A14942A.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-rfa-salvictor-q7276524",
+  "collectedAt": "2026-12-27T08:01:37.677Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-rfa-salvictor-q7276524.html",
+  "cite": "Rare Atlas. \"RFA Salvictor.\" Entry Q7276524, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/ship-rfa-salvictor-q7276524.html. Sources: Wikidata Q7276524; Wikipedia, \"RFA Salvictor\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7276524",
+      "url": "https://www.wikidata.org/wiki/Q7276524",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "RFA Salvictor",
+      "url": "https://en.wikipedia.org/wiki/RFA_Salvictor",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

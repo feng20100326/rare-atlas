@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q3230404",
+  "qid": "Q3230404",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Les Afriques",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Les Afriques is a weekly economical and financial African newspaper. In 2007, it claimed to be the first Pan-African financial newspaper. It is published weekly and is available in almost all French-speaking countries.",
+  "categories": [
+    "2007 establishments in Switzerland",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Business in Africa",
+    "Business newspapers",
+    "French-language newspapers published in Switzerland",
+    "Newspapers established in 2007",
+    "Newspapers published in Geneva",
+    "Short description is different from Wikidata",
+    "Use American English from May 2026",
+    "Use dmy dates from May 2026",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2007-05-21"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 17,
+  "articleChars": 3762,
+  "articleTitle": "Les Afriques",
+  "wikipedia": "https://en.wikipedia.org/wiki/Les_Afriques",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/09/LesAfriques.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-les-afriques-q3230404",
+  "collectedAt": "2026-12-27T08:02:16.175Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-les-afriques-q3230404.html",
+  "cite": "Rare Atlas. \"Les Afriques.\" Entry Q3230404, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/newspaper-les-afriques-q3230404.html. Sources: Wikidata Q3230404; Wikipedia, \"Les Afriques\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3230404",
+      "url": "https://www.wikidata.org/wiki/Q3230404",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Les Afriques",
+      "url": "https://en.wikipedia.org/wiki/Les_Afriques",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

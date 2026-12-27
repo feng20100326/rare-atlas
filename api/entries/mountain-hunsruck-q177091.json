@@ -1,0 +1,78 @@
+{
+  "id": "mountain/Q177091",
+  "qid": "Q177091",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Hunsrück",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Hunsrück is a mountain of Schwalm-Eder-Kreis, Hesse, Germany.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Hesse mountain stubs",
+    "Mountains and hills of the Kellerwald",
+    "Mountains of Hesse",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hesse"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "635.9"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.0261°, 9.1008°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Kellerwald"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 8,
+  "articleChars": 1121,
+  "articleTitle": "Hunsrück (Kellerwald)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hunsr%C3%BCck_(Kellerwald)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Hunrueck_Kellerwald.JPG/330px-Hunrueck_Kellerwald.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-hunsruck-q177091",
+  "collectedAt": "2026-12-27T08:02:53.385Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-hunsruck-q177091.html",
+  "cite": "Rare Atlas. \"Hunsrück.\" Entry Q177091, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/mountain-hunsruck-q177091.html. Sources: Wikidata Q177091; Wikipedia, \"Hunsrück (Kellerwald)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q177091",
+      "url": "https://www.wikidata.org/wiki/Q177091",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hunsrück (Kellerwald)",
+      "url": "https://en.wikipedia.org/wiki/Hunsr%C3%BCck_(Kellerwald)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

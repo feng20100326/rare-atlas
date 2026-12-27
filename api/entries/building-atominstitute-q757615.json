@@ -1,0 +1,64 @@
+{
+  "id": "building/Q757615",
+  "qid": "Q757615",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Atominstitute",
+  "titleZh": null,
+  "description": "institute of the Faculty of Physics at the Technical University of Vienna",
+  "descriptionZh": null,
+  "extract": "The Atominstitute is an Austrian University research facility with its own inhouse nuclear reactor located in Vienna. The institute most known member is 2022 Nobel laureate Anton Zeilinger.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles containing German-language text",
+    "Articles needing additional categories from August 2025",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Nuclear research reactors",
+    "Nuclear technology in Austria",
+    "Pages using gadget WikiMiniAtlas",
+    "Particle physics",
+    "Physics",
+    "Quantum physicists"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Vienna"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Vienna"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 9,
+  "articleChars": 11018,
+  "articleTitle": "Atominstitute",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atominstitute",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Atominstitut_Vienna.jpg/330px-Atominstitut_Vienna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-atominstitute-q757615",
+  "collectedAt": "2026-12-27T08:02:00.843Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-atominstitute-q757615.html",
+  "cite": "Rare Atlas. \"Atominstitute.\" Entry Q757615, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/building-atominstitute-q757615.html. Sources: Wikidata Q757615; Wikipedia, \"Atominstitute\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q757615",
+      "url": "https://www.wikidata.org/wiki/Q757615",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Atominstitute",
+      "url": "https://en.wikipedia.org/wiki/Atominstitute",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q3228337",
+  "qid": "Q3228337",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Le Vélocipède Illustré",
+  "titleZh": null,
+  "description": "newspaper in France",
+  "descriptionZh": null,
+  "extract": "Le Vélocipède Illustré was a fortnightly illustrated French newspaper which covered cycling, water sports, mechanical arts and sciences, fine arts, and industry. First published in Paris on the 1 April 1869 by Richard Lesclide, it continued publication until 1872.",
+  "categories": [
+    "1869 establishments in France",
+    "1872 disestablishments in France",
+    "All accuracy disputes",
+    "All articles with dead external links",
+    "All articles with unsourced statements",
+    "Articles with French-language sources (fr)",
+    "Articles with dead external links from December 2017",
+    "Articles with dead external links from May 2019",
+    "Articles with dead external links from September 2024",
+    "Articles with disputed statements from March 2012",
+    "Articles with permanently dead external links",
+    "Articles with short description"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1869-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 19,
+  "articleChars": 11614,
+  "articleTitle": "Le Vélocipède Illustré",
+  "wikipedia": "https://en.wikipedia.org/wiki/Le_V%C3%A9locip%C3%A8de_Illustr%C3%A9",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Le_V%C3%A9locip%C3%A8de_illustr%C3%A9.jpg/330px-Le_V%C3%A9locip%C3%A8de_illustr%C3%A9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-le-velocipede-illustre-q3228337",
+  "collectedAt": "2026-12-27T08:02:13.336Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-le-velocipede-illustre-q3228337.html",
+  "cite": "Rare Atlas. \"Le Vélocipède Illustré.\" Entry Q3228337, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/newspaper-le-velocipede-illustre-q3228337.html. Sources: Wikidata Q3228337; Wikipedia, \"Le Vélocipède Illustré\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3228337",
+      "url": "https://www.wikidata.org/wiki/Q3228337",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Le Vélocipède Illustré",
+      "url": "https://en.wikipedia.org/wiki/Le_V%C3%A9locip%C3%A8de_Illustr%C3%A9",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

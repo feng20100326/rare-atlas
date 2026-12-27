@@ -1,0 +1,77 @@
+{
+  "id": "mountain/Q176358",
+  "qid": "Q176358",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "monte Rua",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": " Monte Rua is a mountain in the Euganean Hills of Padua Province, Italy. There is a hermitage located on the mountain's summit.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from August 2026",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Mountains of Veneto",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Veneto geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Torreglia"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "416"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "45.3135°, 11.6891°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Euganean Hills"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 8,
+  "articleChars": 1207,
+  "articleTitle": "Monte Rua",
+  "wikipedia": "https://en.wikipedia.org/wiki/Monte_Rua",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Monte_Rua.JPG/330px-Monte_Rua.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-monte-rua-q176358",
+  "collectedAt": "2026-12-27T08:02:47.483Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-monte-rua-q176358.html",
+  "cite": "Rare Atlas. \"monte Rua.\" Entry Q176358, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/mountain-monte-rua-q176358.html. Sources: Wikidata Q176358; Wikipedia, \"Monte Rua\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q176358",
+      "url": "https://www.wikidata.org/wiki/Q176358",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Monte Rua",
+      "url": "https://en.wikipedia.org/wiki/Monte_Rua",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q3230417",
+  "qid": "Q3230417",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Les Ailes",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Les Ailes was a French aviation magazine published weekly from 1921 to 1963. It was founded by Georges Houard in Paris, who served as editor in chief. Publication was suspended from 6 June 1940 to 2 December 1944 on account of World War II. The magazine was published in black and white on blue paper, until ceasing publication for good on 8 March 1963, with issue number 1916.",
+  "categories": [
+    "1921 establishments in France",
+    "1963 disestablishments in France",
+    "All stub articles",
+    "Articles with short description",
+    "Aviation stubs",
+    "Defunct French-language magazines",
+    "Defunct aviation magazines",
+    "Defunct magazines published in Paris",
+    "Magazines disestablished in 1963",
+    "Magazines established in 1921",
+    "Magazines published in France stubs",
+    "Science and technology magazines published in Europe stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 14,
+  "articleChars": 1102,
+  "articleTitle": "Les Ailes (magazine)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Les_Ailes_(magazine)",
+  "thumbnail": null,
+  "slug": "newspaper-les-ailes-q3230417",
+  "collectedAt": "2026-12-27T08:01:32.785Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-les-ailes-q3230417.html",
+  "cite": "Rare Atlas. \"Les Ailes.\" Entry Q3230417, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/newspaper-les-ailes-q3230417.html. Sources: Wikidata Q3230417; Wikipedia, \"Les Ailes (magazine)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3230417",
+      "url": "https://www.wikidata.org/wiki/Q3230417",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Les Ailes (magazine)",
+      "url": "https://en.wikipedia.org/wiki/Les_Ailes_(magazine)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

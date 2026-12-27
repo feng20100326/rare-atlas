@@ -1,0 +1,67 @@
+{
+  "id": "castle/Q577915",
+  "qid": "Q577915",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château de Ramstein",
+  "titleZh": null,
+  "description": "castle in Scherwiller, Grand Est, France",
+  "descriptionZh": null,
+  "extract": "The Château de Ramstein is a ruined castle in the commune of Scherwiller, in the Bas-Rhin département of France. Its name is probably derived from the German Ram (crow) and Stein (stone) and signifies 'rock of the crow'.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles needing additional references from July 2015",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Bas-Rhin",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruined castles in Bas-Rhin",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Scherwiller"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1293-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 7,
+  "articleChars": 2591,
+  "articleTitle": "Château de Ramstein, Bas-Rhin",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Ramstein,_Bas-Rhin",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ramstein_2.jpg/330px-Ramstein_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-de-ramstein-q577915",
+  "collectedAt": "2026-12-27T08:03:09.562Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-ramstein-q577915.html",
+  "cite": "Rare Atlas. \"Château de Ramstein.\" Entry Q577915, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-ramstein-q577915.html. Sources: Wikidata Q577915; Wikipedia, \"Château de Ramstein, Bas-Rhin\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q577915",
+      "url": "https://www.wikidata.org/wiki/Q577915",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château de Ramstein, Bas-Rhin",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Ramstein,_Bas-Rhin",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

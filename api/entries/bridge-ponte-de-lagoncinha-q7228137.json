@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7228137",
+  "qid": "Q7228137",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte de Lagoncinha",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "Lagoncinha Bridge is a medieval bridge crossing the Ave River in Lousado, Vila Nova de Famalicão, in Portugal. The bridge was classified as a National Monument in 1943.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bridges in Braga District",
+    "Bridges over the Ave River",
+    "CS1 Portuguese-language sources (pt)",
+    "Coordinates on Wikidata",
+    "Listed bridges in Portugal",
+    "National monuments in Braga District",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Lousado"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.3489°, -8.5200°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 5134,
+  "articleTitle": "Lagoncinha Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lagoncinha_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Study_on_a_medieval_bridge_XVI_%2849843362176%29.jpg/330px-Study_on_a_medieval_bridge_XVI_%2849843362176%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-de-lagoncinha-q7228137",
+  "collectedAt": "2026-12-27T08:01:28.033Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-lagoncinha-q7228137.html",
+  "cite": "Rare Atlas. \"Ponte de Lagoncinha.\" Entry Q7228137, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-lagoncinha-q7228137.html. Sources: Wikidata Q7228137; Wikipedia, \"Lagoncinha Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228137",
+      "url": "https://www.wikidata.org/wiki/Q7228137",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lagoncinha Bridge",
+      "url": "https://en.wikipedia.org/wiki/Lagoncinha_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

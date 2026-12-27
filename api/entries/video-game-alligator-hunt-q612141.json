@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q612141",
+  "qid": "Q612141",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Alligator Hunt",
+  "titleZh": null,
+  "description": "1994 video game",
+  "descriptionZh": null,
+  "extract": "Alligator Hunt is a shoot 'em up arcade video game released by Spanish company Gaelco in 1994.",
+  "categories": [
+    "1994 video games",
+    "All articles to be expanded",
+    "Arcade video games",
+    "Articles to be expanded from June 2020",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "CS1 Catalan-language sources (ca)",
+    "CS1 German-language sources (de)",
+    "CS1 Japanese-language sources (ja)",
+    "CS1 Spanish-language sources (es)",
+    "CS1 errors: periodical ignored"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Gaelco"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1994-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "arcade video game machine"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "shoot 'em up"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 24,
+  "articleChars": 8909,
+  "articleTitle": "Alligator Hunt",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alligator_Hunt",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/6f/Alligator_Hunt_arcade_flyer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-alligator-hunt-q612141",
+  "collectedAt": "2026-12-27T08:01:43.279Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-alligator-hunt-q612141.html",
+  "cite": "Rare Atlas. \"Alligator Hunt.\" Entry Q612141, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/video-game-alligator-hunt-q612141.html. Sources: Wikidata Q612141; Wikipedia, \"Alligator Hunt\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q612141",
+      "url": "https://www.wikidata.org/wiki/Q612141",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Alligator Hunt",
+      "url": "https://en.wikipedia.org/wiki/Alligator_Hunt",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

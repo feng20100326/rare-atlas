@@ -1,0 +1,64 @@
+{
+  "id": "building/Q729216",
+  "qid": "Q729216",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Askeby Abbey",
+  "titleZh": null,
+  "description": "building",
+  "descriptionZh": null,
+  "extract": "Askeby Abbey was a Cistercian nunnery in operation from the late 12th century until 1529. It was located in Askeby outside Linköping, Sweden.",
+  "categories": [
+    "12th-century establishments in Sweden",
+    "Articles with short description",
+    "Buildings and structures in Östergötland County",
+    "Christian monasteries established in the 12th century",
+    "Cistercian nunneries in Sweden",
+    "Commons category link is locally defined",
+    "Coordinates on Wikidata",
+    "Linköping Municipality",
+    "Medieval history of Sweden",
+    "Monasteries dissolved under the Swedish Reformation",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Sweden"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Linköping Municipality"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 73,
+  "articleChars": 4587,
+  "articleTitle": "Askeby Abbey",
+  "wikipedia": "https://en.wikipedia.org/wiki/Askeby_Abbey",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Askeby_monastery_memorial_stone.jpg/330px-Askeby_monastery_memorial_stone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-askeby-abbey-q729216",
+  "collectedAt": "2026-12-27T08:01:58.016Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-askeby-abbey-q729216.html",
+  "cite": "Rare Atlas. \"Askeby Abbey.\" Entry Q729216, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/building-askeby-abbey-q729216.html. Sources: Wikidata Q729216; Wikipedia, \"Askeby Abbey\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q729216",
+      "url": "https://www.wikidata.org/wiki/Q729216",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Askeby Abbey",
+      "url": "https://en.wikipedia.org/wiki/Askeby_Abbey",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

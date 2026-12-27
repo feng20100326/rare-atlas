@@ -1,0 +1,62 @@
+{
+  "id": "aircraft/Q7537845",
+  "qid": "Q7537845",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Skyleader GP One",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Skyleader GP One is a Czech ultralight aircraft, designed and produced by Skyleader Aircraft and introduced at the AERO Friedrichshafen show in 2010. The aircraft is supplied as a complete ready-to-fly-aircraft.",
+  "categories": [
+    "2010s Czech ultralight aircraft",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Deprecated archive template links",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft",
+    "Skyleader aircraft",
+    "Use British English from December 2022",
+    "Use dmy dates from December 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Skyleader"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 11,
+  "articleChars": 6021,
+  "articleTitle": "Skyleader GP One",
+  "wikipedia": "https://en.wikipedia.org/wiki/Skyleader_GP_One",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Skyleader_%27GP_One%27_light_sport_aircraft.jpg/330px-Skyleader_%27GP_One%27_light_sport_aircraft.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-skyleader-gp-one-q7537845",
+  "collectedAt": "2026-12-27T08:02:18.990Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-skyleader-gp-one-q7537845.html",
+  "cite": "Rare Atlas. \"Skyleader GP One.\" Entry Q7537845, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/aircraft-skyleader-gp-one-q7537845.html. Sources: Wikidata Q7537845; Wikipedia, \"Skyleader GP One\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7537845",
+      "url": "https://www.wikidata.org/wiki/Q7537845",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Skyleader GP One",
+      "url": "https://en.wikipedia.org/wiki/Skyleader_GP_One",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "aircraft/Q381764",
+  "qid": "Q381764",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Breezer Breezer",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Breezer is a low-wing, single-engine ultralight aircraft, seating two side by side. Designed and built in Germany, it meets both European and US light-sport aircraft requirements and has been in production since 2001.",
+  "categories": [
+    "1990s German sport aircraft",
+    "Aircraft first flown in 1999",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Light-sport aircraft",
+    "Low-wing aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 9802,
+  "articleTitle": "Breezer Breezer",
+  "wikipedia": "https://en.wikipedia.org/wiki/Breezer_Breezer",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Breezer-Sunset.jpg/330px-Breezer-Sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-breezer-breezer-q381764",
+  "collectedAt": "2026-12-27T08:02:20.390Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-breezer-breezer-q381764.html",
+  "cite": "Rare Atlas. \"Breezer Breezer.\" Entry Q381764, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/aircraft-breezer-breezer-q381764.html. Sources: Wikidata Q381764; Wikipedia, \"Breezer Breezer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q381764",
+      "url": "https://www.wikidata.org/wiki/Q381764",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Breezer Breezer",
+      "url": "https://en.wikipedia.org/wiki/Breezer_Breezer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

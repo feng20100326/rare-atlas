@@ -1,0 +1,66 @@
+{
+  "id": "person/Q41177708",
+  "qid": "Q41177708",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Iraj Shahin Baher",
+  "titleZh": null,
+  "description": "Iranian politician",
+  "descriptionZh": "伊朗政治人物",
+  "extract": "Iraj Shahin-Baher is an Iranian politician and the fifty-sixth mayor of Tabriz. He was elected by the Islamic City Council of Tabriz in September 2017 and was inaugurated on same year in Saat City Hall. His tenure in Tabriz Municipality ended in 2021.",
+  "categories": [
+    "1972 births",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Iranian city councillors",
+    "Living people",
+    "Mayors of Tabriz",
+    "Politicians from Tabriz",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1971-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Tabriz"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 2048,
+  "articleTitle": "Iraj Shahin-Baher",
+  "wikipedia": "https://en.wikipedia.org/wiki/Iraj_Shahin-Baher",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Iraj_shahin_Baher.jpg/330px-Iraj_shahin_Baher.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-iraj-shahin-baher-q41177708",
+  "collectedAt": "2026-12-27T08:02:30.314Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-iraj-shahin-baher-q41177708.html",
+  "cite": "Rare Atlas. \"Iraj Shahin Baher.\" Entry Q41177708, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/person-iraj-shahin-baher-q41177708.html. Sources: Wikidata Q41177708; Wikipedia, \"Iraj Shahin-Baher\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q41177708",
+      "url": "https://www.wikidata.org/wiki/Q41177708",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Iraj Shahin-Baher",
+      "url": "https://en.wikipedia.org/wiki/Iraj_Shahin-Baher",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

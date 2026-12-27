@@ -1,0 +1,58 @@
+{
+  "id": "compound/Q868375",
+  "qid": "Q868375",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "untrihexium",
+  "titleZh": "Uth",
+  "description": "hypothetical chemical element with the atomic number 136",
+  "descriptionZh": null,
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+    "Avoided double redirects",
+    "Hypothetical chemical elements",
+    "Printworthy redirects",
+    "Redirects connected to a Wikidata item",
+    "Redirects from subtopics",
+    "Redirects with possibilities"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "chemical element"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "superactinide"
+    }
+  ],
+  "sitelinks": 11,
+  "inboundLinks": 73,
+  "articleChars": 245,
+  "articleTitle": "Untrihexium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Untrihexium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-untrihexium-q868375",
+  "collectedAt": "2026-12-27T08:03:45.793Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/compound-untrihexium-q868375.html",
+  "cite": "Rare Atlas. \"untrihexium.\" Entry Q868375, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/compound-untrihexium-q868375.html. Sources: Wikidata Q868375; Wikipedia, \"Untrihexium\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q868375",
+      "url": "https://www.wikidata.org/wiki/Q868375",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Untrihexium",
+      "url": "https://en.wikipedia.org/wiki/Untrihexium",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

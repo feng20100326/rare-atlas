@@ -1,0 +1,61 @@
+{
+  "id": "castle/Q1012696",
+  "qid": "Q1012696",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Schloss",
+  "titleZh": null,
+  "description": "cultural heritage monument D-4-74-129-42 (0) in Gößweinstein, Bavaria",
+  "descriptionZh": null,
+  "extract": "Kohlstein Castle is situated on a rocky hillock in the village of Kohlstein northwest of Tüchersfeld and is the most recently built castle in Franconian Switzerland. It is also one of the smallest and most romantic castles. Today it is in private ownership and may not be visited.",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Forchheim (district)",
+    "Castles in Bavaria",
+    "Coordinates on Wikidata",
+    "Franconian Switzerland",
+    "Gößweinstein",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Registered historic buildings and monuments in Bavaria"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gößweinstein"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 50,
+  "articleChars": 4405,
+  "articleTitle": "Kohlstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kohlstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Burg_Kohlstein.jpg/330px-Burg_Kohlstein.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-schloss-q1012696",
+  "collectedAt": "2026-12-27T08:01:34.832Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-schloss-q1012696.html",
+  "cite": "Rare Atlas. \"Schloss.\" Entry Q1012696, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/castle-schloss-q1012696.html. Sources: Wikidata Q1012696; Wikipedia, \"Kohlstein Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012696",
+      "url": "https://www.wikidata.org/wiki/Q1012696",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kohlstein Castle",
+      "url": "https://en.wikipedia.org/wiki/Kohlstein_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

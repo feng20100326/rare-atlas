@@ -1,0 +1,64 @@
+{
+  "id": "person/Q7074572",
+  "qid": "Q7074572",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Obafemi Anibaba",
+  "titleZh": null,
+  "description": "Nigerian politician",
+  "descriptionZh": "奈及利亞政治人物",
+  "extract": "Obafemi Anibaba is a Nigerian civil servant and businessman who was appointed Federal Minister of Works in March 2006 and was redeployed as Minister of Communications in September 2006 during the presidency of Olusegun Obasanjo.",
+  "categories": [
+    "Alumni of the University of Surrey",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Communication ministers of Nigeria",
+    "Corruption in Nigeria",
+    "Federal ministers of Nigeria",
+    "Living people",
+    "Nigerian businesspeople",
+    "Place of birth missing (living people)",
+    "Short description is different from Wikidata",
+    "University of Lagos alumni",
+    "Year of birth missing (living people)"
+  ],
+  "facts": [
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "businessperson"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Nigeria"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 54,
+  "articleChars": 6761,
+  "articleTitle": "Obafemi Anibaba",
+  "wikipedia": "https://en.wikipedia.org/wiki/Obafemi_Anibaba",
+  "thumbnail": null,
+  "slug": "person-obafemi-anibaba-q7074572",
+  "collectedAt": "2026-12-27T08:01:53.857Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-obafemi-anibaba-q7074572.html",
+  "cite": "Rare Atlas. \"Obafemi Anibaba.\" Entry Q7074572, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/person-obafemi-anibaba-q7074572.html. Sources: Wikidata Q7074572; Wikipedia, \"Obafemi Anibaba\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7074572",
+      "url": "https://www.wikidata.org/wiki/Q7074572",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Obafemi Anibaba",
+      "url": "https://en.wikipedia.org/wiki/Obafemi_Anibaba",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

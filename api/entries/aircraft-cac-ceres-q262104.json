@@ -1,0 +1,63 @@
+{
+  "id": "aircraft/Q262104",
+  "qid": "Q262104",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "CAC Ceres",
+  "titleZh": null,
+  "description": "aircraft",
+  "descriptionZh": null,
+  "extract": "The Commonwealth Aircraft CA-28 Ceres is a crop-duster aircraft manufactured in Australia by the Commonwealth Aircraft Corporation (CAC) between 1959 and 1963. The aircraft was a development of the Wirraway trainer of World War II.",
+  "categories": [
+    "1950s Australian agricultural aircraft",
+    "Aircraft first flown in 1958",
+    "Aircraft specs templates using more performance parameter",
+    "Aircraft with fixed conventional landing gear",
+    "Commons category link from Wikidata",
+    "Commonwealth Aircraft Corporation aircraft",
+    "Low-wing aircraft",
+    "Single-engined piston aircraft",
+    "Single-engined tractor aircraft",
+    "Use dmy dates from November 2019",
+    "Wikipedia articles needing clarification from December 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Commonwealth Aircraft Corporation"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 50,
+  "articleChars": 8723,
+  "articleTitle": "CAC Ceres",
+  "wikipedia": "https://en.wikipedia.org/wiki/CAC_Ceres",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/CAC-28_Ceres_1988.jpg/330px-CAC-28_Ceres_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-cac-ceres-q262104",
+  "collectedAt": "2026-12-27T08:02:17.597Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-cac-ceres-q262104.html",
+  "cite": "Rare Atlas. \"CAC Ceres.\" Entry Q262104, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/aircraft-cac-ceres-q262104.html. Sources: Wikidata Q262104; Wikipedia, \"CAC Ceres\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q262104",
+      "url": "https://www.wikidata.org/wiki/Q262104",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CAC Ceres",
+      "url": "https://en.wikipedia.org/wiki/CAC_Ceres",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

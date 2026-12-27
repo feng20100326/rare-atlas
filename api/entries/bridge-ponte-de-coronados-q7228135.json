@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7228135",
+  "qid": "Q7228135",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte de Coronados",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "Ponte de Coronados is a bridge in the parish of São Pedro de Castelõe, Vale de Cambra, Portugal.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from October 2024",
+    "Articles with short description",
+    "Bridges in Aveiro District",
+    "CS1 European Portuguese-language sources (pt-pt)",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Portuguese bridge (structure) stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "São Pedro de Castelões"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "40.8359°, -8.3998°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 11,
+  "articleChars": 1679,
+  "articleTitle": "Ponte de Coronados",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_de_Coronados",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ponte_dos_coronados.jpg/330px-Ponte_dos_coronados.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-de-coronados-q7228135",
+  "collectedAt": "2026-12-27T08:03:00.371Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-coronados-q7228135.html",
+  "cite": "Rare Atlas. \"Ponte de Coronados.\" Entry Q7228135, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-coronados-q7228135.html. Sources: Wikidata Q7228135; Wikipedia, \"Ponte de Coronados\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228135",
+      "url": "https://www.wikidata.org/wiki/Q7228135",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte de Coronados",
+      "url": "https://en.wikipedia.org/wiki/Ponte_de_Coronados",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

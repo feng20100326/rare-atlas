@@ -1,0 +1,74 @@
+{
+  "id": "church/Q1109516",
+  "qid": "Q1109516",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "San Giovanni Battista",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "San Giovanni Battista is a Baroque-Mannerist style, Roman Catholic church located at the crossing of Via San Giovanni and Via Carraia in central Livorno, region of Tuscany, Italy.",
+  "categories": [
+    "1624 establishments in Italy",
+    "17th-century Roman Catholic church buildings in Italy",
+    "Articles with short description",
+    "Baroque architecture in Livorno",
+    "CS1 Italian-language sources (it)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Mannerist architecture in Italy",
+    "Pages using gadget WikiMiniAtlas",
+    "Roman Catholic church buildings in Livorno",
+    "Roman Catholic churches completed in 1624",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Livorno"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1624-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 2,
+  "articleChars": 4221,
+  "articleTitle": "San Giovanni Battista, Livorno",
+  "wikipedia": "https://en.wikipedia.org/wiki/San_Giovanni_Battista,_Livorno",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Chiesa_San_Giovanni_Battista%2C_Livorno.jpg/330px-Chiesa_San_Giovanni_Battista%2C_Livorno.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-san-giovanni-battista-q1109516",
+  "collectedAt": "2026-12-27T08:02:23.211Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-san-giovanni-battista-q1109516.html",
+  "cite": "Rare Atlas. \"San Giovanni Battista.\" Entry Q1109516, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/church-san-giovanni-battista-q1109516.html. Sources: Wikidata Q1109516; Wikipedia, \"San Giovanni Battista, Livorno\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1109516",
+      "url": "https://www.wikidata.org/wiki/Q1109516",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "San Giovanni Battista, Livorno",
+      "url": "https://en.wikipedia.org/wiki/San_Giovanni_Battista,_Livorno",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

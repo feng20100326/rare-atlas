@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7228128",
+  "qid": "Q7228128",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte de Assureira",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "Ponte de Assureira is a bridge in Melgaço, Viana do Castelo District, Portugal.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bridges in Viana do Castelo District",
+    "Buildings and structures in Melgaço, Portugal",
+    "CS1 Portuguese-language sources (pt)",
+    "Castro Laboreiro",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Portuguese bridge (structure) stubs",
+    "Properties of Public Interest in Portugal"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Castro Laboreiro e Lamas de Mouro"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "42.0038°, -8.1656°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 11,
+  "articleChars": 2081,
+  "articleTitle": "Ponte de Assureira",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_de_Assureira",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ponte_de_Assureira.jpg/330px-Ponte_de_Assureira.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-de-assureira-q7228128",
+  "collectedAt": "2026-12-27T08:02:39.066Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-assureira-q7228128.html",
+  "cite": "Rare Atlas. \"Ponte de Assureira.\" Entry Q7228128, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-assureira-q7228128.html. Sources: Wikidata Q7228128; Wikipedia, \"Ponte de Assureira\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228128",
+      "url": "https://www.wikidata.org/wiki/Q7228128",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte de Assureira",
+      "url": "https://en.wikipedia.org/wiki/Ponte_de_Assureira",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

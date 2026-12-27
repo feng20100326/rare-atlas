@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q7276526",
+  "qid": "Q7276526",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "RFA Salviola",
+  "titleZh": null,
+  "description": "British salvage vessel",
+  "descriptionZh": null,
+  "extract": "RFA Salviola (A502) was a British salvage vessel of the Royal Fleet Auxiliary.",
+  "categories": [
+    "1945 ships",
+    "All Wikipedia articles written in British English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from June 2025",
+    "Articles with short description",
+    "IMO numbers",
+    "King Salvor-class salvage vessels",
+    "Ships built on the River Clyde",
+    "Short description is different from Wikidata",
+    "United Kingdom naval auxiliary ship stubs",
+    "Use British English from March 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 17,
+  "articleChars": 2255,
+  "articleTitle": "RFA Salviola",
+  "wikipedia": "https://en.wikipedia.org/wiki/RFA_Salviola",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Salviola_FL18649.jpg/330px-Salviola_FL18649.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-rfa-salviola-q7276526",
+  "collectedAt": "2026-12-27T08:01:39.082Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-rfa-salviola-q7276526.html",
+  "cite": "Rare Atlas. \"RFA Salviola.\" Entry Q7276526, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/ship-rfa-salviola-q7276526.html. Sources: Wikidata Q7276526; Wikipedia, \"RFA Salviola\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7276526",
+      "url": "https://www.wikidata.org/wiki/Q7276526",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "RFA Salviola",
+      "url": "https://en.wikipedia.org/wiki/RFA_Salviola",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

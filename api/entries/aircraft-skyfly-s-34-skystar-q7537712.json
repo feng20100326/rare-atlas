@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q7537712",
+  "qid": "Q7537712",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Skyfly S-34 Skystar",
+  "titleZh": null,
+  "description": "Swiss ultralight aircraft",
+  "descriptionZh": null,
+  "extract": "The Skyfly S-34 Skystar is a Swiss ultralight aircraft designed by Hans Gygax and produced by Skyfly of Altbüron.",
+  "categories": [
+    "1990s Swiss ultralight aircraft",
+    "1990s aircraft stubs",
+    "Aircraft with fixed tricycle landing gear",
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles with short description",
+    "High-wing aircraft",
+    "Homebuilt aircraft",
+    "Short description matches Wikidata",
+    "Single-engined piston aircraft",
+    "Single-engined pusher aircraft",
+    "Use British English from December 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 9,
+  "articleChars": 4383,
+  "articleTitle": "Skyfly S-34 Skystar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Skyfly_S-34_Skystar",
+  "thumbnail": null,
+  "slug": "aircraft-skyfly-s-34-skystar-q7537712",
+  "collectedAt": "2026-12-27T08:01:40.473Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-skyfly-s-34-skystar-q7537712.html",
+  "cite": "Rare Atlas. \"Skyfly S-34 Skystar.\" Entry Q7537712, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/aircraft-skyfly-s-34-skystar-q7537712.html. Sources: Wikidata Q7537712; Wikipedia, \"Skyfly S-34 Skystar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7537712",
+      "url": "https://www.wikidata.org/wiki/Q7537712",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Skyfly S-34 Skystar",
+      "url": "https://en.wikipedia.org/wiki/Skyfly_S-34_Skystar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

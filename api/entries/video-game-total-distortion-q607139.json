@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q607139",
+  "qid": "Q607139",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Total Distortion",
+  "titleZh": null,
+  "description": "1995 video game",
+  "descriptionZh": null,
+  "extract": "Total Distortion is a 1995 full motion video adventure game for Mac and Windows, developed by Pop Rocket.",
+  "categories": [
+    "1995 video games",
+    "Adventure games",
+    "All articles needing additional references",
+    "All articles to be expanded",
+    "Articles needing additional references from October 2007",
+    "Articles to be expanded from September 2025",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Classic Mac OS games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Pop Rocket"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1995-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Microsoft Windows"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "adventure video game"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 22,
+  "articleChars": 7226,
+  "articleTitle": "Total Distortion",
+  "wikipedia": "https://en.wikipedia.org/wiki/Total_Distortion",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/85/Total_Distortion_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-total-distortion-q607139",
+  "collectedAt": "2026-12-27T08:01:52.435Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-total-distortion-q607139.html",
+  "cite": "Rare Atlas. \"Total Distortion.\" Entry Q607139, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/video-game-total-distortion-q607139.html. Sources: Wikidata Q607139; Wikipedia, \"Total Distortion\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q607139",
+      "url": "https://www.wikidata.org/wiki/Q607139",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Total Distortion",
+      "url": "https://en.wikipedia.org/wiki/Total_Distortion",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

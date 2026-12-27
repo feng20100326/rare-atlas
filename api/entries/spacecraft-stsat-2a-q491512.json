@@ -1,0 +1,57 @@
+{
+  "id": "spacecraft/Q491512",
+  "qid": "Q491512",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "STSAT-2A",
+  "titleZh": null,
+  "description": "South Korean satellite",
+  "descriptionZh": null,
+  "extract": "STSat-2A was a satellite launched by the Korea Aerospace Research Institute (KARI), the national space agency of South Korea, from the Naro Space Center in Goheung County, South Jeolla using the Naro-1 (KSLV-1) launch vehicle.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Earth observation satellites",
+    "Satellite launch failures",
+    "Satellites of South Korea",
+    "Short description is different from Wikidata",
+    "Source attribution",
+    "Spacecraft launched in 2009",
+    "Use American English from March 2021",
+    "Use dmy dates from February 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 157,
+  "articleChars": 6776,
+  "articleTitle": "STSat-2A",
+  "wikipedia": "https://en.wikipedia.org/wiki/STSat-2A",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/P_STSAT-2_12.jpg/330px-P_STSAT-2_12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-stsat-2a-q491512",
+  "collectedAt": "2026-12-27T08:03:50.026Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-stsat-2a-q491512.html",
+  "cite": "Rare Atlas. \"STSAT-2A.\" Entry Q491512, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/spacecraft-stsat-2a-q491512.html. Sources: Wikidata Q491512; Wikipedia, \"STSat-2A\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q491512",
+      "url": "https://www.wikidata.org/wiki/Q491512",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "STSat-2A",
+      "url": "https://en.wikipedia.org/wiki/STSat-2A",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

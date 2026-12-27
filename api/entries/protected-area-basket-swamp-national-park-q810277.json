@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q810277",
+  "qid": "Q810277",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Basket Swamp National Park",
+  "titleZh": null,
+  "description": "National Park in New South Wales, Australia",
+  "descriptionZh": null,
+  "extract": "Basket Swamp is a national park in New South Wales, Australia, 558 km north of Sydney, and 15 kilometres north east of Tenterfield.",
+  "categories": [
+    "1999 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from July 2013",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of New South Wales",
+    "New South Wales protected area stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New South Wales"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1999-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-28.9331°, 152.1531°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "28.0498779296875"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 342,
+  "articleChars": 2565,
+  "articleTitle": "Basket Swamp National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Basket_Swamp_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-basket-swamp-national-park-q810277",
+  "collectedAt": "2026-12-27T08:03:31.476Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-basket-swamp-national-park-q810277.html",
+  "cite": "Rare Atlas. \"Basket Swamp National Park.\" Entry Q810277, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/protected-area-basket-swamp-national-park-q810277.html. Sources: Wikidata Q810277; Wikipedia, \"Basket Swamp National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q810277",
+      "url": "https://www.wikidata.org/wiki/Q810277",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Basket Swamp National Park",
+      "url": "https://en.wikipedia.org/wiki/Basket_Swamp_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

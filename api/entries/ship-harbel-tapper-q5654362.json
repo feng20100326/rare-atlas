@@ -1,0 +1,57 @@
+{
+  "id": "ship/Q5654362",
+  "qid": "Q5654362",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Harbel Tapper",
+  "titleZh": null,
+  "description": "ship built in 1981",
+  "descriptionZh": null,
+  "extract": "The Bulk carrier Harbel Tapper was launched on 20 March 1981 from the Koyo Dockyard, Mihara, Japan.Harbel Tapper was operated by L&C Shipping Lines, the dedicated shipping service of Firestone Natural Rubber Company. The ship, along with its sister ship the Harbel Cutlass, provided the only direct shipping service between Liberia and the United States. The ship typically completed six round-trip voyages a year, carrying both bulk liquid and dry cargo. On trips to the U.S., the ship carried liquid latex and block rubber. To Liberia and West Africa, the ship carried rice, medical supplies, vehicles, equipment, fertilizer and all the other supplies needed to support Firestone Liberia operations, as well as third party cargo. Harbel Tapper unloaded directly into terminals in Fall River, Massachusetts; Baltimore; and Savannah, Georgia. In addition, the ship also called at the ports of Norfolk, Virginia, and Lake Charles, Louisiana, where it then loaded rice for West Africa.",
+  "categories": [
+    "1981 ships",
+    "IMO numbers",
+    "Ship infoboxes without an image",
+    "Ships built in Hiroshima Prefecture",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Imabari Shipbuilding Hiroshima Shipyard"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 5,
+  "articleChars": 4591,
+  "articleTitle": "Harbel Tapper",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harbel_Tapper",
+  "thumbnail": null,
+  "slug": "ship-harbel-tapper-q5654362",
+  "collectedAt": "2026-12-27T08:01:23.546Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-harbel-tapper-q5654362.html",
+  "cite": "Rare Atlas. \"Harbel Tapper.\" Entry Q5654362, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/ship-harbel-tapper-q5654362.html. Sources: Wikidata Q5654362; Wikipedia, \"Harbel Tapper\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5654362",
+      "url": "https://www.wikidata.org/wiki/Q5654362",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Harbel Tapper",
+      "url": "https://en.wikipedia.org/wiki/Harbel_Tapper",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

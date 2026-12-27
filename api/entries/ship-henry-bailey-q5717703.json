@@ -1,0 +1,52 @@
+{
+  "id": "ship/Q5717703",
+  "qid": "Q5717703",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Henry Bailey",
+  "titleZh": null,
+  "description": "Sternwheel steamboat",
+  "descriptionZh": null,
+  "extract": "Henry Bailey was a sternwheel steamboat that operated on Puget Sound from 1888 to 1910. The vessel was named after Henry Bailey, a steamboat captain in the 1870s who lived in Ballard, Washington.",
+  "categories": [
+    "1888 ships",
+    "Articles with short description",
+    "Short description is different from Wikidata",
+    "Steamboats of Washington (state)",
+    "Sternwheelers of Washington (state)"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 170,
+  "articleChars": 3762,
+  "articleTitle": "Henry Bailey (sternwheeler)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Henry_Bailey_(sternwheeler)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3c/Henry_Bailey_%28sternwheeler%29.jpeg/330px-Henry_Bailey_%28sternwheeler%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-henry-bailey-q5717703",
+  "collectedAt": "2026-12-27T08:01:51.025Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-henry-bailey-q5717703.html",
+  "cite": "Rare Atlas. \"Henry Bailey.\" Entry Q5717703, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/ship-henry-bailey-q5717703.html. Sources: Wikidata Q5717703; Wikipedia, \"Henry Bailey (sternwheeler)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5717703",
+      "url": "https://www.wikidata.org/wiki/Q5717703",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Henry Bailey (sternwheeler)",
+      "url": "https://en.wikipedia.org/wiki/Henry_Bailey_(sternwheeler)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

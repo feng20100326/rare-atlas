@@ -1,0 +1,64 @@
+{
+  "id": "building/Q767699",
+  "qid": "Q767699",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Ee Hoe Hean Club",
+  "titleZh": "怡和軒俱樂部",
+  "description": "social and business club",
+  "descriptionZh": null,
+  "extract": "The Ee Hoe Hean Club, founded in 1895 and located at Bukit Pasoh Road in Chinatown, was a millionaires' club in Singapore. Besides functioning as a social and business club, members of the club were actively involved in the political development of China in the early 20th century. The club supported the 1911 Xinhai Revolution which overthrew the Qing Dynasty, and later the establishment of the Republic of China. During World War II, it was the headquarters of the anti-Japanese China Salvation Movement in Southeast Asia from 1937 to 1942. On 18 October 1995, the club was gazetted as a Heritage Site by the National Heritage Board of Singapore.",
+  "categories": [
+    "Articles containing Chinese-language text",
+    "Articles containing simplified Chinese-language text",
+    "Articles containing traditional Chinese-language text",
+    "Articles with short description",
+    "Buildings and structures completed in 1927",
+    "CS1 maint: publisher location",
+    "Chinatown, Singapore",
+    "Coordinates on Wikidata",
+    "Good articles",
+    "Landmarks in Singapore",
+    "Outram, Singapore",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Singapore"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Chinatown"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 50,
+  "articleChars": 8075,
+  "articleTitle": "Ee Hoe Hean Club",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ee_Hoe_Hean_Club",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ee_Hoe_Hean_Club%2C_Singapore.jpg/330px-Ee_Hoe_Hean_Club%2C_Singapore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-ee-hoe-hean-club-q767699",
+  "collectedAt": "2026-12-27T08:02:56.150Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-ee-hoe-hean-club-q767699.html",
+  "cite": "Rare Atlas. \"Ee Hoe Hean Club.\" Entry Q767699, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/building-ee-hoe-hean-club-q767699.html. Sources: Wikidata Q767699; Wikipedia, \"Ee Hoe Hean Club\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q767699",
+      "url": "https://www.wikidata.org/wiki/Q767699",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ee Hoe Hean Club",
+      "url": "https://en.wikipedia.org/wiki/Ee_Hoe_Hean_Club",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

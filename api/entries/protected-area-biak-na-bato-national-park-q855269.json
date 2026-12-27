@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q855269",
+  "qid": "Q855269",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Biak-na-Bato National Park",
+  "titleZh": null,
+  "description": "national park",
+  "descriptionZh": null,
+  "extract": "Biak-na-Bato National Park is a protected area of the Philippines located almost entirely within Barangay Biak-na-Bato in San Miguel, Bulacan from where it derives its name. The park also extends to the nearby municipalities of San Ildefonso and Doña Remedios Trinidad covering a total area of 2,117 hectares. It was declared a national park in 1937 by President Manuel L. Quezon by virtue of its association with the history and site of the Republic of Biak-na-Bato. The park consists of a cave network and a system of rivers and trails of both historical and ecological importance. Situated only 80 kilometers (50 mi) northeast from Manila, it is fast becoming a popular weekend eco-adventure destination for the city dwellers.",
+  "categories": [
+    "1937 establishments in the Philippines",
+    "All Wikipedia articles written in Philippine English",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Geography of Bulacan",
+    "IUCN Category V",
+    "National parks of the Philippines",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1937",
+    "Protected areas of the Sierra Madre (Philippines)"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Philippines"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Central Luzon"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1989-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "15.1201°, 121.0840°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "468"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 115,
+  "articleChars": 9049,
+  "articleTitle": "Biak-na-Bato National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Biak-na-Bato_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/08398jfSibul_Springs_BiaknaBato_National_Park_Madlum_River_Bridge_San_Miguel_Bulacanfvf_12.JPG/330px-08398jfSibul_Springs_BiaknaBato_National_Park_Madlum_River_Bridge_San_Miguel_Bulacanfvf_12.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-biak-na-bato-national-park-q855269",
+  "collectedAt": "2026-12-27T08:03:06.965Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-biak-na-bato-national-park-q855269.html",
+  "cite": "Rare Atlas. \"Biak-na-Bato National Park.\" Entry Q855269, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/protected-area-biak-na-bato-national-park-q855269.html. Sources: Wikidata Q855269; Wikipedia, \"Biak-na-Bato National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q855269",
+      "url": "https://www.wikidata.org/wiki/Q855269",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Biak-na-Bato National Park",
+      "url": "https://en.wikipedia.org/wiki/Biak-na-Bato_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

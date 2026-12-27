@@ -1,0 +1,69 @@
+{
+  "id": "person/Q63190411",
+  "qid": "Q63190411",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Karissa Sanbonmatsu",
+  "titleZh": null,
+  "description": "American structural biologist",
+  "descriptionZh": null,
+  "extract": "Karissa Y. Sanbonmatsu is an American structural biologist at Los Alamos National Laboratory. She works on the mechanism of non-coding RNA complexes including the ribosome, riboswitches, long non-coding RNAs, as well as chromatin. She was the first to perform an atomistic simulation of the ribosome, determine the secondary structure of an intact lncRNA and to publish a one billion atom simulation of a biomolecular complex.",
+  "categories": [
+    "American LGBTQ scientists",
+    "American geneticists",
+    "American transgender women",
+    "American women biologists",
+    "American women geneticists",
+    "Articles with hCards",
+    "Articles with short description",
+    "Biologists from New York (state)",
+    "Columbia University alumni",
+    "Epigeneticists",
+    "Fellows of the American Physical Society",
+    "LGBTQ people from New York (state)"
+  ],
+  "facts": [
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Rochester"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "structural biologist"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 14,
+  "articleChars": 16708,
+  "articleTitle": "Karissa Sanbonmatsu",
+  "wikipedia": "https://en.wikipedia.org/wiki/Karissa_Sanbonmatsu",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Karissa_wikipedia2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "person-karissa-sanbonmatsu-q63190411",
+  "collectedAt": "2026-12-27T08:02:03.240Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-karissa-sanbonmatsu-q63190411.html",
+  "cite": "Rare Atlas. \"Karissa Sanbonmatsu.\" Entry Q63190411, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/person-karissa-sanbonmatsu-q63190411.html. Sources: Wikidata Q63190411; Wikipedia, \"Karissa Sanbonmatsu\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q63190411",
+      "url": "https://www.wikidata.org/wiki/Q63190411",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Karissa Sanbonmatsu",
+      "url": "https://en.wikipedia.org/wiki/Karissa_Sanbonmatsu",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

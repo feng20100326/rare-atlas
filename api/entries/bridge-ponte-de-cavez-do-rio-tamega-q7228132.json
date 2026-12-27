@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q7228132",
+  "qid": "Q7228132",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte de Cavez do Rio Tâmega",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "Cavez Bridge is a medieval bridge that crosses the Tâmega River, located in Cavez, Braga District, in Portugal. The bridge was classified as a National Monument in 1910. It features five uneven arches, with cutwaters in the pillars.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bridges completed in the 13th century",
+    "Bridges in Braga District",
+    "CS1 Portuguese-language sources (pt)",
+    "Cabeceiras de Basto",
+    "Coordinates on Wikidata",
+    "Listed bridges in Portugal",
+    "National monuments in Braga District",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Cavez"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1300-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.5139°, -7.8911°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 3387,
+  "articleTitle": "Cavez Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cavez_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ponte_de_Cavez_%281%29.jpg/330px-Ponte_de_Cavez_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-de-cavez-do-rio-tamega-q7228132",
+  "collectedAt": "2026-12-27T08:01:49.604Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-cavez-do-rio-tamega-q7228132.html",
+  "cite": "Rare Atlas. \"Ponte de Cavez do Rio Tâmega.\" Entry Q7228132, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-cavez-do-rio-tamega-q7228132.html. Sources: Wikidata Q7228132; Wikipedia, \"Cavez Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228132",
+      "url": "https://www.wikidata.org/wiki/Q7228132",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cavez Bridge",
+      "url": "https://en.wikipedia.org/wiki/Cavez_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

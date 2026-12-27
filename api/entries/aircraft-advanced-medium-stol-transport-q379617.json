@@ -1,0 +1,61 @@
+{
+  "id": "aircraft/Q379617",
+  "qid": "Q379617",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Advanced Medium STOL Transport",
+  "titleZh": "先進中程短場起降運輸機",
+  "description": "Military aircraft project",
+  "descriptionZh": null,
+  "extract": "The Advanced Medium STOL Transport (AMST) project was intended to replace the Lockheed C-130 Hercules tactical transport in United States Air Force service with a new aircraft with improved STOL performance. Increased need for strategic airlift led the Air Force to cancel the AMST program and seek a larger airlifter. Under the C-X program, the YC-15's basic design would become the successful McDonnell Douglas C-17 Globemaster III.",
+  "categories": [
+    "All articles to be expanded",
+    "Articles to be expanded from July 2008",
+    "Articles with short description",
+    "Cancelled military aircraft projects of the United States",
+    "Military aircraft procurement programs of the United States",
+    "Military transport aircraft",
+    "Short description matches Wikidata",
+    "Use dmy dates from June 2023",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "McDonnell Douglas"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 23,
+  "articleChars": 6654,
+  "articleTitle": "Advanced Medium STOL Transport",
+  "wikipedia": "https://en.wikipedia.org/wiki/Advanced_Medium_STOL_Transport",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Yc14-1_072.jpg/330px-Yc14-1_072.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-advanced-medium-stol-transport-q379617",
+  "collectedAt": "2026-12-27T08:02:44.717Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-advanced-medium-stol-transport-q379617.html",
+  "cite": "Rare Atlas. \"Advanced Medium STOL Transport.\" Entry Q379617, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/aircraft-advanced-medium-stol-transport-q379617.html. Sources: Wikidata Q379617; Wikipedia, \"Advanced Medium STOL Transport\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q379617",
+      "url": "https://www.wikidata.org/wiki/Q379617",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Advanced Medium STOL Transport",
+      "url": "https://en.wikipedia.org/wiki/Advanced_Medium_STOL_Transport",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

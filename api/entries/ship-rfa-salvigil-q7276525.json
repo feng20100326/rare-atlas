@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q7276525",
+  "qid": "Q7276525",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "RFA Salvigil",
+  "titleZh": null,
+  "description": "king Salvor class salvage vessel of the Royal Fleet Auxiliary",
+  "descriptionZh": null,
+  "extract": "RFA Salvigil (A501) was a salvage vessel of the Royal Fleet Auxiliary.",
+  "categories": [
+    "1945 ships",
+    "All Wikipedia articles written in British English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from June 2025",
+    "Articles with short description",
+    "King Salvor-class salvage vessels",
+    "Ships built on the River Clyde",
+    "Short description matches Wikidata",
+    "United Kingdom naval auxiliary ship stubs",
+    "Use British English from March 2018",
+    "Use dmy dates from March 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 14,
+  "articleChars": 2128,
+  "articleTitle": "RFA Salvigil",
+  "wikipedia": "https://en.wikipedia.org/wiki/RFA_Salvigil",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Salvigil_FL18647.jpg/330px-Salvigil_FL18647.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-rfa-salvigil-q7276525",
+  "collectedAt": "2026-12-27T08:01:36.266Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-rfa-salvigil-q7276525.html",
+  "cite": "Rare Atlas. \"RFA Salvigil.\" Entry Q7276525, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/ship-rfa-salvigil-q7276525.html. Sources: Wikidata Q7276525; Wikipedia, \"RFA Salvigil\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7276525",
+      "url": "https://www.wikidata.org/wiki/Q7276525",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "RFA Salvigil",
+      "url": "https://en.wikipedia.org/wiki/RFA_Salvigil",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

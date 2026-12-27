@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q812025",
+  "qid": "Q812025",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Baw Baw National Park",
+  "titleZh": null,
+  "description": "national park in Victoria, Australia",
+  "descriptionZh": null,
+  "extract": "The Baw Baw National Park is a national park located on the boundary between the Victorian Alps and Gippsland regions of Victoria, Australia. The 13,530-hectare (33,400-acre) national park is situated approximately 120 kilometres (75 mi) east of Melbourne and 50 kilometres (31 mi) north of the Latrobe Valley. The park contains the forest covered Baw-Baw Plateau and surrounds the Mount Baw Baw Alpine Resort.",
+  "categories": [
+    "1979 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Australian Alps National Parks and Reserves",
+    "Australian National Heritage List",
+    "Central Highlands (Victoria)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Environment of Victoria (state)",
+    "IUCN Category II",
+    "National parks of Victoria (state)",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Victoria"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1979-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-37.7639°, 146.2230°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "13530"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 182,
+  "articleChars": 12487,
+  "articleTitle": "Baw Baw National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baw_Baw_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Baw-baw-view-gippsland.jpg/330px-Baw-baw-view-gippsland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-baw-baw-national-park-q812025",
+  "collectedAt": "2026-12-27T08:03:53.714Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-baw-baw-national-park-q812025.html",
+  "cite": "Rare Atlas. \"Baw Baw National Park.\" Entry Q812025, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/protected-area-baw-baw-national-park-q812025.html. Sources: Wikidata Q812025; Wikipedia, \"Baw Baw National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q812025",
+      "url": "https://www.wikidata.org/wiki/Q812025",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Baw Baw National Park",
+      "url": "https://en.wikipedia.org/wiki/Baw_Baw_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

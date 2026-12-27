@@ -1,0 +1,74 @@
+{
+  "id": "organisation/Q135924",
+  "qid": "Q135924",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Society of Authors ZAiKS",
+  "titleZh": null,
+  "description": "Polish copyright collective",
+  "descriptionZh": null,
+  "extract": "\nThe Society of Authors ZAiKS, established 1918, was for many years the sole legal Polish copyright collective, and has remained the dominant one, following the loss of its de facto government-granted monopoly in 1995 as a result of entry into force of the new copyright law of Poland. It is a member of BIEM, CISAC and GESAC. Its headquarters are located in Warsaw at the ″House Under the Kings″, the former seat of the Załuski Library.",
+  "categories": [
+    "1918 establishments in Poland",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles containing Polish-language text",
+    "Articles needing additional references from July 2021",
+    "Articles with short description",
+    "Copyright collection societies",
+    "Cultural organisations based in Poland",
+    "Official website different in Wikidata and Wikipedia",
+    "Organizations established in 1918",
+    "Polish intellectual property law",
+    "Polish organisation stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Poland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1918-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Warsaw"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "BIEM"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 17,
+  "articleChars": 2044,
+  "articleTitle": "Society of Authors ZAiKS",
+  "wikipedia": "https://en.wikipedia.org/wiki/Society_of_Authors_ZAiKS",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Dom_Pod_Kr%C3%B3lami_w_Warszawie_2021.jpg/330px-Dom_Pod_Kr%C3%B3lami_w_Warszawie_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-society-of-authors-zaiks-q135924",
+  "collectedAt": "2026-12-27T08:03:22.433Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-society-of-authors-zaiks-q135924.html",
+  "cite": "Rare Atlas. \"Society of Authors ZAiKS.\" Entry Q135924, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/organisation-society-of-authors-zaiks-q135924.html. Sources: Wikidata Q135924; Wikipedia, \"Society of Authors ZAiKS\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q135924",
+      "url": "https://www.wikidata.org/wiki/Q135924",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Society of Authors ZAiKS",
+      "url": "https://en.wikipedia.org/wiki/Society_of_Authors_ZAiKS",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

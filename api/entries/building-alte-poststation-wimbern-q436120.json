@@ -1,0 +1,63 @@
+{
+  "id": "building/Q436120",
+  "qid": "Q436120",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Alte Poststation Wimbern",
+  "titleZh": null,
+  "description": "building in Wickede, Germany",
+  "descriptionZh": null,
+  "extract": "The Old Post House in Wimbern, Wickede, also known as Altepost House, is a 19th-century post house, which remains standing today and is a cultural heritage site.",
+  "categories": [
+    "1824 establishments in Prussia",
+    "Articles with short description",
+    "Buildings and structures completed in 1824",
+    "Buildings and structures in Soest (district)",
+    "Coaching inns",
+    "Coordinates on Wikidata",
+    "Heritage sites in North Rhine-Westphalia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Wickede"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 2,
+  "articleChars": 3908,
+  "articleTitle": "Old Post House, Wimbern",
+  "wikipedia": "https://en.wikipedia.org/wiki/Old_Post_House,_Wimbern",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Wimbern-ArnsbergerStr1-1-Asio.JPG/330px-Wimbern-ArnsbergerStr1-1-Asio.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-alte-poststation-wimbern-q436120",
+  "collectedAt": "2026-12-27T08:01:59.449Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-alte-poststation-wimbern-q436120.html",
+  "cite": "Rare Atlas. \"Alte Poststation Wimbern.\" Entry Q436120, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/building-alte-poststation-wimbern-q436120.html. Sources: Wikidata Q436120; Wikipedia, \"Old Post House, Wimbern\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q436120",
+      "url": "https://www.wikidata.org/wiki/Q436120",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Old Post House, Wimbern",
+      "url": "https://en.wikipedia.org/wiki/Old_Post_House,_Wimbern",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

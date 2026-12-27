@@ -1,0 +1,71 @@
+{
+  "id": "church/Q255801",
+  "qid": "Q255801",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "San Giuseppe Maggiore dei Falegnami, Naples",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "San Giuseppe Maggiore dei Falegnami is a historic church in via Carlo Bussola in the quartiere of Poggioreale, in the rione of Luzzatti in Naples, Italy.",
+  "categories": [
+    "15th-century Roman Catholic church buildings in Italy",
+    "Articles with short description",
+    "Churches in Naples",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Renaissance architecture in Naples",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Naples"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Renaissance architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1401-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 5,
+  "articleChars": 2709,
+  "articleTitle": "San Giuseppe Maggiore dei Falegnami",
+  "wikipedia": "https://en.wikipedia.org/wiki/San_Giuseppe_Maggiore_dei_Falegnami",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Giuseppe_Maggiore.jpg/330px-Giuseppe_Maggiore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-san-giuseppe-maggiore-dei-falegnami-naples-q255801",
+  "collectedAt": "2026-12-27T08:03:10.961Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-san-giuseppe-maggiore-dei-falegnami-naples-q255801.html",
+  "cite": "Rare Atlas. \"San Giuseppe Maggiore dei Falegnami, Naples.\" Entry Q255801, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/church-san-giuseppe-maggiore-dei-falegnami-naples-q255801.html. Sources: Wikidata Q255801; Wikipedia, \"San Giuseppe Maggiore dei Falegnami\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q255801",
+      "url": "https://www.wikidata.org/wiki/Q255801",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "San Giuseppe Maggiore dei Falegnami",
+      "url": "https://en.wikipedia.org/wiki/San_Giuseppe_Maggiore_dei_Falegnami",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

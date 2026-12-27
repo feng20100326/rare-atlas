@@ -1,0 +1,73 @@
+{
+  "id": "journal/Q255435",
+  "qid": "Q255435",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Proceedings of the Physical Society",
+  "titleZh": "伦敦物理学会志",
+  "description": "scientific journal",
+  "descriptionZh": null,
+  "extract": "The Proceedings of the Physical Society was a journal on the subject of physics, originally associated with the Physical Society of London, England. In 1968, it was replaced by the Journal of Physics.",
+  "categories": [
+    "Academic journals associated with learned and professional societies of the United Kingdom",
+    "All stub articles",
+    "Articles with short description",
+    "Defunct journals of the United Kingdom",
+    "IOP Publishing academic journals",
+    "Monthly journals",
+    "Monthly journals (infobox)",
+    "Physics journal stubs",
+    "Physics journals",
+    "Short description is different from Wikidata",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "IOP Publishing"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0370-1328"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 89,
+  "articleChars": 2340,
+  "articleTitle": "Proceedings of the Physical Society",
+  "wikipedia": "https://en.wikipedia.org/wiki/Proceedings_of_the_Physical_Society",
+  "thumbnail": null,
+  "slug": "journal-proceedings-of-the-physical-society-q255435",
+  "collectedAt": "2026-12-27T08:01:47.545Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-proceedings-of-the-physical-society-q255435.html",
+  "cite": "Rare Atlas. \"Proceedings of the Physical Society.\" Entry Q255435, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/journal-proceedings-of-the-physical-society-q255435.html. Sources: Wikidata Q255435; Wikipedia, \"Proceedings of the Physical Society\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q255435",
+      "url": "https://www.wikidata.org/wiki/Q255435",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Proceedings of the Physical Society",
+      "url": "https://en.wikipedia.org/wiki/Proceedings_of_the_Physical_Society",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

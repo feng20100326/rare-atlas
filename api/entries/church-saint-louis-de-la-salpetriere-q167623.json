@@ -1,0 +1,73 @@
+{
+  "id": "church/Q167623",
+  "qid": "Q167623",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Saint-Louis de la Salpêtrière",
+  "titleZh": null,
+  "description": "chapel located in Paris, in France",
+  "descriptionZh": null,
+  "extract": "The Chapel of Saint-Louis-de-la-Salpetriere is a Roman Catholic chapel located at 47 Boulevard de l'Hopital in the 13th arrondissement of Paris. It was largely built between 1671 and 1678 as part of a hospital complex started by King Louis XIV in 1656 to provide care for a flood of impoverished people coming into Paris. It was finally completed in 1756.",
+  "categories": [
+    "Articles with short description",
+    "Catholic chapels in Paris",
+    "Commons category link is locally defined",
+    "Coordinates on Wikidata",
+    "Infobox religious building with unknown affiliation",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Roman Catholic church buildings in the 13th arrondissement of Paris",
+    "Roman Catholic churches completed in 1786",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "13th arrondissement of Paris"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Classicism"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1670-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 8,
+  "articleChars": 6641,
+  "articleTitle": "Chapel of Saint-Louis-de-la-Salpetriere, Paris",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chapel_of_Saint-Louis-de-la-Salpetriere,_Paris",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chapelle_Saint-Louis_de_la_Salp%C3%AAtri%C3%A8re_at_dawn.jpg/330px-Chapelle_Saint-Louis_de_la_Salp%C3%AAtri%C3%A8re_at_dawn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-saint-louis-de-la-salpetriere-q167623",
+  "collectedAt": "2026-12-27T08:02:27.482Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-saint-louis-de-la-salpetriere-q167623.html",
+  "cite": "Rare Atlas. \"Saint-Louis de la Salpêtrière.\" Entry Q167623, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/church-saint-louis-de-la-salpetriere-q167623.html. Sources: Wikidata Q167623; Wikipedia, \"Chapel of Saint-Louis-de-la-Salpetriere, Paris\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q167623",
+      "url": "https://www.wikidata.org/wiki/Q167623",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Chapel of Saint-Louis-de-la-Salpetriere, Paris",
+      "url": "https://en.wikipedia.org/wiki/Chapel_of_Saint-Louis-de-la-Salpetriere,_Paris",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

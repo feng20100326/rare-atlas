@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q139421",
+  "qid": "Q139421",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Union Libérale Israélite de France",
+  "titleZh": null,
+  "description": "synagogue",
+  "descriptionZh": null,
+  "extract": "The Copernic Street Synagogue is a Reform Jewish congregation and synagogue, located in the XVIe arrondissement of Paris, France. Inaugurated on 1 December 1907, it is the oldest Reform synagogue in France. Rabbi Pauline Bebe, the first woman rabbi in France. The community is affiliated with Judaism in Motion.",
+  "categories": [
+    "1907 establishments in France",
+    "20th-century attacks on Jewish institutions",
+    "20th-century synagogues in France",
+    "Art Deco architecture in France",
+    "Art Deco synagogues",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Buildings and structures in the 16th arrondissement of Paris",
+    "CS1 French-language sources (fr)",
+    "Coordinates on Wikidata",
+    "Jewish organizations based in Europe",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1907-01-01"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Louis Germain Lévy"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 9,
+  "articleChars": 10684,
+  "articleTitle": "Copernic Street Synagogue",
+  "wikipedia": "https://en.wikipedia.org/wiki/Copernic_Street_Synagogue",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Union_lib%C3%A9rale_isra%C3%A9lite_de_France%2C_24_rue_Copernic%2C_Paris_16.jpg/330px-Union_lib%C3%A9rale_isra%C3%A9lite_de_France%2C_24_rue_Copernic%2C_Paris_16.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-union-liberale-israelite-de-france-q139421",
+  "collectedAt": "2026-12-27T08:03:21.019Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-union-liberale-israelite-de-france-q139421.html",
+  "cite": "Rare Atlas. \"Union Libérale Israélite de France.\" Entry Q139421, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/organisation-union-liberale-israelite-de-france-q139421.html. Sources: Wikidata Q139421; Wikipedia, \"Copernic Street Synagogue\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q139421",
+      "url": "https://www.wikidata.org/wiki/Q139421",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Copernic Street Synagogue",
+      "url": "https://en.wikipedia.org/wiki/Copernic_Street_Synagogue",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

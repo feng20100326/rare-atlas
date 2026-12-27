@@ -1,0 +1,74 @@
+{
+  "id": "village/Q46474",
+  "qid": "Q46474",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Zobar",
+  "titleZh": null,
+  "description": "village in Iran",
+  "descriptionZh": null,
+  "extract": "Zobar is a village in, and the capital of, Nayband Rural District in Chah-e Mobarak District of Asaluyeh County, Bushehr province, Iran. The previous capital of the rural district was the village of Chah-e Mobarak, now a city.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Bushehr province geography stubs",
+    "CS1 Persian-language sources (fa)",
+    "CS1 uses Persian-language script (fa)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Asaluyeh County",
+    "Short description is different from Wikidata",
+    "Use dmy dates from January 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nayband Rural District"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "1138"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "27.3594°, 52.6997°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 7,
+  "articleChars": 7506,
+  "articleTitle": "Zobar",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zobar",
+  "thumbnail": null,
+  "slug": "village-zobar-q46474",
+  "collectedAt": "2026-12-27T08:03:24.849Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-zobar-q46474.html",
+  "cite": "Rare Atlas. \"Zobar.\" Entry Q46474, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/village-zobar-q46474.html. Sources: Wikidata Q46474; Wikipedia, \"Zobar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q46474",
+      "url": "https://www.wikidata.org/wiki/Q46474",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zobar",
+      "url": "https://en.wikipedia.org/wiki/Zobar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

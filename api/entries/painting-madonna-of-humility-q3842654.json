@@ -1,0 +1,69 @@
+{
+  "id": "painting/Q3842654",
+  "qid": "Q3842654",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Madonna of Humility",
+  "titleZh": null,
+  "description": "painting by Gentile da Fabriano",
+  "descriptionZh": null,
+  "extract": "The Madonna of Humility is a tempera-on-panel painting by the Italian late medieval artist Gentile da Fabriano, dating from around 1420–1423 and housed in the Museo nazionale di San Matteo, Pisa.",
+  "categories": [
+    "1420s paintings",
+    "Articles with short description",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings in the Museo Nazionale di San Matteo",
+    "Paintings of the Madonna and Child by Gentile da Fabriano",
+    "Panel painting",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Gentile da Fabriano"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1420-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "woman"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "National Museum of San Matteo"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 23,
+  "articleChars": 2623,
+  "articleTitle": "Madonna of Humility (Gentile da Fabriano)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Madonna_of_Humility_(Gentile_da_Fabriano)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Gentile_da_fabriano%2C_madonna_col_bambino%2C_pisa.jpg/330px-Gentile_da_fabriano%2C_madonna_col_bambino%2C_pisa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-madonna-of-humility-q3842654",
+  "collectedAt": "2026-12-27T08:02:37.666Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-madonna-of-humility-q3842654.html",
+  "cite": "Rare Atlas. \"Madonna of Humility.\" Entry Q3842654, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/painting-madonna-of-humility-q3842654.html. Sources: Wikidata Q3842654; Wikipedia, \"Madonna of Humility (Gentile da Fabriano)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3842654",
+      "url": "https://www.wikidata.org/wiki/Q3842654",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Madonna of Humility (Gentile da Fabriano)",
+      "url": "https://en.wikipedia.org/wiki/Madonna_of_Humility_(Gentile_da_Fabriano)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

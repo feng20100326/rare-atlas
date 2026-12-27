@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q177368",
+  "qid": "Q177368",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Kölner Philharmonie",
+  "titleZh": "科隆爱乐厅",
+  "description": "concert hall in Cologne, Germany",
+  "descriptionZh": null,
+  "extract": "The Kölner Philharmonie is a symphonic concert hall located in Cologne, Germany. It is part of the building ensemble of the Museum Ludwig and was opened in 1986. The Kölner Philharmonie is located close to the Cologne Cathedral and the Cologne Main Station. The ensemble was designed by the architects Busmann + Haberer in the 1980s.",
+  "categories": [
+    "1986 establishments in West Germany",
+    "All articles lacking in-text citations",
+    "All articles with vague or ambiguous time",
+    "Articles lacking in-text citations from June 2018",
+    "Articles with short description",
+    "Buildings and structures in Cologne",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Concert halls in Germany",
+    "Coordinates on Wikidata",
+    "Gürzenich Orchestra Cologne",
+    "Music in Cologne"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1986-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 196,
+  "articleChars": 4991,
+  "articleTitle": "Kölner Philharmonie",
+  "wikipedia": "https://en.wikipedia.org/wiki/K%C3%B6lner_Philharmonie",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Koelnerphilharmonie.jpg/330px-Koelnerphilharmonie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-kolner-philharmonie-q177368",
+  "collectedAt": "2026-12-27T08:03:33.239Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-kolner-philharmonie-q177368.html",
+  "cite": "Rare Atlas. \"Kölner Philharmonie.\" Entry Q177368, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/organisation-kolner-philharmonie-q177368.html. Sources: Wikidata Q177368; Wikipedia, \"Kölner Philharmonie\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q177368",
+      "url": "https://www.wikidata.org/wiki/Q177368",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kölner Philharmonie",
+      "url": "https://en.wikipedia.org/wiki/K%C3%B6lner_Philharmonie",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

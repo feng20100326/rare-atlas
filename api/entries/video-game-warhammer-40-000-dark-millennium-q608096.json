@@ -1,0 +1,65 @@
+{
+  "id": "video-game/Q608096",
+  "qid": "Q608096",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Warhammer 40,000: Dark Millennium",
+  "titleZh": null,
+  "description": "video game",
+  "descriptionZh": null,
+  "extract": "Warhammer 40,000: Dark Millennium Online was a video game to be based on Games Workshop's Warhammer 40,000 setting. It was under development by Vigil Games until THQ's closure.",
+  "categories": [
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles with short description",
+    "Cancelled Windows games",
+    "Short description matches Wikidata",
+    "THQ games",
+    "Video games developed in the United States",
+    "Warhammer 40,000 video games",
+    "Windows games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Vigil Games"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Microsoft Windows"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "massively multiplayer online role-playing game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 134,
+  "articleChars": 5386,
+  "articleTitle": "Warhammer 40,000: Dark Millennium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Warhammer_40,000:_Dark_Millennium",
+  "thumbnail": null,
+  "slug": "video-game-warhammer-40-000-dark-millennium-q608096",
+  "collectedAt": "2026-12-27T08:01:41.895Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-warhammer-40-000-dark-millennium-q608096.html",
+  "cite": "Rare Atlas. \"Warhammer 40,000: Dark Millennium.\" Entry Q608096, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/video-game-warhammer-40-000-dark-millennium-q608096.html. Sources: Wikidata Q608096; Wikipedia, \"Warhammer 40,000: Dark Millennium\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q608096",
+      "url": "https://www.wikidata.org/wiki/Q608096",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Warhammer 40,000: Dark Millennium",
+      "url": "https://en.wikipedia.org/wiki/Warhammer_40,000:_Dark_Millennium",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

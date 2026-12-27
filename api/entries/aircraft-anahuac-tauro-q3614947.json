@@ -1,0 +1,60 @@
+{
+  "id": "aircraft/Q3614947",
+  "qid": "Q3614947",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Anahuac Tauro",
+  "titleZh": null,
+  "description": "Mexican agricultural aircraft",
+  "descriptionZh": null,
+  "extract": "The Anahuac Tauro is a Mexican agricultural aircraft built in small numbers in the late 1960s and 1970s. The first prototype flew on 3 December 1968, with Mexican Type certification following on 8 August 1969. It was a low-wing braced monoplane of conventional configuration with fixed tailwheel undercarriage. The wing was of constant chord and had spray bars installed along its trailing edge.",
+  "categories": [
+    "1960s Mexican agricultural aircraft",
+    "1960s aircraft stubs",
+    "Aircraft first flown in 1968",
+    "Aircraft specs templates using more performance parameter",
+    "All stub articles",
+    "Anahuac aircraft",
+    "Low-wing aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Fabrica de Aviones Anahuac"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 32,
+  "articleChars": 4321,
+  "articleTitle": "Anahuac Tauro",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anahuac_Tauro",
+  "thumbnail": null,
+  "slug": "aircraft-anahuac-tauro-q3614947",
+  "collectedAt": "2026-12-27T08:02:54.767Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-anahuac-tauro-q3614947.html",
+  "cite": "Rare Atlas. \"Anahuac Tauro.\" Entry Q3614947, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/aircraft-anahuac-tauro-q3614947.html. Sources: Wikidata Q3614947; Wikipedia, \"Anahuac Tauro\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3614947",
+      "url": "https://www.wikidata.org/wiki/Q3614947",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Anahuac Tauro",
+      "url": "https://en.wikipedia.org/wiki/Anahuac_Tauro",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

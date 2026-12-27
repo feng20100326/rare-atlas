@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q1012693",
+  "qid": "Q1012693",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Kohren Castle",
+  "titleZh": null,
+  "description": "castle in Frohburg, Saxony, Germany",
+  "descriptionZh": null,
+  "extract": "Kohren Castle, also known as Chorun or Sahlis, is the ruin of an imposing hill castle in the town of Kohren-Sahlis in Leipzig county in Saxony.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from January 2023",
+    "Articles with short description",
+    "Articles with unsourced statements from January 2023",
+    "Buildings and structures in Leipzig (district)",
+    "Castles in Saxony",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Frohburg"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 1594,
+  "articleTitle": "Kohren Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kohren_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Burg_Kohren.jpg/330px-Burg_Kohren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-kohren-castle-q1012693",
+  "collectedAt": "2026-12-27T08:01:29.477Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-kohren-castle-q1012693.html",
+  "cite": "Rare Atlas. \"Kohren Castle.\" Entry Q1012693, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/castle-kohren-castle-q1012693.html. Sources: Wikidata Q1012693; Wikipedia, \"Kohren Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012693",
+      "url": "https://www.wikidata.org/wiki/Q1012693",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kohren Castle",
+      "url": "https://en.wikipedia.org/wiki/Kohren_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q11835699",
+  "qid": "Q11835699",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Cygnus Mass Simulator",
+  "titleZh": "天鵝座質量模擬器",
+  "description": "boilerplate payload launched April 21, 2013 on the maiden flight of Orbital Sciences' Antares rocket",
+  "descriptionZh": null,
+  "extract": "Antares A-ONE mission was the maiden flight of Orbital Sciences Corporation' Antares launch vehicle including the ascent to space and accurate delivery of a simulated payload, the Cygnus Mass Simulator (CMS), which was launched 21 April 2013. It was launched from Pad 0A at the Mid-Atlantic Regional Spaceport (MARS), Wallops Flight Facility, Virginia. The boilerplate payload simulated the mass of the Cygnus cargo spacecraft. This dummy payload was sent into an orbit of 223 km × 237 km with an orbital inclination of 51.63°, the same launch profile it will use for Orbital's Cygnus cargo supply missions to the International Space Station (ISS) for NASA.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Commons category link is on Wikidata",
+    "Cygnus (spacecraft)",
+    "Pages using gallery without a media namespace prefix",
+    "Short description is different from Wikidata",
+    "Source attribution",
+    "Spacecraft launched by Antares rockets",
+    "Spacecraft launched in 2013",
+    "Test spaceflights",
+    "Use American English from January 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 150,
+  "articleChars": 11113,
+  "articleTitle": "Antares A-ONE",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antares_A-ONE",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Antares_Rocket_Launches.jpg/330px-Antares_Rocket_Launches.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-cygnus-mass-simulator-q11835699",
+  "collectedAt": "2026-12-27T08:03:47.185Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-cygnus-mass-simulator-q11835699.html",
+  "cite": "Rare Atlas. \"Cygnus Mass Simulator.\" Entry Q11835699, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/spacecraft-cygnus-mass-simulator-q11835699.html. Sources: Wikidata Q11835699; Wikipedia, \"Antares A-ONE\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q11835699",
+      "url": "https://www.wikidata.org/wiki/Q11835699",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Antares A-ONE",
+      "url": "https://en.wikipedia.org/wiki/Antares_A-ONE",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

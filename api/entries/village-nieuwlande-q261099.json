@@ -1,0 +1,71 @@
+{
+  "id": "village/Q261099",
+  "qid": "Q261099",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Nieuwlande",
+  "titleZh": null,
+  "description": "drowned village and former municipality in Zeeland",
+  "descriptionZh": null,
+  "extract": "Nieuwlande is a drowned village in the Dutch province of Zeeland. It was located 500 metres from the dike of the present-day Zuid-Beveland, north of Krabbendijke. Today some ruins are clearly visible on satellite pictures.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Former municipalities of Zeeland",
+    "Former populated places in the Netherlands",
+    "Pages using gadget WikiMiniAtlas",
+    "Reimerswaal (municipality)",
+    "Short description matches Wikidata",
+    "Zeeland geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Zeeland"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "107"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.4469°, 4.1143°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 18,
+  "articleChars": 1456,
+  "articleTitle": "Nieuwlande, Zeeland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nieuwlande,_Zeeland",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Overzicht_van_ondergelopen_strand%2C_met_zicht_op_de_vermoedelijke_fundering_van_de_kerktoren_van_het_verdronken_Middeleeuws_dorp_Nieuwlande--Archeoregio_15%2C_AMK-terrein_49C-001_-_Krabbendijke_-_20425860_-_RCE.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-nieuwlande-q261099",
+  "collectedAt": "2026-12-27T08:03:26.277Z",
+  "day": "2026-12-27",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-nieuwlande-q261099.html",
+  "cite": "Rare Atlas. \"Nieuwlande.\" Entry Q261099, published 2026-12-27. https://feng20100326.github.io/rare-atlas/entries/village-nieuwlande-q261099.html. Sources: Wikidata Q261099; Wikipedia, \"Nieuwlande, Zeeland\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q261099",
+      "url": "https://www.wikidata.org/wiki/Q261099",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nieuwlande, Zeeland",
+      "url": "https://en.wikipedia.org/wiki/Nieuwlande,_Zeeland",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
