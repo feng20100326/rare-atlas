@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q288689",
+  "qid": "Q288689",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Dolo (automobile)",
+  "titleZh": null,
+  "description": "automobile manufacturer",
+  "descriptionZh": null,
+  "extract": "The Dolo was a French automobile advertised and exhibited during 1947 and 1948.",
+  "categories": [
+    "Car manufacturers of France",
+    "Defunct motor vehicle manufacturers of France"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1947-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Pierrefitte-sur-Seine"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 3097,
+  "articleTitle": "Dolo (automobile)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dolo_(automobile)",
+  "thumbnail": null,
+  "slug": "organisation-dolo-automobile-q288689",
+  "collectedAt": "2026-12-28T08:04:47.512Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-dolo-automobile-q288689.html",
+  "cite": "Rare Atlas. \"Dolo (automobile).\" Entry Q288689, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/organisation-dolo-automobile-q288689.html. Sources: Wikidata Q288689; Wikipedia, \"Dolo (automobile)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q288689",
+      "url": "https://www.wikidata.org/wiki/Q288689",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dolo (automobile)",
+      "url": "https://en.wikipedia.org/wiki/Dolo_(automobile)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

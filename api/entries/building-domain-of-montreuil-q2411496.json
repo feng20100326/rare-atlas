@@ -1,0 +1,59 @@
+{
+  "id": "building/Q2411496",
+  "qid": "Q2411496",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Domain of Montreuil",
+  "titleZh": null,
+  "description": "building in Versailles, France",
+  "descriptionZh": null,
+  "extract": "The Domain of Montreuil is located in the center of Versailles and encompasses 7.2 hectares of land. Louis XVI bought it in 1783 for his sister Elisabeth of France, known as Madame Élisabeth.",
+  "categories": [
+    "Articles containing French-language text",
+    "Articles with French-language sources (fr)",
+    "Châteaux in Yvelines",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Palaces in France"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Versailles"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 12,
+  "articleChars": 6635,
+  "articleTitle": "Domain of Montreuil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Domain_of_Montreuil",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Versailles_Ch%C3%A2teau_Montreuil.jpg/330px-Versailles_Ch%C3%A2teau_Montreuil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-domain-of-montreuil-q2411496",
+  "collectedAt": "2026-12-28T08:04:24.497Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-domain-of-montreuil-q2411496.html",
+  "cite": "Rare Atlas. \"Domain of Montreuil.\" Entry Q2411496, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/building-domain-of-montreuil-q2411496.html. Sources: Wikidata Q2411496; Wikipedia, \"Domain of Montreuil\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2411496",
+      "url": "https://www.wikidata.org/wiki/Q2411496",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Domain of Montreuil",
+      "url": "https://en.wikipedia.org/wiki/Domain_of_Montreuil",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

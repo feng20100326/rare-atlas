@@ -1,0 +1,64 @@
+{
+  "id": "church/Q1256178",
+  "qid": "Q1256178",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Santa Maria Ancillarum",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "Santa Maria Ancillarum is a Roman Catholic church in Naples, Italy. Its most notable artwork is The Birth of the Virgin Mary by Giacinta Sacchetti (1734).",
+  "categories": [
+    "All articles needing coordinates",
+    "Articles missing coordinates with coordinates on Wikidata",
+    "Articles with Italian-language sources (it)",
+    "Articles with short description",
+    "Churches in Naples",
+    "Italy articles missing geocoordinate data",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Naples"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 1,
+  "articleChars": 1216,
+  "articleTitle": "Santa Maria Ancillarum",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santa_Maria_Ancillarum",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Maria_Ancillarum.jpg/330px-Maria_Ancillarum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-santa-maria-ancillarum-q1256178",
+  "collectedAt": "2026-12-28T08:06:31.918Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-ancillarum-q1256178.html",
+  "cite": "Rare Atlas. \"Santa Maria Ancillarum.\" Entry Q1256178, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-ancillarum-q1256178.html. Sources: Wikidata Q1256178; Wikipedia, \"Santa Maria Ancillarum\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1256178",
+      "url": "https://www.wikidata.org/wiki/Q1256178",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Santa Maria Ancillarum",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_Ancillarum",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

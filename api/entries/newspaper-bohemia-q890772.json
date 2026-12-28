@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q890772",
+  "qid": "Q890772",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Bohemia",
+  "titleZh": null,
+  "description": "German newspaper published in Prague (1846-1914)",
+  "descriptionZh": null,
+  "extract": "Bohemia was a German newspaper published in Prague from 1828 to 1938. After the restoration of constitutional government in 1861, it emerged as the main press organ of the German liberal political current in Bohemia.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles containing Czech-language text",
+    "Articles containing German-language text",
+    "Articles needing additional references from February 2025",
+    "Articles with unsourced statements from February 2015",
+    "Articles with unsourced statements from February 2025",
+    "CS1 Czech-language sources (cs)",
+    "Defunct newspapers published in Czechoslovakia",
+    "German-language newspapers published in Czechoslovakia",
+    "History of Prague"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austrian Empire"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1846-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 18,
+  "articleChars": 3542,
+  "articleTitle": "Bohemia (newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bohemia_(newspaper)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1909-09-29_Bohemia.png/330px-1909-09-29_Bohemia.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-bohemia-q890772",
+  "collectedAt": "2026-12-28T08:03:45.437Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-bohemia-q890772.html",
+  "cite": "Rare Atlas. \"Bohemia.\" Entry Q890772, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/newspaper-bohemia-q890772.html. Sources: Wikidata Q890772; Wikipedia, \"Bohemia (newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q890772",
+      "url": "https://www.wikidata.org/wiki/Q890772",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bohemia (newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Bohemia_(newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

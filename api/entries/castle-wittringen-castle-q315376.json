@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q315376",
+  "qid": "Q315376",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Wittringen Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Wittringen Castle or Wittringen House is a moated castle in Gladbeck, North Rhine-Westphalia, Germany.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from August 2026",
+    "Articles with short description",
+    "Buildings and structures in Recklinghausen (district)",
+    "Coordinates on Wikidata",
+    "Local museums in Germany",
+    "Museums in North Rhine-Westphalia",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata",
+    "Water castles in North Rhine-Westphalia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gladbeck"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 8,
+  "articleChars": 2336,
+  "articleTitle": "Wittringen Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wittringen_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Gladbeck_Schloss-Wittringen01.jpg/330px-Gladbeck_Schloss-Wittringen01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-wittringen-castle-q315376",
+  "collectedAt": "2026-12-28T08:06:17.785Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-wittringen-castle-q315376.html",
+  "cite": "Rare Atlas. \"Wittringen Castle.\" Entry Q315376, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/castle-wittringen-castle-q315376.html. Sources: Wikidata Q315376; Wikipedia, \"Wittringen Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q315376",
+      "url": "https://www.wikidata.org/wiki/Q315376",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wittringen Castle",
+      "url": "https://en.wikipedia.org/wiki/Wittringen_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "building/Q2443316",
+  "qid": "Q2443316",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Toplerhaus (Nürnberg)",
+  "titleZh": null,
+  "description": "building in Nuremberg, Middle Franconia, Germany",
+  "descriptionZh": null,
+  "extract": "The Toplerhaus was an important Renaissance town house in the German city of Nuremberg. It was named after the patrician family Topler and was among the most elaborate of the late Renaissance residences in the city. It was destroyed in a bombing raid in World War II.",
+  "categories": [
+    "All orphaned articles",
+    "Articles with short description",
+    "Buildings and structures completed in 1591",
+    "Buildings and structures in Germany destroyed during World War II",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Former buildings and structures in Germany",
+    "Orphaned articles from December 2025",
+    "Pages using gadget WikiMiniAtlas",
+    "Renaissance",
+    "Renaissance architecture in Germany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nuremberg"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 2678,
+  "articleTitle": "Toplerhaus",
+  "wikipedia": "https://en.wikipedia.org/wiki/Toplerhaus",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/N%C3%BCrnberg_Toplerhaus_001.jpg/330px-N%C3%BCrnberg_Toplerhaus_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-toplerhaus-nurnberg-q2443316",
+  "collectedAt": "2026-12-28T08:04:34.361Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-toplerhaus-nurnberg-q2443316.html",
+  "cite": "Rare Atlas. \"Toplerhaus (Nürnberg).\" Entry Q2443316, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/building-toplerhaus-nurnberg-q2443316.html. Sources: Wikidata Q2443316; Wikipedia, \"Toplerhaus\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2443316",
+      "url": "https://www.wikidata.org/wiki/Q2443316",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Toplerhaus",
+      "url": "https://en.wikipedia.org/wiki/Toplerhaus",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

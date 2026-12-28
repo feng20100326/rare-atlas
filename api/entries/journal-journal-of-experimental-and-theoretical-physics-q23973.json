@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q23973",
+  "qid": "Q23973",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Journal of Experimental and Theoretical Physics",
+  "titleZh": null,
+  "description": "Russian scientific journal",
+  "descriptionZh": null,
+  "extract": "The Journal of Experimental and Theoretical Physics (JETP) [Russian: Журнал Экспериментальной и Теоретической Физики (ЖЭТФ), or Zhurnal Éksperimental'noĭ i Teoreticheskoĭ Fiziki (ZhÉTF)] is a peer-reviewed Russian bilingual scientific journal covering all areas of experimental and theoretical physics. For example, coverage includes solid-state physics, elementary particles, and cosmology. The journal is published simultaneously in both Russian and English languages. \nThe previous editor-in-chief was Alexander F. Andreev, today the editor-in-chief is Alexander Ivanovich Smirnov. In addition, this journal is a continuation of Soviet physics, JETP (1931–1992), which began English translation in 1955.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Russian-language text",
+    "Articles with outdated impact factors from 2022",
+    "Articles with short description",
+    "Deprecated archive template links",
+    "English-language journals",
+    "Monthly journals",
+    "Monthly journals (infobox)",
+    "Nauka academic journals",
+    "Physics journal stubs",
+    "Physics journals",
+    "Russian-language journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Springer Science+Business Media"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Russian"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0038-5646"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Russia"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 115,
+  "articleChars": 3887,
+  "articleTitle": "Journal of Experimental and Theoretical Physics",
+  "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Experimental_and_Theoretical_Physics",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/14/JETP_Cover_II.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-journal-of-experimental-and-theoretical-physics-q23973",
+  "collectedAt": "2026-12-28T08:05:27.593Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-experimental-and-theoretical-physics-q23973.html",
+  "cite": "Rare Atlas. \"Journal of Experimental and Theoretical Physics.\" Entry Q23973, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-experimental-and-theoretical-physics-q23973.html. Sources: Wikidata Q23973; Wikipedia, \"Journal of Experimental and Theoretical Physics\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23973",
+      "url": "https://www.wikidata.org/wiki/Q23973",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Journal of Experimental and Theoretical Physics",
+      "url": "https://en.wikipedia.org/wiki/Journal_of_Experimental_and_Theoretical_Physics",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

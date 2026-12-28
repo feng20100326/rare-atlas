@@ -1,0 +1,51 @@
+{
+  "id": "aircraft/Q25348482",
+  "qid": "Q25348482",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Godbille JG.1B",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Godbille JG.1B is a French light, two seat amateur built aircraft, dating from 1989. Only one was constructed.",
+  "categories": [
+    "1980s French sport aircraft",
+    "Aircraft first flown in 1989",
+    "Low-wing aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 5586,
+  "articleTitle": "Godbille JG.1B",
+  "wikipedia": "https://en.wikipedia.org/wiki/Godbille_JG.1B",
+  "thumbnail": null,
+  "slug": "aircraft-godbille-jg-1b-q25348482",
+  "collectedAt": "2026-12-28T08:03:22.456Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-godbille-jg-1b-q25348482.html",
+  "cite": "Rare Atlas. \"Godbille JG.1B.\" Entry Q25348482, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/aircraft-godbille-jg-1b-q25348482.html. Sources: Wikidata Q25348482; Wikipedia, \"Godbille JG.1B\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25348482",
+      "url": "https://www.wikidata.org/wiki/Q25348482",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Godbille JG.1B",
+      "url": "https://en.wikipedia.org/wiki/Godbille_JG.1B",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

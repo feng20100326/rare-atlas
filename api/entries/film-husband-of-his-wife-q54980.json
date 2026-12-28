@@ -1,0 +1,79 @@
+{
+  "id": "film/Q54980",
+  "qid": "Q54980",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Husband of His Wife",
+  "titleZh": null,
+  "description": "1960 film by Jakub Goldberg, Stanisław Bareja",
+  "descriptionZh": null,
+  "extract": "Husband of His Wife is a Polish comedy from 1960 directed by Stanisław Bareja and based upon the play by Jerzy Jurandot.",
+  "categories": [
+    "1960 comedy films",
+    "1960 films",
+    "1960s Polish-language films",
+    "1960s comedy film stubs",
+    "1961 comedy films",
+    "1961 films",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles containing Polish-language text",
+    "Articles needing additional references from May 2019",
+    "Articles with short description",
+    "Films directed by Stanisław Bareja"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Jakub Goldberg"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1960-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Elżbieta Czyżewska"
+    },
+    {
+      "prop": "P272",
+      "label": "production company",
+      "value": "Zespół Filmowy „Rytm”"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "94"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 20,
+  "articleChars": 1847,
+  "articleTitle": "Husband of His Wife",
+  "wikipedia": "https://en.wikipedia.org/wiki/Husband_of_His_Wife",
+  "thumbnail": null,
+  "slug": "film-husband-of-his-wife-q54980",
+  "collectedAt": "2026-12-28T08:05:36.146Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-husband-of-his-wife-q54980.html",
+  "cite": "Rare Atlas. \"Husband of His Wife.\" Entry Q54980, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/film-husband-of-his-wife-q54980.html. Sources: Wikidata Q54980; Wikipedia, \"Husband of His Wife\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q54980",
+      "url": "https://www.wikidata.org/wiki/Q54980",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Husband of His Wife",
+      "url": "https://en.wikipedia.org/wiki/Husband_of_His_Wife",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

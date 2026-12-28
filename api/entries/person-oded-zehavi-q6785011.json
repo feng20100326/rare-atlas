@@ -1,0 +1,74 @@
+{
+  "id": "person/Q6785011",
+  "qid": "Q6785011",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Oded Zehavi",
+  "titleZh": null,
+  "description": "Israeli composer, arranger and pianist",
+  "descriptionZh": null,
+  "extract": "Oded Zehavi is an Israeli composer of contemporary classical music. A professor of music at the University of Haifa, Grove Music Online observes that \"striving to be communicative, Zehavi integrates various stylistic approaches, ranging from neo-Romantic to dense, almost atonal writing\".",
+  "categories": [
+    "1961 births",
+    "21st-century Israeli composers",
+    "21st-century Israeli male composers",
+    "ACUM Award winners for music",
+    "All articles with unsourced statements",
+    "Articles containing Hebrew-language text",
+    "Articles with hCards",
+    "Articles with short description",
+    "Articles with unsourced statements from December 2026",
+    "Living people",
+    "Short description is different from Wikidata",
+    "Use dmy dates from December 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1961-02-02"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Jerusalem"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "composer"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Israel"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 23,
+  "articleChars": 5207,
+  "articleTitle": "Oded Zehavi",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oded_Zehavi",
+  "thumbnail": null,
+  "slug": "person-oded-zehavi-q6785011",
+  "collectedAt": "2026-12-28T08:05:33.173Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-oded-zehavi-q6785011.html",
+  "cite": "Rare Atlas. \"Oded Zehavi.\" Entry Q6785011, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/person-oded-zehavi-q6785011.html. Sources: Wikidata Q6785011; Wikipedia, \"Oded Zehavi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6785011",
+      "url": "https://www.wikidata.org/wiki/Q6785011",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Oded Zehavi",
+      "url": "https://en.wikipedia.org/wiki/Oded_Zehavi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

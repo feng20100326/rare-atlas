@@ -1,0 +1,60 @@
+{
+  "id": "instrument/Q2631432",
+  "qid": "Q2631432",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Gambang",
+  "titleZh": null,
+  "description": "wooden xylophone used in Javanese gamelan",
+  "descriptionZh": null,
+  "extract": "A gambang, properly called a gambang kayu is a xylophone-like instrument used in Indonesian gamelan and kulintang ensembles. It has wooden bars (wilah) in contrast to the metallic ones of the more typical metallophones in a gamelan. A largely obsolete instrument, the gambang gangsa, is a similar instrument made with metal bars.",
+  "categories": [
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Indonesian musical instruments",
+    "Keyboard percussion instruments",
+    "Panerusan instruments",
+    "Philippine musical instruments",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "type of musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "xylophone"
+    }
+  ],
+  "sitelinks": 11,
+  "inboundLinks": 131,
+  "articleChars": 4764,
+  "articleTitle": "Gambang (instrument)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gambang_(instrument)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Gambang_at_Muzium_Negeri_Terengganu_20240227_103036.jpg/330px-Gambang_at_Muzium_Negeri_Terengganu_20240227_103036.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-gambang-q2631432",
+  "collectedAt": "2026-12-28T08:07:50.965Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-gambang-q2631432.html",
+  "cite": "Rare Atlas. \"Gambang.\" Entry Q2631432, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/instrument-gambang-q2631432.html. Sources: Wikidata Q2631432; Wikipedia, \"Gambang (instrument)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2631432",
+      "url": "https://www.wikidata.org/wiki/Q2631432",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gambang (instrument)",
+      "url": "https://en.wikipedia.org/wiki/Gambang_(instrument)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

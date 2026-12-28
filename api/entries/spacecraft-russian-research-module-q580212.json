@@ -1,0 +1,59 @@
+{
+  "id": "spacecraft/Q580212",
+  "qid": "Q580212",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Russian Research Module",
+  "titleZh": null,
+  "description": "Cancelled component of the International Space Station",
+  "descriptionZh": null,
+  "extract": "The Russian Research Module (RM) was to be a Russian component of the International Space Station (ISS) that provided facilities for Russian science experiments and research.",
+  "categories": [
+    "All Wikipedia articles in need of updating",
+    "All articles containing potentially dated statements",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "All articles with vague or ambiguous time",
+    "Articles containing potentially dated statements from April 2022",
+    "Articles needing additional references from July 2008",
+    "Articles with short description",
+    "Articles with unsourced statements from July 2021",
+    "CS1 Russian-language sources (ru)",
+    "Cancelled spacecraft",
+    "Russian components of the International Space Station"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 11,
+  "inboundLinks": 129,
+  "articleChars": 3096,
+  "articleTitle": "Russian Research Module",
+  "wikipedia": "https://en.wikipedia.org/wiki/Russian_Research_Module",
+  "thumbnail": null,
+  "slug": "spacecraft-russian-research-module-q580212",
+  "collectedAt": "2026-12-28T08:07:53.244Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-russian-research-module-q580212.html",
+  "cite": "Rare Atlas. \"Russian Research Module.\" Entry Q580212, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/spacecraft-russian-research-module-q580212.html. Sources: Wikidata Q580212; Wikipedia, \"Russian Research Module\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q580212",
+      "url": "https://www.wikidata.org/wiki/Q580212",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Russian Research Module",
+      "url": "https://en.wikipedia.org/wiki/Russian_Research_Module",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

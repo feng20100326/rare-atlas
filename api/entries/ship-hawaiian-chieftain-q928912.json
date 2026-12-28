@@ -1,0 +1,57 @@
+{
+  "id": "ship/Q928912",
+  "qid": "Q928912",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Hawaiian Chieftain",
+  "titleZh": null,
+  "description": "Sailing vessel",
+  "descriptionZh": null,
+  "extract": "Hawaiian Chieftain is a sailing vessel briefly known as the Spirit of Larinda. Built in 1988 in Lahaina on the island of Maui, the Hawaiian Chieftain is a contemporary interpretation of a traditional design. She is unique with the rig of a 19th-century trading vessel and a modern triple keel, shallow draft hull. Drawing only 5.5 feet (1.7 m), she is highly maneuverable in shallow waters.",
+  "categories": [
+    "1988 ships",
+    "20th-century sailing vessels",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Commons category link from Wikidata",
+    "Sail training ships",
+    "Short description matches Wikidata",
+    "Tall ships of the United States",
+    "Two-masted ships",
+    "Use mdy dates from March 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 13,
+  "articleChars": 6265,
+  "articleTitle": "Hawaiian Chieftain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hawaiian_Chieftain",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hawaiian_Chieftain_Commencement_Bay.jpg/330px-Hawaiian_Chieftain_Commencement_Bay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-hawaiian-chieftain-q928912",
+  "collectedAt": "2026-12-28T08:04:50.873Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hawaiian-chieftain-q928912.html",
+  "cite": "Rare Atlas. \"Hawaiian Chieftain.\" Entry Q928912, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/ship-hawaiian-chieftain-q928912.html. Sources: Wikidata Q928912; Wikipedia, \"Hawaiian Chieftain\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q928912",
+      "url": "https://www.wikidata.org/wiki/Q928912",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hawaiian Chieftain",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian_Chieftain",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

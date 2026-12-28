@@ -1,0 +1,51 @@
+{
+  "id": "aircraft/Q25348624",
+  "qid": "Q25348624",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Janka-Rotter Vándor",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Vándor (Wanderer) was a 1930s Hungarian single seat glider intended to ready students who had qualified on primary gliders for contemporary soaring and aerobatic aircraft. Only one was built.",
+  "categories": [
+    "1930s Hungarian sailplanes",
+    "Aircraft specs templates hiding performance section",
+    "Articles with short description",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 7191,
+  "articleTitle": "Janka-Rotter Vándor",
+  "wikipedia": "https://en.wikipedia.org/wiki/Janka-Rotter_V%C3%A1ndor",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rotter_Lajos-V%C3%A1ndor-1.jpg/330px-Rotter_Lajos-V%C3%A1ndor-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-janka-rotter-vandor-q25348624",
+  "collectedAt": "2026-12-28T08:03:28.407Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-janka-rotter-vandor-q25348624.html",
+  "cite": "Rare Atlas. \"Janka-Rotter Vándor.\" Entry Q25348624, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/aircraft-janka-rotter-vandor-q25348624.html. Sources: Wikidata Q25348624; Wikipedia, \"Janka-Rotter Vándor\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25348624",
+      "url": "https://www.wikidata.org/wiki/Q25348624",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Janka-Rotter Vándor",
+      "url": "https://en.wikipedia.org/wiki/Janka-Rotter_V%C3%A1ndor",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

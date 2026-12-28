@@ -1,0 +1,57 @@
+{
+  "id": "spacecraft/Q1827405",
+  "qid": "Q1827405",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Soyuz 7K-T",
+  "titleZh": "联盟7K-T型",
+  "description": "second generation of the Soyuz spacecraft",
+  "descriptionZh": null,
+  "extract": "The second generation of the Soyuz spacecraft, the Soyuz 7K-T, comprised Soyuz 12 through Soyuz 40 (1973–1981).",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from August 2025",
+    "Articles with short description",
+    "Crewed spacecraft",
+    "Short description is different from Wikidata",
+    "Soyuz programme",
+    "Use British English from October 2020",
+    "Use dmy dates from October 2020",
+    "Vehicles introduced in 1972"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 12,
+  "inboundLinks": 288,
+  "articleChars": 5136,
+  "articleTitle": "Soyuz 7K-T",
+  "wikipedia": "https://en.wikipedia.org/wiki/Soyuz_7K-T",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Soyuz_7K-T_2-seats_drawing.svg/330px-Soyuz_7K-T_2-seats_drawing.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-soyuz-7k-t-q1827405",
+  "collectedAt": "2026-12-28T08:07:36.015Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-7k-t-q1827405.html",
+  "cite": "Rare Atlas. \"Soyuz 7K-T.\" Entry Q1827405, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-7k-t-q1827405.html. Sources: Wikidata Q1827405; Wikipedia, \"Soyuz 7K-T\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1827405",
+      "url": "https://www.wikidata.org/wiki/Q1827405",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Soyuz 7K-T",
+      "url": "https://en.wikipedia.org/wiki/Soyuz_7K-T",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

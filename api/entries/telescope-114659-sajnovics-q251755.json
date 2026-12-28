@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q251755",
+  "qid": "Q251755",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "114659 Sajnovics",
+  "titleZh": "小行星114659",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 2003",
+    "Background asteroids",
+    "Discoveries by Krisztián Sárneczky",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Krisztián Sárneczky"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Piszkéstető Station"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 10,
+  "articleChars": 289,
+  "articleTitle": "114659 Sajnovics",
+  "wikipedia": "https://en.wikipedia.org/wiki/114659_Sajnovics",
+  "thumbnail": null,
+  "slug": "telescope-114659-sajnovics-q251755",
+  "collectedAt": "2026-12-28T08:07:17.050Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-114659-sajnovics-q251755.html",
+  "cite": "Rare Atlas. \"114659 Sajnovics.\" Entry Q251755, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/telescope-114659-sajnovics-q251755.html. Sources: Wikidata Q251755; Wikipedia, \"114659 Sajnovics\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q251755",
+      "url": "https://www.wikidata.org/wiki/Q251755",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "114659 Sajnovics",
+      "url": "https://en.wikipedia.org/wiki/114659_Sajnovics",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

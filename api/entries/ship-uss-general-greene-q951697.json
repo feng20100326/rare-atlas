@@ -1,0 +1,67 @@
+{
+  "id": "ship/Q951697",
+  "qid": "Q951697",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS General Greene",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "USS General Greene was a 30-gun frigate of the United States Navy launched in 1799 during the Quasi-War with France. Named after Continental Army major general Nathanael Greene, she was built under government contract by Benjamin Talman and James DeWolf at Warren, Rhode Island. Launched on January 1799, the frigate was placed under command of Captain Christopher Raymond Perry. Perry's son, young midshipman Oliver Hazard Perry, was assigned to his father's ship.",
+  "categories": [
+    "1799 ships",
+    "All Wikipedia articles written in American English",
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from October 2011",
+    "CS1: long volume value",
+    "Quasi-War ships of the United States",
+    "Sailing frigates of the United States Navy",
+    "Ship infoboxes without an image",
+    "Use American English from September 2026",
+    "Use dmy dates from September 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1799-01-01"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Warren"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 20,
+  "articleChars": 10810,
+  "articleTitle": "USS General Greene (1799)",
+  "wikipedia": "https://en.wikipedia.org/wiki/USS_General_Greene_(1799)",
+  "thumbnail": null,
+  "slug": "ship-uss-general-greene-q951697",
+  "collectedAt": "2026-12-28T08:03:47.278Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-general-greene-q951697.html",
+  "cite": "Rare Atlas. \"USS General Greene.\" Entry Q951697, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/ship-uss-general-greene-q951697.html. Sources: Wikidata Q951697; Wikipedia, \"USS General Greene (1799)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q951697",
+      "url": "https://www.wikidata.org/wiki/Q951697",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "USS General Greene (1799)",
+      "url": "https://en.wikipedia.org/wiki/USS_General_Greene_(1799)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

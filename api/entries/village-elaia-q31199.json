@@ -1,0 +1,72 @@
+{
+  "id": "village/Q31199",
+  "qid": "Q31199",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Elaia",
+  "titleZh": null,
+  "description": "village in Greece",
+  "descriptionZh": null,
+  "extract": "Elaia is a village in the northern part of the Evros regional unit, Greece. Elaia is in the municipal unit of Trigono. The village is located on the left bank of the river Arda. The nearest villages are Plati to its northeast and Fylakio to its south.",
+  "categories": [
+    "Articles containing Greek-language text",
+    "Articles with short description",
+    "CS1 Greek-language sources (el)",
+    "Coordinates on Wikidata",
+    "Orestiada",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Evros (regional unit)",
+    "Short description is different from Wikidata",
+    "Trigono"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Greece"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Orestiada Municipality"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "315"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.6167°, 26.3167°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 40,
+  "articleChars": 1616,
+  "articleTitle": "Elaia, Evros",
+  "wikipedia": "https://en.wikipedia.org/wiki/Elaia,_Evros",
+  "thumbnail": null,
+  "slug": "village-elaia-q31199",
+  "collectedAt": "2026-12-28T08:05:45.213Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-elaia-q31199.html",
+  "cite": "Rare Atlas. \"Elaia.\" Entry Q31199, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/village-elaia-q31199.html. Sources: Wikidata Q31199; Wikipedia, \"Elaia, Evros\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q31199",
+      "url": "https://www.wikidata.org/wiki/Q31199",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Elaia, Evros",
+      "url": "https://en.wikipedia.org/wiki/Elaia,_Evros",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

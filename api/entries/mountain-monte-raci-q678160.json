@@ -1,0 +1,73 @@
+{
+  "id": "mountain/Q678160",
+  "qid": "Q678160",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Monte Raci",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Monte Raci is a mountain reaching 610 metres located in the Sicilian province of Ragusa and is one of the Hyblaen chain. It is located in the Chiaramonte Gulfi commune.\nDue to its rounded shape, Monte Raci has been the subject of many photographers and advertising materials.",
+  "categories": [
+    "All articles lacking sources",
+    "Articles lacking sources from May 2024",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Mountains of Italy",
+    "Mountains of Sicily",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Province of Ragusa",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "610"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "37.0303°, 14.7167°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Hyblaean Mountains"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 1211,
+  "articleTitle": "Monte Raci",
+  "wikipedia": "https://en.wikipedia.org/wiki/Monte_Raci",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Monti-Iblei-map-bjs.jpg/330px-Monti-Iblei-map-bjs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-monte-raci-q678160",
+  "collectedAt": "2026-12-28T08:05:09.630Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-monte-raci-q678160.html",
+  "cite": "Rare Atlas. \"Monte Raci.\" Entry Q678160, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/mountain-monte-raci-q678160.html. Sources: Wikidata Q678160; Wikipedia, \"Monte Raci\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q678160",
+      "url": "https://www.wikidata.org/wiki/Q678160",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Monte Raci",
+      "url": "https://en.wikipedia.org/wiki/Monte_Raci",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

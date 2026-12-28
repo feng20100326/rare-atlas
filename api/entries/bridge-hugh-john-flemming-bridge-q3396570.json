@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q3396570",
+  "qid": "Q3396570",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Hugh John Flemming Bridge",
+  "titleZh": null,
+  "description": "bridge in Carleton County, New Brunswick, Canada",
+  "descriptionZh": null,
+  "extract": "The Hugh John Flemming Bridge is a multi-arch concrete structure which forms part of Route 130 near Hartland, New Brunswick, Canada. It was completed in 1960.",
+  "categories": [
+    "1962 establishments in New Brunswick",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2024",
+    "Bridges completed in 1960",
+    "Buildings and structures in Carleton County, New Brunswick",
+    "Canadian bridge (structure) stubs",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Former segments of the Trans-Canada Highway",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New Brunswick"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.3038°, -67.5390°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 9,
+  "articleChars": 3015,
+  "articleTitle": "Hugh John Flemming Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hugh_John_Flemming_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hartland_bridge.jpg/330px-Hartland_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-hugh-john-flemming-bridge-q3396570",
+  "collectedAt": "2026-12-28T08:04:03.941Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-hugh-john-flemming-bridge-q3396570.html",
+  "cite": "Rare Atlas. \"Hugh John Flemming Bridge.\" Entry Q3396570, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/bridge-hugh-john-flemming-bridge-q3396570.html. Sources: Wikidata Q3396570; Wikipedia, \"Hugh John Flemming Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3396570",
+      "url": "https://www.wikidata.org/wiki/Q3396570",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hugh John Flemming Bridge",
+      "url": "https://en.wikipedia.org/wiki/Hugh_John_Flemming_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

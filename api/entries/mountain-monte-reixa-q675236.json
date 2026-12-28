@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q675236",
+  "qid": "Q675236",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Monte Reixa",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": " Monte Reixa is a mountain in Liguria, northern Italy, part of the Ligurian Apennines.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Liguria geography stubs",
+    "Mountains of Liguria",
+    "Mountains of the Apennines",
+    "One-thousanders of Italy",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages with Italian IPA"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Arenzano"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1183"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "44.4508°, 8.6669°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Q130641495"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 66,
+  "articleChars": 3381,
+  "articleTitle": "Monte Reixa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Monte_Reixa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Reixa_Rocche_Gatti_san_Nicolo_Tassara_A10.JPG/330px-Reixa_Rocche_Gatti_san_Nicolo_Tassara_A10.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-monte-reixa-q675236",
+  "collectedAt": "2026-12-28T08:05:07.496Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-monte-reixa-q675236.html",
+  "cite": "Rare Atlas. \"Monte Reixa.\" Entry Q675236, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/mountain-monte-reixa-q675236.html. Sources: Wikidata Q675236; Wikipedia, \"Monte Reixa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q675236",
+      "url": "https://www.wikidata.org/wiki/Q675236",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Monte Reixa",
+      "url": "https://en.wikipedia.org/wiki/Monte_Reixa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

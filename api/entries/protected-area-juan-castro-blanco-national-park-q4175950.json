@@ -1,0 +1,72 @@
+{
+  "id": "protected-area/Q4175950",
+  "qid": "Q4175950",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Juan Castro Blanco National Park",
+  "titleZh": "胡安卡斯特羅布蘭科國家公園",
+  "description": "Costa Rican nature area",
+  "descriptionZh": null,
+  "extract": "Parque Nacional Juan Castro Blanco is a national park in the Arenal Huetar Norte Conservation Area in Alajuela Province in northern Costa Rica, about 100 kilometres (62 mi) north of San José It was established on 22 April 1992.",
+  "categories": [
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Geography of Alajuela Province",
+    "IUCN Category II",
+    "National parks of Costa Rica",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1992",
+    "Short description is different from Wikidata",
+    "Tourist attractions in Alajuela Province"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Costa Rica"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Alajuela Province"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1992-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "10.2857°, -84.3293°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 59,
+  "articleChars": 5241,
+  "articleTitle": "Juan Castro Blanco National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Juan_Castro_Blanco_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-juan-castro-blanco-national-park-q4175950",
+  "collectedAt": "2026-12-28T08:07:14.715Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-juan-castro-blanco-national-park-q4175950.html",
+  "cite": "Rare Atlas. \"Juan Castro Blanco National Park.\" Entry Q4175950, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/protected-area-juan-castro-blanco-national-park-q4175950.html. Sources: Wikidata Q4175950; Wikipedia, \"Juan Castro Blanco National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4175950",
+      "url": "https://www.wikidata.org/wiki/Q4175950",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Juan Castro Blanco National Park",
+      "url": "https://en.wikipedia.org/wiki/Juan_Castro_Blanco_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

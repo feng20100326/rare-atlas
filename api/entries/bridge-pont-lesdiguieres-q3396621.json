@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q3396621",
+  "qid": "Q3396621",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Pont Lesdiguières",
+  "titleZh": null,
+  "description": "bridge in France",
+  "descriptionZh": null,
+  "extract": "The Pont Lesdiguières, also known as the Pont de Claix because it was entirely located in the commune of Claix before 1873, is a masonry bridge crossing the Drac river in France.",
+  "categories": [
+    "Articles needing translation from French Wikipedia",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Bridges completed in the 17th century",
+    "Bridges in Auvergne-Rhône-Alpes",
+    "CS1 French-language sources (fr)",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Isère",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Stone bridges in France"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Claix"
+    },
+    {
+      "prop": "P2048",
+      "label": "height",
+      "value": "16"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "45.1206°, 5.6964°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 2399,
+  "articleTitle": "Pont Lesdiguières",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pont_Lesdigui%C3%A8res",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Pont_Lesdigui%C3%A8res_-_Pont-de-Claix.JPG/330px-Pont_Lesdigui%C3%A8res_-_Pont-de-Claix.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-pont-lesdiguieres-q3396621",
+  "collectedAt": "2026-12-28T08:05:17.844Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-pont-lesdiguieres-q3396621.html",
+  "cite": "Rare Atlas. \"Pont Lesdiguières.\" Entry Q3396621, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/bridge-pont-lesdiguieres-q3396621.html. Sources: Wikidata Q3396621; Wikipedia, \"Pont Lesdiguières\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3396621",
+      "url": "https://www.wikidata.org/wiki/Q3396621",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pont Lesdiguières",
+      "url": "https://en.wikipedia.org/wiki/Pont_Lesdigui%C3%A8res",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

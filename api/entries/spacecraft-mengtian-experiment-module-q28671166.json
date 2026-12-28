@@ -1,0 +1,61 @@
+{
+  "id": "spacecraft/Q28671166",
+  "qid": "Q28671166",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Mengtian experiment module",
+  "titleZh": "梦天实验舱",
+  "description": "Module of China space station",
+  "descriptionZh": "中国天宫号空间站的实验舱Ⅱ组件",
+  "extract": "The Mengtian experiment module is a major module of the Tiangong space station. It is the second Experiment Module launched, after Wentian, and the second module to extend the existing Tianhe core module of the station. It was launched into orbit from the Wenchang Spacecraft Launch Site on 31 October 2022, successfully docking with Tianhe forward port at 20:27 UTC on the same day.",
+  "categories": [
+    "2022 in China",
+    "Articles containing simplified Chinese-language text",
+    "Articles containing traditional Chinese-language text",
+    "Articles with short description",
+    "CS1 Simplified Chinese-language sources (zh-hans)",
+    "Commons category link from Wikidata",
+    "Components of the Tiangong space station",
+    "Short description is different from Wikidata",
+    "Spacecraft launched in 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Shanghai Academy of Spaceflight Technology"
+    }
+  ],
+  "sitelinks": 12,
+  "inboundLinks": 57,
+  "articleChars": 11898,
+  "articleTitle": "Mengtian experiment module",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mengtian_experiment_module",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mengtian_lab_module_rendering.jpg/330px-Mengtian_lab_module_rendering.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-mengtian-experiment-module-q28671166",
+  "collectedAt": "2026-12-28T08:07:37.737Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-mengtian-experiment-module-q28671166.html",
+  "cite": "Rare Atlas. \"Mengtian experiment module.\" Entry Q28671166, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/spacecraft-mengtian-experiment-module-q28671166.html. Sources: Wikidata Q28671166; Wikipedia, \"Mengtian experiment module\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q28671166",
+      "url": "https://www.wikidata.org/wiki/Q28671166",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mengtian experiment module",
+      "url": "https://en.wikipedia.org/wiki/Mengtian_experiment_module",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

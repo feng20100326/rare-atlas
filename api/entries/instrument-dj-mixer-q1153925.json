@@ -1,0 +1,59 @@
+{
+  "id": "instrument/Q1153925",
+  "qid": "Q1153925",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "DJ mixer",
+  "titleZh": "DJ音樂混音器",
+  "description": "audio mixing console used by DJs",
+  "descriptionZh": null,
+  "extract": "A DJ mixer is a type of audio mixing console used by disc jockeys (DJs) to control and manipulate multiple audio signals. Some DJs use the mixer to make seamless transitions from one song to another when they are playing records at a dance club. Hip hop DJs and turntablists use the DJ mixer to play record players like a musical instrument and create new sounds. DJs in the disco, house music, electronic dance music and other dance-oriented genres use the mixer to make smooth transitions between different sound recordings as they are playing. The sources are typically record turntables, compact cassettes, CDJs, or DJ software on a laptop. DJ mixers allow the DJ to use headphones to preview the next song before playing it to the audience. Most low- to mid-priced DJ mixers can only accommodate two turntables or CD players, but some mixers can accommodate up to six turntables or CD players. DJs and turntablists in hip hop music and nu metal use DJ mixers to create beats, loops and so-called scratching sound effects.",
+  "categories": [
+    "All articles with unsourced statements",
+    "American inventions",
+    "Articles containing video clips",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2025",
+    "Audio mixing",
+    "CS1: unfit URL",
+    "Commons category link is on Wikidata",
+    "DJ equipment",
+    "Dance music",
+    "Electronic dance music",
+    "Hip-hop"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    }
+  ],
+  "sitelinks": 12,
+  "inboundLinks": 448,
+  "articleChars": 13724,
+  "articleTitle": "DJ mixer",
+  "wikipedia": "https://en.wikipedia.org/wiki/DJ_mixer",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/DJ_Mixer.JPG/330px-DJ_Mixer.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-dj-mixer-q1153925",
+  "collectedAt": "2026-12-28T08:07:45.630Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-dj-mixer-q1153925.html",
+  "cite": "Rare Atlas. \"DJ mixer.\" Entry Q1153925, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/instrument-dj-mixer-q1153925.html. Sources: Wikidata Q1153925; Wikipedia, \"DJ mixer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1153925",
+      "url": "https://www.wikidata.org/wiki/Q1153925",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "DJ mixer",
+      "url": "https://en.wikipedia.org/wiki/DJ_mixer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

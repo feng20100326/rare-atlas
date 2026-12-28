@@ -1,0 +1,69 @@
+{
+  "id": "castle/Q1012189",
+  "qid": "Q1012189",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Hardeg Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Hardeg Castle is an old castle in the little Lower Saxon town of \nHardegsen in the German county of Northeim. It was built in the 12th century and used to be the seat of government of the Welf dukes.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures completed in the 12th century",
+    "Buildings and structures in Northeim (district)",
+    "Castles in Lower Saxony",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Lowland castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hardegsen"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1330-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 6,
+  "articleChars": 3682,
+  "articleTitle": "Hardeg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hardeg_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Burg_Hardegsen_3.jpg/330px-Burg_Hardegsen_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-hardeg-castle-q1012189",
+  "collectedAt": "2026-12-28T08:04:57.760Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-hardeg-castle-q1012189.html",
+  "cite": "Rare Atlas. \"Hardeg Castle.\" Entry Q1012189, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/castle-hardeg-castle-q1012189.html. Sources: Wikidata Q1012189; Wikipedia, \"Hardeg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012189",
+      "url": "https://www.wikidata.org/wiki/Q1012189",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hardeg Castle",
+      "url": "https://en.wikipedia.org/wiki/Hardeg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

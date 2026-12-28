@@ -1,0 +1,68 @@
+{
+  "id": "castle/Q682449",
+  "qid": "Q682449",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Old Worb Castle",
+  "titleZh": null,
+  "description": "castle in Worb in the canton of Bern, Switzerland",
+  "descriptionZh": null,
+  "extract": "Worb Castle is a castle in the municipality of Worb of the Canton of Bern in Switzerland. It is a Swiss heritage site of national significance.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Castles in the canton of Bern",
+    "Cultural property of national significance in the canton of Bern",
+    "HDS not on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Swiss castle stubs",
+    "Von Graffenried family"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Worb"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1130-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 76,
+  "articleChars": 2856,
+  "articleTitle": "Worb Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Worb_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/SchlossWorb.jpg/330px-SchlossWorb.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-old-worb-castle-q682449",
+  "collectedAt": "2026-12-28T08:05:51.485Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-old-worb-castle-q682449.html",
+  "cite": "Rare Atlas. \"Old Worb Castle.\" Entry Q682449, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/castle-old-worb-castle-q682449.html. Sources: Wikidata Q682449; Wikipedia, \"Worb Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q682449",
+      "url": "https://www.wikidata.org/wiki/Q682449",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Worb Castle",
+      "url": "https://en.wikipedia.org/wiki/Worb_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

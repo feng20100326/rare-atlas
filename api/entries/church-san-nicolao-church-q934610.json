@@ -1,0 +1,74 @@
+{
+  "id": "church/Q934610",
+  "qid": "Q934610",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "San Nicolao Church",
+  "titleZh": null,
+  "description": "church in Milan",
+  "descriptionZh": null,
+  "extract": "The Chiesa di San Nicolao is a church in Milan, Italy. It was completed in 1725.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from May 2025",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Building and structure articles needing translation from Italian Wikipedia",
+    "Buildings and structures completed in 1259",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Lombardy Roman Catholic church building stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Milan"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1259-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 2065,
+  "articleTitle": "San Nicolao, Milan",
+  "wikipedia": "https://en.wikipedia.org/wiki/San_Nicolao,_Milan",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/San_Nicolao_Milano.JPG/330px-San_Nicolao_Milano.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-san-nicolao-church-q934610",
+  "collectedAt": "2026-12-28T08:05:23.735Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-san-nicolao-church-q934610.html",
+  "cite": "Rare Atlas. \"San Nicolao Church.\" Entry Q934610, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/church-san-nicolao-church-q934610.html. Sources: Wikidata Q934610; Wikipedia, \"San Nicolao, Milan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q934610",
+      "url": "https://www.wikidata.org/wiki/Q934610",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "San Nicolao, Milan",
+      "url": "https://en.wikipedia.org/wiki/San_Nicolao,_Milan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

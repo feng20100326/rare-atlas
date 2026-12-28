@@ -1,0 +1,75 @@
+{
+  "id": "mountain/Q44976",
+  "qid": "Q44976",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Lisina",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Lisina is a mountain of volcanic origin, located between the Municipality of Mrkonjić Grad and the Municipality of Šipovo, Bosnia and Herzegovina. Its highest peak, Bandira, is at a height of 1,467 m (4,813 ft).",
+  "categories": [
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Mountains of Bosnia and Herzegovina",
+    "Mountains of Republika Srpska",
+    "No local image but image on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Bosnia and Herzegovina"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Republika Srpska"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1450"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "44.3974°, 17.0420°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Dinaric Alps"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 6,
+  "articleChars": 2509,
+  "articleTitle": "Lisina (Bosnia and Herzegovina mountain)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lisina_(Bosnia_and_Herzegovina_mountain)",
+  "thumbnail": null,
+  "slug": "mountain-lisina-q44976",
+  "collectedAt": "2026-12-28T08:07:28.163Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-lisina-q44976.html",
+  "cite": "Rare Atlas. \"Lisina.\" Entry Q44976, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/mountain-lisina-q44976.html. Sources: Wikidata Q44976; Wikipedia, \"Lisina (Bosnia and Herzegovina mountain)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q44976",
+      "url": "https://www.wikidata.org/wiki/Q44976",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lisina (Bosnia and Herzegovina mountain)",
+      "url": "https://en.wikipedia.org/wiki/Lisina_(Bosnia_and_Herzegovina_mountain)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

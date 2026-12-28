@@ -1,0 +1,69 @@
+{
+  "id": "church/Q938368",
+  "qid": "Q938368",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Mosbach Abbey",
+  "titleZh": null,
+  "description": "church building in Mosbach, Karlsruhe Government Region, Bade-Württemberg, Germany",
+  "descriptionZh": null,
+  "extract": "Mosbach Abbey was a Benedictine monastery, later a monastery of Augustinian Canons, in the town of Mosbach in the Odenwald, Baden-Württemberg, Germany.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles with dead external links",
+    "Articles needing additional references from January 2023",
+    "Articles with German-language sources (de)",
+    "Articles with dead external links from February 2018",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Augustinian monasteries in Germany",
+    "Benedictine monasteries in Germany",
+    "Christian monasteries established in the 8th century",
+    "Commons link from Wikidata",
+    "Coordinates on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mosbach"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 8,
+  "articleChars": 4327,
+  "articleTitle": "Mosbach Abbey",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mosbach_Abbey",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Mosbach_-_Stiftskirche_-_Sankt_Juliana.jpg/330px-Mosbach_-_Stiftskirche_-_Sankt_Juliana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-mosbach-abbey-q938368",
+  "collectedAt": "2026-12-28T08:03:42.712Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-mosbach-abbey-q938368.html",
+  "cite": "Rare Atlas. \"Mosbach Abbey.\" Entry Q938368, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/church-mosbach-abbey-q938368.html. Sources: Wikidata Q938368; Wikipedia, \"Mosbach Abbey\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q938368",
+      "url": "https://www.wikidata.org/wiki/Q938368",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mosbach Abbey",
+      "url": "https://en.wikipedia.org/wiki/Mosbach_Abbey",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

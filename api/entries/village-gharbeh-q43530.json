@@ -1,0 +1,71 @@
+{
+  "id": "village/Q43530",
+  "qid": "Q43530",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Gharbeh",
+  "titleZh": null,
+  "description": "village in Jam County, Iran",
+  "descriptionZh": null,
+  "extract": "Gharbeh is a village in Jam Rural District, in the Central District of Jam County, Bushehr Province, Iran. At the 2006 census, its population was 42, in 8 families.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Jam County geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Jam County",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Jam Rural District"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "64"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "27.8203°, 52.2597°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 82,
+  "articleChars": 1829,
+  "articleTitle": "Gharbeh",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gharbeh",
+  "thumbnail": null,
+  "slug": "village-gharbeh-q43530",
+  "collectedAt": "2026-12-28T08:06:58.345Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-gharbeh-q43530.html",
+  "cite": "Rare Atlas. \"Gharbeh.\" Entry Q43530, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/village-gharbeh-q43530.html. Sources: Wikidata Q43530; Wikipedia, \"Gharbeh\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43530",
+      "url": "https://www.wikidata.org/wiki/Q43530",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gharbeh",
+      "url": "https://en.wikipedia.org/wiki/Gharbeh",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

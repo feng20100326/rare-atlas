@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q288426",
+  "qid": "Q288426",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Las Abejas",
+  "titleZh": null,
+  "description": "Mexican Christian pacifist civil society group",
+  "descriptionZh": null,
+  "extract": "Las Abejas is a Catholic pacifist civil society group of Tzotzil Maya formed in Chenalhó, Chiapas, Mexico in 1992 following a familial property dispute that left one person killed. When members of the community took the injured man to the nearest town for medical attention, they were accused of attacking him themselves and jailed. When family members realized what had happened, they began a pilgrimage on foot to San Cristóbal de las Casas. Along the way, Christian pacifists in other villages joined the group, which is dedicated to peace, justice, and anti-neoliberalism. Las Abejas freed their companions and grew as an organization.",
+  "categories": [
+    "1992 establishments in Mexico",
+    "Articles with short description",
+    "CS1 Spanish-language sources (es)",
+    "CS1 errors: generic title",
+    "Catholic Church in Mexico",
+    "Catholic lay organisations",
+    "Chiapas",
+    "Christian organizations established in 1992",
+    "Christian pacifism",
+    "Indigenous peoples in Chiapas",
+    "Indigenous rights organizations in Mexico",
+    "Liberation theology"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Mexico"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1992-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 18,
+  "articleChars": 36503,
+  "articleTitle": "Las Abejas",
+  "wikipedia": "https://en.wikipedia.org/wiki/Las_Abejas",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/ActealOverview.jpg/330px-ActealOverview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-las-abejas-q288426",
+  "collectedAt": "2026-12-28T08:06:15.149Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-las-abejas-q288426.html",
+  "cite": "Rare Atlas. \"Las Abejas.\" Entry Q288426, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/organisation-las-abejas-q288426.html. Sources: Wikidata Q288426; Wikipedia, \"Las Abejas\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q288426",
+      "url": "https://www.wikidata.org/wiki/Q288426",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Las Abejas",
+      "url": "https://en.wikipedia.org/wiki/Las_Abejas",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

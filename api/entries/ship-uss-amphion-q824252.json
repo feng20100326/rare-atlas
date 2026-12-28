@@ -1,0 +1,54 @@
+{
+  "id": "ship/Q824252",
+  "qid": "Q824252",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS Amphion",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "The first USS Amphion was a former German passenger liner SS Köln for Norddeutscher Lloyd from 1899–1917. Köln had been interned in Boston on the outbreak of war in Europe and confiscated in April 1917 when the United States entered the war. The ship was under the control of the United States Shipping Board (USSB) that allocated commercial type ships to military or civilian use during the war. Köln was renamed Amphion and operated by USSB for the Army as United States Army Chartered Transport (U.S.A.C.T.) Amphion as an animal transport taking mules, horses and general cargo to forces in Europe. At the end of the war the USSB allocated the ship to the Navy, which used the ship from April to September 1919 as a troop transport for returning the United States Expeditionary Force from Europe.",
+  "categories": [
+    "1899 ships",
+    "Maritime incidents in 1918",
+    "Pages using gadget WikiMiniAtlas",
+    "Ships built in Bremen (state)",
+    "Ships of Norddeutscher Lloyd",
+    "Use dmy dates from October 2019",
+    "World War I auxiliary ships of the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 152,
+  "articleChars": 13010,
+  "articleTitle": "USS Amphion (ID-1888)",
+  "wikipedia": "https://en.wikipedia.org/wiki/USS_Amphion_(ID-1888)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/USS_Amphion_-_NH_85820.jpg/330px-USS_Amphion_-_NH_85820.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-uss-amphion-q824252",
+  "collectedAt": "2026-12-28T08:04:39.066Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-amphion-q824252.html",
+  "cite": "Rare Atlas. \"USS Amphion.\" Entry Q824252, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/ship-uss-amphion-q824252.html. Sources: Wikidata Q824252; Wikipedia, \"USS Amphion (ID-1888)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q824252",
+      "url": "https://www.wikidata.org/wiki/Q824252",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "USS Amphion (ID-1888)",
+      "url": "https://en.wikipedia.org/wiki/USS_Amphion_(ID-1888)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q3396883",
+  "qid": "Q3396883",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Pont de Bonpas",
+  "titleZh": null,
+  "description": "bridge in France",
+  "descriptionZh": null,
+  "extract": "The Pont de Bonpas is a bridge over the Durance river, connecting the south of Vaucluse to the north of Bouches-du-Rhône in southern France. An initial stone bridge was constructed between 1189 and 1199 and destroyed by a 1272 flood. Reconstruction was attempted in 1316 but ultimately failed. A new bridge was not completed until 1812. This was later damaged by a flood, and a suspension bridge opened in 1894, but was destroyed in 1944. The current bridge was constructed in 1954 and is 500 metres (1,600 ft) long with twelve arches.",
+  "categories": [
+    "All articles lacking reliable references",
+    "Articles lacking reliable references from December 2023",
+    "Articles with short description",
+    "Bridges in Provence-Alpes-Côte d'Azur",
+    "Buildings and structures in Avignon",
+    "CS1 French-language sources (fr)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Transport in Avignon",
+    "Transport in Bouches-du-Rhône"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Avignon"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.8881°, 4.9164°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 4809,
+  "articleTitle": "Pont de Bonpas",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pont_de_Bonpas",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Ancien_pont_suspendu_de_Bonpas.jpg/330px-Ancien_pont_suspendu_de_Bonpas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-pont-de-bonpas-q3396883",
+  "collectedAt": "2026-12-28T08:05:38.088Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-pont-de-bonpas-q3396883.html",
+  "cite": "Rare Atlas. \"Pont de Bonpas.\" Entry Q3396883, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/bridge-pont-de-bonpas-q3396883.html. Sources: Wikidata Q3396883; Wikipedia, \"Pont de Bonpas\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3396883",
+      "url": "https://www.wikidata.org/wiki/Q3396883",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pont de Bonpas",
+      "url": "https://en.wikipedia.org/wiki/Pont_de_Bonpas",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

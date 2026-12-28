@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q90975",
+  "qid": "Q90975",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Bumpy",
+  "titleZh": null,
+  "description": "1989 video game",
+  "descriptionZh": null,
+  "extract": "Bumpy is a 1989 platform game created by Loriciels. It was published for ZX Spectrum, Amstrad CPC, MSX, Atari ST, and MS-DOS.",
+  "categories": [
+    "1989 video games",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Amstrad CPC games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2017",
+    "Atari ST games",
+    "DOS games",
+    "Loriciel games",
+    "Platformers"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Loriciels"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1989-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "ZX Spectrum"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "platform game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 14,
+  "articleChars": 2185,
+  "articleTitle": "Bumpy (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bumpy_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/0d/Bumpy_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-bumpy-q90975",
+  "collectedAt": "2026-12-28T08:03:56.510Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-bumpy-q90975.html",
+  "cite": "Rare Atlas. \"Bumpy.\" Entry Q90975, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/video-game-bumpy-q90975.html. Sources: Wikidata Q90975; Wikipedia, \"Bumpy (video game)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q90975",
+      "url": "https://www.wikidata.org/wiki/Q90975",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bumpy (video game)",
+      "url": "https://en.wikipedia.org/wiki/Bumpy_(video_game)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

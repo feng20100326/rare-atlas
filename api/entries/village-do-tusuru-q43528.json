@@ -1,0 +1,69 @@
+{
+  "id": "village/Q43528",
+  "qid": "Q43528",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Do Tusuru",
+  "titleZh": null,
+  "description": "village in Jam County, Iran",
+  "descriptionZh": null,
+  "extract": "Do Tusuru is a village in Kuri Rural District, in the Central District of Jam County, Bushehr Province, Iran. At the 2006 census, its population was 55, in 12 families.",
+  "categories": [
+    "All articles needing coordinates",
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Bushehr province articles missing geocoordinate data",
+    "Jam County geography stubs",
+    "Pages using infobox mapframe with missing coordinates",
+    "Pages using infobox settlement with no coordinates",
+    "Pages using infobox settlement with no map",
+    "Populated places in Jam County",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kuri Rural District"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "36"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 80,
+  "articleChars": 1726,
+  "articleTitle": "Do Tusuru",
+  "wikipedia": "https://en.wikipedia.org/wiki/Do_Tusuru",
+  "thumbnail": null,
+  "slug": "village-do-tusuru-q43528",
+  "collectedAt": "2026-12-28T08:06:56.322Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-do-tusuru-q43528.html",
+  "cite": "Rare Atlas. \"Do Tusuru.\" Entry Q43528, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/village-do-tusuru-q43528.html. Sources: Wikidata Q43528; Wikipedia, \"Do Tusuru\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43528",
+      "url": "https://www.wikidata.org/wiki/Q43528",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Do Tusuru",
+      "url": "https://en.wikipedia.org/wiki/Do_Tusuru",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

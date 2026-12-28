@@ -1,0 +1,74 @@
+{
+  "id": "church/Q935076",
+  "qid": "Q935076",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "San Giovanni di Malta",
+  "titleZh": null,
+  "description": "church in Venice, Italy",
+  "descriptionZh": null,
+  "extract": "San Giovanni di Malta, also known as San Giovanni del Tempio or San Giovanni dei Furlani, is a Roman Catholic church in the Castello sestiere of Venice, Italy, dedicated to John the Baptist. It is believed to have been established by the Knights Hospitaller sometime after 1187, although it is sometimes linked to the Knights Templar. The present building was constructed between 1498 and 1505, and it is located adjacent to a priory. The property was taken over by the state in 1806 and the church was closed in 1810, but in 1841 it was handed over to the Sovereign Military Order of Malta, who reopened the church in 1843.",
+  "categories": [
+    "16th-century Roman Catholic church buildings in Italy",
+    "Articles containing Italian-language text",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Churches in Castello, Venice",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Former theatres in Italy",
+    "Knights Hospitaller church buildings",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Venice"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Renaissance architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1100-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 11,
+  "articleChars": 6509,
+  "articleTitle": "San Giovanni di Malta, Venice",
+  "wikipedia": "https://en.wikipedia.org/wiki/San_Giovanni_di_Malta,_Venice",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Chiesa_di_S.Giovanni_del_Tempio_%28Venice%29.jpg/330px-Chiesa_di_S.Giovanni_del_Tempio_%28Venice%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-san-giovanni-di-malta-q935076",
+  "collectedAt": "2026-12-28T08:04:02.231Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-san-giovanni-di-malta-q935076.html",
+  "cite": "Rare Atlas. \"San Giovanni di Malta.\" Entry Q935076, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/church-san-giovanni-di-malta-q935076.html. Sources: Wikidata Q935076; Wikipedia, \"San Giovanni di Malta, Venice\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q935076",
+      "url": "https://www.wikidata.org/wiki/Q935076",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "San Giovanni di Malta, Venice",
+      "url": "https://en.wikipedia.org/wiki/San_Giovanni_di_Malta,_Venice",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

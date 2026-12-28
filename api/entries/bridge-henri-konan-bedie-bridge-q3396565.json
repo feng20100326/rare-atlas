@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q3396565",
+  "qid": "Q3396565",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Henri Konan Bédié Bridge",
+  "titleZh": "亨利·科南·貝迪埃大橋",
+  "description": "bridge in Ivory Coast",
+  "descriptionZh": null,
+  "extract": "Henri Konan Bédié Bridge, also known as the HKB Bridge or Third Bridge, is a road bridge and expressway linking the north and south of Abidjan. The 1.5 km (0.93 mi) viaduct crosses the Ébrié Lagoon connecting the districts of Cocody and Marcory.",
+  "categories": [
+    "2014 establishments in Ivory Coast",
+    "Articles with short description",
+    "Bridges completed in 2014",
+    "Bridges in Ivory Coast",
+    "Buildings and structures in Abidjan",
+    "Cocody",
+    "Coordinates on Wikidata",
+    "Marcory",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Ivory Coast"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Abidjan"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "5.3220°, -3.9806°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 2498,
+  "articleTitle": "Henri Konan Bédié Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Henri_Konan_B%C3%A9di%C3%A9_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Pont_HKB_panorama_Plateau.jpg/330px-Pont_HKB_panorama_Plateau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-henri-konan-bedie-bridge-q3396565",
+  "collectedAt": "2026-12-28T08:04:28.976Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-henri-konan-bedie-bridge-q3396565.html",
+  "cite": "Rare Atlas. \"Henri Konan Bédié Bridge.\" Entry Q3396565, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/bridge-henri-konan-bedie-bridge-q3396565.html. Sources: Wikidata Q3396565; Wikipedia, \"Henri Konan Bédié Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3396565",
+      "url": "https://www.wikidata.org/wiki/Q3396565",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Henri Konan Bédié Bridge",
+      "url": "https://en.wikipedia.org/wiki/Henri_Konan_B%C3%A9di%C3%A9_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

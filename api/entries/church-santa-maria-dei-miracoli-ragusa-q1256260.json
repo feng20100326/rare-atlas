@@ -1,0 +1,67 @@
+{
+  "id": "church/Q1256260",
+  "qid": "Q1256260",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Santa Maria dei Miracoli, Ragusa",
+  "titleZh": null,
+  "description": "church in Ragusa",
+  "descriptionZh": null,
+  "extract": "Santa Maria dei Miracoli is a Baroque church located in Ragusa, Sicily.",
+  "categories": [
+    "17th-century Roman Catholic church buildings in Italy",
+    "All stub articles",
+    "Articles with short description",
+    "Baroque architecture in Ragusa",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Roman Catholic church buildings in Ragusa",
+    "Short description is different from Wikidata",
+    "Sicily Roman Catholic church building stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ragusa"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 2,
+  "articleChars": 1106,
+  "articleTitle": "Santa Maria dei Miracoli, Ragusa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santa_Maria_dei_Miracoli,_Ragusa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Chiesa_S._Maria_dei_miracoli.jpg/330px-Chiesa_S._Maria_dei_miracoli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-santa-maria-dei-miracoli-ragusa-q1256260",
+  "collectedAt": "2026-12-28T08:06:12.272Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-dei-miracoli-ragusa-q1256260.html",
+  "cite": "Rare Atlas. \"Santa Maria dei Miracoli, Ragusa.\" Entry Q1256260, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-dei-miracoli-ragusa-q1256260.html. Sources: Wikidata Q1256260; Wikipedia, \"Santa Maria dei Miracoli, Ragusa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1256260",
+      "url": "https://www.wikidata.org/wiki/Q1256260",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Santa Maria dei Miracoli, Ragusa",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_dei_Miracoli,_Ragusa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

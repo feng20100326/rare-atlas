@@ -1,0 +1,64 @@
+{
+  "id": "building/Q2464822",
+  "qid": "Q2464822",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Rabobank Bestuurscentrum",
+  "titleZh": null,
+  "description": "building in Utrecht, Netherlands",
+  "descriptionZh": null,
+  "extract": "The Rabobank Bestuurscentrum or Rabotoren is a skyscraper in the Dutch city of Utrecht, built between 2007 and 2011 and designed by the architectural firm Kraaijvanger Urbis. At 105 metres (344 ft), it is the tallest office building in the city, and the second tallest building overall in Utrecht after the Dom Tower.",
+  "categories": [
+    "2011 establishments in the Netherlands",
+    "21st-century architecture in the Netherlands",
+    "All stub articles",
+    "Articles with short description",
+    "Buildings and structures in Utrecht (city)",
+    "CS1 Dutch-language sources (nl)",
+    "CS1 Netherlands Dutch-language sources (nl-nl)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Dutch building and structure stubs",
+    "Office buildings completed in 2011",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Utrecht"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 41,
+  "articleChars": 2875,
+  "articleTitle": "Rabobank Bestuurscentrum",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rabobank_Bestuurscentrum",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Rabobank_Bestuurscentrum_Utrecht.jpg/330px-Rabobank_Bestuurscentrum_Utrecht.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-rabobank-bestuurscentrum-q2464822",
+  "collectedAt": "2026-12-28T08:05:30.373Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-rabobank-bestuurscentrum-q2464822.html",
+  "cite": "Rare Atlas. \"Rabobank Bestuurscentrum.\" Entry Q2464822, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/building-rabobank-bestuurscentrum-q2464822.html. Sources: Wikidata Q2464822; Wikipedia, \"Rabobank Bestuurscentrum\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2464822",
+      "url": "https://www.wikidata.org/wiki/Q2464822",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rabobank Bestuurscentrum",
+      "url": "https://en.wikipedia.org/wiki/Rabobank_Bestuurscentrum",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

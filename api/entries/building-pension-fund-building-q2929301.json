@@ -1,0 +1,66 @@
+{
+  "id": "building/Q2929301",
+  "qid": "Q2929301",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Pension Fund Building",
+  "titleZh": null,
+  "description": "building in Stari Grad, Serbia",
+  "descriptionZh": null,
+  "extract": "The building of the Pension Fund of the clerks and servants of the National Bank of Yugoslavia, today the building of the popular „Theatre-on-Terazije“, was built in 1939, after the design of the Russian architect Grigorije Samojlov. With one residential and several official entrances, the building opens out to two Belgrade squares – 29 Terazije Square and 3 Nikole Pašića Square.",
+  "categories": [
+    "All articles covered by WikiProject Wikify",
+    "All articles needing references cleanup",
+    "Art Deco architecture",
+    "Articles covered by WikiProject Wikify from November 2016",
+    "Buildings and structures completed in 1939",
+    "Buildings and structures in Belgrade",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Wikipedia references cleanup from November 2016"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Serbia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Stari Grad City Municipality"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "modern architecture"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 3,
+  "articleChars": 7286,
+  "articleTitle": "Pension Fund Building",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pension_Fund_Building",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Palata_penzionog_fonda_2.jpg/330px-Palata_penzionog_fonda_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-pension-fund-building-q2929301",
+  "collectedAt": "2026-12-28T08:04:36.819Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-pension-fund-building-q2929301.html",
+  "cite": "Rare Atlas. \"Pension Fund Building.\" Entry Q2929301, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/building-pension-fund-building-q2929301.html. Sources: Wikidata Q2929301; Wikipedia, \"Pension Fund Building\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2929301",
+      "url": "https://www.wikidata.org/wiki/Q2929301",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pension Fund Building",
+      "url": "https://en.wikipedia.org/wiki/Pension_Fund_Building",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

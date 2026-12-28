@@ -1,0 +1,79 @@
+{
+  "id": "journal/Q508861",
+  "qid": "Q508861",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Aquila",
+  "titleZh": null,
+  "description": "scientific journal (1894–2…)",
+  "descriptionZh": null,
+  "extract": "Aquila is an ornithological journal established by Ottó Herman, Budapest, Hungary, in 1894. It publishes peer-reviewed articles and research notes focusing on birds, mostly − though not exclusively − on the avifauna of the Carpathian Basin. Recent issues are bilingual, published in both English and in Hungarian. Aquila is indexed in Zoological Record, and in Fisheries and Wildlife Reviews.",
+  "categories": [
+    "Academic journals established in 1894",
+    "All stub articles",
+    "Articles with short description",
+    "Biannual journals",
+    "Biannual journals (infobox)",
+    "Commons category link from Wikidata",
+    "English-language journals",
+    "Hungarian-language journals",
+    "Journals and magazines relating to birding and ornithology",
+    "Multilingual journals",
+    "Open access journals (infobox)",
+    "Ornithology stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "http://www.wikidata.org/.well-known/genid/e09ddd101aa57447dc5b38c148ac40bf"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1894-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0374-5708"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Hungary"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 37,
+  "articleChars": 2561,
+  "articleTitle": "Aquila (journal)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aquila_(journal)",
+  "thumbnail": null,
+  "slug": "journal-aquila-q508861",
+  "collectedAt": "2026-12-28T08:04:32.488Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-aquila-q508861.html",
+  "cite": "Rare Atlas. \"Aquila.\" Entry Q508861, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/journal-aquila-q508861.html. Sources: Wikidata Q508861; Wikipedia, \"Aquila (journal)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q508861",
+      "url": "https://www.wikidata.org/wiki/Q508861",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aquila (journal)",
+      "url": "https://en.wikipedia.org/wiki/Aquila_(journal)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

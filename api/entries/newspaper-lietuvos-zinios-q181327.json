@@ -1,0 +1,68 @@
+{
+  "id": "newspaper/Q181327",
+  "qid": "Q181327",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Lietuvos žinios",
+  "titleZh": null,
+  "description": "Lithuanian newspaper",
+  "descriptionZh": "立陶宛报纸",
+  "extract": "Lietuvos žinios was a daily newspaper in Lithuania. Established in Vilnius in 1909, it was a liberal newspaper representing the Lithuanian Democratic Party. Even though its publication was interrupted by World War I and Soviet occupation of Lithuania, Lietuvos žinios billed itself as the oldest newspaper in Lithuania.",
+  "categories": [
+    "2019 disestablishments in Lithuania",
+    "Articles with Lithuanian-language sources (lt)",
+    "CS1 Lithuanian-language sources (lt)",
+    "Daily newspapers published in Lithuania",
+    "Defunct Lithuanian-language newspapers",
+    "Defunct daily newspapers",
+    "Newspapers disestablished in 2019",
+    "Newspapers established in 1909",
+    "Newspapers published in Kaunas",
+    "Newspapers published in Vilnius",
+    "Newspapers published in the Russian Empire"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Lithuania"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1909-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Lithuanian"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 86,
+  "articleChars": 7286,
+  "articleTitle": "Lietuvos žinios",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lietuvos_%C5%BEinios",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lietuvos_%C5%BEinios2.JPG/330px-Lietuvos_%C5%BEinios2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-lietuvos-zinios-q181327",
+  "collectedAt": "2026-12-28T08:05:58.773Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-lietuvos-zinios-q181327.html",
+  "cite": "Rare Atlas. \"Lietuvos žinios.\" Entry Q181327, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/newspaper-lietuvos-zinios-q181327.html. Sources: Wikidata Q181327; Wikipedia, \"Lietuvos žinios\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q181327",
+      "url": "https://www.wikidata.org/wiki/Q181327",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lietuvos žinios",
+      "url": "https://en.wikipedia.org/wiki/Lietuvos_%C5%BEinios",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

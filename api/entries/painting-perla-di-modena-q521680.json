@@ -1,0 +1,75 @@
+{
+  "id": "painting/Q521680",
+  "qid": "Q521680",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Perla di Modena",
+  "titleZh": null,
+  "description": "painting attributed to Raphael",
+  "descriptionZh": null,
+  "extract": "The Perla of Modena is an oil on panel painting, dated to 1518-1520 and now attributed to Raphael. It is now in the Galleria Estense in Modena.",
+  "categories": [
+    "1520 paintings",
+    "Articles with Italian-language sources (it)",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Este collection",
+    "Paintings in the Galleria Estense",
+    "Paintings of the Madonna and Child by Raphael",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Giulio Romano"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1518-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "woman"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Galleria Estense"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "High Renaissance"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 4,
+  "articleChars": 3726,
+  "articleTitle": "Perla di Modena",
+  "wikipedia": "https://en.wikipedia.org/wiki/Perla_di_Modena",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Raffaello_Ritratto_di_donna.jpg/330px-Raffaello_Ritratto_di_donna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-perla-di-modena-q521680",
+  "collectedAt": "2026-12-28T08:06:52.053Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-perla-di-modena-q521680.html",
+  "cite": "Rare Atlas. \"Perla di Modena.\" Entry Q521680, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/painting-perla-di-modena-q521680.html. Sources: Wikidata Q521680; Wikipedia, \"Perla di Modena\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q521680",
+      "url": "https://www.wikidata.org/wiki/Q521680",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Perla di Modena",
+      "url": "https://en.wikipedia.org/wiki/Perla_di_Modena",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

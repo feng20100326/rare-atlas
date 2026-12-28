@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q371754",
+  "qid": "Q371754",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "27098 Bocarsly",
+  "titleZh": "小行星27098",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1998",
+    "Background asteroids",
+    "Discoveries by LINEAR",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Lincoln Near-Earth Asteroid Research"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Experimental Test Site"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 9,
+  "articleChars": 278,
+  "articleTitle": "27098 Bocarsly",
+  "wikipedia": "https://en.wikipedia.org/wiki/27098_Bocarsly",
+  "thumbnail": null,
+  "slug": "telescope-27098-bocarsly-q371754",
+  "collectedAt": "2026-12-28T08:07:33.355Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-27098-bocarsly-q371754.html",
+  "cite": "Rare Atlas. \"27098 Bocarsly.\" Entry Q371754, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/telescope-27098-bocarsly-q371754.html. Sources: Wikidata Q371754; Wikipedia, \"27098 Bocarsly\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q371754",
+      "url": "https://www.wikidata.org/wiki/Q371754",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "27098 Bocarsly",
+      "url": "https://en.wikipedia.org/wiki/27098_Bocarsly",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

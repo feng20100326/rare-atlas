@@ -1,0 +1,53 @@
+{
+  "id": "organisation/Q267465",
+  "qid": "Q267465",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "National AIDS Control Programme",
+  "titleZh": null,
+  "description": "government health organization in Tanzania",
+  "descriptionZh": null,
+  "extract": "The National AIDS Control Programme (NACP) is a government health organization of Tanzania. It was founded in 1986 and it operates under the purview of the country's Ministry of Health.",
+  "categories": [
+    "All stub articles",
+    "Government of Tanzania",
+    "HIV/AIDS in Africa",
+    "Health in Tanzania",
+    "Health stubs",
+    "Tanzania stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Tanzania"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 14,
+  "articleChars": 1889,
+  "articleTitle": "National AIDS Control Programme",
+  "wikipedia": "https://en.wikipedia.org/wiki/National_AIDS_Control_Programme",
+  "thumbnail": null,
+  "slug": "organisation-national-aids-control-programme-q267465",
+  "collectedAt": "2026-12-28T08:04:55.183Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-national-aids-control-programme-q267465.html",
+  "cite": "Rare Atlas. \"National AIDS Control Programme.\" Entry Q267465, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/organisation-national-aids-control-programme-q267465.html. Sources: Wikidata Q267465; Wikipedia, \"National AIDS Control Programme\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q267465",
+      "url": "https://www.wikidata.org/wiki/Q267465",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "National AIDS Control Programme",
+      "url": "https://en.wikipedia.org/wiki/National_AIDS_Control_Programme",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

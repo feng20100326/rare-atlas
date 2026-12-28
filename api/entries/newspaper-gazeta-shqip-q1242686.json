@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q1242686",
+  "qid": "Q1242686",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Gazeta Shqip",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Gazeta Shqip is a newspaper published in Albania that is a part of Top Media Group together with Top Albania Radio, Top Gold Radio, part of pay-TV platform DigitAlb, Top Channel, Top News, VGA Studio, My Music Radio, and MusicAL.",
+  "categories": [
+    "2006 establishments in Albania",
+    "Albanian-language newspapers",
+    "All Wikipedia neutral point of view disputes",
+    "All stub articles",
+    "Articles containing explicitly cited English-language text",
+    "Articles with Albanian-language sources (sq)",
+    "Articles with short description",
+    "Democratic Party of Albania",
+    "Newspapers established in 2006",
+    "Newspapers published in Albania",
+    "Newspapers published in Albania stubs",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Albania"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2006-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Albanian"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 104,
+  "articleChars": 2278,
+  "articleTitle": "Gazeta Shqip",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gazeta_Shqip",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Shqip_logo.svg/330px-Shqip_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-gazeta-shqip-q1242686",
+  "collectedAt": "2026-12-28T08:03:58.743Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-gazeta-shqip-q1242686.html",
+  "cite": "Rare Atlas. \"Gazeta Shqip.\" Entry Q1242686, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/newspaper-gazeta-shqip-q1242686.html. Sources: Wikidata Q1242686; Wikipedia, \"Gazeta Shqip\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1242686",
+      "url": "https://www.wikidata.org/wiki/Q1242686",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gazeta Shqip",
+      "url": "https://en.wikipedia.org/wiki/Gazeta_Shqip",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

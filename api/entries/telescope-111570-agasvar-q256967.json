@@ -1,0 +1,67 @@
+{
+  "id": "telescope/Q256967",
+  "qid": "Q256967",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "111570 Ágasvár",
+  "titleZh": "小行星111570",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 2002",
+    "Background asteroids",
+    "Discoveries by Krisztián Sárneczky",
+    "Discoveries by Zsuzsanna Heiner",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Krisztián Sárneczky"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Piszkéstető Station"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 17,
+  "articleChars": 332,
+  "articleTitle": "111570 Ágasvár",
+  "wikipedia": "https://en.wikipedia.org/wiki/111570_%C3%81gasv%C3%A1r",
+  "thumbnail": null,
+  "slug": "telescope-111570-agasvar-q256967",
+  "collectedAt": "2026-12-28T08:07:25.396Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-111570-agasvar-q256967.html",
+  "cite": "Rare Atlas. \"111570 Ágasvár.\" Entry Q256967, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/telescope-111570-agasvar-q256967.html. Sources: Wikidata Q256967; Wikipedia, \"111570 Ágasvár\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q256967",
+      "url": "https://www.wikidata.org/wiki/Q256967",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "111570 Ágasvár",
+      "url": "https://en.wikipedia.org/wiki/111570_%C3%81gasv%C3%A1r",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

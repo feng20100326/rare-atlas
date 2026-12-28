@@ -1,0 +1,83 @@
+{
+  "id": "painting/Q534108",
+  "qid": "Q534108",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Saint Mark",
+  "titleZh": null,
+  "description": "painting by Andrea Mantegna at the Städel Museum, Frankfurt, Germany",
+  "descriptionZh": null,
+  "extract": "Saint Mark is a painting of 1448 in tempera on canvas by Andrea Mantegna in the Städel Museum, Frankfurt. A depiction of Mark the Evangelist, it is the earliest known work by the artist.",
+  "categories": [
+    "1448 paintings",
+    "Articles with short description",
+    "Books in art",
+    "CS1 Italian-language sources (it)",
+    "Commons category link from Wikidata",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Andrea Mantegna",
+    "Paintings in the Städel",
+    "Paintings of Mark the Evangelist",
+    "Short description is different from Wikidata",
+    "Use dmy dates from July 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Andrea Mantegna"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1449-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "man"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Städel Museum"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Early Renaissance"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "1046"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 64,
+  "articleChars": 1984,
+  "articleTitle": "Saint Mark (Mantegna)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saint_Mark_(Mantegna)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Andrea_Mantegna_-_St._Mark_the_Evangelist_-_Google_Art_Project.jpg/330px-Andrea_Mantegna_-_St._Mark_the_Evangelist_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-saint-mark-q534108",
+  "collectedAt": "2026-12-28T08:05:41.719Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-saint-mark-q534108.html",
+  "cite": "Rare Atlas. \"Saint Mark.\" Entry Q534108, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/painting-saint-mark-q534108.html. Sources: Wikidata Q534108; Wikipedia, \"Saint Mark (Mantegna)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q534108",
+      "url": "https://www.wikidata.org/wiki/Q534108",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Saint Mark (Mantegna)",
+      "url": "https://en.wikipedia.org/wiki/Saint_Mark_(Mantegna)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

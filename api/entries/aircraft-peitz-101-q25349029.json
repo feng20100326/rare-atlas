@@ -1,0 +1,51 @@
+{
+  "id": "aircraft/Q25349029",
+  "qid": "Q25349029",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Peitz 101",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Peitz 101, aka Peitz Avionette, was a French amateur-built, all-metal light aircraft, first flown during the winter of 1931–32.",
+  "categories": [
+    "1930s French sport aircraft",
+    "Aircraft first flown in 1932",
+    "Parasol-wing aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 4,
+  "articleChars": 7142,
+  "articleTitle": "Peitz 101",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peitz_101",
+  "thumbnail": null,
+  "slug": "aircraft-peitz-101-q25349029",
+  "collectedAt": "2026-12-28T08:03:33.803Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-peitz-101-q25349029.html",
+  "cite": "Rare Atlas. \"Peitz 101.\" Entry Q25349029, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/aircraft-peitz-101-q25349029.html. Sources: Wikidata Q25349029; Wikipedia, \"Peitz 101\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25349029",
+      "url": "https://www.wikidata.org/wiki/Q25349029",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Peitz 101",
+      "url": "https://en.wikipedia.org/wiki/Peitz_101",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

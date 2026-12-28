@@ -1,0 +1,59 @@
+{
+  "id": "building/Q2412266",
+  "qid": "Q2412266",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Graha Pena",
+  "titleZh": null,
+  "description": "office in Surabaya , Indonesia",
+  "descriptionZh": null,
+  "extract": "Graha Pena is a skyscraper building in Surabaya, Indonesia. It is one of the city's tallest buildings and is located at the south part of Surabaya. It has a height of 175 m. It is the headquarters of Jawa Pos, one of the most popular newspaper group in Indonesia.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Buildings and structures in Surabaya",
+    "CS1 errors: bare URL",
+    "CS1 errors: missing title",
+    "Coordinates on Wikidata",
+    "Indonesian building and structure stubs",
+    "Jawa Pos Group",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Indonesia"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 5,
+  "articleChars": 1789,
+  "articleTitle": "Graha Pena",
+  "wikipedia": "https://en.wikipedia.org/wiki/Graha_Pena",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/Graha_Pena_Jawa_Pos_logo.svg/330px-Graha_Pena_Jawa_Pos_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-graha-pena-q2412266",
+  "collectedAt": "2026-12-28T08:04:17.064Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-graha-pena-q2412266.html",
+  "cite": "Rare Atlas. \"Graha Pena.\" Entry Q2412266, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/building-graha-pena-q2412266.html. Sources: Wikidata Q2412266; Wikipedia, \"Graha Pena\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2412266",
+      "url": "https://www.wikidata.org/wiki/Q2412266",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Graha Pena",
+      "url": "https://en.wikipedia.org/wiki/Graha_Pena",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

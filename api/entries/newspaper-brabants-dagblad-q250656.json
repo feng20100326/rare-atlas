@@ -1,0 +1,62 @@
+{
+  "id": "newspaper/Q250656",
+  "qid": "Q250656",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Brabants Dagblad",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Brabants Dagblad is a Dutch daily newspaper. It is distributed in the center and northeast of North Brabant, in 's-Hertogenbosch and Tilburg and their surrounding regions. The paper's office is in 's-Hertogenbosch.",
+  "categories": [
+    "Articles with short description",
+    "CS1 Dutch-language sources (nl)",
+    "CS1 maint: deprecated archival service",
+    "Commons category link from Wikidata",
+    "Daily newspapers published in the Netherlands",
+    "Dutch-language newspapers",
+    "Mass media in 's-Hertogenbosch",
+    "Mass media in North Brabant",
+    "Short description is different from Wikidata",
+    "Use dmy dates from May 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1771-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 308,
+  "articleChars": 8471,
+  "articleTitle": "Brabants Dagblad",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brabants_Dagblad",
+  "thumbnail": null,
+  "slug": "newspaper-brabants-dagblad-q250656",
+  "collectedAt": "2026-12-28T08:06:02.424Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-brabants-dagblad-q250656.html",
+  "cite": "Rare Atlas. \"Brabants Dagblad.\" Entry Q250656, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/newspaper-brabants-dagblad-q250656.html. Sources: Wikidata Q250656; Wikipedia, \"Brabants Dagblad\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q250656",
+      "url": "https://www.wikidata.org/wiki/Q250656",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Brabants Dagblad",
+      "url": "https://en.wikipedia.org/wiki/Brabants_Dagblad",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

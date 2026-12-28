@@ -1,0 +1,74 @@
+{
+  "id": "person/Q6181852",
+  "qid": "Q6181852",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Jeremy Sams",
+  "titleZh": "傑里米·薩姆斯",
+  "description": "British theatre director, writer, translator, orchestrator, musical director, film composer, and lyricist",
+  "descriptionZh": null,
+  "extract": "Jeremy Sams is a British theatre director, composer, and lyricist.",
+  "categories": [
+    "1957 births",
+    "All Wikipedia articles written in British English",
+    "Alumni of Magdalene College, Cambridge",
+    "Alumni of the Guildhall School of Music and Drama",
+    "Articles with hCards",
+    "Articles with short description",
+    "BAFTA winners (people)",
+    "British composers",
+    "British dramatists and playwrights",
+    "British theatre directors",
+    "CS1 maint: deprecated archival service",
+    "English lyricists"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1957-01-12"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "London"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "musician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 136,
+  "articleChars": 16742,
+  "articleTitle": "Jeremy Sams",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Sams",
+  "thumbnail": null,
+  "slug": "person-jeremy-sams-q6181852",
+  "collectedAt": "2026-12-28T08:05:47.240Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-jeremy-sams-q6181852.html",
+  "cite": "Rare Atlas. \"Jeremy Sams.\" Entry Q6181852, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/person-jeremy-sams-q6181852.html. Sources: Wikidata Q6181852; Wikipedia, \"Jeremy Sams\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6181852",
+      "url": "https://www.wikidata.org/wiki/Q6181852",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jeremy Sams",
+      "url": "https://en.wikipedia.org/wiki/Jeremy_Sams",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -16253,3 +16253,887 @@ depicts: boy
 location: Gallerie dell'Accademia - Hall II
 inventory number: Cat. 815
 Madonna of the Orange Tree is a 1496–1498 oil painting on panel by Cima da Conegliano. It was originally produced for the church of Santa Chiara in Murano, from which it was confiscated for the Gallerie dell'Accademia in Venice, where it now hangs.
+
+## Rotter Karakán
+QID: Q25348616 | Type: Aircraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-rotter-karakan-q25348616.html
+Description: type of aircraft
+instance of: aircraft
+The Rotter Karakán or just the Karakán was a high performance Hungarian single seat sailplane. Two were built and set many national gliding records in the years before World War II.
+
+## Godbille JG.1B
+QID: Q25348482 | Type: Aircraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-godbille-jg-1b-q25348482.html
+Description: type of aircraft
+instance of: aircraft
+The Godbille JG.1B is a French light, two seat amateur built aircraft, dating from 1989. Only one was constructed.
+
+## Landray GL.02
+QID: Q25348485 | Type: Aircraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-landray-gl-02-q25348485.html
+Description: type of aircraft
+instance of: aircraft
+The Landray GL.02 Ami Pou was a very basic, low-powered French tandem wing, single-seat sports aircraft. The only example flew in 1979.
+
+## Rey R.1
+QID: Q25348563 | Type: Aircraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-rey-r-1-q25348563.html
+Description: type of aircraft
+instance of: aircraft
+The Rey R.1 was an experimental twin engine aircraft type built in France around 1950 to test the effectiveness of sprung hinged wings in automatically correcting roll caused by gusts.
+
+## Janka-Rotter Vándor
+QID: Q25348624 | Type: Aircraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-janka-rotter-vandor-q25348624.html
+Description: type of aircraft
+instance of: aircraft
+The Vándor (Wanderer) was a 1930s Hungarian single seat glider intended to ready students who had qualified on primary gliders for contemporary soaring and aerobatic aircraft. Only one was built.
+
+## Peitz 101
+QID: Q25349029 | Type: Aircraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-peitz-101-q25349029.html
+Description: type of aircraft
+instance of: aircraft
+The Peitz 101, aka Peitz Avionette, was a French amateur-built, all-metal light aircraft, first flown during the winter of 1931–32.
+
+## Bassou Rubis
+QID: Q25349011 | Type: Aircraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-bassou-rubis-q25349011.html
+Description: type of aircraft
+instance of: aircraft
+The Bassou Rubis (Ruby) was a low power, robust French aircraft designed for basic training and touring.
+
+## Castel C.34 Condor
+QID: Q25349243 | Type: Aircraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-castel-c-34-condor-q25349243.html
+Description: French glider, 1934
+instance of: aircraft
+The Castel C.34 Condor was a French high performance sailplane. Two were built and one at least served French gliding clubs from 1935 to the outbreak of World War II in 1939.
+
+## Mosbach Abbey
+QID: Q938368 | Type: Church building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/church-mosbach-abbey-q938368.html
+Description: church building in Mosbach, Karlsruhe Government Region, Bade-Württemberg, Germany
+country: Germany
+located in: Mosbach
+architectural style: Gothic architecture
+Mosbach Abbey was a Benedictine monastery, later a monastery of Augustinian Canons, in the town of Mosbach in the Odenwald, Baden-Württemberg, Germany.
+
+## Bohemia
+QID: Q890772 | Type: Newspaper | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-bohemia-q890772.html
+Description: German newspaper published in Prague (1846-1914)
+country: Austrian Empire
+inception: 1846-01-01
+language of work: German
+Bohemia was a German newspaper published in Prague from 1828 to 1938. After the restoration of constitutional government in 1861, it emerged as the main press organ of the German liberal political current in Bohemia.
+
+## USS General Greene
+QID: Q951697 | Type: Ship | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-uss-general-greene-q951697.html
+Description: ship
+instance of: ship
+inception: 1799-01-01
+manufacturer: Warren
+USS General Greene was a 30-gun frigate of the United States Navy launched in 1799 during the Quasi-War with France. Named after Continental Army major general Nathanael Greene, she was built under government contract by Benjamin Talman and James DeWolf at Warren, Rhode Island. Launched on January 1799, the frigate was placed under command of Captain Christopher Raymond Perry. Perry's son, young midshipman Oliver Hazard Perry, was assigned to his father's ship.
+
+## Spanish ship Neptuno
+QID: Q950161 | Type: Ship | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-spanish-ship-neptuno-q950161.html
+Description: ship
+instance of: ship
+inception: 1795-01-01
+Neptuno was an 80-gun Neptuno-class ship of the line of the Spanish Navy. She was built in 1795 and took part in the French Revolutionary and Napoleonic Wars. She fought with the Franco-Spanish fleet in the battle of Trafalgar, and was wrecked in its aftermath.
+
+## Seattle Weekly
+QID: Q861430 | Type: Newspaper | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-seattle-weekly-q861430.html
+Description: American newspaper
+country: United States
+inception: 1976-01-01
+language of work: English
+The Seattle Weekly is an alternative biweekly newspaper in Seattle, Washington, United States. It was founded by Darrell Oldham and David Brewster as The Weekly. Its first issue was published on March 31, 1976, and it became a web-only publication on March 1, 2019. Since January 2013, it has been owned by Sound Publishing, Inc., a subsidiary of the Canadian company Black Press and the largest community news publisher in Washington State. It is published each Wednesday.
+
+## Bumpy
+QID: Q90975 | Type: Video game | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-bumpy-q90975.html
+Description: 1989 video game
+developer: Loriciels
+date of publication: 1989-01-01
+platform: ZX Spectrum
+genre: platform game
+Bumpy is a 1989 platform game created by Loriciels. It was published for ZX Spectrum, Amstrad CPC, MSX, Atari ST, and MS-DOS.
+
+## Gazeta Shqip
+QID: Q1242686 | Type: Newspaper | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-gazeta-shqip-q1242686.html
+Description: newspaper
+country: Albania
+inception: 2006-01-01
+language of work: Albanian
+Gazeta Shqip is a newspaper published in Albania that is a part of Top Media Group together with Top Albania Radio, Top Gold Radio, part of pay-TV platform DigitAlb, Top Channel, Top News, VGA Studio, My Music Radio, and MusicAL.
+
+## San Giovanni di Malta
+QID: Q935076 | Type: Church building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/church-san-giovanni-di-malta-q935076.html
+Description: church in Venice, Italy
+country: Italy
+located in: Venice
+architectural style: Renaissance architecture
+inception: 1100-01-01
+San Giovanni di Malta, also known as San Giovanni del Tempio or San Giovanni dei Furlani, is a Roman Catholic church in the Castello sestiere of Venice, Italy, dedicated to John the Baptist. It is believed to have been established by the Knights Hospitaller sometime after 1187, although it is sometimes linked to the Knights Templar. The present building was constructed between 1498 and 1505, and it is located adjacent to a priory. The property was taken over by the state in 1806 and the church was closed in 1810, but in 1841 it was handed over to the Sovereign Military Order of Malta, who reopened the church in 1843.
+
+## Hugh John Flemming Bridge
+QID: Q3396570 | Type: Bridge | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-hugh-john-flemming-bridge-q3396570.html
+Description: bridge in Carleton County, New Brunswick, Canada
+country: Canada
+located in: New Brunswick
+coordinates: 46.3038°, -67.5390°
+The Hugh John Flemming Bridge is a multi-arch concrete structure which forms part of Route 130 near Hartland, New Brunswick, Canada. It was completed in 1960.
+
+## Russian gunboat Opyt
+QID: Q1135283 | Type: Ship | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-russian-gunboat-opyt-q1135283.html
+Description: ship
+instance of: ship
+manufacturer: Baltic Shipyard
+The gunboat Opyt was the first ironclad warship commissioned by the Imperial Russian Navy. It was built by Carr and MacPherson at the Baltic shipyard in Saint Petersburg. English and Russian wrought iron plates 1200 x 1000 mm in size protected the front part of the gunboat.
+
+## Picopict
+QID: Q77596 | Type: Video game | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-picopict-q77596.html
+Description: 2009 video game
+developer: skip Ltd.
+date of publication: 2009-01-28
+platform: Nintendo DSi
+genre: puzzle video game
+Pictobits, known as Picopict in Europe and Pictopict in Australia, is a puzzle video game developed by Skip Ltd. and published by Nintendo for the Nintendo DSi's DSiWare digital distribution service. It is one of seven games released for the DSi's Art Style series of video games. It was announced on January 26, 2009, was released two days later alongside Somnium, another Art Style game, and was released in North America and PAL regions in the same year, on May 18 and May 22 respectively. In Pictobits, players use the touchscreen to move coloured blocks into a formation, such as a four-block line or a 2x2 square. This contributes to an 8-bit image, which consist of various Nintendo Entertainment System (NES) characters, such as Mario, Link, and Bowser.
+
+## Kara-Buura State Nature Park
+QID: Q4213565 | Type: Protected area | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-kara-buura-state-nature-park-q4213565.html
+Description: national park in Kyrgyzstan
+country: Kyrgyzstan
+located in: Kara-Buura District
+inception: 2005-01-01
+coordinates: 42.3667°, 71.0167°
+Kara-Buura Nature Park is a national park in Kara-Buura District of Talas Region of Kyrgyzstan established in June 2005. The purpose of the park is conservation of the unique mid-mountain savannoids, alpine and sub-alpine meadows, biodiversity of Western Tien-Shan, protection of rare and endangered flora and fauna, and extension of network of specially protected areas of Kyrgyz Republic. The area of the park is 61,544 hectares. The park is situated on the northern slopes of the Talas Alatoo range, on the border with Kazakhstan, 50 km from Kök-Say and 120 km from the regional center Talas.
+
+## Graha Pena
+QID: Q2412266 | Type: Building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/building-graha-pena-q2412266.html
+Description: office in Surabaya , Indonesia
+country: Indonesia
+Graha Pena is a skyscraper building in Surabaya, Indonesia. It is one of the city's tallest buildings and is located at the south part of Surabaya. It has a height of 175 m. It is the headquarters of Jawa Pos, one of the most popular newspaper group in Indonesia.
+
+## Bleichen
+QID: Q883560 | Type: Ship | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-bleichen-q883560.html
+Description: preserved watercraft built in 1958, museum ship in Hamburg
+instance of: ship
+manufacturer: Nobiskrug
+MS Bleichen is a museum ship in the port of Hamburg, which has its berth in the Hansa port on Bremer Kai in front of Shed 50. The ship, built in 1958, is a breakbulk cargo carrier of its time and is located in front of the listed general cargo storage shed used by the port museum.
+
+## Louis-Bisson Bridge
+QID: Q3396628 | Type: Bridge | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-louis-bisson-bridge-q3396628.html
+Description: bridge in Canada
+country: Canada
+located in: Chomedey
+coordinates: 45.5109°, -73.7639°
+Louis Bisson Bridge spans the Rivière des Prairies between the eastern tip of Montreal's Pierrefonds-Roxboro borough and the district of Chomedey in Laval, Quebec, Canada. It carries 7 lanes of Quebec Highway 13, including one reversible lane at the centre. That lane is an example of a permanent zipper lane.
+
+## Domain of Montreuil
+QID: Q2411496 | Type: Building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/building-domain-of-montreuil-q2411496.html
+Description: building in Versailles, France
+country: France
+located in: Versailles
+The Domain of Montreuil is located in the center of Versailles and encompasses 7.2 hectares of land. Louis XVI bought it in 1783 for his sister Elisabeth of France, known as Madame Élisabeth.
+
+## ACOnet
+QID: Q288639 | Type: Organisation | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-aconet-q288639.html
+Description: ACOnet is the Austrian National Research and Education Network (NREN) for science, research, education, and culture.
+country: Austria
+inception: 1986-01-01
+headquarters: Vienna
+member of: Shibboleth Consortium
+ACOnet is the name of the national research and education network in Austria. The ACONET association promotes the development and use of that network. ACOnet is not managed and operated by ACONET, but by a unit in the Computing Centre of the University of Vienna that also operates the Vienna Internet Exchange. The University of Vienna represents ACOnet internationally, for example as a member of TERENA and as a participant in the project that funds the European backbone network GÉANT.
+
+## Henri Konan Bédié Bridge
+QID: Q3396565 | Type: Bridge | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-henri-konan-bedie-bridge-q3396565.html
+Description: bridge in Ivory Coast
+country: Ivory Coast
+located in: Abidjan
+coordinates: 5.3220°, -3.9806°
+Henri Konan Bédié Bridge, also known as the HKB Bridge or Third Bridge, is a road bridge and expressway linking the north and south of Abidjan. The 1.5 km (0.93 mi) viaduct crosses the Ébrié Lagoon connecting the districts of Cocody and Marcory.
+
+## Tommy Weisbecker Haus
+QID: Q2440924 | Type: Building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/building-tommy-weisbecker-haus-q2440924.html
+Description: building in Berlin, Germany
+country: Germany
+located in: Berlin
+location: Kreuzberg
+The Tommy Weisbecker Haus is a housing co-operative and self-managed social centre based in an apartment block in Kreuzberg, Berlin, Germany. It was established in 1973 when young people squatted it as an autonomous youth homeless shelter. Quickly legalized, it became a housing project and signed a new 30-year lease in 2013.
+
+## Aquila
+QID: Q508861 | Type: Academic journal | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-aquila-q508861.html
+Description: scientific journal (1894–2…)
+publisher: http://www.wikidata.org/.well-known/genid/e09ddd101aa57447dc5b38c148ac40bf
+date of publication: 1894-01-01
+language of work: German
+ISSN: 0374-5708
+country of origin: Hungary
+Aquila is an ornithological journal established by Ottó Herman, Budapest, Hungary, in 1894. It publishes peer-reviewed articles and research notes focusing on birds, mostly − though not exclusively − on the avifauna of the Carpathian Basin. Recent issues are bilingual, published in both English and in Hungarian. Aquila is indexed in Zoological Record, and in Fisheries and Wildlife Reviews.
+
+## Toplerhaus (Nürnberg)
+QID: Q2443316 | Type: Building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/building-toplerhaus-nurnberg-q2443316.html
+Description: building in Nuremberg, Middle Franconia, Germany
+country: Germany
+located in: Nuremberg
+The Toplerhaus was an important Renaissance town house in the German city of Nuremberg. It was named after the patrician family Topler and was among the most elaborate of the late Renaissance residences in the city. It was destroyed in a bombing raid in World War II.
+
+## Pension Fund Building
+QID: Q2929301 | Type: Building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/building-pension-fund-building-q2929301.html
+Description: building in Stari Grad, Serbia
+country: Serbia
+located in: Stari Grad City Municipality
+architectural style: modern architecture
+The building of the Pension Fund of the clerks and servants of the National Bank of Yugoslavia, today the building of the popular „Theatre-on-Terazije“, was built in 1939, after the design of the Russian architect Grigorije Samojlov. With one residential and several official entrances, the building opens out to two Belgrade squares – 29 Terazije Square and 3 Nikole Pašića Square.
+
+## USS Amphion
+QID: Q824252 | Type: Ship | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-uss-amphion-q824252.html
+Description: ship
+instance of: ship
+The first USS Amphion was a former German passenger liner SS Köln for Norddeutscher Lloyd from 1899–1917. Köln had been interned in Boston on the outbreak of war in Europe and confiscated in April 1917 when the United States entered the war. The ship was under the control of the United States Shipping Board (USSB) that allocated commercial type ships to military or civilian use during the war. Köln was renamed Amphion and operated by USSB for the Army as United States Army Chartered Transport (U.S.A.C.T.) Amphion as an animal transport taking mules, horses and general cargo to forces in Europe. At the end of the war the USSB allocated the ship to the Navy, which used the ship from April to September 1919 as a troop transport for returning the United States Expeditionary Force from Europe.
+
+## AFNLP
+QID: Q292114 | Type: Organisation | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-afnlp-q292114.html
+Description: asian Federation of Natural Language Processing Associations
+
+AFNLP is the organization for coordinating the natural language processing related activities and events in the Asia-Pacific region.
+
+## Médéric Martin Bridge
+QID: Q3396660 | Type: Bridge | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-mederic-martin-bridge-q3396660.html
+Description: bridge in Canada
+country: Canada
+located in: Laval
+coordinates: 45.5402°, -73.7122°
+Médéric Martin Bridge is a viaduct-type bridge in Quebec, Canada that spans Rivière des Prairies between Montreal and Laval. It carries 8 lanes of Quebec Autoroute 15, including 1 reserved bus and carpooling lanes.
+
+## Dolo (automobile)
+QID: Q288689 | Type: Organisation | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-dolo-automobile-q288689.html
+Description: automobile manufacturer
+country: France
+inception: 1947-01-01
+headquarters: Pierrefitte-sur-Seine
+The Dolo was a French automobile advertised and exhibited during 1947 and 1948.
+
+## Hawaiian Chieftain
+QID: Q928912 | Type: Ship | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-hawaiian-chieftain-q928912.html
+Description: Sailing vessel
+instance of: ship
+Hawaiian Chieftain is a sailing vessel briefly known as the Spirit of Larinda. Built in 1988 in Lahaina on the island of Maui, the Hawaiian Chieftain is a contemporary interpretation of a traditional design. She is unique with the rig of a 19th-century trading vessel and a modern triple keel, shallow draft hull. Drawing only 5.5 feet (1.7 m), she is highly maneuverable in shallow waters.
+
+## National AIDS Control Programme
+QID: Q267465 | Type: Organisation | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-national-aids-control-programme-q267465.html
+Description: government health organization in Tanzania
+country: Tanzania
+The National AIDS Control Programme (NACP) is a government health organization of Tanzania. It was founded in 1986 and it operates under the purview of the country's Ministry of Health.
+
+## Hardeg Castle
+QID: Q1012189 | Type: Castle | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-hardeg-castle-q1012189.html
+Description: castle
+country: Germany
+located in: Hardegsen
+inception: 1330-01-01
+Hardeg Castle is an old castle in the little Lower Saxon town of 
+Hardegsen in the German county of Northeim. It was built in the 12th century and used to be the seat of government of the Welf dukes.
+
+## Börsen-Zeitung
+QID: Q855176 | Type: Newspaper | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-borsen-zeitung-q855176.html
+Description: periodical literature
+publisher: Herausgebergemeinschaft Wertpapier-Mitteilungen, Keppler, Lehmann
+language of work: German
+The Börsen-Zeitung is the main daily newspaper in Germany exclusively focused on the financial markets. The Börsen-Zeitung's headquarters is in Frankfurt, with editorial offices in Berlin, Düsseldorf, Hamburg, Munich and Stuttgart, as well as Brussels, London, New York, Madrid, Milan, Paris, Shanghai, Tokyo, Washington, DC, and Zurich.
+
+## Voima
+QID: Q1266770 | Type: Newspaper | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-voima-q1266770.html
+Description: Finnish-language newspaper
+inception: 1999-01-01
+publisher: Voima Kustannus
+language of work: Finnish
+Voima is a Finnish free publication, focusing on social issues and culture. The paper is published ten times annually.
+
+## les UX
+QID: Q289689 | Type: Organisation | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-les-ux-q289689.html
+Description: underground organization
+country: France
+The UX is an underground organization of urban explorers who improve hidden corners of Paris. Their work includes undercover efforts to repair and restore the Panthéon's clock, building a cinema — complete with a bar and a restaurant — in a section of the Paris Catacombs underneath the Trocadéro, restoring medieval crypts, and staging plays and readings in monuments after dark. The group's membership is largely secret, but its spokespeople include Lazar Kunstmann.
+
+## Monte Reixa
+QID: Q675236 | Type: Mountain | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-monte-reixa-q675236.html
+Description: mountain
+country: Italy
+located in: Arenzano
+elevation: 1183
+coordinates: 44.4508°, 8.6669°
+mountain range: Q130641495
+ Monte Reixa is a mountain in Liguria, northern Italy, part of the Ligurian Apennines.
+
+## Monte Raci
+QID: Q678160 | Type: Mountain | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-monte-raci-q678160.html
+Description: mountain
+country: Italy
+elevation: 610
+coordinates: 37.0303°, 14.7167°
+mountain range: Hyblaean Mountains
+Monte Raci is a mountain reaching 610 metres located in the Sicilian province of Ragusa and is one of the Hyblaen chain. It is located in the Chiaramonte Gulfi commune.
+Due to its rounded shape, Monte Raci has been the subject of many photographers and advertising materials.
+
+## MV Norderney
+QID: Q877053 | Type: Ship | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-mv-norderney-q877053.html
+Description: ship that is used as a café in Amsterdam
+instance of: ship
+manufacturer: Deutsche Werft
+MV Norderney was from November, 1964 until 31 August 1974 the transmission ship for offshore radio station Radio Veronica.
+
+## Burgruine
+QID: Q320285 | Type: Castle | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-burgruine-q320285.html
+Description: cultural heritage monument D-6-72-114-393 (0) in Bad Kissingen, Bavaria
+country: Germany
+located in: Bad Kissingen
+Botenlauben Castle is a ruined castle in Reiterswiesen, a district of the Bavarian spa town of Bad Kissingen.
+
+## Pont Lesdiguières
+QID: Q3396621 | Type: Bridge | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-pont-lesdiguieres-q3396621.html
+Description: bridge in France
+country: France
+located in: Claix
+height: 16
+coordinates: 45.1206°, 5.6964°
+The Pont Lesdiguières, also known as the Pont de Claix because it was entirely located in the commune of Claix before 1873, is a masonry bridge crossing the Drac river in France.
+
+## Viktor Rydberg Gymnasium
+QID: Q264261 | Type: Organisation | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-viktor-rydberg-gymnasium-q264261.html
+Description: Swedish foundation
+country: Sweden
+inception: 1994-01-01
+Viktor Rydberg Gymnasium (VRG) is a group of four gymnasium in Stockholm, Sweden named after the famous Swedish author Viktor Rydberg. The four upper secondary schools are VRG Djursholm, VRG Odenplan, VRG Jarlaplan and VRG Sundbyberg, run by the Viktor Rydberg Schools Foundation. The foundation also runs three secondary schools, Viktor Rydbergs samskola Djursholm, Viktor Rydbergs skola Vasastan, and Viktor Rydbergs skola Sundbyberg.
+
+## San Nicolao Church
+QID: Q934610 | Type: Church building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/church-san-nicolao-church-q934610.html
+Description: church in Milan
+country: Italy
+located in: Milan
+architectural style: baroque architecture
+inception: 1259-01-01
+The Chiesa di San Nicolao is a church in Milan, Italy. It was completed in 1725.
+
+## Journal of Experimental and Theoretical Physics
+QID: Q23973 | Type: Academic journal | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-experimental-and-theoretical-physics-q23973.html
+Description: Russian scientific journal
+publisher: Springer Science+Business Media
+language of work: Russian
+ISSN: 0038-5646
+country of origin: Russia
+The Journal of Experimental and Theoretical Physics (JETP) [Russian: Журнал Экспериментальной и Теоретической Физики (ЖЭТФ), or Zhurnal Éksperimental'noĭ i Teoreticheskoĭ Fiziki (ZhÉTF)] is a peer-reviewed Russian bilingual scientific journal covering all areas of experimental and theoretical physics. For example, coverage includes solid-state physics, elementary particles, and cosmology. The journal is published simultaneously in both Russian and English languages. 
+The previous editor-in-chief was Alexander F. Andreev, today the editor-in-chief is Alexander Ivanovich Smirnov. In addition, this journal is a continuation of Soviet physics, JETP (1931–1992), which began English translation in 1955.
+
+## Rabobank Bestuurscentrum
+QID: Q2464822 | Type: Building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/building-rabobank-bestuurscentrum-q2464822.html
+Description: building in Utrecht, Netherlands
+country: Netherlands
+located in: Utrecht
+The Rabobank Bestuurscentrum or Rabotoren is a skyscraper in the Dutch city of Utrecht, built between 2007 and 2011 and designed by the architectural firm Kraaijvanger Urbis. At 105 metres (344 ft), it is the tallest office building in the city, and the second tallest building overall in Utrecht after the Dom Tower.
+
+## Oded Zehavi
+QID: Q6785011 | Type: Person | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/person-oded-zehavi-q6785011.html
+Description: Israeli composer, arranger and pianist
+date of birth: 1961-02-02
+place of birth: Jerusalem
+occupation: composer
+citizenship: Israel
+Oded Zehavi is an Israeli composer of contemporary classical music. A professor of music at the University of Haifa, Grove Music Online observes that "striving to be communicative, Zehavi integrates various stylistic approaches, ranging from neo-Romantic to dense, almost atonal writing".
+
+## Husband of His Wife
+QID: Q54980 | Type: Film | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/film-husband-of-his-wife-q54980.html
+Description: 1960 film by Jakub Goldberg, Stanisław Bareja
+director: Jakub Goldberg
+date of publication: 1960-01-01
+cast member: Elżbieta Czyżewska
+production company: Zespół Filmowy „Rytm”
+duration: 94
+Husband of His Wife is a Polish comedy from 1960 directed by Stanisław Bareja and based upon the play by Jerzy Jurandot.
+
+## Pont de Bonpas
+QID: Q3396883 | Type: Bridge | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-pont-de-bonpas-q3396883.html
+Description: bridge in France
+country: France
+located in: Avignon
+coordinates: 43.8881°, 4.9164°
+The Pont de Bonpas is a bridge over the Durance river, connecting the south of Vaucluse to the north of Bouches-du-Rhône in southern France. An initial stone bridge was constructed between 1189 and 1199 and destroyed by a 1272 flood. Reconstruction was attempted in 1316 but ultimately failed. A new bridge was not completed until 1812. This was later damaged by a flood, and a suspension bridge opened in 1894, but was destroyed in 1944. The current bridge was constructed in 1954 and is 500 metres (1,600 ft) long with twelve arches.
+
+## Saint Mark
+QID: Q534108 | Type: Painting | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-saint-mark-q534108.html
+Description: painting by Andrea Mantegna at the Städel Museum, Frankfurt, Germany
+creator: Andrea Mantegna
+inception: 1449-01-01
+depicts: man
+location: Städel Museum
+movement: Early Renaissance
+inventory number: 1046
+Saint Mark is a painting of 1448 in tempera on canvas by Andrea Mantegna in the Städel Museum, Frankfurt. A depiction of Mark the Evangelist, it is the earliest known work by the artist.
+
+## Elaia
+QID: Q31199 | Type: Village | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/village-elaia-q31199.html
+Description: village in Greece
+country: Greece
+located in: Orestiada Municipality
+population: 315
+coordinates: 41.6167°, 26.3167°
+Elaia is a village in the northern part of the Evros regional unit, Greece. Elaia is in the municipal unit of Trigono. The village is located on the left bank of the river Arda. The nearest villages are Plati to its northeast and Fylakio to its south.
+
+## Jeremy Sams
+QID: Q6181852 | Type: Person | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/person-jeremy-sams-q6181852.html
+Description: British theatre director, writer, translator, orchestrator, musical director, film composer, and lyricist
+date of birth: 1957-01-12
+place of birth: London
+occupation: musician
+citizenship: United Kingdom
+Jeremy Sams is a British theatre director, composer, and lyricist.
+
+## Ministry of Forestry and Mining and Ministry of Agriculture and Waterworks Building, Belgrade
+QID: Q2929302 | Type: Building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/building-ministry-of-forestry-and-mining-and-ministry-of-agriculture-and-waterworks-build-q2929302.html
+Description: building in Savski Venac, Serbia
+country: Serbia
+located in: Savski Venac City Municipality
+The Ministry of Foreign Affairs Building is the headquarters of the Ministry of Foreign Affairs of Serbia. It is located in Kneza Miloša Street, Belgrade, with the Government Building across Nemanjina Street.
+
+## Old Worb Castle
+QID: Q682449 | Type: Castle | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-old-worb-castle-q682449.html
+Description: castle in Worb in the canton of Bern, Switzerland
+country: Switzerland
+located in: Worb
+inception: 1130-01-01
+Worb Castle is a castle in the municipality of Worb of the Canton of Bern in Switzerland. It is a Swiss heritage site of national significance.
+
+## Qazinag National Park
+QID: Q4208325 | Type: Protected area | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-qazinag-national-park-q4208325.html
+Description: Kazinag Mountain
+country: India
+located in: Jammu and Kashmir
+coordinates: 34.1667°, 74.0333°
+Kazinag National Park is a national park in Baramulla city of the Baramulla district in the Indian union territory of Jammu and Kashmir notified under Wild Life Protection Act 1972. It is part of a proposal for a trans-Karakoram peace park with Pakistan. The area of Kazinag National Park is 160 square kilometres, and it was commissioned in 1992. The national park is located on the north bank of the Jhelum River.
+
+## Lietuvos žinios
+QID: Q181327 | Type: Newspaper | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-lietuvos-zinios-q181327.html
+Description: Lithuanian newspaper
+country: Lithuania
+inception: 1909-01-01
+language of work: Lithuanian
+Lietuvos žinios was a daily newspaper in Lithuania. Established in Vilnius in 1909, it was a liberal newspaper representing the Lithuanian Democratic Party. Even though its publication was interrupted by World War I and Soviet occupation of Lithuania, Lietuvos žinios billed itself as the oldest newspaper in Lithuania.
+
+## Brabants Dagblad
+QID: Q250656 | Type: Newspaper | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-brabants-dagblad-q250656.html
+Description: newspaper
+country: Netherlands
+inception: 1771-01-01
+Brabants Dagblad is a Dutch daily newspaper. It is distributed in the center and northeast of North Brabant, in 's-Hertogenbosch and Tilburg and their surrounding regions. The paper's office is in 's-Hertogenbosch.
+
+## 43752 Maryosipova
+QID: Q525023 | Type: Telescope | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-43752-maryosipova-q525023.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Lyudmila Karachkina
+astronomical code: Crimean Astrophysical Observatory
+
+
+## Drysdale River National Park
+QID: Q918062 | Type: Protected area | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-drysdale-river-national-park-q918062.html
+Description: national park in Western Australia
+country: Australia
+located in: Western Australia
+inception: 1974-09-27
+coordinates: -15.1614°, 126.7760°
+area: 4.483
+Drysdale River is a national park in the Kimberley region of Western Australia, 2,168 kilometres (1,347 mi) northeast of Perth.
+
+## Santa Maria dei Miracoli, Ragusa
+QID: Q1256260 | Type: Church building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-dei-miracoli-ragusa-q1256260.html
+Description: church in Ragusa
+country: Italy
+located in: Ragusa
+architectural style: baroque architecture
+Santa Maria dei Miracoli is a Baroque church located in Ragusa, Sicily.
+
+## Las Abejas
+QID: Q288426 | Type: Organisation | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-las-abejas-q288426.html
+Description: Mexican Christian pacifist civil society group
+country: Mexico
+inception: 1992-01-01
+Las Abejas is a Catholic pacifist civil society group of Tzotzil Maya formed in Chenalhó, Chiapas, Mexico in 1992 following a familial property dispute that left one person killed. When members of the community took the injured man to the nearest town for medical attention, they were accused of attacking him themselves and jailed. When family members realized what had happened, they began a pilgrimage on foot to San Cristóbal de las Casas. Along the way, Christian pacifists in other villages joined the group, which is dedicated to peace, justice, and anti-neoliberalism. Las Abejas freed their companions and grew as an organization.
+
+## Wittringen Castle
+QID: Q315376 | Type: Castle | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-wittringen-castle-q315376.html
+Description: castle
+country: Germany
+located in: Gladbeck
+Wittringen Castle or Wittringen House is a moated castle in Gladbeck, North Rhine-Westphalia, Germany.
+
+## Phase5
+QID: Q265128 | Type: Organisation | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-phase5-q265128.html
+Description: hardware manufacturer for the Amiga computer
+country: Germany
+inception: 1992-01-01
+headquarters: Oberursel
+Phase5 Digital Products is a defunct German computer hardware manufacturer that developed third-party hardware primarily for the Amiga platform. Their most popular products included CPU upgrade boards, SCSI controllers and graphics cards.
+
+## Jörgenberg Castle
+QID: Q682756 | Type: Castle | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-jorgenberg-castle-q682756.html
+Description: ruin complex in Waltensburg/Vuorz in the canton of the Grisons, Switzerland
+country: Switzerland
+located in: Breil/Brigels
+inception: 0765-01-01
+Jörgenberg Castle is a castle in the municipality of Waltensburg/Vuorz of the Canton of Graubünden in Switzerland. It is a Swiss heritage site of national significance.
+
+## The Circumcision
+QID: Q282277 | Type: Painting | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-the-circumcision-q282277.html
+Description: painting by Parmigianino
+creator: Parmigianino
+inception: 1523-01-01
+depicts: woman
+location: Detroit Institute of Arts
+movement: High Renaissance
+inventory number: 30.295
+The Circumcision, a painting by the Italian Mannerist artist Parmigianino of the common subject of the circumcision of Jesus, was executed around 1523 and is now in the Detroit Institute of Arts, Michigan, United States.
+
+## church Santa Maria della Celestia
+QID: Q385975 | Type: Church building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/church-church-santa-maria-della-celestia-q385975.html
+Description: church in Castello, Venice
+country: Italy
+located in: Venice
+Santa Maria Assunta in Cielo, Santa Maria Celeste or Santa Maria della Celestia was a Roman Catholic church in Venice, facing the Campo de la Celestia in the Castello district, just east of San Francesco della Vigna. It was dedicated to the Assumption of Mary.
+
+## Château du Girsberg
+QID: Q1011967 | Type: Castle | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-chateau-du-girsberg-q1011967.html
+Description: castle
+country: France
+located in: Ribeauvillé
+inception: 1300-01-01
+The Château du Girsberg is one of three castles which overlook the commune of Ribeauvillé in the Haut-Rhin département of France. It stands at an altitude of 528 m.
+
+## Santa Maria Ancillarum
+QID: Q1256178 | Type: Church building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/church-santa-maria-ancillarum-q1256178.html
+Description: church
+country: Italy
+located in: Naples
+architectural style: baroque architecture
+Santa Maria Ancillarum is a Roman Catholic church in Naples, Italy. Its most notable artwork is The Birth of the Virgin Mary by Giacinta Sacchetti (1734).
+
+## Eudlo Creek National Park
+QID: Q682401 | Type: Protected area | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-eudlo-creek-national-park-q682401.html
+Description: national park in Australia
+country: Australia
+located in: Queensland
+inception: 1951-01-01
+coordinates: -26.7069°, 152.9619°
+area: 0.421891555786133
+Eudlo Creek is a national park in the south of Palmwoods in the Sunshine Coast Region local government area of South East Queensland, Australia, 85 km north of Brisbane.
+
+## Schloss Ruegers
+QID: Q680943 | Type: Castle | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-schloss-ruegers-q680943.html
+Description: château
+country: Austria
+located in: Hardegg
+architectural style: Baroque
+Ruegers Castle is a Baroque castle in Riegersburg near Hardegg in Austria, near the border with the Czech Republic.
+
+## Qaidi
+QID: Q43534 | Type: Village | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/village-qaidi-q43534.html
+Description: village in Central District, Bushehr Province, Iran
+country: Iran
+located in: Jam Rural District
+coordinates: 27.8567°, 52.2906°
+Qaidi is a village in Jam Rural District of the Central District in Jam County, Bushehr province, Iran.
+
+## Boz Baz
+QID: Q43531 | Type: Village | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/village-boz-baz-q43531.html
+Description: village in Asaluyeh County, Iran
+country: Iran
+located in: Asaluyeh Rural District
+population: 2286
+coordinates: 27.4672°, 52.7211°
+Boz Baz is a village in Asaluyeh Rural District of the Central District in Asaluyeh County, Bushehr province, Iran.
+
+## Perla di Modena
+QID: Q521680 | Type: Painting | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-perla-di-modena-q521680.html
+Description: painting attributed to Raphael
+creator: Giulio Romano
+inception: 1518-01-01
+depicts: woman
+location: Galleria Estense
+movement: High Renaissance
+The Perla of Modena is an oil on panel painting, dated to 1518-1520 and now attributed to Raphael. It is now in the Galleria Estense in Modena.
+
+## Do Tusuru
+QID: Q43528 | Type: Village | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/village-do-tusuru-q43528.html
+Description: village in Jam County, Iran
+country: Iran
+located in: Kuri Rural District
+population: 36
+Do Tusuru is a village in Kuri Rural District, in the Central District of Jam County, Bushehr Province, Iran. At the 2006 census, its population was 55, in 12 families.
+
+## Gharbeh
+QID: Q43530 | Type: Village | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/village-gharbeh-q43530.html
+Description: village in Jam County, Iran
+country: Iran
+located in: Jam Rural District
+population: 64
+coordinates: 27.8203°, 52.2597°
+Gharbeh is a village in Jam Rural District, in the Central District of Jam County, Bushehr Province, Iran. At the 2006 census, its population was 42, in 8 families.
+
+## Beinn Reithe
+QID: Q35366 | Type: Mountain | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-beinn-reithe-q35366.html
+Description: mountain in Argyll and Bute, Scotland, UK
+country: United Kingdom
+located in: Argyll and Bute
+elevation: 655
+coordinates: 56.1333°, -4.8500°
+Beinn Reithe is a mountain in Argyll in the Scottish Highlands and forms part of the Ardgoil Peninsula and Arrochar Alps. Beinn Reithe is located between Loch Goil and Loch Long; it reaches a height just over 2,000 feet. The mountain is most noticeable from the western shores of Loch Goil and it is also within Loch Lomond and the Trossachs National Park.
+
+## Nünalphorn
+QID: Q43265 | Type: Mountain | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-nunalphorn-q43265.html
+Description: mountain
+country: Switzerland
+located in: Canton of Obwalden
+elevation: 2385
+coordinates: 46.8239°, 8.3256°
+mountain range: Uri Alps
+The Nünalphorn is a mountain of the Urner Alps, located on the border between the Swiss cantons of Nidwalden and Obwalden. It is located between the valleys of Melchtal and Engelberg.
+
+## St Luger's Church
+QID: Q391274 | Type: Church building | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/church-st-luger-s-church-q391274.html
+Description: church building in Billerbeck, North Rhine-Westphalia, Germany
+country: Germany
+located in: Billerbeck
+architectural style: Gothic Revival
+inception: 1892-01-01
+St Ludger's Church, also called Ludger's Cathedral, is a Roman Catholic pilgrimage church in the city of Billerbeck in the Diocese of Münster and one of the two churches of the Parish and Provostry of St John and St Ludger. It is a neo-Gothic hall church with transepts.
+
+## Gutenburg Castle
+QID: Q1012119 | Type: Castle | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-gutenburg-castle-q1012119.html
+Description: castle
+country: Germany
+located in: Gutenberg
+Gutenburg Castle, is the ruin of a hill castle above the village of Gutenberg in the county of Bad Kreuznach in the German state of Rhineland-Palatinate.
+
+## 28447 Arjunmathur
+QID: Q537940 | Type: Telescope | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-28447-arjunmathur-q537940.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Lincoln Near-Earth Asteroid Research
+astronomical code: Experimental Test Site
+
+
+## Juan Castro Blanco National Park
+QID: Q4175950 | Type: Protected area | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-juan-castro-blanco-national-park-q4175950.html
+Description: Costa Rican nature area
+country: Costa Rica
+located in: Alajuela Province
+inception: 1992-01-01
+coordinates: 10.2857°, -84.3293°
+Parque Nacional Juan Castro Blanco is a national park in the Arenal Huetar Norte Conservation Area in Alajuela Province in northern Costa Rica, about 100 kilometres (62 mi) north of San José It was established on 22 April 1992.
+
+## 114659 Sajnovics
+QID: Q251755 | Type: Telescope | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-114659-sajnovics-q251755.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Krisztián Sárneczky
+astronomical code: Piszkéstető Station
+
+
+## 23727 Akihasan
+QID: Q376559 | Type: Telescope | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-23727-akihasan-q376559.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Tomimaru Okuni
+astronomical code: Nanyo Observatory
+
+
+## 111570 Ágasvár
+QID: Q256967 | Type: Telescope | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-111570-agasvar-q256967.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Krisztián Sárneczky
+astronomical code: Piszkéstető Station
+
+
+## Lisina
+QID: Q44976 | Type: Mountain | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-lisina-q44976.html
+Description: mountain
+country: Bosnia and Herzegovina
+located in: Republika Srpska
+elevation: 1450
+coordinates: 44.3974°, 17.0420°
+mountain range: Dinaric Alps
+Lisina is a mountain of volcanic origin, located between the Municipality of Mrkonjić Grad and the Municipality of Šipovo, Bosnia and Herzegovina. Its highest peak, Bandira, is at a height of 1,467 m (4,813 ft).
+
+## 27493 Derikesibill
+QID: Q379131 | Type: Telescope | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-27493-derikesibill-q379131.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Lincoln Near-Earth Asteroid Research
+astronomical code: Experimental Test Site
+
+
+## 27098 Bocarsly
+QID: Q371754 | Type: Telescope | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-27098-bocarsly-q371754.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Lincoln Near-Earth Asteroid Research
+astronomical code: Experimental Test Site
+
+
+## Soyuz 7K-T
+QID: Q1827405 | Type: Spacecraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-7k-t-q1827405.html
+Description: second generation of the Soyuz spacecraft
+instance of: spacecraft
+The second generation of the Soyuz spacecraft, the Soyuz 7K-T, comprised Soyuz 12 through Soyuz 40 (1973–1981).
+
+## Mengtian experiment module
+QID: Q28671166 | Type: Spacecraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-mengtian-experiment-module-q28671166.html
+Description: Module of China space station
+instance of: spacecraft
+manufacturer: Shanghai Academy of Spaceflight Technology
+The Mengtian experiment module is a major module of the Tiangong space station. It is the second Experiment Module launched, after Wentian, and the second module to extend the existing Tianhe core module of the station. It was launched into orbit from the Wenchang Spacecraft Launch Site on 31 October 2022, successfully docking with Tianhe forward port at 20:27 UTC on the same day.
+
+## Soyuz 7K-TM
+QID: Q1826986 | Type: Spacecraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-soyuz-7k-tm-q1826986.html
+Description: variant of the 2nd-generation Soyuz spacecraft (1974–1976)
+instance of: spacecraft
+The 1975 Apollo–Soyuz Test Project version of the Soyuz spacecraft served as a technological bridge to the third generation Soyuz-T spacecraft (1976–1986).
+
+## unquadnilium
+QID: Q3029913 | Type: Chemical compound | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/compound-unquadnilium-q3029913.html
+Description: hypothetical chemical element with the atomic number 140
+instance of: chemical element
+subclass of: superactinide
+An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.
+
+## DJ mixer
+QID: Q1153925 | Type: Musical instrument | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-dj-mixer-q1153925.html
+Description: audio mixing console used by DJs
+instance of: musical instrument
+A DJ mixer is a type of audio mixing console used by disc jockeys (DJs) to control and manipulate multiple audio signals. Some DJs use the mixer to make seamless transitions from one song to another when they are playing records at a dance club. Hip hop DJs and turntablists use the DJ mixer to play record players like a musical instrument and create new sounds. DJs in the disco, house music, electronic dance music and other dance-oriented genres use the mixer to make smooth transitions between different sound recordings as they are playing. The sources are typically record turntables, compact cassettes, CDJs, or DJ software on a laptop. DJ mixers allow the DJ to use headphones to preview the next song before playing it to the audience. Most low- to mid-priced DJ mixers can only accommodate two turntables or CD players, but some mixers can accommodate up to six turntables or CD players. DJs and turntablists in hip hop music and nu metal use DJ mixers to create beats, loops and so-called scratching sound effects.
+
+## Kacapi
+QID: Q1823485 | Type: Musical instrument | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-kacapi-q1823485.html
+Description: Indonesian plucked string instrument consisting of a flat or box-shaped body with multiple strings
+instance of: musical instrument
+subclass of: gamelan
+The kacapi is a traditional zither of Sundanese people in Indonesia. This musical instrument is similar to Chinese guzheng, Japanese koto, the Mongolian yatga, the Korean gayageum, the Vietnamese đàn tranh and the Kazakh jetigen. The kacapi played as the main accompanying instrument in the tembang Sunda or Mamaos Cianjuran, kacapi suling genre, pantun stories recitation or an additional instrument in gamelan degung performance.
+
+## Gambang
+QID: Q2631432 | Type: Musical instrument | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/instrument-gambang-q2631432.html
+Description: wooden xylophone used in Javanese gamelan
+instance of: type of musical instrument
+subclass of: xylophone
+A gambang, properly called a gambang kayu is a xylophone-like instrument used in Indonesian gamelan and kulintang ensembles. It has wooden bars (wilah) in contrast to the metallic ones of the more typical metallophones in a gamelan. A largely obsolete instrument, the gambang gangsa, is a similar instrument made with metal bars.
+
+## Russian Research Module
+QID: Q580212 | Type: Spacecraft | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/spacecraft-russian-research-module-q580212.html
+Description: Cancelled component of the International Space Station
+instance of: spacecraft
+The Russian Research Module (RM) was to be a Russian component of the International Space Station (ISS) that provided facilities for Russian science experiments and research.
+
+## untriquadium
+QID: Q3552040 | Type: Chemical compound | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/compound-untriquadium-q3552040.html
+Description: hypothetical chemical element with the atomic number 134
+instance of: hypothetical chemical element
+subclass of: superactinide
+An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.
+
+## untriennium
+QID: Q548592 | Type: Chemical compound | Day: 2026-12-28
+URL: https://feng20100326.github.io/rare-atlas/entries/compound-untriennium-q548592.html
+Description: hypothetical chemical element with the atomic number 139
+instance of: chemical element
+subclass of: transuranium element
+An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.

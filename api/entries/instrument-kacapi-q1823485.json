@@ -1,0 +1,64 @@
+{
+  "id": "instrument/Q1823485",
+  "qid": "Q1823485",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "Kacapi",
+  "titleZh": null,
+  "description": "Indonesian plucked string instrument consisting of a flat or box-shaped body with multiple strings",
+  "descriptionZh": null,
+  "extract": "The kacapi is a traditional zither of Sundanese people in Indonesia. This musical instrument is similar to Chinese guzheng, Japanese koto, the Mongolian yatga, the Korean gayageum, the Vietnamese đàn tranh and the Kazakh jetigen. The kacapi played as the main accompanying instrument in the tembang Sunda or Mamaos Cianjuran, kacapi suling genre, pantun stories recitation or an additional instrument in gamelan degung performance.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles containing Chinese-language text",
+    "Articles containing Korean-language text",
+    "Articles containing Mongolian-language text",
+    "Articles containing Vietnamese-language text",
+    "Articles needing additional references from April 2021",
+    "Articles with short description",
+    "Box zithers",
+    "Indonesian musical instruments",
+    "Music of West Java",
+    "Pages using the Phonos extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "musical instrument"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "gamelan"
+    }
+  ],
+  "sitelinks": 12,
+  "inboundLinks": 174,
+  "articleChars": 7841,
+  "articleTitle": "Kacapi",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kacapi",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kacapi-suling-full.jpg/330px-Kacapi-suling-full.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "instrument-kacapi-q1823485",
+  "collectedAt": "2026-12-28T08:07:48.145Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-kacapi-q1823485.html",
+  "cite": "Rare Atlas. \"Kacapi.\" Entry Q1823485, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/instrument-kacapi-q1823485.html. Sources: Wikidata Q1823485; Wikipedia, \"Kacapi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1823485",
+      "url": "https://www.wikidata.org/wiki/Q1823485",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kacapi",
+      "url": "https://en.wikipedia.org/wiki/Kacapi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

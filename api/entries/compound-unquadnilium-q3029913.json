@@ -1,0 +1,58 @@
+{
+  "id": "compound/Q3029913",
+  "qid": "Q3029913",
+  "type": "compound",
+  "typeLabel": "Chemical compound",
+  "title": "unquadnilium",
+  "titleZh": "Uqn",
+  "description": "hypothetical chemical element with the atomic number 140",
+  "descriptionZh": null,
+  "extract": "An extended periodic table theorizes about chemical elements beyond those currently known and proven. The element with the highest atomic number known is oganesson (Z = 118), which completes the seventh period (row) in the periodic table. All elements in the eighth period and beyond thus remain purely hypothetical.",
+  "categories": [
+    "Avoided double redirects",
+    "Hypothetical chemical elements",
+    "Printworthy redirects",
+    "Redirects connected to a Wikidata item",
+    "Redirects from subtopics",
+    "Redirects with possibilities"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "chemical element"
+    },
+    {
+      "prop": "P279",
+      "label": "subclass of",
+      "value": "superactinide"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 64,
+  "articleChars": 232,
+  "articleTitle": "Unquadnilium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unquadnilium",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/330px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "compound-unquadnilium-q3029913",
+  "collectedAt": "2026-12-28T08:07:43.067Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/compound-unquadnilium-q3029913.html",
+  "cite": "Rare Atlas. \"unquadnilium.\" Entry Q3029913, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/compound-unquadnilium-q3029913.html. Sources: Wikidata Q3029913; Wikipedia, \"Unquadnilium\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3029913",
+      "url": "https://www.wikidata.org/wiki/Q3029913",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Unquadnilium",
+      "url": "https://en.wikipedia.org/wiki/Unquadnilium",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

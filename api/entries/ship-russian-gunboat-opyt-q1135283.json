@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q1135283",
+  "qid": "Q1135283",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Russian gunboat Opyt",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "The gunboat Opyt was the first ironclad warship commissioned by the Imperial Russian Navy. It was built by Carr and MacPherson at the Baltic shipyard in Saint Petersburg. English and Russian wrought iron plates 1200 x 1000 mm in size protected the front part of the gunboat.",
+  "categories": [
+    "1861 ships",
+    "Articles containing Russian-language text",
+    "Articles with Russian-language sources (ru)",
+    "CS1 Russian-language sources (ru)",
+    "CS1 uses Russian-language script (ru)",
+    "Gunboats of the Imperial Russian Navy",
+    "Naval ships decommissioned in 1906",
+    "Ships built at the Baltic Shipyard",
+    "Ships of the Imperial Russian Navy",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Baltic Shipyard"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 6,
+  "articleChars": 3280,
+  "articleTitle": "Russian gunboat Opyt",
+  "wikipedia": "https://en.wikipedia.org/wiki/Russian_gunboat_Opyt",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2006._%D0%9C%D0%B0%D1%80%D0%BA%D0%B0_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8_block_hi12612404864b2d00a6b13d9.jpg/330px-2006._%D0%9C%D0%B0%D1%80%D0%BA%D0%B0_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8_block_hi12612404864b2d00a6b13d9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-russian-gunboat-opyt-q1135283",
+  "collectedAt": "2026-12-28T08:04:05.620Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-russian-gunboat-opyt-q1135283.html",
+  "cite": "Rare Atlas. \"Russian gunboat Opyt.\" Entry Q1135283, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/ship-russian-gunboat-opyt-q1135283.html. Sources: Wikidata Q1135283; Wikipedia, \"Russian gunboat Opyt\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1135283",
+      "url": "https://www.wikidata.org/wiki/Q1135283",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Russian gunboat Opyt",
+      "url": "https://en.wikipedia.org/wiki/Russian_gunboat_Opyt",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

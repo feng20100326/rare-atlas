@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q288639",
+  "qid": "Q288639",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "ACOnet",
+  "titleZh": null,
+  "description": "ACOnet is the Austrian National Research and Education Network (NREN) for science, research, education, and culture.",
+  "descriptionZh": null,
+  "extract": "ACOnet is the name of the national research and education network in Austria. The ACONET association promotes the development and use of that network. ACOnet is not managed and operated by ACONET, but by a unit in the Computing Centre of the University of Vienna that also operates the Vienna Internet Exchange. The University of Vienna represents ACOnet internationally, for example as a member of TERENA and as a participant in the project that funds the European backbone network GÉANT.",
+  "categories": [
+    "Internet in Austria",
+    "National research and education networks"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1986-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Vienna"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Shibboleth Consortium"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 10,
+  "articleChars": 7040,
+  "articleTitle": "ACOnet",
+  "wikipedia": "https://en.wikipedia.org/wiki/ACOnet",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/03/ACOnet_%28Austria%29_logo.png/330px-ACOnet_%28Austria%29_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-aconet-q288639",
+  "collectedAt": "2026-12-28T08:04:26.955Z",
+  "day": "2026-12-28",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-aconet-q288639.html",
+  "cite": "Rare Atlas. \"ACOnet.\" Entry Q288639, published 2026-12-28. https://feng20100326.github.io/rare-atlas/entries/organisation-aconet-q288639.html. Sources: Wikidata Q288639; Wikipedia, \"ACOnet\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q288639",
+      "url": "https://www.wikidata.org/wiki/Q288639",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "ACOnet",
+      "url": "https://en.wikipedia.org/wiki/ACOnet",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
