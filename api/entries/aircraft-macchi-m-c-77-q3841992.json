@@ -1,0 +1,60 @@
+{
+  "id": "aircraft/Q3841992",
+  "qid": "Q3841992",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Macchi M.C.77",
+  "titleZh": null,
+  "description": "1930s Italian flying boat",
+  "descriptionZh": null,
+  "extract": "The Macchi M.C.77 was a reconnaissance bomber flying boat built by Macchi in the thirties and remained at the prototype stage.",
+  "categories": [
+    "1930s Italian patrol aircraft",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Flying boats",
+    "High-wing aircraft",
+    "Macchi aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Alenia Aermacchi"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 65,
+  "articleChars": 6261,
+  "articleTitle": "Macchi M.C.77",
+  "wikipedia": "https://en.wikipedia.org/wiki/Macchi_M.C.77",
+  "thumbnail": null,
+  "slug": "aircraft-macchi-m-c-77-q3841992",
+  "collectedAt": "2026-12-29T08:02:04.590Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-macchi-m-c-77-q3841992.html",
+  "cite": "Rare Atlas. \"Macchi M.C.77.\" Entry Q3841992, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/aircraft-macchi-m-c-77-q3841992.html. Sources: Wikidata Q3841992; Wikipedia, \"Macchi M.C.77\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3841992",
+      "url": "https://www.wikidata.org/wiki/Q3841992",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Macchi M.C.77",
+      "url": "https://en.wikipedia.org/wiki/Macchi_M.C.77",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

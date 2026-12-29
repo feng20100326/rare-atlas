@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q5009524",
+  "qid": "Q5009524",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CCGS Cape Roger",
+  "titleZh": null,
+  "description": "ship built in 1977",
+  "descriptionZh": null,
+  "extract": "CCGS Cape Roger is the lead ship of the Cape Roger-class fisheries patrol vessels operated by the Canadian Coast Guard. The ship entered service in 1977 and was assigned to monitor the Atlantic fisheries. During the Turbot War, Cape Roger took part in the detainment of the Spanish fishing trawler Estai. The ship is currently in service.",
+  "categories": [
+    "1976 ships",
+    "All Wikipedia articles written in Canadian English",
+    "Articles with short description",
+    "Cape Roger-class patrol boats",
+    "IMO numbers",
+    "Ship infoboxes without an image",
+    "Ships articles with undated status",
+    "Ships built in Nova Scotia",
+    "Ships of the Canadian Coast Guard",
+    "Short description is different from Wikidata",
+    "Use Canadian English from September 2026",
+    "Use dmy dates from January 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 21,
+  "articleChars": 9886,
+  "articleTitle": "CCGS Cape Roger",
+  "wikipedia": "https://en.wikipedia.org/wiki/CCGS_Cape_Roger",
+  "thumbnail": null,
+  "slug": "ship-ccgs-cape-roger-q5009524",
+  "collectedAt": "2026-12-29T08:01:06.789Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-cape-roger-q5009524.html",
+  "cite": "Rare Atlas. \"CCGS Cape Roger.\" Entry Q5009524, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-cape-roger-q5009524.html. Sources: Wikidata Q5009524; Wikipedia, \"CCGS Cape Roger\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5009524",
+      "url": "https://www.wikidata.org/wiki/Q5009524",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CCGS Cape Roger",
+      "url": "https://en.wikipedia.org/wiki/CCGS_Cape_Roger",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

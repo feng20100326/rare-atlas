@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q153664",
+  "qid": "Q153664",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Lousberg",
+  "titleZh": "盧斯山",
+  "description": "hill in Aachen, Germany",
+  "descriptionZh": null,
+  "extract": "At 264 meters, the Lousberg is a prominent elevation on the northern edge of the historic center of Aachen, which was laid out as a forest and mountain park at the beginning of the 19th century according to plans by Maximilian Friedrich Weyhe. The origin of the name is not entirely clear. It could come from lousen, since the mountain offers an excellent panoramic view, or it could be traced back to Louis the Pious, the son of Charlemagne. Another explanation has to do with the Aachen dialect term lous, which means \"clever\".",
+  "categories": [
+    "All articles to be expanded",
+    "All articles with empty sections",
+    "Articles containing German-language text",
+    "Articles to be expanded from November 2024",
+    "Articles with empty sections from November 2024",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "CS1 interwiki-linked names",
+    "Commons category link is on Wikidata",
+    "Mountains and hills of North Rhine-Westphalia",
+    "Mountains under 1000 metres",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Aachen"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "264"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "50.7856°, 6.0826°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 21,
+  "articleChars": 22281,
+  "articleTitle": "Lousberg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lousberg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Aachen%2C_Lousberg.jpg/330px-Aachen%2C_Lousberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-lousberg-q153664",
+  "collectedAt": "2026-12-29T08:02:56.088Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-lousberg-q153664.html",
+  "cite": "Rare Atlas. \"Lousberg.\" Entry Q153664, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/mountain-lousberg-q153664.html. Sources: Wikidata Q153664; Wikipedia, \"Lousberg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q153664",
+      "url": "https://www.wikidata.org/wiki/Q153664",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lousberg",
+      "url": "https://en.wikipedia.org/wiki/Lousberg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

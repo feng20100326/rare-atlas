@@ -1,0 +1,58 @@
+{
+  "id": "instrument/Q3179056",
+  "qid": "Q3179056",
+  "type": "instrument",
+  "typeLabel": "Musical instrument",
+  "title": "evil laughter",
+  "titleZh": null,
+  "description": "stock manic laughter by a villain in fiction",
+  "descriptionZh": null,
+  "extract": "Evil laughter or maniacal laughter is a distinct laughter that is typically exhibited by villains in fiction. It is associated with the horror genre.",
+  "categories": [
+    "1860s neologisms",
+    "All articles with unsourced statements",
+    "Articles with hAudio microformats",
+    "Articles with short description",
+    "Articles with unsourced statements from December 2010",
+    "Good and evil",
+    "Humour",
+    "Interjections",
+    "Laughter",
+    "Short description is different from Wikidata",
+    "Sound effects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "cliché"
+    }
+  ],
+  "sitelinks": 12,
+  "inboundLinks": 64,
+  "articleChars": 4928,
+  "articleTitle": "Evil laughter",
+  "wikipedia": "https://en.wikipedia.org/wiki/Evil_laughter",
+  "thumbnail": null,
+  "slug": "instrument-evil-laughter-q3179056",
+  "collectedAt": "2026-12-29T08:04:14.126Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/instrument-evil-laughter-q3179056.html",
+  "cite": "Rare Atlas. \"evil laughter.\" Entry Q3179056, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/instrument-evil-laughter-q3179056.html. Sources: Wikidata Q3179056; Wikipedia, \"Evil laughter\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3179056",
+      "url": "https://www.wikidata.org/wiki/Q3179056",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Evil laughter",
+      "url": "https://en.wikipedia.org/wiki/Evil_laughter",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

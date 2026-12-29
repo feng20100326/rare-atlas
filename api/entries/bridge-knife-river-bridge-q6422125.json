@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q6422125",
+  "qid": "Q6422125",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Knife River Bridge",
+  "titleZh": null,
+  "description": "Historic bridge in North Dakota, United States of America",
+  "descriptionZh": null,
+  "extract": "The Knife River Bridge near Stanton, North Dakota, is a Pratt through-truss structure that was built in 1898. It was listed on the National Register of Historic Places in 2001.",
+  "categories": [
+    "1898 establishments in North Dakota",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1898",
+    "Coordinates on Wikidata",
+    "Knife River",
+    "Midwestern United States bridge (structure) stubs",
+    "National Register of Historic Places in Mercer County, North Dakota",
+    "North Dakota Registered Historic Places stubs",
+    "North Dakota building and structure stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "North Dakota"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "47.3267°, -101.4686°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 14,
+  "articleChars": 2201,
+  "articleTitle": "Knife River Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Knife_River_Bridge",
+  "thumbnail": null,
+  "slug": "bridge-knife-river-bridge-q6422125",
+  "collectedAt": "2026-12-29T08:01:27.691Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-knife-river-bridge-q6422125.html",
+  "cite": "Rare Atlas. \"Knife River Bridge.\" Entry Q6422125, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/bridge-knife-river-bridge-q6422125.html. Sources: Wikidata Q6422125; Wikipedia, \"Knife River Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6422125",
+      "url": "https://www.wikidata.org/wiki/Q6422125",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Knife River Bridge",
+      "url": "https://en.wikipedia.org/wiki/Knife_River_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

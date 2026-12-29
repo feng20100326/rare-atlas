@@ -1,0 +1,79 @@
+{
+  "id": "film/Q17450",
+  "qid": "Q17450",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "iGo to Japan",
+  "titleZh": null,
+  "description": "2008 three-part episode of iCarly directed by Steve Hoefer",
+  "descriptionZh": null,
+  "extract": "iGo to Japan is a 2008 live-action comedy adventure television film that is based on Dan Schneider's Nickelodeon TV series iCarly. It serves as the fifth episode of the second season of the show. It premiered on November 8, 2008, on Nickelodeon, and November 21 on YTV. The television movie stars Miranda Cosgrove, Jennette McCurdy, Nathan Kress, Jerry Trainor, and Mary Scheer. The film was directed by Steve Hoefer. Production began in early 2008 and lasted 4 to 5 weeks.",
+  "categories": [
+    "2008 American films",
+    "2008 American television episodes",
+    "2008 English-language films",
+    "2008 films",
+    "2008 teen comedy films",
+    "2008 television films",
+    "All articles with dead external links",
+    "American comedy television films",
+    "American teen comedy films",
+    "Articles with dead external links from December 2025",
+    "Articles with short description",
+    "English-language teen comedy films"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Steve Hoefer"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2008-11-08"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Jonathan Mangum"
+    },
+    {
+      "prop": "P272",
+      "label": "production company",
+      "value": "CBS Studios"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "72"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 74,
+  "articleChars": 9677,
+  "articleTitle": "IGo to Japan",
+  "wikipedia": "https://en.wikipedia.org/wiki/IGo_to_Japan",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/49/IGo_to_Japan_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-igo-to-japan-q17450",
+  "collectedAt": "2026-12-29T08:04:03.126Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-igo-to-japan-q17450.html",
+  "cite": "Rare Atlas. \"iGo to Japan.\" Entry Q17450, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/film-igo-to-japan-q17450.html. Sources: Wikidata Q17450; Wikipedia, \"IGo to Japan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q17450",
+      "url": "https://www.wikidata.org/wiki/Q17450",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "IGo to Japan",
+      "url": "https://en.wikipedia.org/wiki/IGo_to_Japan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

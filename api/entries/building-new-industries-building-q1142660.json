@@ -1,0 +1,60 @@
+{
+  "id": "building/Q1142660",
+  "qid": "Q1142660",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "New Industries Building",
+  "titleZh": null,
+  "description": "building in San Francisco, California, United States",
+  "descriptionZh": null,
+  "extract": "The New Industries Building is a building on the western end of Alcatraz Island off the coast of San Francisco, United States. It was constructed in 1939 for $186,000 as part of a $1.1 million modernization scheme which also included the water tower, power house, officers quarters and remodeling of the D-block.",
+  "categories": [
+    "1939 establishments in California",
+    "Alcatraz Island",
+    "All articles with vague or ambiguous time",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata",
+    "Vague or ambiguous time from November 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "San Francisco"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 44,
+  "articleChars": 2714,
+  "articleTitle": "New Industries Building",
+  "wikipedia": "https://en.wikipedia.org/wiki/New_Industries_Building",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/VIEW_FROM_NORTHWEST_-_Alcatraz%2C_Laundry_Building%2C_Alcatraz_Island%2C_San_Francisco_Bay%2C_San_Francisco%2C_San_Francisco_County%2C_CA_HABS_CAL%2C38-ALCA%2C1-D-1.tif/lossy-page1-330px-VIEW_FROM_NORTHWEST_-_Alcatraz%2C_Laundry_Building%2C_Alcatraz_Island%2C_San_Francisco_Bay%2C_San_Francisco%2C_San_Francisco_County%2C_CA_HABS_CAL%2C38-ALCA%2C1-D-1.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-new-industries-building-q1142660",
+  "collectedAt": "2026-12-29T08:01:37.566Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-new-industries-building-q1142660.html",
+  "cite": "Rare Atlas. \"New Industries Building.\" Entry Q1142660, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/building-new-industries-building-q1142660.html. Sources: Wikidata Q1142660; Wikipedia, \"New Industries Building\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1142660",
+      "url": "https://www.wikidata.org/wiki/Q1142660",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "New Industries Building",
+      "url": "https://en.wikipedia.org/wiki/New_Industries_Building",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

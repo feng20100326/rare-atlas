@@ -1,0 +1,61 @@
+{
+  "id": "ship/Q5009501",
+  "qid": "Q5009501",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CCGS C.P. Edwards",
+  "titleZh": null,
+  "description": "ship built in 2015",
+  "descriptionZh": null,
+  "extract": "CCGS C.P. Edwards was a Canadian Coast Guard ship. Entering into service as a coastal freighter in 1946 with the name Ottawa Mayhill, it was commissioned in 1947 as CGS C.P. Edwards for the Department of Transport's Marine Service, serving as a light vessel. C.P. Edwards was transferred into the newly created Canadian Coast Guard in 1962, and was decommissioned in 1972. The vessel was sold to private interests that year. An engine was acquired by Canadian Science and Technology Museum in 1976. The Canadian registry of the vessel was closed in 1979 and the ship was sold to U.S. interests.",
+  "categories": [
+    "1946 ships",
+    "Canadian Government Ship",
+    "Deprecated archive template links",
+    "IMO numbers",
+    "Navaids tenders of the Canadian Coast Guard",
+    "Service vessels of Canada",
+    "Ship infoboxes without an image",
+    "Ships built in Collingwood, Ontario",
+    "Use dmy dates from May 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Collingwood Shipbuilding"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 14,
+  "articleChars": 6535,
+  "articleTitle": "CCGS C.P. Edwards",
+  "wikipedia": "https://en.wikipedia.org/wiki/CCGS_C.P._Edwards",
+  "thumbnail": null,
+  "slug": "ship-ccgs-c-p-edwards-q5009501",
+  "collectedAt": "2026-12-29T08:01:53.564Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-c-p-edwards-q5009501.html",
+  "cite": "Rare Atlas. \"CCGS C.P. Edwards.\" Entry Q5009501, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-c-p-edwards-q5009501.html. Sources: Wikidata Q5009501; Wikipedia, \"CCGS C.P. Edwards\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5009501",
+      "url": "https://www.wikidata.org/wiki/Q5009501",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CCGS C.P. Edwards",
+      "url": "https://en.wikipedia.org/wiki/CCGS_C.P._Edwards",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

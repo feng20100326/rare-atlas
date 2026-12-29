@@ -1,0 +1,74 @@
+{
+  "id": "church/Q1105759",
+  "qid": "Q1105759",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Church of the Holy Communion and Buildings",
+  "titleZh": "圣餐堂",
+  "description": "church in New York City",
+  "descriptionZh": null,
+  "extract": "The Church of the Holy Communion and Buildings are historic former Episcopal church buildings at 656–662 Avenue of the Americas at West 20th Street in the Flatiron District of Manhattan, New York City. A pioneering work of American Gothic Revival, the church served as an Episcopal parish from its construction in 1845 to its closure in 1975. The buildings have since been used for a number of different purposes, most famously as the New York City location of The Limelight nightclub from 1983 to 2003. It currently houses a gym.",
+  "categories": [
+    "1844 establishments in New York (state)",
+    "19th-century Episcopal church buildings",
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "CS1 maint: multiple names: authors list",
+    "Churches completed in 1844",
+    "Churches in Manhattan",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Flatiron District",
+    "Former Episcopal church buildings in New York City"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Manhattan"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic Revival"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1844-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 500,
+  "articleChars": 11776,
+  "articleTitle": "Church of the Holy Communion and Buildings",
+  "wikipedia": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Communion_and_Buildings",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Limelight.jpg/330px-Limelight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-church-of-the-holy-communion-and-buildings-q1105759",
+  "collectedAt": "2026-12-29T08:02:18.668Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-church-of-the-holy-communion-and-buildings-q1105759.html",
+  "cite": "Rare Atlas. \"Church of the Holy Communion and Buildings.\" Entry Q1105759, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/church-church-of-the-holy-communion-and-buildings-q1105759.html. Sources: Wikidata Q1105759; Wikipedia, \"Church of the Holy Communion and Buildings\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1105759",
+      "url": "https://www.wikidata.org/wiki/Q1105759",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Church of the Holy Communion and Buildings",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Communion_and_Buildings",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

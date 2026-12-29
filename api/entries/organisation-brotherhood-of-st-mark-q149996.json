@@ -1,0 +1,52 @@
+{
+  "id": "organisation/Q149996",
+  "qid": "Q149996",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Brotherhood of St. Mark",
+  "titleZh": null,
+  "description": "the name of an important organization of German fencers in the 16th century",
+  "descriptionZh": null,
+  "extract": "The Brotherhood of Saint Mark was an organization of German swordsmen active in the early modern period.",
+  "categories": [
+    "15th-century establishments in the Holy Roman Empire",
+    "All articles lacking in-text citations",
+    "All articles with specifically marked weasel-worded phrases",
+    "Articles containing German-language text",
+    "Articles lacking in-text citations from December 2018",
+    "Articles with short description",
+    "Articles with specifically marked weasel-worded phrases from August 2025",
+    "CS1 German-language sources (de)",
+    "Historical European martial arts",
+    "Historical fencing",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 8,
+  "inboundLinks": 9,
+  "articleChars": 5565,
+  "articleTitle": "Brotherhood of Saint Mark",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brotherhood_of_Saint_Mark",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Marxbrueder.gif/330px-Marxbrueder.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-brotherhood-of-st-mark-q149996",
+  "collectedAt": "2026-12-29T08:04:04.727Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-brotherhood-of-st-mark-q149996.html",
+  "cite": "Rare Atlas. \"Brotherhood of St. Mark.\" Entry Q149996, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/organisation-brotherhood-of-st-mark-q149996.html. Sources: Wikidata Q149996; Wikipedia, \"Brotherhood of Saint Mark\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q149996",
+      "url": "https://www.wikidata.org/wiki/Q149996",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Brotherhood of Saint Mark",
+      "url": "https://en.wikipedia.org/wiki/Brotherhood_of_Saint_Mark",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

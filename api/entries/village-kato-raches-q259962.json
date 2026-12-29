@@ -1,0 +1,71 @@
+{
+  "id": "village/Q259962",
+  "qid": "Q259962",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Kato Raches",
+  "titleZh": null,
+  "description": "village on the Greek island of Icaria",
+  "descriptionZh": null,
+  "extract": "Nas is a small village on the Greek island of Icaria.\nIt is famous for the beach which is located near the ruins of an ancient temple dedicated to the goddess Artemis.",
+  "categories": [
+    "All articles lacking sources",
+    "All stub articles",
+    "Articles lacking sources from April 2026",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Ikaria",
+    "North Aegean geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Greece"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Commune of Raches"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "68"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "37.6219°, 26.0600°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 6,
+  "articleChars": 505,
+  "articleTitle": "Nas (Ikaria)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nas_(Ikaria)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/The_bay_at_Nas%2C_Icaria%2C_Greece_%2813_July_2007%29.JPG/330px-The_bay_at_Nas%2C_Icaria%2C_Greece_%2813_July_2007%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-kato-raches-q259962",
+  "collectedAt": "2026-12-29T08:02:38.622Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-kato-raches-q259962.html",
+  "cite": "Rare Atlas. \"Kato Raches.\" Entry Q259962, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/village-kato-raches-q259962.html. Sources: Wikidata Q259962; Wikipedia, \"Nas (Ikaria)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q259962",
+      "url": "https://www.wikidata.org/wiki/Q259962",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nas (Ikaria)",
+      "url": "https://en.wikipedia.org/wiki/Nas_(Ikaria)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

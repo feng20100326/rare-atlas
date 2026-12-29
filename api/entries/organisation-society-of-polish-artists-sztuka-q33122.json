@@ -1,0 +1,57 @@
+{
+  "id": "organisation/Q33122",
+  "qid": "Q33122",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Society of Polish Artists \"Sztuka\"",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "The Society of Polish Artists \"Sztuka\" founded in 1897 in Kraków, was a gathering of prominent Polish visual artists from around the turn of the century living under the foreign partitions of Poland. Its main goal was to reaffirm the importance and unique character of Polish contemporary art at a time, when Poland could not exist as a sovereign nation.",
+  "categories": [
+    "Art Nouveau",
+    "Articles containing Polish-language text",
+    "Culture in Kraków",
+    "Culture of Poland",
+    "Polish art"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1897-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Kraków"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 33,
+  "articleChars": 7730,
+  "articleTitle": "Society of Polish Artists \"Sztuka\"",
+  "wikipedia": "https://en.wikipedia.org/wiki/Society_of_Polish_Artists_%22Sztuka%22",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Towarzystwo_Sztuka_1897_%28logo%29.jpg/330px-Towarzystwo_Sztuka_1897_%28logo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-society-of-polish-artists-sztuka-q33122",
+  "collectedAt": "2026-12-29T08:03:51.474Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-society-of-polish-artists-sztuka-q33122.html",
+  "cite": "Rare Atlas. \"Society of Polish Artists \"Sztuka\".\" Entry Q33122, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/organisation-society-of-polish-artists-sztuka-q33122.html. Sources: Wikidata Q33122; Wikipedia, \"Society of Polish Artists \"Sztuka\"\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q33122",
+      "url": "https://www.wikidata.org/wiki/Q33122",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Society of Polish Artists \"Sztuka\"",
+      "url": "https://en.wikipedia.org/wiki/Society_of_Polish_Artists_%22Sztuka%22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "building/Q1711629",
+  "qid": "Q1711629",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Julburg",
+  "titleZh": null,
+  "description": "building in Leipzig, Saxony, Germany",
+  "descriptionZh": null,
+  "extract": "The listed villa Julburg in the Bachviertel in Leipzig, Germany, is considered one of the most beautiful buildings of historicism and was the residence of the architect Oskar Mothes.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles containing explicitly cited English-language text",
+    "Articles with short description",
+    "Buildings and structures in Leipzig",
+    "CS1 German-language sources (de)",
+    "Commons category link is locally defined",
+    "Gothic Revival architecture in Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Zentrum-West"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Leipzig"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 2,
+  "articleChars": 6184,
+  "articleTitle": "Julburg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Julburg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Villa_Mothes_Leipzig_01_retusche.jpg/330px-Villa_Mothes_Leipzig_01_retusche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-julburg-q1711629",
+  "collectedAt": "2026-12-29T08:02:01.261Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-julburg-q1711629.html",
+  "cite": "Rare Atlas. \"Julburg.\" Entry Q1711629, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/building-julburg-q1711629.html. Sources: Wikidata Q1711629; Wikipedia, \"Julburg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1711629",
+      "url": "https://www.wikidata.org/wiki/Q1711629",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Julburg",
+      "url": "https://en.wikipedia.org/wiki/Julburg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

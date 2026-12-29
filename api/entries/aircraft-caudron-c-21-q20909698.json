@@ -1,0 +1,58 @@
+{
+  "id": "aircraft/Q20909698",
+  "qid": "Q20909698",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Caudron C.21",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Caudron C.21 was a French twin engine biplane built just after World War I, able to carry three passengers in an open cockpit.",
+  "categories": [
+    "1910s French civil aircraft",
+    "Aircraft first flown in 1919",
+    "Articles containing French-language text",
+    "Biplanes",
+    "Caudron aircraft",
+    "Rotary-engined aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Caudron"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 98,
+  "articleChars": 7473,
+  "articleTitle": "Caudron C.21",
+  "wikipedia": "https://en.wikipedia.org/wiki/Caudron_C.21",
+  "thumbnail": null,
+  "slug": "aircraft-caudron-c-21-q20909698",
+  "collectedAt": "2026-12-29T08:02:13.510Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-caudron-c-21-q20909698.html",
+  "cite": "Rare Atlas. \"Caudron C.21.\" Entry Q20909698, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/aircraft-caudron-c-21-q20909698.html. Sources: Wikidata Q20909698; Wikipedia, \"Caudron C.21\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q20909698",
+      "url": "https://www.wikidata.org/wiki/Q20909698",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Caudron C.21",
+      "url": "https://en.wikipedia.org/wiki/Caudron_C.21",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "spacecraft/Q1384557",
+  "qid": "Q1384557",
+  "type": "spacecraft",
+  "typeLabel": "Spacecraft",
+  "title": "Explorer 33",
+  "titleZh": null,
+  "description": "American scientific satellite from Explorer programme, forth in the Interplanetary Monitoring Platform series",
+  "descriptionZh": null,
+  "extract": "Explorer 33, also known as IMP-D and AIMP-1, is a spacecraft in the Explorer program launched by NASA on 1 July 1966 on a mission of scientific exploration. It was the fourth satellite launched as part of the Interplanetary Monitoring Platform series, and the first of two \"Anchored IMP\" spacecraft to study the environment around Earth at lunar distances, aiding the Apollo program. It marked a departure in design from its predecessors, IMP-A through IMP-C. Explorer 35 was the companion spacecraft to Explorer 33 in the Anchored IMP program, but Explorer 34 (IMP-F) was the next spacecraft to fly, launching about two months before AIMP-E, both in 1967.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Explorers Program",
+    "Interplanetary Monitoring Platform",
+    "Satellite launch failures",
+    "Short description is different from Wikidata",
+    "Source attribution",
+    "Spacecraft launched in 1966",
+    "Use American English from January 2014",
+    "Use dmy dates from November 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "spacecraft"
+    }
+  ],
+  "sitelinks": 12,
+  "inboundLinks": 236,
+  "articleChars": 22304,
+  "articleTitle": "Explorer 33",
+  "wikipedia": "https://en.wikipedia.org/wiki/Explorer_33",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/IMP-D.jpg/330px-IMP-D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "spacecraft-explorer-33-q1384557",
+  "collectedAt": "2026-12-29T08:04:12.519Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-33-q1384557.html",
+  "cite": "Rare Atlas. \"Explorer 33.\" Entry Q1384557, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/spacecraft-explorer-33-q1384557.html. Sources: Wikidata Q1384557; Wikipedia, \"Explorer 33\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1384557",
+      "url": "https://www.wikidata.org/wiki/Q1384557",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Explorer 33",
+      "url": "https://en.wikipedia.org/wiki/Explorer_33",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

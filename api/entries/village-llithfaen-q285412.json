@@ -1,0 +1,69 @@
+{
+  "id": "village/Q285412",
+  "qid": "Q285412",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Llithfaen",
+  "titleZh": null,
+  "description": "village in Gwynedd, Wales, UK",
+  "descriptionZh": null,
+  "extract": "Llithfaen is a village on the North West of Wales on the Llŷn Peninsula in Gwynedd, Wales. It is within the community of Pistyll near Caernarfon Bay. Pwllheli is the nearest town, approximately 8 miles (13 km) away, and Caernarfon is 16 miles (26 km) away.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Articles with unsourced statements from July 2023",
+    "Articles with unsourced statements from March 2022",
+    "CS1 Welsh-language sources (cy)",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Gwynedd geography stubs",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pistyll"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "52.9606°, -4.4489°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 237,
+  "articleChars": 4788,
+  "articleTitle": "Llithfaen",
+  "wikipedia": "https://en.wikipedia.org/wiki/Llithfaen",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/View_east_along_Liverpool_Terrace%2C_Llithfaen_-_geograph.org.uk_-_2119075.jpg/330px-View_east_along_Liverpool_Terrace%2C_Llithfaen_-_geograph.org.uk_-_2119075.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-llithfaen-q285412",
+  "collectedAt": "2026-12-29T08:02:54.142Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-llithfaen-q285412.html",
+  "cite": "Rare Atlas. \"Llithfaen.\" Entry Q285412, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/village-llithfaen-q285412.html. Sources: Wikidata Q285412; Wikipedia, \"Llithfaen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q285412",
+      "url": "https://www.wikidata.org/wiki/Q285412",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Llithfaen",
+      "url": "https://en.wikipedia.org/wiki/Llithfaen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "newspaper/Q1195023",
+  "qid": "Q1195023",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Der Kurier",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Der Kurier was a newspaper in West Berlin during 1945–1966. Initially it was funded by the French occupying forces in Berlin. It was the first evening paper in Berlin and initially it was published in the tabloid style. It also published a weekly issue for the German prisoners of war in France.",
+  "categories": [
+    "1945 establishments in Germany",
+    "All stub articles",
+    "Articles needing translation from German Wikipedia",
+    "Articles with short description",
+    "Daily newspapers published in Germany",
+    "Defunct daily newspapers",
+    "Defunct newspapers published in Germany",
+    "German-language newspapers",
+    "Newspapers disestablished in 1966",
+    "Newspapers established in 1945",
+    "Newspapers published in Germany stubs",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1945-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 8,
+  "articleChars": 1076,
+  "articleTitle": "Der Kurier",
+  "wikipedia": "https://en.wikipedia.org/wiki/Der_Kurier",
+  "thumbnail": null,
+  "slug": "newspaper-der-kurier-q1195023",
+  "collectedAt": "2026-12-29T08:02:31.310Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-der-kurier-q1195023.html",
+  "cite": "Rare Atlas. \"Der Kurier.\" Entry Q1195023, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/newspaper-der-kurier-q1195023.html. Sources: Wikidata Q1195023; Wikipedia, \"Der Kurier\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1195023",
+      "url": "https://www.wikidata.org/wiki/Q1195023",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Der Kurier",
+      "url": "https://en.wikipedia.org/wiki/Der_Kurier",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

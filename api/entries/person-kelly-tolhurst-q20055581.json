@@ -1,0 +1,74 @@
+{
+  "id": "person/Q20055581",
+  "qid": "Q20055581",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Kelly Tolhurst",
+  "titleZh": "凯利·托赫斯特",
+  "description": "British politician (born 1978)",
+  "descriptionZh": null,
+  "extract": "Kelly Jane Tolhurst is a British politician who served as the Member of Parliament (MP) for Rochester and Strood from 2015 to 2024. A member of the Conservative Party, she served as Minister of State for Schools and Childhood from September to October 2022.",
+  "categories": [
+    "1978 births",
+    "21st-century British women politicians",
+    "21st-century English politicians",
+    "21st-century English women",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Conservative Party (UK) MPs for English constituencies",
+    "Conservative Party (UK) councillors",
+    "Councillors in Kent",
+    "Female members of the Parliament of the United Kingdom for English constituencies",
+    "Living people"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1978-08-23"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Rochester"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 96,
+  "articleChars": 14720,
+  "articleTitle": "Kelly Tolhurst",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kelly_Tolhurst",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Official_portrait_of_Kelly_Tolhurst_crop_2.jpg/330px-Official_portrait_of_Kelly_Tolhurst_crop_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-kelly-tolhurst-q20055581",
+  "collectedAt": "2026-12-29T08:03:11.602Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-kelly-tolhurst-q20055581.html",
+  "cite": "Rare Atlas. \"Kelly Tolhurst.\" Entry Q20055581, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/person-kelly-tolhurst-q20055581.html. Sources: Wikidata Q20055581; Wikipedia, \"Kelly Tolhurst\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q20055581",
+      "url": "https://www.wikidata.org/wiki/Q20055581",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kelly Tolhurst",
+      "url": "https://en.wikipedia.org/wiki/Kelly_Tolhurst",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

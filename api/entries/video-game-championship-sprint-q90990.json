@@ -1,0 +1,64 @@
+{
+  "id": "video-game/Q90990",
+  "qid": "Q90990",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Championship Sprint",
+  "titleZh": null,
+  "description": "1986 video game",
+  "descriptionZh": null,
+  "extract": "Super Sprint is a 1986 racing video game developed and published by Atari Games for arcades. Up to three players drive Formula One-like cars on a circuit that is viewed from above. The game is a successor to Gran Trak 10 and the Sprint series, which were originally produced by Atari, Inc. during the 1970s. Later in 1986, the game was revised and re-released as Championship Sprint with different tracks; this version was ported to the Amstrad CPC, Atari ST, Commodore 64 and ZX Spectrum in 1987. The 1990 game Badlands adds vehicular combat to Super Sprint-style racing.",
+  "categories": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Catalyst Coders"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1991-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Amstrad CPC"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "racing video game"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 107,
+  "articleChars": 43,
+  "articleTitle": "Championship Sprint",
+  "wikipedia": "https://en.wikipedia.org/wiki/Championship_Sprint",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/28/Super_Sprint_arcade_flyer.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-championship-sprint-q90990",
+  "collectedAt": "2026-12-29T08:02:16.770Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-championship-sprint-q90990.html",
+  "cite": "Rare Atlas. \"Championship Sprint.\" Entry Q90990, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/video-game-championship-sprint-q90990.html. Sources: Wikidata Q90990; Wikipedia, \"Championship Sprint\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q90990",
+      "url": "https://www.wikidata.org/wiki/Q90990",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Championship Sprint",
+      "url": "https://en.wikipedia.org/wiki/Championship_Sprint",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

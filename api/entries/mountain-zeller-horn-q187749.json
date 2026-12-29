@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q187749",
+  "qid": "Q187749",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Zeller Horn",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Zeller Horn is a mountain of Baden-Württemberg, Germany. It is located in Albstadt, Zollernalbkreis.",
+  "categories": [
+    "Albstadt",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from August 2026",
+    "Articles with short description",
+    "Baden-Württemberg mountain stubs",
+    "CS1 German-language sources (de)",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Mountains and hills of the Swabian Jura",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Zollernalbkreis"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "912.7"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "48.3125°, 8.9800°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Swabian Jura"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 7,
+  "articleChars": 1465,
+  "articleTitle": "Zeller Horn",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zeller_Horn",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Zeller_Horn101671.jpg/330px-Zeller_Horn101671.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-zeller-horn-q187749",
+  "collectedAt": "2026-12-29T08:03:16.510Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-zeller-horn-q187749.html",
+  "cite": "Rare Atlas. \"Zeller Horn.\" Entry Q187749, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/mountain-zeller-horn-q187749.html. Sources: Wikidata Q187749; Wikipedia, \"Zeller Horn\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q187749",
+      "url": "https://www.wikidata.org/wiki/Q187749",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zeller Horn",
+      "url": "https://en.wikipedia.org/wiki/Zeller_Horn",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

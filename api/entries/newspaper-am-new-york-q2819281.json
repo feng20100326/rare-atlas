@@ -1,0 +1,67 @@
+{
+  "id": "newspaper/Q2819281",
+  "qid": "Q2819281",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "AM New York",
+  "titleZh": "AM紐約",
+  "description": "daily newspaper in New York City, New York",
+  "descriptionZh": null,
+  "extract": "amNewYork is a free newspaper that is published in New York City by Schneps Media. According to the company, the average Friday circulation in September 2013 was 335,900. When launched on October 10, 2003, it was the first free daily newspaper in New York City. By the 2020s, it was no longer published daily, instead being only published three times per week: Monday, Wednesday, and its weekend edition every Thursday.",
+  "categories": [
+    "2003 establishments in New York City",
+    "All stub articles",
+    "Articles with short description",
+    "Daily newspapers published in New York City",
+    "Free daily newspapers",
+    "New York City stubs",
+    "Newspapers established in 2003",
+    "Newspapers published in New York (state) stubs",
+    "Pulitzer Prize–winning newspapers",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2003-10-10"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 118,
+  "articleChars": 5940,
+  "articleTitle": "AmNewYork",
+  "wikipedia": "https://en.wikipedia.org/wiki/AmNewYork",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/5b/AM_New_York.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-am-new-york-q2819281",
+  "collectedAt": "2026-12-29T08:01:16.657Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-am-new-york-q2819281.html",
+  "cite": "Rare Atlas. \"AM New York.\" Entry Q2819281, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/newspaper-am-new-york-q2819281.html. Sources: Wikidata Q2819281; Wikipedia, \"AmNewYork\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2819281",
+      "url": "https://www.wikidata.org/wiki/Q2819281",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "AmNewYork",
+      "url": "https://en.wikipedia.org/wiki/AmNewYork",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

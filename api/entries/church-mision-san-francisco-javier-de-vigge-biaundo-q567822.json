@@ -1,0 +1,69 @@
+{
+  "id": "church/Q567822",
+  "qid": "Q567822",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Misión San Francisco Javier de Viggé-Biaundó",
+  "titleZh": null,
+  "description": "Spanish mission in Baja California Sur, Mexico",
+  "descriptionZh": null,
+  "extract": "Misión San Francisco Javier de Viggé-Biaundó was a Spanish mission in San Javier, Baja California Sur, on the Baja California peninsula. It was built during the colonial era of the Viceroyalty of New Spain. \nThe site is in present-day Loreto Municipality of Baja California Sur state. The mission was located at 25°51′38″N 111°32′37″W. San Francisco Javier mission was founded by Jesuits of the Roman Catholic church in 1699 and closed in 1817.",
+  "categories": [
+    "1699 establishments in New Spain",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from July 2019",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Loreto Municipality, Baja California Sur",
+    "Missions in Baja California Sur",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Spanish colonial architecture in Mexico",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Mexico"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Baja California Sur"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1699-05-11"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 63,
+  "articleChars": 7054,
+  "articleTitle": "Misión San Francisco Javier de Viggé-Biaundó",
+  "wikipedia": "https://en.wikipedia.org/wiki/Misi%C3%B3n_San_Francisco_Javier_de_Vigg%C3%A9-Biaund%C3%B3",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/San_javier_mission_3_%2839760880685%29.jpg/330px-San_javier_mission_3_%2839760880685%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-mision-san-francisco-javier-de-vigge-biaundo-q567822",
+  "collectedAt": "2026-12-29T08:02:26.264Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-mision-san-francisco-javier-de-vigge-biaundo-q567822.html",
+  "cite": "Rare Atlas. \"Misión San Francisco Javier de Viggé-Biaundó.\" Entry Q567822, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/church-mision-san-francisco-javier-de-vigge-biaundo-q567822.html. Sources: Wikidata Q567822; Wikipedia, \"Misión San Francisco Javier de Viggé-Biaundó\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q567822",
+      "url": "https://www.wikidata.org/wiki/Q567822",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Misión San Francisco Javier de Viggé-Biaundó",
+      "url": "https://en.wikipedia.org/wiki/Misi%C3%B3n_San_Francisco_Javier_de_Vigg%C3%A9-Biaund%C3%B3",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

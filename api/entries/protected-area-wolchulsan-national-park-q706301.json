@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q706301",
+  "qid": "Q706301",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Wolchulsan National Park",
+  "titleZh": "月出山國立公園",
+  "description": "national park in South Korea",
+  "descriptionZh": null,
+  "extract": "Wolchulsan National Park lies in Jeonnam-Gwangju, South Korea. Designated as a national park in 1988, Wolchulsan National Park is South Korea's smallest at only 56.6 km2 (21.9 sq mi).",
+  "categories": [
+    "Articles containing Korean-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Gangjin County",
+    "IUCN Category II",
+    "National parks of South Korea",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Parks in Jeonnam-Gwangju",
+    "Protected areas established in 1988",
+    "Short description matches Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "South Korea"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gangjin County"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1988-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "34.7440°, 126.6750°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "56.22"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 27,
+  "articleChars": 3586,
+  "articleTitle": "Wolchulsan National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wolchulsan_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Wolchulsan_mountain_peak.jpg/330px-Wolchulsan_mountain_peak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-wolchulsan-national-park-q706301",
+  "collectedAt": "2026-12-29T08:03:22.796Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-wolchulsan-national-park-q706301.html",
+  "cite": "Rare Atlas. \"Wolchulsan National Park.\" Entry Q706301, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/protected-area-wolchulsan-national-park-q706301.html. Sources: Wikidata Q706301; Wikipedia, \"Wolchulsan National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q706301",
+      "url": "https://www.wikidata.org/wiki/Q706301",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wolchulsan National Park",
+      "url": "https://en.wikipedia.org/wiki/Wolchulsan_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "building/Q1714708",
+  "qid": "Q1714708",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Jewel Palace",
+  "titleZh": null,
+  "description": "Neo-Gothic-style building in Berlin-Mitte, Germany",
+  "descriptionZh": null,
+  "extract": "The Jewel Palace is a Neo-Gothic-style building in Berlin-Mitte. Designed by the architects Max Jacob and Georg Roensch, the palace was completed in 1898. The name of the building derives from its former function as a trading house, specialized in gold. Surviving World War II without considerable damages, several offices began to house in the Jewel Palace. After the German reunification the palace was essentially renovated.",
+  "categories": [
+    "1898 establishments in Germany",
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Berlin building and structure stubs",
+    "Buildings and structures in Mitte",
+    "Coordinates on Wikidata",
+    "Gothic Revival architecture in Germany",
+    "Houses completed in 1898",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mitte"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic Revival"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Berlin-Mitte"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 3362,
+  "articleTitle": "Jewel Palace (Berlin)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jewel_Palace_(Berlin)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Berlin%2C_Mitte%2C_Gertraudenstra%C3%9Fe%2C_Juwel-Palais_02.jpg/330px-Berlin%2C_Mitte%2C_Gertraudenstra%C3%9Fe%2C_Juwel-Palais_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-jewel-palace-q1714708",
+  "collectedAt": "2026-12-29T08:01:57.450Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-jewel-palace-q1714708.html",
+  "cite": "Rare Atlas. \"Jewel Palace.\" Entry Q1714708, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/building-jewel-palace-q1714708.html. Sources: Wikidata Q1714708; Wikipedia, \"Jewel Palace (Berlin)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1714708",
+      "url": "https://www.wikidata.org/wiki/Q1714708",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jewel Palace (Berlin)",
+      "url": "https://en.wikipedia.org/wiki/Jewel_Palace_(Berlin)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "protected-area/Q3364552",
+  "qid": "Q3364552",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Serranía de Los Churumbelos Auka-Wasi National Natural Park",
+  "titleZh": "丘倫貝洛斯山脈國家自然公園",
+  "description": "Colombian national park",
+  "descriptionZh": null,
+  "extract": "Serranía de Los Churumbelos Auka-Wasi National Natural Park was declared on 30 August 2007 by the Colombian government. It is located in the Bota Caucana of southern Colombia. Three biological expeditions conducted rapid biodiversity surveys and conservation assessments in Serranía de los Churumbelos from 1998 to 2000. The results from the expeditions were published by Fundacion ProAves in Conservacion Colombiana in 2007. These studies raised interest in the region and laid the justification for the protection of this spectacular mountain range.",
+  "categories": [
+    "Articles containing Spanish-language text",
+    "Articles with Spanish-language sources (es)",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Geography of Cauca Department",
+    "IUCN Category II",
+    "Mountain ranges of Colombia",
+    "National parks of Colombia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 2007",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Colombia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Caquetá Department"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2007-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "1.2423°, -76.5079°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 81,
+  "articleChars": 7289,
+  "articleTitle": "Serranía de los Churumbelos",
+  "wikipedia": "https://en.wikipedia.org/wiki/Serran%C3%ADa_de_los_Churumbelos",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Spectacled_Bear_-_Houston_Zoo.jpg/330px-Spectacled_Bear_-_Houston_Zoo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-serrania-de-los-churumbelos-auka-wasi-national-natural-park-q3364552",
+  "collectedAt": "2026-12-29T08:03:33.896Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-serrania-de-los-churumbelos-auka-wasi-national-natural-park-q3364552.html",
+  "cite": "Rare Atlas. \"Serranía de Los Churumbelos Auka-Wasi National Natural Park.\" Entry Q3364552, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/protected-area-serrania-de-los-churumbelos-auka-wasi-national-natural-park-q3364552.html. Sources: Wikidata Q3364552; Wikipedia, \"Serranía de los Churumbelos\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3364552",
+      "url": "https://www.wikidata.org/wiki/Q3364552",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Serranía de los Churumbelos",
+      "url": "https://en.wikipedia.org/wiki/Serran%C3%ADa_de_los_Churumbelos",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

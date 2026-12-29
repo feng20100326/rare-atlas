@@ -1,0 +1,67 @@
+{
+  "id": "castle/Q1012826",
+  "qid": "Q1012826",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Landsberg Castle",
+  "titleZh": null,
+  "description": "castle in Germany",
+  "descriptionZh": null,
+  "extract": "Landsberg Castle is a ruined hillside castle on the hill of Moschellandsberg near the town of Obermoschel in the German state of Rhineland-Palatinate. It may be hired out for private events.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Castles in Rhineland-Palatinate",
+    "Coordinates on Wikidata",
+    "Donnersbergkreis",
+    "Heritage sites in Rhineland-Palatinate",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Wikisource templates with missing id"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Obermoschel"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1200-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 12,
+  "articleChars": 3404,
+  "articleTitle": "Landsberg Castle (Palatinate)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Landsberg_Castle_(Palatinate)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Landsburg.JPG/330px-Landsburg.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-landsberg-castle-q1012826",
+  "collectedAt": "2026-12-29T08:02:42.680Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-landsberg-castle-q1012826.html",
+  "cite": "Rare Atlas. \"Landsberg Castle.\" Entry Q1012826, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/castle-landsberg-castle-q1012826.html. Sources: Wikidata Q1012826; Wikipedia, \"Landsberg Castle (Palatinate)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012826",
+      "url": "https://www.wikidata.org/wiki/Q1012826",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Landsberg Castle (Palatinate)",
+      "url": "https://en.wikipedia.org/wiki/Landsberg_Castle_(Palatinate)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

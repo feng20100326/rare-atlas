@@ -1,0 +1,73 @@
+{
+  "id": "mountain/Q185611",
+  "qid": "Q185611",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Federation Peak",
+  "titleZh": null,
+  "description": "mountain in Tasmania, Australia",
+  "descriptionZh": null,
+  "extract": "Federation Peak is a Tasmanian mountain with a sharp spire-like shape, which marks the southern end of the Eastern Arthur Range in the Southwest National Park. The peak, approximately 90 kilometres (56 mi) south-west from Hobart, was named after the Federation of Australia.",
+  "categories": [
+    "Articles with short description",
+    "Mountains of Tasmania",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "South West Tasmania"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Tasmania"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1224"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-43.2714°, 146.4756°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Arthur Range"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 316,
+  "articleChars": 9575,
+  "articleTitle": "Federation Peak",
+  "wikipedia": "https://en.wikipedia.org/wiki/Federation_Peak",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Federation_Peak.jpg/330px-Federation_Peak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-federation-peak-q185611",
+  "collectedAt": "2026-12-29T08:04:08.940Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-federation-peak-q185611.html",
+  "cite": "Rare Atlas. \"Federation Peak.\" Entry Q185611, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/mountain-federation-peak-q185611.html. Sources: Wikidata Q185611; Wikipedia, \"Federation Peak\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q185611",
+      "url": "https://www.wikidata.org/wiki/Q185611",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Federation Peak",
+      "url": "https://en.wikipedia.org/wiki/Federation_Peak",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

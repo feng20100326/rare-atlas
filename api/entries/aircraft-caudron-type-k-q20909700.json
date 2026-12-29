@@ -1,0 +1,58 @@
+{
+  "id": "aircraft/Q20909700",
+  "qid": "Q20909700",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Caudron Type K",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Caudron Type K was a French floatplane with a very powerful, twenty-cylinder radial engine in pusher configuration. It took part in a French seaplane competition in 1913, but was lost in a take-off accident during the competition.",
+  "categories": [
+    "1910s French aircraft",
+    "Aircraft first flown in 1913",
+    "Biplanes",
+    "Caudron aircraft",
+    "Floatplanes",
+    "Single-engined pusher aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Caudron"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 96,
+  "articleChars": 7904,
+  "articleTitle": "Caudron Type K",
+  "wikipedia": "https://en.wikipedia.org/wiki/Caudron_Type_K",
+  "thumbnail": null,
+  "slug": "aircraft-caudron-type-k-q20909700",
+  "collectedAt": "2026-12-29T08:01:29.301Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-caudron-type-k-q20909700.html",
+  "cite": "Rare Atlas. \"Caudron Type K.\" Entry Q20909700, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/aircraft-caudron-type-k-q20909700.html. Sources: Wikidata Q20909700; Wikipedia, \"Caudron Type K\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q20909700",
+      "url": "https://www.wikidata.org/wiki/Q20909700",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Caudron Type K",
+      "url": "https://en.wikipedia.org/wiki/Caudron_Type_K",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

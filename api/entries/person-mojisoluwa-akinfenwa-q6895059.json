@@ -1,0 +1,79 @@
+{
+  "id": "person/Q6895059",
+  "qid": "Q6895059",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Mojisoluwa Akinfenwa",
+  "titleZh": null,
+  "description": "Nigerian politician, Senator of Osun East",
+  "descriptionZh": null,
+  "extract": "Mojisoluwa O Akinfenwa was a Nigerian politician who was elected Senator for the Osun East constituency of Osun State, Nigeria at the start of the Fourth Nigerian Republic, running on the Alliance for Democracy (AD) platform. He took office on 29 May 1999.",
+  "categories": [
+    "1930 births",
+    "2019 deaths",
+    "All Wikipedia articles written in Nigerian English",
+    "All articles with dead external links",
+    "All stub articles",
+    "Alliance for Democracy (Nigeria) politicians",
+    "Articles with dead external links from October 2010",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Nigerian politician stubs",
+    "Pages including recorded pronunciations",
+    "Pages using the Phonos extension"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1930-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Ilesa"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Nigeria"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "Ibadan"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 115,
+  "articleChars": 4462,
+  "articleTitle": "Moji Akinfenwa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Moji_Akinfenwa",
+  "thumbnail": null,
+  "slug": "person-mojisoluwa-akinfenwa-q6895059",
+  "collectedAt": "2026-12-29T08:03:02.604Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-mojisoluwa-akinfenwa-q6895059.html",
+  "cite": "Rare Atlas. \"Mojisoluwa Akinfenwa.\" Entry Q6895059, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/person-mojisoluwa-akinfenwa-q6895059.html. Sources: Wikidata Q6895059; Wikipedia, \"Moji Akinfenwa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6895059",
+      "url": "https://www.wikidata.org/wiki/Q6895059",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Moji Akinfenwa",
+      "url": "https://en.wikipedia.org/wiki/Moji_Akinfenwa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

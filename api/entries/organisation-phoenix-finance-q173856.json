@@ -1,0 +1,51 @@
+{
+  "id": "organisation/Q173856",
+  "qid": "Q173856",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Phoenix Finance",
+  "titleZh": null,
+  "description": "Formula One entrant",
+  "descriptionZh": null,
+  "extract": "Phoenix Finance was a British banking company which attempted to enter the 2002 and 2003 Formula One seasons. Charles Nickerson was managing director of the company.",
+  "categories": [
+    "Articles with short description",
+    "Formula One constructors",
+    "Formula One entrants",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 215,
+  "articleChars": 7729,
+  "articleTitle": "Phoenix Finance",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phoenix_Finance",
+  "thumbnail": null,
+  "slug": "organisation-phoenix-finance-q173856",
+  "collectedAt": "2026-12-29T08:04:06.756Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-phoenix-finance-q173856.html",
+  "cite": "Rare Atlas. \"Phoenix Finance.\" Entry Q173856, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/organisation-phoenix-finance-q173856.html. Sources: Wikidata Q173856; Wikipedia, \"Phoenix Finance\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q173856",
+      "url": "https://www.wikidata.org/wiki/Q173856",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Phoenix Finance",
+      "url": "https://en.wikipedia.org/wiki/Phoenix_Finance",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

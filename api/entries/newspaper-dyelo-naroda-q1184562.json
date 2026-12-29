@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q1184562",
+  "qid": "Q1184562",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Dyelo Naroda",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Dyelo Naroda was a daily newspaper from 1917 to 1919. It was written by the Centrist group of the Socialist Revolutionary Party. It was published in Petrograd from. In June 1917, it had become the organ of the Central Committee of the Socialist Revolutionary Party. The paper supported the Provisional Government, and Kerensky was one of its contributors.",
+  "categories": [
+    "All Wikipedia articles needing clarification",
+    "All stub articles",
+    "Articles containing Russian-language text",
+    "Defunct Russian-language newspapers",
+    "Defunct newspapers published in Russia",
+    "Newspapers disestablished in 1919",
+    "Newspapers established in 1917",
+    "Newspapers published in Russia stubs",
+    "Newspapers published in Saint Petersburg",
+    "Newspapers published in the Russian Empire",
+    "Socialist Revolutionary Party",
+    "Use dmy dates from August 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1917-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Socialist Revolutionary Party"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Russian"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 4,
+  "articleChars": 1705,
+  "articleTitle": "Dyelo Naroda",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dyelo_Naroda",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B0%D0%B7%D0%B5%D1%82%D1%8B_%D0%94%D0%B5%D0%BB%D0%BE_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0.jpg/330px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B0%D0%B7%D0%B5%D1%82%D1%8B_%D0%94%D0%B5%D0%BB%D0%BE_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-dyelo-naroda-q1184562",
+  "collectedAt": "2026-12-29T08:02:06.725Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-dyelo-naroda-q1184562.html",
+  "cite": "Rare Atlas. \"Dyelo Naroda.\" Entry Q1184562, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/newspaper-dyelo-naroda-q1184562.html. Sources: Wikidata Q1184562; Wikipedia, \"Dyelo Naroda\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1184562",
+      "url": "https://www.wikidata.org/wiki/Q1184562",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dyelo Naroda",
+      "url": "https://en.wikipedia.org/wiki/Dyelo_Naroda",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

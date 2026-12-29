@@ -1,0 +1,74 @@
+{
+  "id": "person/Q12473898",
+  "qid": "Q12473898",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Bambang Susantono",
+  "titleZh": "班邦·苏桑托诺",
+  "description": "1st Head of Nusantara Capital City Authority (2022—2024) and 5th Deputy Minister of Transportation of Indonesia (2009—2014)",
+  "descriptionZh": "印尼政治人物",
+  "extract": "Bambang Susantono is an Indonesian bureaucrat, who currently serves as Republic of Indonesia Presidential Special Envoy for the International Cooperation of the Nusantara Capital Development. He was the Head of Nusantara Capital City Authority from 10 March 2022 until his resignation on 3 June 2024. He is a civil engineer by profession and economist. He was a vice minister of Ministry of Transportation and later become acting Minister of Transportation served under Susilo Bambang Yudhoyono's second administration.",
+  "categories": [
+    "1963 births",
+    "20th-century Indonesian engineers",
+    "20th-century Indonesian politicians",
+    "21st-century Indonesian economists",
+    "21st-century Indonesian engineers",
+    "21st-century Indonesian politicians",
+    "Articles with short description",
+    "Bandung Institute of Technology alumni",
+    "CS1: unfit URL",
+    "CS1 Indonesian-language sources (id)",
+    "CS1 maint: DOI inactive as of December 2026",
+    "Indonesian civil engineers"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1963-11-04"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Yogyakarta"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "scientist"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Indonesia"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 14,
+  "articleChars": 15192,
+  "articleTitle": "Bambang Susantono",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bambang_Susantono",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bambang_Susantono_official_portrait.png/330px-Bambang_Susantono_official_portrait.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-bambang-susantono-q12473898",
+  "collectedAt": "2026-12-29T08:03:09.975Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-bambang-susantono-q12473898.html",
+  "cite": "Rare Atlas. \"Bambang Susantono.\" Entry Q12473898, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/person-bambang-susantono-q12473898.html. Sources: Wikidata Q12473898; Wikipedia, \"Bambang Susantono\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q12473898",
+      "url": "https://www.wikidata.org/wiki/Q12473898",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bambang Susantono",
+      "url": "https://en.wikipedia.org/wiki/Bambang_Susantono",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

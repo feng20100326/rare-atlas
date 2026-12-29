@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q5009513",
+  "qid": "Q5009513",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CCGS Cape Dauphin",
+  "titleZh": null,
+  "description": "Canadian Coast Guard Vessel",
+  "descriptionZh": null,
+  "extract": "CCGS Cape Dauphin is one of the Canadian Coast Guard's 36 Cape-class motor lifeboats.\nCape Dauphin was built at the Victoria Shipyards, in Vancouver, British Columbia. She was officially named and dedicated at her home port, Prince Rupert, in July 2011.",
+  "categories": [
+    "2011 ships",
+    "All Wikipedia articles written in Canadian English",
+    "Cape-class motor lifeboats",
+    "Ships articles with undated status",
+    "Ships built in Victoria, British Columbia",
+    "Use Canadian English from September 2026",
+    "Use dmy dates from September 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Seaspan Marine Corporation"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 31,
+  "articleChars": 4821,
+  "articleTitle": "CCGS Cape Dauphin",
+  "wikipedia": "https://en.wikipedia.org/wiki/CCGS_Cape_Dauphin",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/CCGC_Cape_Sutil_at_CCG_Station_Port_Hardy.jpg/330px-CCGC_Cape_Sutil_at_CCG_Station_Port_Hardy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ccgs-cape-dauphin-q5009513",
+  "collectedAt": "2026-12-29T08:01:18.257Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-cape-dauphin-q5009513.html",
+  "cite": "Rare Atlas. \"CCGS Cape Dauphin.\" Entry Q5009513, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-cape-dauphin-q5009513.html. Sources: Wikidata Q5009513; Wikipedia, \"CCGS Cape Dauphin\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5009513",
+      "url": "https://www.wikidata.org/wiki/Q5009513",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CCGS Cape Dauphin",
+      "url": "https://en.wikipedia.org/wiki/CCGS_Cape_Dauphin",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

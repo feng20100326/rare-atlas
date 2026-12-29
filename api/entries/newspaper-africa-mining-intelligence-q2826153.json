@@ -1,0 +1,53 @@
+{
+  "id": "newspaper/Q2826153",
+  "qid": "Q2826153",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Africa Mining Intelligence",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Indigo Publications is a French company founded in 1981 that publishes four news websites dedicated to specialized business sectors: Intelligence Online, Africa Intelligence, La Lettre, and Glitz.",
+  "categories": [
+    "Redirects connected to a Wikidata item"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2000-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 4,
+  "articleChars": 33,
+  "articleTitle": "Africa Mining Intelligence",
+  "wikipedia": "https://en.wikipedia.org/wiki/Africa_Mining_Intelligence",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Logo_Indigo_Publications.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-africa-mining-intelligence-q2826153",
+  "collectedAt": "2026-12-29T08:01:42.983Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-africa-mining-intelligence-q2826153.html",
+  "cite": "Rare Atlas. \"Africa Mining Intelligence.\" Entry Q2826153, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/newspaper-africa-mining-intelligence-q2826153.html. Sources: Wikidata Q2826153; Wikipedia, \"Africa Mining Intelligence\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2826153",
+      "url": "https://www.wikidata.org/wiki/Q2826153",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Africa Mining Intelligence",
+      "url": "https://en.wikipedia.org/wiki/Africa_Mining_Intelligence",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

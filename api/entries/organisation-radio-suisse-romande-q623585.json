@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q623585",
+  "qid": "Q623585",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Radio suisse romande",
+  "titleZh": "瑞士羅曼德廣播電台",
+  "description": "enterprise unit within public-broadcasting corporation SRG SSR",
+  "descriptionZh": null,
+  "extract": "The Radio Suisse Romande (RSR) was an enterprise unit within public-broadcasting corporation SRG SSR. It was responsible for the production and transmission of French-language radio programmes in Switzerland. RSR's headquarters were situated in Lausanne. Radio Suisse Romande and Télévision Suisse Romande merged in January 2010 to create Radio Télévision Suisse.",
+  "categories": [
+    "All stub articles",
+    "European radio station stubs",
+    "French-language mass media in Switzerland",
+    "Mass media in Switzerland stubs",
+    "Radio Télévision Suisse",
+    "Radio in Switzerland",
+    "Swiss Broadcasting Corporation"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1922-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Lausanne"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 132,
+  "articleChars": 2368,
+  "articleTitle": "Radio Suisse Romande",
+  "wikipedia": "https://en.wikipedia.org/wiki/Radio_Suisse_Romande",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/RSR-batiment-Lausanne.jpg/330px-RSR-batiment-Lausanne.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-radio-suisse-romande-q623585",
+  "collectedAt": "2026-12-29T08:03:04.557Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-radio-suisse-romande-q623585.html",
+  "cite": "Rare Atlas. \"Radio suisse romande.\" Entry Q623585, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/organisation-radio-suisse-romande-q623585.html. Sources: Wikidata Q623585; Wikipedia, \"Radio Suisse Romande\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q623585",
+      "url": "https://www.wikidata.org/wiki/Q623585",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Radio Suisse Romande",
+      "url": "https://en.wikipedia.org/wiki/Radio_Suisse_Romande",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

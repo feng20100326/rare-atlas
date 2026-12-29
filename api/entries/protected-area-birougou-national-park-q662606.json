@@ -1,0 +1,68 @@
+{
+  "id": "protected-area/Q662606",
+  "qid": "Q662606",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Birougou National Park",
+  "titleZh": "比魯古國家公園",
+  "description": "national park",
+  "descriptionZh": null,
+  "extract": "Birougou National Park, also known as the Monts Birougou Wetlands is a national park in central Gabon. It contains extremely dense rain forest in the Chaillu Mountains and is one of the two parks where the endemic sun-tailed guenon, a monkey first described in 1988, can be found. It is named after Mount Birougou,1.83816°S 12.31702°E, 975 metres in altitude, one of the highest peaks in the country.",
+  "categories": [
+    "2002 establishments in Gabon",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Gabon",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 2002",
+    "Ramsar sites in Gabon",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Gabon"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2002-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-1.7667°, 12.2667°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 26,
+  "articleChars": 3261,
+  "articleTitle": "Birougou National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Birougou_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-birougou-national-park-q662606",
+  "collectedAt": "2026-12-29T08:03:26.093Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-birougou-national-park-q662606.html",
+  "cite": "Rare Atlas. \"Birougou National Park.\" Entry Q662606, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/protected-area-birougou-national-park-q662606.html. Sources: Wikidata Q662606; Wikipedia, \"Birougou National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q662606",
+      "url": "https://www.wikidata.org/wiki/Q662606",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Birougou National Park",
+      "url": "https://en.wikipedia.org/wiki/Birougou_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

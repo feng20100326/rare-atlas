@@ -1,0 +1,55 @@
+{
+  "id": "newspaper/Q2824150",
+  "qid": "Q2824150",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Addis Fortune",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Addis Fortune is a private and independent newspaper based in Addis Ababa, Ethiopia.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "English-language newspapers published in Ethiopia",
+    "Ethiopia stubs",
+    "Mass media in Addis Ababa",
+    "Newspapers published in Africa stubs",
+    "Short description is different from Wikidata",
+    "Weekly newspapers published in Ethiopia"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 66,
+  "articleChars": 1591,
+  "articleTitle": "Addis Fortune",
+  "wikipedia": "https://en.wikipedia.org/wiki/Addis_Fortune",
+  "thumbnail": null,
+  "slug": "newspaper-addis-fortune-q2824150",
+  "collectedAt": "2026-12-29T08:01:44.593Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-addis-fortune-q2824150.html",
+  "cite": "Rare Atlas. \"Addis Fortune.\" Entry Q2824150, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/newspaper-addis-fortune-q2824150.html. Sources: Wikidata Q2824150; Wikipedia, \"Addis Fortune\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2824150",
+      "url": "https://www.wikidata.org/wiki/Q2824150",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Addis Fortune",
+      "url": "https://en.wikipedia.org/wiki/Addis_Fortune",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

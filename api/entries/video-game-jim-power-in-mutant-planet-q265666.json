@@ -1,0 +1,69 @@
+{
+  "id": "video-game/Q265666",
+  "qid": "Q265666",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Jim Power in Mutant Planet",
+  "titleZh": null,
+  "description": "1993 video game",
+  "descriptionZh": null,
+  "extract": "Jim Power in Mutant Planet is a platform video game developed by Digital Concept and published by Loriciel for the Amiga, Atari ST, and Amstrad CPC in 1992. It was also released by Micro World for the TurboGrafx-CD in 1993 exclusively in Japan. In addition to platforming, the game includes top-down shooter and horizontally scrolling shooter gameplay.",
+  "categories": [
+    "1992 video games",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "All stub articles",
+    "Amiga CD32 games",
+    "Amiga games",
+    "Amstrad CPC games",
+    "Articles needing additional references from February 2019",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Articles with unsourced statements from December 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1993-03-19"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Q100047"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "platform game"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 19,
+  "articleChars": 2561,
+  "articleTitle": "Jim Power in Mutant Planet",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jim_Power_in_Mutant_Planet",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/8c/Jim_Power_in_Mutant_Planet_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-jim-power-in-mutant-planet-q265666",
+  "collectedAt": "2026-12-29T08:02:35.265Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-jim-power-in-mutant-planet-q265666.html",
+  "cite": "Rare Atlas. \"Jim Power in Mutant Planet.\" Entry Q265666, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/video-game-jim-power-in-mutant-planet-q265666.html. Sources: Wikidata Q265666; Wikipedia, \"Jim Power in Mutant Planet\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q265666",
+      "url": "https://www.wikidata.org/wiki/Q265666",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jim Power in Mutant Planet",
+      "url": "https://en.wikipedia.org/wiki/Jim_Power_in_Mutant_Planet",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "church/Q335311",
+  "qid": "Q335311",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Þingeyrakirkja",
+  "titleZh": null,
+  "description": "19th century stone church building in Iceland",
+  "descriptionZh": null,
+  "extract": "Þingeyrakirkja is an Icelandic church situated between lakes Hóp and Húnavatn at Þingeyrar in Iceland's Northwestern Region.",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures in Northwestern Region (Iceland)",
+    "Churches in Iceland",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Use dmy dates from October 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iceland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Húnaþing vestra"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1877-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 4,
+  "articleChars": 2927,
+  "articleTitle": "Þingeyrakirkja",
+  "wikipedia": "https://en.wikipedia.org/wiki/%C3%9Eingeyrakirkja",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Thingeyrar_Kirche_00.jpg/330px-Thingeyrar_Kirche_00.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-ingeyrakirkja-q335311",
+  "collectedAt": "2026-12-29T08:03:37.108Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-ingeyrakirkja-q335311.html",
+  "cite": "Rare Atlas. \"Þingeyrakirkja.\" Entry Q335311, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/church-ingeyrakirkja-q335311.html. Sources: Wikidata Q335311; Wikipedia, \"Þingeyrakirkja\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q335311",
+      "url": "https://www.wikidata.org/wiki/Q335311",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Þingeyrakirkja",
+      "url": "https://en.wikipedia.org/wiki/%C3%9Eingeyrakirkja",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

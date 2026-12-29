@@ -1,0 +1,59 @@
+{
+  "id": "bridge/Q6479624",
+  "qid": "Q6479624",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Lakhtinsky crossover",
+  "titleZh": null,
+  "description": "bridge in Russia",
+  "descriptionZh": null,
+  "extract": "The Lakhtinsky crossover is a railroad line that crosses the Lakhtinsky Razliv lake in Saint Petersburg, Russia. For the first stage of the Primorskaya line on the route from Novaya Derevnya to Lakhta, it was necessary to cross lake Lakhtinsky Razliv.",
+  "categories": [
+    "All articles needing coordinates",
+    "All stub articles",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Asian bridge (structure) stubs",
+    "CS1 Russian-language sources (ru)",
+    "CS1 uses Russian-language script (ru)",
+    "European bridge (structure) stubs",
+    "Pages using infobox mapframe with missing coordinates",
+    "Railway bridges in Saint Petersburg",
+    "Russia rail transport stubs",
+    "Russia transport stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 17,
+  "articleChars": 2689,
+  "articleTitle": "Lakhtinsky crossover",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lakhtinsky_crossover",
+  "thumbnail": null,
+  "slug": "bridge-lakhtinsky-crossover-q6479624",
+  "collectedAt": "2026-12-29T08:01:51.984Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-lakhtinsky-crossover-q6479624.html",
+  "cite": "Rare Atlas. \"Lakhtinsky crossover.\" Entry Q6479624, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/bridge-lakhtinsky-crossover-q6479624.html. Sources: Wikidata Q6479624; Wikipedia, \"Lakhtinsky crossover\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6479624",
+      "url": "https://www.wikidata.org/wiki/Q6479624",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lakhtinsky crossover",
+      "url": "https://en.wikipedia.org/wiki/Lakhtinsky_crossover",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

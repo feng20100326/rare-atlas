@@ -1,0 +1,69 @@
+{
+  "id": "person/Q4664673",
+  "qid": "Q4664673",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Abdallah Wali",
+  "titleZh": null,
+  "description": "Nigerian politician",
+  "descriptionZh": null,
+  "extract": "Abdallah Muhammad Wali was elected senator for the Sokoto South constituency of Sokoto State, Nigeria at the start of the Fourth Nigerian Republic, running on the Peoples Democratic Party (PDP) platform. He took office on 29 May 1999.",
+  "categories": [
+    "All Wikipedia articles written in Nigerian English",
+    "All articles with dead external links",
+    "All stub articles",
+    "Articles with dead external links from June 2017",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Living people",
+    "Members of the Senate (Nigeria) from Sokoto State",
+    "Nigerian politician stubs",
+    "Peoples Democratic Party members of the Senate (Nigeria)",
+    "Senators of the 4th National Assembly (Nigeria)"
+  ],
+  "facts": [
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Tambuwal"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "politician"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Nigeria"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 145,
+  "articleChars": 3496,
+  "articleTitle": "Abdallah Wali",
+  "wikipedia": "https://en.wikipedia.org/wiki/Abdallah_Wali",
+  "thumbnail": null,
+  "slug": "person-abdallah-wali-q4664673",
+  "collectedAt": "2026-12-29T08:02:59.367Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-abdallah-wali-q4664673.html",
+  "cite": "Rare Atlas. \"Abdallah Wali.\" Entry Q4664673, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/person-abdallah-wali-q4664673.html. Sources: Wikidata Q4664673; Wikipedia, \"Abdallah Wali\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4664673",
+      "url": "https://www.wikidata.org/wiki/Q4664673",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Abdallah Wali",
+      "url": "https://en.wikipedia.org/wiki/Abdallah_Wali",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

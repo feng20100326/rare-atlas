@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q6478005",
+  "qid": "Q6478005",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Lake Temenggor Bridge",
+  "titleZh": null,
+  "description": "bridge in Malaysia",
+  "descriptionZh": null,
+  "extract": "Temenggor Lake Bridge is the longest highway bridge on the East-West Highway,. Opened on 1 July 1982, the bridge crosses Temenggor Lake, which was created after the construction of Temenggor hydroelectric dam in Perak, Malaysia. There are two sections of the bridge, in west side and east side.",
+  "categories": [
+    "1982 establishments in Malaysia",
+    "All articles needing additional references",
+    "Articles needing additional references from March 2026",
+    "Articles with short description",
+    "Box girder bridges in Malaysia",
+    "Bridges completed in 1982",
+    "Bridges in Perak",
+    "Coordinates on Wikidata",
+    "Hulu Perak District",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Malaysia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1982-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "5.5504°, 101.3498°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 1769,
+  "articleTitle": "Temenggor Lake Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Temenggor_Lake_Bridge",
+  "thumbnail": null,
+  "slug": "bridge-lake-temenggor-bridge-q6478005",
+  "collectedAt": "2026-12-29T08:01:33.392Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-lake-temenggor-bridge-q6478005.html",
+  "cite": "Rare Atlas. \"Lake Temenggor Bridge.\" Entry Q6478005, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/bridge-lake-temenggor-bridge-q6478005.html. Sources: Wikidata Q6478005; Wikipedia, \"Temenggor Lake Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6478005",
+      "url": "https://www.wikidata.org/wiki/Q6478005",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Temenggor Lake Bridge",
+      "url": "https://en.wikipedia.org/wiki/Temenggor_Lake_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

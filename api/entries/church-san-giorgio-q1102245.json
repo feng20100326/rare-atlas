@@ -1,0 +1,71 @@
+{
+  "id": "church/Q1102245",
+  "qid": "Q1102245",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "San Giorgio",
+  "titleZh": "圣乔治堂",
+  "description": "church in Siena, Italy",
+  "descriptionZh": null,
+  "extract": "San Giorgio is a Baroque style, Roman Catholic church located on Via di Pantaneto #113 in the Terzo San Martino of the city of Siena, region of Tuscany, Italy.",
+  "categories": [
+    "13th-century Roman Catholic church buildings in Italy",
+    "18th-century Roman Catholic church buildings in Italy",
+    "Articles with short description",
+    "Baroque architecture in Siena",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Roman Catholic church buildings in Siena",
+    "Roman Catholic churches completed in 1738",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Italy"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Siena"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1081-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 13,
+  "articleChars": 2515,
+  "articleTitle": "San Giorgio, Siena",
+  "wikipedia": "https://en.wikipedia.org/wiki/San_Giorgio,_Siena",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/SienaSanGiorgio3.jpg/330px-SienaSanGiorgio3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-san-giorgio-q1102245",
+  "collectedAt": "2026-12-29T08:02:29.508Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-san-giorgio-q1102245.html",
+  "cite": "Rare Atlas. \"San Giorgio.\" Entry Q1102245, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/church-san-giorgio-q1102245.html. Sources: Wikidata Q1102245; Wikipedia, \"San Giorgio, Siena\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1102245",
+      "url": "https://www.wikidata.org/wiki/Q1102245",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "San Giorgio, Siena",
+      "url": "https://en.wikipedia.org/wiki/San_Giorgio,_Siena",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

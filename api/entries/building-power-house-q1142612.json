@@ -1,0 +1,58 @@
+{
+  "id": "building/Q1142612",
+  "qid": "Q1142612",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Power House",
+  "titleZh": null,
+  "description": "building in San Francisco, California, United States",
+  "descriptionZh": null,
+  "extract": "The Power House is an electrical supply building on the northwest coast of Alcatraz Island, off the coast of San Francisco, USA. It was constructed in 1939 for $186,000 as part of a $1.1 million modernization scheme which also included the water tower, New Industries Building, officers quarters and remodeling of the D-block. The white powerhouse smokestack and lighthouse were said to give an \"appearance of a ship's mast on either side of the island.\" A \"Warning. Keep Off. Only Government permitted within 200 yards\" sign lay in front of the powerhouse to deter people landing on the island at the point.",
+  "categories": [
+    "1939 establishments in California",
+    "Alcatraz Island",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "San Francisco"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 45,
+  "articleChars": 2574,
+  "articleTitle": "Power House (Alcatraz)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Power_House_(Alcatraz)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Alcatraz_Outside_13.JPG/330px-Alcatraz_Outside_13.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-power-house-q1142612",
+  "collectedAt": "2026-12-29T08:02:37.025Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-power-house-q1142612.html",
+  "cite": "Rare Atlas. \"Power House.\" Entry Q1142612, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/building-power-house-q1142612.html. Sources: Wikidata Q1142612; Wikipedia, \"Power House (Alcatraz)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1142612",
+      "url": "https://www.wikidata.org/wiki/Q1142612",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Power House (Alcatraz)",
+      "url": "https://en.wikipedia.org/wiki/Power_House_(Alcatraz)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

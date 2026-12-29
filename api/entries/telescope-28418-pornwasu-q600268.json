@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q600268",
+  "qid": "Q600268",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "28418 Pornwasu",
+  "titleZh": "小行星28418",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1999",
+    "Background asteroids",
+    "Discoveries by LINEAR",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Lincoln Near-Earth Asteroid Research"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Experimental Test Site"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 9,
+  "articleChars": 278,
+  "articleTitle": "28418 Pornwasu",
+  "wikipedia": "https://en.wikipedia.org/wiki/28418_Pornwasu",
+  "thumbnail": null,
+  "slug": "telescope-28418-pornwasu-q600268",
+  "collectedAt": "2026-12-29T08:03:46.430Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-28418-pornwasu-q600268.html",
+  "cite": "Rare Atlas. \"28418 Pornwasu.\" Entry Q600268, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/telescope-28418-pornwasu-q600268.html. Sources: Wikidata Q600268; Wikipedia, \"28418 Pornwasu\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q600268",
+      "url": "https://www.wikidata.org/wiki/Q600268",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "28418 Pornwasu",
+      "url": "https://en.wikipedia.org/wiki/28418_Pornwasu",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

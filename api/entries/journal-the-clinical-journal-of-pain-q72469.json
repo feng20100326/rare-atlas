@@ -1,0 +1,71 @@
+{
+  "id": "journal/Q72469",
+  "qid": "Q72469",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "The Clinical Journal of Pain",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "The Clinical Journal of Pain is a monthly peer-reviewed medical journal published by Lippincott Williams & Wilkins. It was established in 1985 and covers research on all aspects of pain management. According to the Journal Citation Reports, the journal has a 2018 impact factor of 2.893, ranking it 13th out of 29 journals in the category \"Anesthesiology\" and 82nd out of 191 journals in the category \"Clinical Neurology\".",
+  "categories": [
+    "Academic journals established in 1985",
+    "Anesthesiology and palliative medicine journals",
+    "Articles with outdated impact factors from 2019",
+    "Articles with short description",
+    "English-language journals",
+    "Lippincott Williams & Wilkins academic journals",
+    "Monthly journals",
+    "Monthly journals (infobox)",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Lippincott Williams & Wilkins"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1536-5409"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 32,
+  "articleChars": 2046,
+  "articleTitle": "The Clinical Journal of Pain",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Clinical_Journal_of_Pain",
+  "thumbnail": null,
+  "slug": "journal-the-clinical-journal-of-pain-q72469",
+  "collectedAt": "2026-12-29T08:01:39.732Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-the-clinical-journal-of-pain-q72469.html",
+  "cite": "Rare Atlas. \"The Clinical Journal of Pain.\" Entry Q72469, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/journal-the-clinical-journal-of-pain-q72469.html. Sources: Wikidata Q72469; Wikipedia, \"The Clinical Journal of Pain\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q72469",
+      "url": "https://www.wikidata.org/wiki/Q72469",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Clinical Journal of Pain",
+      "url": "https://en.wikipedia.org/wiki/The_Clinical_Journal_of_Pain",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

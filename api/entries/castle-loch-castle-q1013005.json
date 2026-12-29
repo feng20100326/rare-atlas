@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q1013005",
+  "qid": "Q1013005",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Loch Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Loch Castle is a protected ruin in the municipality of Loch in the Bavarian market borough of Nittendorf. It is also the symbol of Eichhofen, a village within the borough.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "Articles containing German-language text",
+    "Articles lacking in-text citations from October 2025",
+    "Articles with short description",
+    "Buildings and structures in Regensburg (district)",
+    "Castles in Bavaria",
+    "Cave castles",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nittendorf"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 5327,
+  "articleTitle": "Loch Castle (Eichhofen)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Loch_Castle_(Eichhofen)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Burg_Loch_01.jpg/330px-Burg_Loch_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-loch-castle-q1013005",
+  "collectedAt": "2026-12-29T08:02:49.170Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-loch-castle-q1013005.html",
+  "cite": "Rare Atlas. \"Loch Castle.\" Entry Q1013005, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/castle-loch-castle-q1013005.html. Sources: Wikidata Q1013005; Wikipedia, \"Loch Castle (Eichhofen)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013005",
+      "url": "https://www.wikidata.org/wiki/Q1013005",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Loch Castle (Eichhofen)",
+      "url": "https://en.wikipedia.org/wiki/Loch_Castle_(Eichhofen)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

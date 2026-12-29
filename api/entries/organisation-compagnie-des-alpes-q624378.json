@@ -1,0 +1,67 @@
+{
+  "id": "organisation/Q624378",
+  "qid": "Q624378",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Compagnie des Alpes",
+  "titleZh": "阿爾卑斯集團",
+  "description": "French skiing areas and amusement parks company",
+  "descriptionZh": null,
+  "extract": "Compagnie des Alpes is a French company created in 1989 to operate many ski resorts in Europe. Compagnie des Alpes is a part of Caisse des dépôts et consignations.",
+  "categories": [
+    "All articles lacking reliable references",
+    "Amusement park companies",
+    "Articles lacking reliable references from April 2013",
+    "Articles with short description",
+    "Compagnie des Alpes",
+    "Companies based in Paris",
+    "Companies listed on Euronext Paris",
+    "French companies established in 1989",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1989-01-26"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "9th arrondissement of Paris"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 73,
+  "articleChars": 4487,
+  "articleTitle": "Compagnie des Alpes",
+  "wikipedia": "https://en.wikipedia.org/wiki/Compagnie_des_Alpes",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/CDA_LOGO_SUR_FOND_CLAIR-P.png/330px-CDA_LOGO_SUR_FOND_CLAIR-P.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-compagnie-des-alpes-q624378",
+  "collectedAt": "2026-12-29T08:03:06.198Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-compagnie-des-alpes-q624378.html",
+  "cite": "Rare Atlas. \"Compagnie des Alpes.\" Entry Q624378, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/organisation-compagnie-des-alpes-q624378.html. Sources: Wikidata Q624378; Wikipedia, \"Compagnie des Alpes\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q624378",
+      "url": "https://www.wikidata.org/wiki/Q624378",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Compagnie des Alpes",
+      "url": "https://en.wikipedia.org/wiki/Compagnie_des_Alpes",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

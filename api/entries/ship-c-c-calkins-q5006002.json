@@ -1,0 +1,53 @@
+{
+  "id": "ship/Q5006002",
+  "qid": "Q5006002",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "C.C. Calkins",
+  "titleZh": null,
+  "description": "Steamboat",
+  "descriptionZh": null,
+  "extract": "C.C. Calkins was a small steamboat built in 1890 which served on Lake Washington.",
+  "categories": [
+    "1890 ships",
+    "Articles with short description",
+    "Ships built in Seattle",
+    "Short description is different from Wikidata",
+    "Steam ferries of Washington (state)",
+    "Steamboats of Washington (state)"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 185,
+  "articleChars": 4624,
+  "articleTitle": "C. C. Calkins",
+  "wikipedia": "https://en.wikipedia.org/wiki/C._C._Calkins",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/CC_Calkins_%281890%29.jpg/330px-CC_Calkins_%281890%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-c-c-calkins-q5006002",
+  "collectedAt": "2026-12-29T08:01:08.418Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-c-c-calkins-q5006002.html",
+  "cite": "Rare Atlas. \"C.C. Calkins.\" Entry Q5006002, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/ship-c-c-calkins-q5006002.html. Sources: Wikidata Q5006002; Wikipedia, \"C. C. Calkins\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5006002",
+      "url": "https://www.wikidata.org/wiki/Q5006002",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "C. C. Calkins",
+      "url": "https://en.wikipedia.org/wiki/C._C._Calkins",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

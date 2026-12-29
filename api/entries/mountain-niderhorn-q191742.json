@@ -1,0 +1,78 @@
+{
+  "id": "mountain/Q191742",
+  "qid": "Q191742",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Niderhorn",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "The Niderhorn is a mountain of the Bernese Alps, located north of Zweisimmen in the Bernese Oberland. It lies between the valleys of Simmental and Diemtigen.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Canton of Bern mountain stubs",
+    "Coordinates on Wikidata",
+    "Mountains of Switzerland",
+    "Mountains of the Alps",
+    "Mountains of the canton of Bern",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Two-thousanders of Switzerland"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Berne"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2078"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.5919°, 7.4297°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Bernese Prealps"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 6,
+  "articleChars": 1190,
+  "articleTitle": "Niderhorn",
+  "wikipedia": "https://en.wikipedia.org/wiki/Niderhorn",
+  "thumbnail": null,
+  "slug": "mountain-niderhorn-q191742",
+  "collectedAt": "2026-12-29T08:03:59.569Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-niderhorn-q191742.html",
+  "cite": "Rare Atlas. \"Niderhorn.\" Entry Q191742, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/mountain-niderhorn-q191742.html. Sources: Wikidata Q191742; Wikipedia, \"Niderhorn\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q191742",
+      "url": "https://www.wikidata.org/wiki/Q191742",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Niderhorn",
+      "url": "https://en.wikipedia.org/wiki/Niderhorn",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

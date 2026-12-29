@@ -1,0 +1,72 @@
+{
+  "id": "church/Q222501",
+  "qid": "Q222501",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Church of Saint-Pierre d'Aulnay",
+  "titleZh": null,
+  "description": "church located in Charente-Maritime, in France",
+  "descriptionZh": null,
+  "extract": "The Church of Saint-Pierre d'Aulnay is an important medieval church on the way to Saint-Jacques de Compostelle, in Aulnay, Charente-Maritime. The Church is thought to have been built in 1120–1140.",
+  "categories": [
+    "12th-century Roman Catholic church buildings in France",
+    "All stub articles",
+    "Articles containing French-language text",
+    "Articles with short description",
+    "Buildings and structures in Charente-Maritime",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "French church stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Aulnay"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1120-01-01"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 44,
+  "articleChars": 2429,
+  "articleTitle": "Church of Saint-Pierre d'Aulnay",
+  "wikipedia": "https://en.wikipedia.org/wiki/Church_of_Saint-Pierre_d%27Aulnay",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/F06.Aulnay.2181.jpg/330px-F06.Aulnay.2181.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-church-of-saint-pierre-d-aulnay-q222501",
+  "collectedAt": "2026-12-29T08:03:29.668Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-church-of-saint-pierre-d-aulnay-q222501.html",
+  "cite": "Rare Atlas. \"Church of Saint-Pierre d'Aulnay.\" Entry Q222501, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/church-church-of-saint-pierre-d-aulnay-q222501.html. Sources: Wikidata Q222501; Wikipedia, \"Church of Saint-Pierre d'Aulnay\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q222501",
+      "url": "https://www.wikidata.org/wiki/Q222501",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Church of Saint-Pierre d'Aulnay",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Saint-Pierre_d%27Aulnay",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

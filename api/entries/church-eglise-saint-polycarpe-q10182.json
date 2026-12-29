@@ -1,0 +1,69 @@
+{
+  "id": "church/Q10182",
+  "qid": "Q10182",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Église Saint-Polycarpe",
+  "titleZh": "圣玻里加堂",
+  "description": "church building in Lyon, France",
+  "descriptionZh": null,
+  "extract": "The Église Saint-Polycarpe is a Roman Catholic church located in the 1st arrondissement of Lyon, on the slopes of La Croix-Rousse, between rue René Leynaud, rue Burdeau and passages Mermet and Thiaffait. It is the oldest church of the Oratory of Saint Philip Neri.",
+  "categories": [
+    "1670 establishments in France",
+    "17th-century Roman Catholic church buildings in France",
+    "1st arrondissement of Lyon",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Commons category link from Wikidata",
+    "Monuments historiques of Lyon",
+    "Pages including recorded pronunciations",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages using the Phonos extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "1st arrondissement of Lyon"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1826-01-01"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 47,
+  "articleChars": 6469,
+  "articleTitle": "Église Saint-Polycarpe",
+  "wikipedia": "https://en.wikipedia.org/wiki/%C3%89glise_Saint-Polycarpe",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Les_pentes_sont_r%C3%A9put%C3%A9es.jpg/330px-Les_pentes_sont_r%C3%A9put%C3%A9es.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-eglise-saint-polycarpe-q10182",
+  "collectedAt": "2026-12-29T08:03:49.868Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-eglise-saint-polycarpe-q10182.html",
+  "cite": "Rare Atlas. \"Église Saint-Polycarpe.\" Entry Q10182, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/church-eglise-saint-polycarpe-q10182.html. Sources: Wikidata Q10182; Wikipedia, \"Église Saint-Polycarpe\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q10182",
+      "url": "https://www.wikidata.org/wiki/Q10182",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Église Saint-Polycarpe",
+      "url": "https://en.wikipedia.org/wiki/%C3%89glise_Saint-Polycarpe",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

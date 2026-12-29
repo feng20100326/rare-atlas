@@ -1,0 +1,69 @@
+{
+  "id": "building/Q1717898",
+  "qid": "Q1717898",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Württembergisches Palais",
+  "titleZh": null,
+  "description": "Landesmuseum Württemberg",
+  "descriptionZh": null,
+  "extract": "The Württembergisches Palais is an early 19th-century Neoclassical-style palace in the Western District of Regensburg in Bavaria's Upper Palatinate. The palace complex includes the Herzogspark, a municipal park with a Renaissance garden and a medieval tower known as the Prebrunnturm. Württembergisches Palais is the seat of the Natural History Museum of East Bavaria.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Houses completed in 1806",
+    "Museums in Bavaria",
+    "Natural history museums in Germany",
+    "Neoclassical architecture in Germany",
+    "Neoclassical palaces in Germany",
+    "Pages using gadget WikiMiniAtlas",
+    "Palaces in Bavaria",
+    "Regensburg"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bavaria"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Neoclassical architecture"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 11,
+  "articleChars": 3797,
+  "articleTitle": "Württembergisches Palais",
+  "wikipedia": "https://en.wikipedia.org/wiki/W%C3%BCrttembergisches_Palais",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/W%C3%BCrttembergisches_Palais_%28Regensburg%29.JPG/330px-W%C3%BCrttembergisches_Palais_%28Regensburg%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-wurttembergisches-palais-q1717898",
+  "collectedAt": "2026-12-29T08:01:59.070Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-wurttembergisches-palais-q1717898.html",
+  "cite": "Rare Atlas. \"Württembergisches Palais.\" Entry Q1717898, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/building-wurttembergisches-palais-q1717898.html. Sources: Wikidata Q1717898; Wikipedia, \"Württembergisches Palais\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1717898",
+      "url": "https://www.wikidata.org/wiki/Q1717898",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Württembergisches Palais",
+      "url": "https://en.wikipedia.org/wiki/W%C3%BCrttembergisches_Palais",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "building/Q1142650",
+  "qid": "Q1142650",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Social Hall",
+  "titleZh": null,
+  "description": "building in San Francisco, California, United States",
+  "descriptionZh": null,
+  "extract": "The Social Hall, also known as the Officers' Club, was a social club located on the northwestern side of the island of Alcatraz, off the coast of San Francisco, USA. Located in close proximity to the Power House, water tower and Former Military Chapel, it formerly housed the post exchange. The club was a social venue for the Federal Penitentiary workers and their families on the island to unwind after they'd been locked up at 17:30. It was burned down by a fire of disputed origins during the Occupation of Alcatraz in 1970; leaving a shell which still remains.",
+  "categories": [
+    "Alcatraz Island",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "San Francisco"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 52,
+  "articleChars": 4790,
+  "articleTitle": "Social Hall (Alcatraz)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Social_Hall_(Alcatraz)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Social_hall_alcatraz.jpg/330px-The_Social_hall_alcatraz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-social-hall-q1142650",
+  "collectedAt": "2026-12-29T08:02:47.461Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-social-hall-q1142650.html",
+  "cite": "Rare Atlas. \"Social Hall.\" Entry Q1142650, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/building-social-hall-q1142650.html. Sources: Wikidata Q1142650; Wikipedia, \"Social Hall (Alcatraz)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1142650",
+      "url": "https://www.wikidata.org/wiki/Q1142650",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Social Hall (Alcatraz)",
+      "url": "https://en.wikipedia.org/wiki/Social_Hall_(Alcatraz)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

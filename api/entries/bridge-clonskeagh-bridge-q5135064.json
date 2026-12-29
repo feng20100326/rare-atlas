@@ -1,0 +1,64 @@
+{
+  "id": "bridge/Q5135064",
+  "qid": "Q5135064",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Clonskeagh Bridge",
+  "titleZh": null,
+  "description": "bridge in Ireland",
+  "descriptionZh": null,
+  "extract": "Clonskeagh Bridge is a bridge over the River Dodder in Dublin, Ireland. The bridge is on the Clonskeagh Road and forms part of the administrative boundary between Dublin City Council and Dún Laoghaire-Rathdown County Council",
+  "categories": [
+    "All Wikipedia articles written in Hiberno-English",
+    "All stub articles",
+    "Articles with short description",
+    "Bridges in Dublin (city)",
+    "Coordinates on Wikidata",
+    "European bridge (structure) stubs",
+    "Ireland transport stubs",
+    "Irish building and structure stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use Hiberno-English from April 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Republic of Ireland"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "53.3135°, -6.2383°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 12,
+  "articleChars": 1245,
+  "articleTitle": "Clonskeagh Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clonskeagh_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/ClonskeaghBridge.JPG/330px-ClonskeaghBridge.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-clonskeagh-bridge-q5135064",
+  "collectedAt": "2026-12-29T08:01:35.952Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-clonskeagh-bridge-q5135064.html",
+  "cite": "Rare Atlas. \"Clonskeagh Bridge.\" Entry Q5135064, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/bridge-clonskeagh-bridge-q5135064.html. Sources: Wikidata Q5135064; Wikipedia, \"Clonskeagh Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5135064",
+      "url": "https://www.wikidata.org/wiki/Q5135064",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Clonskeagh Bridge",
+      "url": "https://en.wikipedia.org/wiki/Clonskeagh_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

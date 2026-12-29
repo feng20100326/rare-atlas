@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q1015326",
+  "qid": "Q1015326",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burgruine Hartneidstein",
+  "titleZh": null,
+  "description": "castle ruin",
+  "descriptionZh": null,
+  "extract": "Burgruine Hartneidstein is a ruinous castle in Carinthia, Austria. It was built around 1300. Various outbuildings were burnt down in the 16th century by Ottoman raiding parties during the Ottoman–Habsburg wars, but the castle itself was left undamaged. The last time it was maintained was when the keep was re-roofed in 1724, and it fell into disrepair sometime thereafter. By 1825 it was ruinous.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Austrian castle stubs",
+    "Building and structure articles needing translation from German Wikipedia",
+    "CS1 maint: location missing publisher",
+    "CS1 maint: ref duplicates default",
+    "Carinthia geography stubs",
+    "Castles in Carinthia",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Wolfsberg"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 212,
+  "articleChars": 2312,
+  "articleTitle": "Burgruine Hartneidstein",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burgruine_Hartneidstein",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Hartneidstein_Burgruine_in_Eitweg%2C_Stadtgemeinde_Sankt_Andr%C3%A4_im_Lavanttal%2C_K%C3%A4rnten.jpg/330px-Hartneidstein_Burgruine_in_Eitweg%2C_Stadtgemeinde_Sankt_Andr%C3%A4_im_Lavanttal%2C_K%C3%A4rnten.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burgruine-hartneidstein-q1015326",
+  "collectedAt": "2026-12-29T08:02:22.545Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burgruine-hartneidstein-q1015326.html",
+  "cite": "Rare Atlas. \"Burgruine Hartneidstein.\" Entry Q1015326, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/castle-burgruine-hartneidstein-q1015326.html. Sources: Wikidata Q1015326; Wikipedia, \"Burgruine Hartneidstein\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1015326",
+      "url": "https://www.wikidata.org/wiki/Q1015326",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burgruine Hartneidstein",
+      "url": "https://en.wikipedia.org/wiki/Burgruine_Hartneidstein",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

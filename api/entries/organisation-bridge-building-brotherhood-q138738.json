@@ -1,0 +1,60 @@
+{
+  "id": "organisation/Q138738",
+  "qid": "Q138738",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Bridge-Building Brotherhood",
+  "titleZh": null,
+  "description": "religious association",
+  "descriptionZh": null,
+  "extract": "The Bridge-Building Brotherhood is said to have been a religious association active during the 12th and 13th centuries and whose purpose was building bridges. The \"Frères Pontifes\" are a legend without any historical background.",
+  "categories": [
+    "Articles containing French-language text",
+    "Articles containing Latin-language text",
+    "Articles incorporating a citation from the 1913 Catholic Encyclopedia with Wikisource reference",
+    "Articles incorporating text from the 1913 Catholic Encyclopedia with Wikisource reference",
+    "Articles with short description",
+    "Bridges",
+    "Short description is different from Wikidata",
+    "Wikipedia articles incorporating a citation from the 1911 Encyclopaedia Britannica with Wikisource reference"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1189-01-01"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Clement III"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 23,
+  "articleChars": 5992,
+  "articleTitle": "Bridge-Building Brotherhood",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bridge-Building_Brotherhood",
+  "thumbnail": null,
+  "slug": "organisation-bridge-building-brotherhood-q138738",
+  "collectedAt": "2026-12-29T08:02:57.708Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-bridge-building-brotherhood-q138738.html",
+  "cite": "Rare Atlas. \"Bridge-Building Brotherhood.\" Entry Q138738, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/organisation-bridge-building-brotherhood-q138738.html. Sources: Wikidata Q138738; Wikipedia, \"Bridge-Building Brotherhood\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q138738",
+      "url": "https://www.wikidata.org/wiki/Q138738",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bridge-Building Brotherhood",
+      "url": "https://en.wikipedia.org/wiki/Bridge-Building_Brotherhood",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

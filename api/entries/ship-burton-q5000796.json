@@ -1,0 +1,56 @@
+{
+  "id": "ship/Q5000796",
+  "qid": "Q5000796",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Burton",
+  "titleZh": null,
+  "description": "built in 1905 in Tacoma, Washington, U.S., and in service on Puget Sound until 1924",
+  "descriptionZh": null,
+  "extract": "Burton was a steamboat built in 1905 in Tacoma, Washington and which was in service on Puget Sound until 1924.",
+  "categories": [
+    "1905 ships",
+    "All stub articles",
+    "Articles with short description",
+    "Kitsap County Transportation Company",
+    "Passenger ship stubs",
+    "Propeller-driven steamboats of Washington (state)",
+    "Ships built in Tacoma, Washington",
+    "Short description is different from Wikidata",
+    "Steamboats of Washington (state)"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 172,
+  "articleChars": 3118,
+  "articleTitle": "Burton (steamboat)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burton_(steamboat)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Burton_%28steamboat%29.jpg/330px-Burton_%28steamboat%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-burton-q5000796",
+  "collectedAt": "2026-12-29T08:01:41.366Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-burton-q5000796.html",
+  "cite": "Rare Atlas. \"Burton.\" Entry Q5000796, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/ship-burton-q5000796.html. Sources: Wikidata Q5000796; Wikipedia, \"Burton (steamboat)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5000796",
+      "url": "https://www.wikidata.org/wiki/Q5000796",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burton (steamboat)",
+      "url": "https://en.wikipedia.org/wiki/Burton_(steamboat)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "church/Q130151",
+  "qid": "Q130151",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Nørre Alslev Church",
+  "titleZh": null,
+  "description": "church",
+  "descriptionZh": null,
+  "extract": "Nørre Alslev Church in the small town of Nørre Alslev in the north of Danish island of Falster dates from at least 1308, a date found on its early frescos. Built in the Early Gothic style and painted pink according to local tradition, it is best known for its fresco of the death dance.",
+  "categories": [
+    "All articles with dead external links",
+    "Articles containing Danish-language text",
+    "Articles with Danish-language sources (da)",
+    "Articles with dead external links from August 2023",
+    "Articles with short description",
+    "Church frescos in Denmark",
+    "Churches in Falster",
+    "Churches in the Diocese of Lolland–Falster",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Gothic architecture in Denmark",
+    "Lutheran churches converted from Roman Catholicism"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Denmark"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Guldborgsund Municipality"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 86,
+  "articleChars": 5351,
+  "articleTitle": "Nørre Alslev Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/N%C3%B8rre_Alslev_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/N%C3%B8rre_Alslev_Kirke.jpg/330px-N%C3%B8rre_Alslev_Kirke.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-n-rre-alslev-church-q130151",
+  "collectedAt": "2026-12-29T08:03:39.485Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-n-rre-alslev-church-q130151.html",
+  "cite": "Rare Atlas. \"Nørre Alslev Church.\" Entry Q130151, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/church-n-rre-alslev-church-q130151.html. Sources: Wikidata Q130151; Wikipedia, \"Nørre Alslev Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q130151",
+      "url": "https://www.wikidata.org/wiki/Q130151",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nørre Alslev Church",
+      "url": "https://en.wikipedia.org/wiki/N%C3%B8rre_Alslev_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

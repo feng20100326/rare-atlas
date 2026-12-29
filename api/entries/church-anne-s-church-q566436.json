@@ -1,0 +1,74 @@
+{
+  "id": "church/Q566436",
+  "qid": "Q566436",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Anne’s Church",
+  "titleZh": "圣安妮堂",
+  "description": "church building in Dresden, Germany",
+  "descriptionZh": null,
+  "extract": "Anne's Church is named in honour of Anne of Denmark, Electress of Saxony. The original 1578 church was destroyed by Prussian troops in 1760 during the Seven Years' War. The new church was opened in 1769.",
+  "categories": [
+    "16th-century Lutheran churches in Germany",
+    "18th-century Lutheran churches in Germany",
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Baroque architecture in Dresden",
+    "CS1 German-language sources (de)",
+    "Churches completed in 1769",
+    "Coordinates on Wikidata",
+    "German church stubs",
+    "Lutheran church stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Dresden"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1769-10-08"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 9,
+  "articleChars": 2302,
+  "articleTitle": "Anne's Church, Dresden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anne%27s_Church,_Dresden",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Dresden-Annenkirche.jpg/330px-Dresden-Annenkirche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-anne-s-church-q566436",
+  "collectedAt": "2026-12-29T08:02:40.810Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-anne-s-church-q566436.html",
+  "cite": "Rare Atlas. \"Anne’s Church.\" Entry Q566436, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/church-anne-s-church-q566436.html. Sources: Wikidata Q566436; Wikipedia, \"Anne's Church, Dresden\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q566436",
+      "url": "https://www.wikidata.org/wiki/Q566436",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Anne's Church, Dresden",
+      "url": "https://en.wikipedia.org/wiki/Anne%27s_Church,_Dresden",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

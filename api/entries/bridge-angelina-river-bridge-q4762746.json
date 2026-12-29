@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q4762746",
+  "qid": "Q4762746",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Angelina River Bridge",
+  "titleZh": "安杰利纳河大桥",
+  "description": "structure in Lufkin, Angelina County, Texas",
+  "descriptionZh": null,
+  "extract": "The Angelina River Bridge was a historic bridge on U.S. Route 59 (US 59) over the Angelina River in Lufkin, Texas. It was built in 1935 and added to the National Register of Historic Places in 1988.",
+  "categories": [
+    "1935 establishments in Texas",
+    "1998 disestablishments in Texas",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1935",
+    "Bridges of the United States Numbered Highway System",
+    "Buildings and structures demolished in 1998",
+    "Coordinates on Wikidata",
+    "Demolished bridges in the United States",
+    "Demolished but still listed on the National Register of Historic Places"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Texas"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "31.4569°, -94.7261°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 15,
+  "articleChars": 2828,
+  "articleTitle": "Angelina River Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Angelina_River_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Angelina_River_Bridge.jpg/330px-Angelina_River_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-angelina-river-bridge-q4762746",
+  "collectedAt": "2026-12-29T08:01:15.034Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-angelina-river-bridge-q4762746.html",
+  "cite": "Rare Atlas. \"Angelina River Bridge.\" Entry Q4762746, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/bridge-angelina-river-bridge-q4762746.html. Sources: Wikidata Q4762746; Wikipedia, \"Angelina River Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4762746",
+      "url": "https://www.wikidata.org/wiki/Q4762746",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Angelina River Bridge",
+      "url": "https://en.wikipedia.org/wiki/Angelina_River_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

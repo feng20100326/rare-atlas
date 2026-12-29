@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q1179903",
+  "qid": "Q1179903",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "De Gooi- en Eemlander",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "De Gooi- en Eemlander is a Dutch regional daily newspaper distributed in the Gooi region and some nearby towns and villages in Utrecht.",
+  "categories": [
+    "Articles with short description",
+    "CS1 Dutch-language sources (nl)",
+    "Daily newspapers published in the Netherlands",
+    "Dutch-language newspapers",
+    "Mass media in Hilversum",
+    "Short description is different from Wikidata",
+    "Use dmy dates from June 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Netherlands"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1871-01-01"
+    },
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Q143027179"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Dutch"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 114,
+  "articleChars": 5063,
+  "articleTitle": "De Gooi- en Eemlander",
+  "wikipedia": "https://en.wikipedia.org/wiki/De_Gooi-_en_Eemlander",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Kantoorgebouw_Gooi-_en_Eemlander_Hilversum_%286877657694%29.jpg/330px-Kantoorgebouw_Gooi-_en_Eemlander_Hilversum_%286877657694%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-de-gooi-en-eemlander-q1179903",
+  "collectedAt": "2026-12-29T08:01:55.240Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-de-gooi-en-eemlander-q1179903.html",
+  "cite": "Rare Atlas. \"De Gooi- en Eemlander.\" Entry Q1179903, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/newspaper-de-gooi-en-eemlander-q1179903.html. Sources: Wikidata Q1179903; Wikipedia, \"De Gooi- en Eemlander\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1179903",
+      "url": "https://www.wikidata.org/wiki/Q1179903",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "De Gooi- en Eemlander",
+      "url": "https://en.wikipedia.org/wiki/De_Gooi-_en_Eemlander",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

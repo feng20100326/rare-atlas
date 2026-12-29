@@ -1,0 +1,61 @@
+{
+  "id": "ship/Q5009527",
+  "qid": "Q5009527",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CCGS Caporal Kaeble V.C.",
+  "titleZh": null,
+  "description": "ship built in 2012",
+  "descriptionZh": null,
+  "extract": "CCGS Caporal Kaeble V.C. is the second of nine Hero-class patrol vessels to be delivered to the Canadian Coast Guard. Entering service in 2013, the vessel is based at Quebec City and tasked with enforcing Canadian maritime law within Canada's borders.",
+  "categories": [
+    "2012 ships",
+    "All Wikipedia articles written in Canadian English",
+    "Hero-class patrol boats",
+    "IMO numbers",
+    "Patrol boats of the Canadian Coast Guard",
+    "Ships built by Irving Shipbuilding",
+    "Ships built in Nova Scotia",
+    "Use Canadian English from September 2026",
+    "Use dmy dates from September 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Halifax Shipyard"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 17,
+  "articleChars": 6062,
+  "articleTitle": "CCGS Caporal Kaeble V.C.",
+  "wikipedia": "https://en.wikipedia.org/wiki/CCGS_Caporal_Kaeble_V.C.",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/CCGS_Private_Robertson_V.C.jpg/330px-CCGS_Private_Robertson_V.C.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ccgs-caporal-kaeble-v-c-q5009527",
+  "collectedAt": "2026-12-29T08:01:10.005Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-caporal-kaeble-v-c-q5009527.html",
+  "cite": "Rare Atlas. \"CCGS Caporal Kaeble V.C..\" Entry Q5009527, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-caporal-kaeble-v-c-q5009527.html. Sources: Wikidata Q5009527; Wikipedia, \"CCGS Caporal Kaeble V.C.\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5009527",
+      "url": "https://www.wikidata.org/wiki/Q5009527",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CCGS Caporal Kaeble V.C.",
+      "url": "https://en.wikipedia.org/wiki/CCGS_Caporal_Kaeble_V.C.",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

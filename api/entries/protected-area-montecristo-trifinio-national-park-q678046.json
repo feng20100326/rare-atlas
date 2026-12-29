@@ -1,0 +1,69 @@
+{
+  "id": "protected-area/Q678046",
+  "qid": "Q678046",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Montecristo Trifinio National Park",
+  "titleZh": "蒙特克里斯托特里菲尼奥國家公園",
+  "description": "national park in Honduras",
+  "descriptionZh": null,
+  "extract": "Montecristo Trifinio National Park is a national park in Honduras. It was established on 1 January 1987 and covers an area of 54 square kilometres.",
+  "categories": [
+    "All articles with dead external links",
+    "Articles with dead external links from February 2018",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Central American montane forests",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Honduras",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1987",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Honduras"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1987-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "14.4356°, -89.3348°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 27,
+  "articleChars": 1728,
+  "articleTitle": "Montecristo Trifinio National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Montecristo_Trifinio_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-montecristo-trifinio-national-park-q678046",
+  "collectedAt": "2026-12-29T08:03:18.986Z",
+  "day": "2026-12-29",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-montecristo-trifinio-national-park-q678046.html",
+  "cite": "Rare Atlas. \"Montecristo Trifinio National Park.\" Entry Q678046, published 2026-12-29. https://feng20100326.github.io/rare-atlas/entries/protected-area-montecristo-trifinio-national-park-q678046.html. Sources: Wikidata Q678046; Wikipedia, \"Montecristo Trifinio National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q678046",
+      "url": "https://www.wikidata.org/wiki/Q678046",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Montecristo Trifinio National Park",
+      "url": "https://en.wikipedia.org/wiki/Montecristo_Trifinio_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
