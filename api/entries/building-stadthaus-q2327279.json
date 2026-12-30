@@ -1,0 +1,64 @@
+{
+  "id": "building/Q2327279",
+  "qid": "Q2327279",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Stadthaus",
+  "titleZh": null,
+  "description": "building in Halle, Germany",
+  "descriptionZh": null,
+  "extract": "Halle (Saale) Town Hall is a municipal building in Halle (Saale), in eastern Germany, standing on Marktplatz.",
+  "categories": [
+    "1894 establishments in Germany",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Halle (Saale)",
+    "City and town halls in Germany",
+    "Coordinates on Wikidata",
+    "Government buildings completed in 1894",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use dmy dates from December 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Halle (Saale)"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 8177,
+  "articleTitle": "Halle (Saale) Town Hall",
+  "wikipedia": "https://en.wikipedia.org/wiki/Halle_(Saale)_Town_Hall",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Stadthaus-Halle.jpg/330px-Stadthaus-Halle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-stadthaus-q2327279",
+  "collectedAt": "2026-12-30T08:01:17.908Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-stadthaus-q2327279.html",
+  "cite": "Rare Atlas. \"Stadthaus.\" Entry Q2327279, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/building-stadthaus-q2327279.html. Sources: Wikidata Q2327279; Wikipedia, \"Halle (Saale) Town Hall\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2327279",
+      "url": "https://www.wikidata.org/wiki/Q2327279",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Halle (Saale) Town Hall",
+      "url": "https://en.wikipedia.org/wiki/Halle_(Saale)_Town_Hall",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

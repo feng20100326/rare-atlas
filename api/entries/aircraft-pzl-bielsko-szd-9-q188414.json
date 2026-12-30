@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q188414",
+  "qid": "Q188414",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "PZL Bielsko SZD-9",
+  "titleZh": "SZD-9鸛滑翔機",
+  "description": "glider",
+  "descriptionZh": null,
+  "extract": "The SZD-9 Bocian is a multi-purpose two-seat sailplane that was designed and built in Poland at Szybowcowy Zakład Doświadczalny in Bielsko-Biała, beginning in 1952. It was designed to be capable of fulfilling the needs of every area from training to competition flying.",
+  "categories": [
+    "1950s Polish sailplanes",
+    "Aircraft first flown in 1952",
+    "All articles needing additional references",
+    "Articles needing additional references from December 2012",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "CS1 German-language sources (de)",
+    "CS1 Polish-language sources (pl)",
+    "Commons category link is on Wikidata",
+    "Forward-swept-wing aircraft",
+    "SZD aircraft",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Szybowcowy Zakład Doświadczalny"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 149,
+  "articleChars": 5991,
+  "articleTitle": "SZD-9 Bocian",
+  "wikipedia": "https://en.wikipedia.org/wiki/SZD-9_Bocian",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Szybowiec_SZD-9_Bocian_SP-2801_Areoklubu_Opolskiego_w_trakcie_lotu_%C5%BCaglowego.JPG/330px-Szybowiec_SZD-9_Bocian_SP-2801_Areoklubu_Opolskiego_w_trakcie_lotu_%C5%BCaglowego.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-pzl-bielsko-szd-9-q188414",
+  "collectedAt": "2026-12-30T08:02:43.668Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-pzl-bielsko-szd-9-q188414.html",
+  "cite": "Rare Atlas. \"PZL Bielsko SZD-9.\" Entry Q188414, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/aircraft-pzl-bielsko-szd-9-q188414.html. Sources: Wikidata Q188414; Wikipedia, \"SZD-9 Bocian\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q188414",
+      "url": "https://www.wikidata.org/wiki/Q188414",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SZD-9 Bocian",
+      "url": "https://en.wikipedia.org/wiki/SZD-9_Bocian",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

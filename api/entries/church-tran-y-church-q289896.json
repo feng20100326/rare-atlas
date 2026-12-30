@@ -1,0 +1,69 @@
+{
+  "id": "church/Q289896",
+  "qid": "Q289896",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Tranøy Church",
+  "titleZh": null,
+  "description": "church in Tranøy, Norway",
+  "descriptionZh": null,
+  "extract": "Tranøy Church is a historic parish church of the Church of Norway in Senja Municipality in Troms county, Norway. It is located on the small island of Tranøya, just off the shore of the large island of Senja. It formerly was the main church for the Tranøy parish which is part of the Senja prosti (deanery) in the Diocese of Nord-Hålogaland. The white, wooden church was built in a cruciform style in 1775 by an unknown architect. The church seats about 210 people. The church is no longer used for regular worship services since the island on which it sits is no longer populated, nor does it have a road connection. It is, however, used periodically for special occasions.",
+  "categories": [
+    "13th-century establishments in Norway",
+    "18th-century Church of Norway church buildings",
+    "Articles containing Norwegian-language text",
+    "Articles with short description",
+    "CS1 Norwegian-language sources (no)",
+    "Churches completed in 1775",
+    "Churches in Troms",
+    "Coordinates on Wikidata",
+    "Cruciform churches in Norway",
+    "Norwegian election churches",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Norway"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Senja Municipality"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1775-01-01"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 48,
+  "articleChars": 6170,
+  "articleTitle": "Tranøy Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tran%C3%B8y_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tranoey.jpg/330px-Tranoey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-tran-y-church-q289896",
+  "collectedAt": "2026-12-30T08:02:35.587Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-tran-y-church-q289896.html",
+  "cite": "Rare Atlas. \"Tranøy Church.\" Entry Q289896, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/church-tran-y-church-q289896.html. Sources: Wikidata Q289896; Wikipedia, \"Tranøy Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q289896",
+      "url": "https://www.wikidata.org/wiki/Q289896",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tranøy Church",
+      "url": "https://en.wikipedia.org/wiki/Tran%C3%B8y_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

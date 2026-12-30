@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q1013134",
+  "qid": "Q1013134",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Monschau Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Monschau Castle is a castle in the eponymous town of Monschau in the southern part of the Region of Aachen in Germany. It is used today as a youth hostel and in summer as a venue for concerts and operas.",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Aachen (district)",
+    "CS1 German-language sources (de)",
+    "Castles in North Rhine-Westphalia",
+    "Castles in the Eifel",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Jugendburg",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages with non-numeric formatnum arguments",
+    "Youth in Germany"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Monschau"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 55,
+  "articleChars": 4425,
+  "articleTitle": "Monschau Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Monschau_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Burg_Monschau_2.jpg/330px-Burg_Monschau_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-monschau-castle-q1013134",
+  "collectedAt": "2026-12-30T08:02:16.879Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-monschau-castle-q1013134.html",
+  "cite": "Rare Atlas. \"Monschau Castle.\" Entry Q1013134, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/castle-monschau-castle-q1013134.html. Sources: Wikidata Q1013134; Wikipedia, \"Monschau Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013134",
+      "url": "https://www.wikidata.org/wiki/Q1013134",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Monschau Castle",
+      "url": "https://en.wikipedia.org/wiki/Monschau_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

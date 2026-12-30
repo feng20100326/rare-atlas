@@ -1,0 +1,74 @@
+{
+  "id": "person/Q6152918",
+  "qid": "Q6152918",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Jane Wenham-Jones",
+  "titleZh": null,
+  "description": "British writer",
+  "descriptionZh": null,
+  "extract": "Jane Wenham-Jones was an English author, journalist, presenter, interviewer, creative writing tutor, and speaker who lived in Broadstairs, Kent, a town that appears in four of her novels.",
+  "categories": [
+    "1962 births",
+    "2021 deaths",
+    "20th-century English novelists",
+    "21st-century English journalists",
+    "21st-century English non-fiction writers",
+    "21st-century English women journalists",
+    "21st-century English women non-fiction writers",
+    "21st-century English women novelists",
+    "All Wikipedia articles written in British English",
+    "Articles with hCards",
+    "Articles with short description",
+    "CS1 maint: archived copy as title"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1962-01-12"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "North Cray"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "lecturer"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 16,
+  "articleChars": 19263,
+  "articleTitle": "Jane Wenham-Jones",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jane_Wenham-Jones",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Jane_Wenham-Jones_at_Guildford_Book_Club_Oct_2012.jpg/330px-Jane_Wenham-Jones_at_Guildford_Book_Club_Oct_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-jane-wenham-jones-q6152918",
+  "collectedAt": "2026-12-30T08:01:48.564Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-jane-wenham-jones-q6152918.html",
+  "cite": "Rare Atlas. \"Jane Wenham-Jones.\" Entry Q6152918, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/person-jane-wenham-jones-q6152918.html. Sources: Wikidata Q6152918; Wikipedia, \"Jane Wenham-Jones\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6152918",
+      "url": "https://www.wikidata.org/wiki/Q6152918",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jane Wenham-Jones",
+      "url": "https://en.wikipedia.org/wiki/Jane_Wenham-Jones",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

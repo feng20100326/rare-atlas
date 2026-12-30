@@ -1,0 +1,63 @@
+{
+  "id": "ship/Q5635367",
+  "qid": "Q5635367",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HNoMS Hessa",
+  "titleZh": null,
+  "description": "Royal Norwegian Navy submarine chaser in WW2",
+  "descriptionZh": null,
+  "extract": "The HNoMS Hessa was a Royal Norwegian Navy submarine chaser that saw action during World War II. She was named after the Norwegian island of Hessa.",
+  "categories": [
+    "1942 ships",
+    "Articles with short description",
+    "CS1 Norwegian-language sources (no)",
+    "Naval ships commissioned in 1943",
+    "Naval ships decommissioned in 1959",
+    "SC-497-class submarine chasers",
+    "SC-497-class submarine chasers of the Royal Norwegian Navy",
+    "Ships built in Trenton, Michigan",
+    "Ships transferred from the United States Navy to the Royal Norwegian Navy",
+    "Short description matches Wikidata",
+    "World War II patrol boats of Norway"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "submarine chaser"
+    },
+    {
+      "prop": "P607",
+      "label": "P607",
+      "value": "World War II"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 47,
+  "articleChars": 7486,
+  "articleTitle": "HNoMS Hessa",
+  "wikipedia": "https://en.wikipedia.org/wiki/HNoMS_Hessa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/HNoMS_Hitra_%282003%29.jpg/330px-HNoMS_Hitra_%282003%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-hnoms-hessa-q5635367",
+  "collectedAt": "2026-12-30T08:01:28.002Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hnoms-hessa-q5635367.html",
+  "cite": "Rare Atlas. \"HNoMS Hessa.\" Entry Q5635367, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/ship-hnoms-hessa-q5635367.html. Sources: Wikidata Q5635367; Wikipedia, \"HNoMS Hessa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5635367",
+      "url": "https://www.wikidata.org/wiki/Q5635367",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HNoMS Hessa",
+      "url": "https://en.wikipedia.org/wiki/HNoMS_Hessa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

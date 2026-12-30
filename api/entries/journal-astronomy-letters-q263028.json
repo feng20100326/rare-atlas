@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q263028",
+  "qid": "Q263028",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Astronomy Letters",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "Astronomy Letters is a Russian peer-reviewed scientific journal. The journal covers research on all aspects of astronomy and astrophysics, including high energy astrophysics, cosmology, space astronomy, theoretical astrophysics, radio astronomy, extra galactic astronomy, stellar astronomy, and investigation of the Solar System.",
+  "categories": [
+    "Academic journals established in 1994",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from June 2022",
+    "Articles with outdated impact factors from 2018",
+    "Articles with short description",
+    "Astronomy in Russia",
+    "Astronomy journal stubs",
+    "Astronomy journals",
+    "English-language journals",
+    "Monthly journals",
+    "Monthly journals (infobox)"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Nauka"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0320-0108"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Russia"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 500,
+  "articleChars": 3154,
+  "articleTitle": "Astronomy Letters",
+  "wikipedia": "https://en.wikipedia.org/wiki/Astronomy_Letters",
+  "thumbnail": null,
+  "slug": "journal-astronomy-letters-q263028",
+  "collectedAt": "2026-12-30T08:01:31.371Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-astronomy-letters-q263028.html",
+  "cite": "Rare Atlas. \"Astronomy Letters.\" Entry Q263028, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/journal-astronomy-letters-q263028.html. Sources: Wikidata Q263028; Wikipedia, \"Astronomy Letters\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q263028",
+      "url": "https://www.wikidata.org/wiki/Q263028",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Astronomy Letters",
+      "url": "https://en.wikipedia.org/wiki/Astronomy_Letters",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

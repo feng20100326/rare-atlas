@@ -1,0 +1,64 @@
+{
+  "id": "building/Q1667815",
+  "qid": "Q1667815",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "National Gymnasium of Natural Sciences and Mathematics \"Academician Lyubomir Chakalov\"",
+  "titleZh": null,
+  "description": "school in Lozenets District, Bulgaria",
+  "descriptionZh": null,
+  "extract": "The National High School of Mathematics and Natural Sciences \"Academician Lyubomir Chakalov\" is a high school in Sofia, Bulgaria. It is located in Lozenets municipality. The school is named after the Bulgarian mathematician Lyubomir Chakalov. More than 1300 students are studying in the school. They are divided into seven majors:Mathematics and computer science \nPhysics \nChemistry \nChemistry and Biology \nBiology \nEarth science \nComputer science ",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from November 2008",
+    "Articles with Bulgarian-language sources (bg)",
+    "Articles with short description",
+    "Bulgarian building and structure stubs",
+    "Coordinates on Wikidata",
+    "Educational institutions established in 1968",
+    "European school stubs",
+    "High schools in Sofia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Bulgaria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Lozenets District"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 8,
+  "articleChars": 5748,
+  "articleTitle": "National Gymnasium of Natural Sciences and Mathematics \"Academician Lyubomir Chakalov\"",
+  "wikipedia": "https://en.wikipedia.org/wiki/National_Gymnasium_of_Natural_Sciences_and_Mathematics_%22Academician_Lyubomir_Chakalov%22",
+  "thumbnail": null,
+  "slug": "building-national-gymnasium-of-natural-sciences-and-mathematics-academician-lyubomir-chak-q1667815",
+  "collectedAt": "2026-12-30T08:02:05.995Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-national-gymnasium-of-natural-sciences-and-mathematics-academician-lyubomir-chak-q1667815.html",
+  "cite": "Rare Atlas. \"National Gymnasium of Natural Sciences and Mathematics \"Academician Lyubomir Chakalov\".\" Entry Q1667815, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/building-national-gymnasium-of-natural-sciences-and-mathematics-academician-lyubomir-chak-q1667815.html. Sources: Wikidata Q1667815; Wikipedia, \"National Gymnasium of Natural Sciences and Mathematics \"Academician Lyubomir Chakalov\"\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1667815",
+      "url": "https://www.wikidata.org/wiki/Q1667815",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "National Gymnasium of Natural Sciences and Mathematics \"Academician Lyubomir Chakalov\"",
+      "url": "https://en.wikipedia.org/wiki/National_Gymnasium_of_Natural_Sciences_and_Mathematics_%22Academician_Lyubomir_Chakalov%22",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

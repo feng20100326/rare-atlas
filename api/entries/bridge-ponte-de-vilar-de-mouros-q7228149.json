@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q7228149",
+  "qid": "Q7228149",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte de Vilar de Mouros",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "Vilar de Mouros Bridge crosses the Coura river in Vilar de Mouros, Portugal. It was classified as a National Monument in 1910.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bridges in Viana do Castelo District",
+    "Building and structure articles needing translation from Portuguese Wikipedia",
+    "Buildings and structures in Caminha",
+    "CS1 Portuguese-language sources (pt)",
+    "Coordinates on Wikidata",
+    "Listed bridges in Portugal",
+    "National monuments in Viana do Castelo District",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Vilar de Mouros"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1400-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.8875°, -8.7894°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 8,
+  "articleChars": 2091,
+  "articleTitle": "Ponte de Vilar de Mouros",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_de_Vilar_de_Mouros",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ponte_Rom%C3%A2nica_de_Vilar_de_Mouros_-_panoramio.jpg/330px-Ponte_Rom%C3%A2nica_de_Vilar_de_Mouros_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-de-vilar-de-mouros-q7228149",
+  "collectedAt": "2026-12-30T08:02:02.004Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-vilar-de-mouros-q7228149.html",
+  "cite": "Rare Atlas. \"Ponte de Vilar de Mouros.\" Entry Q7228149, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-vilar-de-mouros-q7228149.html. Sources: Wikidata Q7228149; Wikipedia, \"Ponte de Vilar de Mouros\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228149",
+      "url": "https://www.wikidata.org/wiki/Q7228149",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte de Vilar de Mouros",
+      "url": "https://en.wikipedia.org/wiki/Ponte_de_Vilar_de_Mouros",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

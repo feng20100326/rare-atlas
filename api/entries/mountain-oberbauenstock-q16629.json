@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q16629",
+  "qid": "Q16629",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Oberbauenstock",
+  "titleZh": "上鮑因施托克山",
+  "description": "mountain of the Urner Alps",
+  "descriptionZh": null,
+  "extract": "The Oberbauenstock is a mountain of the Urner Alps, overlooking Lake Lucerne in Central Switzerland. Its 2,117-metre-high (6,946 ft) summit is located on the border between the cantons of Nidwalden and Uri.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Canton of Uri geography stubs",
+    "Coordinates on Wikidata",
+    "Mountains of Nidwalden",
+    "Mountains of Switzerland",
+    "Mountains of the Alps",
+    "Nidwalden–Uri border",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Switzerland geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Uri"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2116.9"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.9278°, 8.5441°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Uri Alps"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 3,
+  "articleChars": 1284,
+  "articleTitle": "Oberbauenstock",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oberbauenstock",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Oberbauenstock2.jpg/330px-Oberbauenstock2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-oberbauenstock-q16629",
+  "collectedAt": "2026-12-30T08:02:57.578Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-oberbauenstock-q16629.html",
+  "cite": "Rare Atlas. \"Oberbauenstock.\" Entry Q16629, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/mountain-oberbauenstock-q16629.html. Sources: Wikidata Q16629; Wikipedia, \"Oberbauenstock\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q16629",
+      "url": "https://www.wikidata.org/wiki/Q16629",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Oberbauenstock",
+      "url": "https://en.wikipedia.org/wiki/Oberbauenstock",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

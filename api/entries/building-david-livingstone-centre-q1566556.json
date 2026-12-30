@@ -1,0 +1,64 @@
+{
+  "id": "building/Q1566556",
+  "qid": "Q1566556",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "David Livingstone Centre",
+  "titleZh": null,
+  "description": "category A listed building in South Lanarkshire, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "The David Livingstone Birthplace Museum is a biographical museum in Blantyre, South Lanarkshire, Scotland, dedicated to the life and work of the explorer and missionary David Livingstone. The museum is operated by the David Livingstone Trust and is housed in a category A listed building often referred to as Shuttle Row. The museum rests on the grounds of the David Livingstone Birthplace, which contains historic grounds as well as the museum.",
+  "categories": [
+    "1927 establishments in Scotland",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from July 2019",
+    "Biographical museums in Scotland",
+    "Blantyre, South Lanarkshire",
+    "CS1 maint: multiple names: authors list",
+    "Category A listed buildings in South Lanarkshire",
+    "Coordinates on Wikidata",
+    "David Livingstone",
+    "Historic house museums in South Lanarkshire",
+    "Listed museum buildings in Scotland"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "South Lanarkshire"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 5,
+  "articleChars": 10743,
+  "articleTitle": "David Livingstone Birthplace Museum",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Livingstone_Birthplace_Museum",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Livingstone_and_the_Lion.jpg/330px-Livingstone_and_the_Lion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-david-livingstone-centre-q1566556",
+  "collectedAt": "2026-12-30T08:02:26.683Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-david-livingstone-centre-q1566556.html",
+  "cite": "Rare Atlas. \"David Livingstone Centre.\" Entry Q1566556, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/building-david-livingstone-centre-q1566556.html. Sources: Wikidata Q1566556; Wikipedia, \"David Livingstone Birthplace Museum\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1566556",
+      "url": "https://www.wikidata.org/wiki/Q1566556",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "David Livingstone Birthplace Museum",
+      "url": "https://en.wikipedia.org/wiki/David_Livingstone_Birthplace_Museum",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

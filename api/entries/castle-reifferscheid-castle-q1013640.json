@@ -1,0 +1,59 @@
+{
+  "id": "castle/Q1013640",
+  "qid": "Q1013640",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Reifferscheid Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The ruins of Reifferscheid Castle stand at a height of 450 metres above sea level (NN) near the German-Belgian border between the mountains of the Eifel and the Ardennes in the municipality of Hellenthal. Its name probably comes from a forest clearing that belonged to a man called Rifhari, the names Rifersceith or Rifheres-sceit mean \"woodland strip of Rifhari\".",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Euskirchen (district)",
+    "Castles in North Rhine-Westphalia",
+    "Castles in the Eifel",
+    "Commons link is locally defined",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hellenthal"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 53,
+  "articleChars": 5620,
+  "articleTitle": "Reifferscheid Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reifferscheid_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Burg_Reifferscheid_13.jpg/330px-Burg_Reifferscheid_13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-reifferscheid-castle-q1013640",
+  "collectedAt": "2026-12-30T08:01:33.209Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-reifferscheid-castle-q1013640.html",
+  "cite": "Rare Atlas. \"Reifferscheid Castle.\" Entry Q1013640, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/castle-reifferscheid-castle-q1013640.html. Sources: Wikidata Q1013640; Wikipedia, \"Reifferscheid Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013640",
+      "url": "https://www.wikidata.org/wiki/Q1013640",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Reifferscheid Castle",
+      "url": "https://en.wikipedia.org/wiki/Reifferscheid_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

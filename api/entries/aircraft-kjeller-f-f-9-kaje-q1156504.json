@@ -1,0 +1,49 @@
+{
+  "id": "aircraft/Q1156504",
+  "qid": "Q1156504",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Kjeller F.F.9 Kaje",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The FF9 Kaje was a Norwegian trainer aircraft, designed and built by the Norwegian Army Air Service's aircraft manufacturer Kjeller Flyfabrikk.",
+  "categories": [
+    "Commons category link from Wikidata",
+    "Royal Norwegian Air Force"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 8,
+  "articleChars": 7228,
+  "articleTitle": "Kjeller F.F.9 Kaje",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kjeller_F.F.9_Kaje",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kjeller_F.F.9_Kaje_I_fly_over_Ullev%C3%A5l%2C_Oslo.jpg/330px-Kjeller_F.F.9_Kaje_I_fly_over_Ullev%C3%A5l%2C_Oslo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-kjeller-f-f-9-kaje-q1156504",
+  "collectedAt": "2026-12-30T08:02:07.902Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-kjeller-f-f-9-kaje-q1156504.html",
+  "cite": "Rare Atlas. \"Kjeller F.F.9 Kaje.\" Entry Q1156504, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/aircraft-kjeller-f-f-9-kaje-q1156504.html. Sources: Wikidata Q1156504; Wikipedia, \"Kjeller F.F.9 Kaje\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1156504",
+      "url": "https://www.wikidata.org/wiki/Q1156504",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kjeller F.F.9 Kaje",
+      "url": "https://en.wikipedia.org/wiki/Kjeller_F.F.9_Kaje",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

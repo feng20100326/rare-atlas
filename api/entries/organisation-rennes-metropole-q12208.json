@@ -1,0 +1,67 @@
+{
+  "id": "organisation/Q12208",
+  "qid": "Q12208",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Rennes Métropole",
+  "titleZh": "雷恩都市圈",
+  "description": "intercommunal structure in Ille-et-Vilaine, France",
+  "descriptionZh": null,
+  "extract": "Rennes Métropole is the métropole, an intercommunal structure, centred on the city of Rennes. It is located in the Ille-et-Vilaine department, in the Brittany region, western France. It was created in January 2015, replacing the previous Communauté d'agglomération de Rennes, which had itself succeeded in 2000 to the previous district created in 1970 with less powers than the current métropole. Its area is 705.0 km2. Its population was 451,762 in 2018, of which 217,728 in Rennes proper.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Ille-et-Vilaine geography stubs",
+    "Intercommunalities of Ille-et-Vilaine",
+    "Metropolis in France",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox settlement with no coordinates",
+    "Pages with French IPA",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2000-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Rennes"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 86,
+  "articleChars": 4772,
+  "articleTitle": "Rennes Métropole",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rennes_M%C3%A9tropole",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Localisation_EPCI_Rennes_M%C3%A9tropole_en_Ille-et-Vilaine%2C_France.svg/330px-Localisation_EPCI_Rennes_M%C3%A9tropole_en_Ille-et-Vilaine%2C_France.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-rennes-metropole-q12208",
+  "collectedAt": "2026-12-30T08:03:57.516Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-rennes-metropole-q12208.html",
+  "cite": "Rare Atlas. \"Rennes Métropole.\" Entry Q12208, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/organisation-rennes-metropole-q12208.html. Sources: Wikidata Q12208; Wikipedia, \"Rennes Métropole\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q12208",
+      "url": "https://www.wikidata.org/wiki/Q12208",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rennes Métropole",
+      "url": "https://en.wikipedia.org/wiki/Rennes_M%C3%A9tropole",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

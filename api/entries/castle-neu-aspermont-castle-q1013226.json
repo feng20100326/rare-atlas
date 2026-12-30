@@ -1,0 +1,68 @@
+{
+  "id": "castle/Q1013226",
+  "qid": "Q1013226",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Neu-Aspermont Castle",
+  "titleZh": null,
+  "description": "ruined castle in Jenins in the canton of Grisons, Switzerland",
+  "descriptionZh": null,
+  "extract": "Neu-Aspermont Castle is a ruined castle in the municipality of Jenins in the Canton of Graubünden in Switzerland. It is a Swiss heritage site of national significance.",
+  "categories": [
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Castles in the Grisons",
+    "Commons category link is on Wikidata",
+    "Cultural property of national significance in the Grisons",
+    "HDS different on Wikidata",
+    "Jenins",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Switzerland",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Jenins"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1235-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 79,
+  "articleChars": 3515,
+  "articleTitle": "Neu-Aspermont Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neu-Aspermont_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/NeuAspermont2023.jpg/330px-NeuAspermont2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-neu-aspermont-castle-q1013226",
+  "collectedAt": "2026-12-30T08:02:10.763Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-neu-aspermont-castle-q1013226.html",
+  "cite": "Rare Atlas. \"Neu-Aspermont Castle.\" Entry Q1013226, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/castle-neu-aspermont-castle-q1013226.html. Sources: Wikidata Q1013226; Wikipedia, \"Neu-Aspermont Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013226",
+      "url": "https://www.wikidata.org/wiki/Q1013226",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Neu-Aspermont Castle",
+      "url": "https://en.wikipedia.org/wiki/Neu-Aspermont_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

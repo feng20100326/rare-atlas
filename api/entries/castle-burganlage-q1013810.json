@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q1013810",
+  "qid": "Q1013810",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burganlage",
+  "titleZh": null,
+  "description": "cultural heritage monument D-6-73-114-124 (0) in Bad Neustadt an der Saale, Bavaria",
+  "descriptionZh": null,
+  "extract": "Salzburg Castle stands on the edge of a plateau above the town of Bad Neustadt an der Saale in Lower Franconia in southern Germany. The large Ganerbenburg is still partly occupied today and not all areas are accessible to the public.",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Rhön-Grabfeld",
+    "Castles in Bavaria",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Heritage sites in Bavaria",
+    "Hill castles",
+    "House of Guttenberg",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Wikisource templates with missing id"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bad Neustadt an der Saale"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 11,
+  "articleChars": 27901,
+  "articleTitle": "Salzburg Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salzburg_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Bad_Neustadt_Salzburg-03.jpg/330px-Bad_Neustadt_Salzburg-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burganlage-q1013810",
+  "collectedAt": "2026-12-30T08:02:14.760Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burganlage-q1013810.html",
+  "cite": "Rare Atlas. \"Burganlage.\" Entry Q1013810, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/castle-burganlage-q1013810.html. Sources: Wikidata Q1013810; Wikipedia, \"Salzburg Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013810",
+      "url": "https://www.wikidata.org/wiki/Q1013810",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Salzburg Castle",
+      "url": "https://en.wikipedia.org/wiki/Salzburg_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "church/Q280745",
+  "qid": "Q280745",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Surb Hovhannes Church of Voskevaz",
+  "titleZh": null,
+  "description": "cultural heritage monument of Armenia",
+  "descriptionZh": "亞美尼亞的教堂",
+  "extract": "Surp Hovhannes or Voskevaz Church is a 7th- to 12th-century basilica located in the village of Voskevaz in the Aragatsotn Province of Armenia.",
+  "categories": [
+    "12th-century Oriental Orthodox church buildings",
+    "12th-century churches in Armenia",
+    "7th-century churches in Armenia",
+    "Armenian Apostolic churches in Armenia",
+    "Articles with short description",
+    "Churches in Aragatsotn Province",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Tourist attractions in Aragatsotn Province"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Armenia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Voskevaz"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Armenian architecture"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 246,
+  "articleChars": 3463,
+  "articleTitle": "Surp Hovhannes Church of Voskevaz",
+  "wikipedia": "https://en.wikipedia.org/wiki/Surp_Hovhannes_Church_of_Voskevaz",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/%D5%8D%D5%B8%D6%82%D6%80%D5%A2_%D5%80%D5%B8%D5%BE%D5%B0%D5%A1%D5%B6%D5%B6%D5%A5%D5%BD_%D5%A3._%D5%88%D5%BD%D5%AF%D5%A5%D5%BE%D5%A1%D5%A6.jpg/330px-%D5%8D%D5%B8%D6%82%D6%80%D5%A2_%D5%80%D5%B8%D5%BE%D5%B0%D5%A1%D5%B6%D5%B6%D5%A5%D5%BD_%D5%A3._%D5%88%D5%BD%D5%AF%D5%A5%D5%BE%D5%A1%D5%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-surb-hovhannes-church-of-voskevaz-q280745",
+  "collectedAt": "2026-12-30T08:02:59.817Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-surb-hovhannes-church-of-voskevaz-q280745.html",
+  "cite": "Rare Atlas. \"Surb Hovhannes Church of Voskevaz.\" Entry Q280745, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/church-surb-hovhannes-church-of-voskevaz-q280745.html. Sources: Wikidata Q280745; Wikipedia, \"Surp Hovhannes Church of Voskevaz\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q280745",
+      "url": "https://www.wikidata.org/wiki/Q280745",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Surp Hovhannes Church of Voskevaz",
+      "url": "https://en.wikipedia.org/wiki/Surp_Hovhannes_Church_of_Voskevaz",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

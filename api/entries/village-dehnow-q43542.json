@@ -1,0 +1,69 @@
+{
+  "id": "village/Q43542",
+  "qid": "Q43542",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Dehnow",
+  "titleZh": null,
+  "description": "village in Asaluyeh County, Bushehr Province, Iran",
+  "descriptionZh": null,
+  "extract": "Dehnow is a village in Akhand Rural District of the Central District in Asaluyeh County, Bushehr province, Iran.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Bushehr province geography stubs",
+    "CS1 Persian-language sources (fa)",
+    "CS1 uses Persian-language script (fa)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Asaluyeh County",
+    "Short description is different from Wikidata",
+    "Use dmy dates from March 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Akhand Rural District"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "27.4519°, 52.7364°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 35,
+  "articleChars": 6262,
+  "articleTitle": "Dehnow, Asaluyeh",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dehnow,_Asaluyeh",
+  "thumbnail": null,
+  "slug": "village-dehnow-q43542",
+  "collectedAt": "2026-12-30T08:02:40.165Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-dehnow-q43542.html",
+  "cite": "Rare Atlas. \"Dehnow.\" Entry Q43542, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/village-dehnow-q43542.html. Sources: Wikidata Q43542; Wikipedia, \"Dehnow, Asaluyeh\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43542",
+      "url": "https://www.wikidata.org/wiki/Q43542",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dehnow, Asaluyeh",
+      "url": "https://en.wikipedia.org/wiki/Dehnow,_Asaluyeh",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

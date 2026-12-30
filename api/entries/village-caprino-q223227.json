@@ -1,0 +1,69 @@
+{
+  "id": "village/Q223227",
+  "qid": "Q223227",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Caprino",
+  "titleZh": null,
+  "description": "village on the southern shore of Lake Lugano in the Swiss canton of Ticino",
+  "descriptionZh": null,
+  "extract": "Caprino is a village on the southern shore of Lake Lugano in the Swiss canton of Ticino, to the east of the Italian exclave of Campione d'Italia and below the summit of Sighignola. Some 0.5 kilometres (0.31 mi) east of Caprino village is Cantine di Caprino, a smaller settlement. Politically both form part of the Castagnola-Cassarate quarter of the city of Lugano, although until 1972 Castagnola-Cassarate was an independent municipality under the name Castagnola.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Lugano",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using infobox settlement with no coordinates",
+    "Pages using infobox settlement with no map",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Lugano"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "45.9842°, 8.9797°"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 48,
+  "articleChars": 3199,
+  "articleTitle": "Caprino, Switzerland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Caprino,_Switzerland",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Caprino_village_from_Lake_Lugano.jpg/330px-Caprino_village_from_Lake_Lugano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-caprino-q223227",
+  "collectedAt": "2026-12-30T08:02:21.977Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-caprino-q223227.html",
+  "cite": "Rare Atlas. \"Caprino.\" Entry Q223227, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/village-caprino-q223227.html. Sources: Wikidata Q223227; Wikipedia, \"Caprino, Switzerland\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q223227",
+      "url": "https://www.wikidata.org/wiki/Q223227",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Caprino, Switzerland",
+      "url": "https://en.wikipedia.org/wiki/Caprino,_Switzerland",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

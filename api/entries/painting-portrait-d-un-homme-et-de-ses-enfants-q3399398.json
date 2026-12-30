@@ -1,0 +1,84 @@
+{
+  "id": "painting/Q3399398",
+  "qid": "Q3399398",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Portrait d'un homme et de ses enfants",
+  "titleZh": null,
+  "description": "painting by Jacques-Louis David",
+  "descriptionZh": null,
+  "extract": "Portrait of a Man and His Children is an early 19th-century group portrait in oil and canvas by an unknown artist, now in the Musée de Tessé in Le Mans, France.",
+  "categories": [
+    "1800s paintings",
+    "Anonymous paintings",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Group portraits by French artists",
+    "Jacques-Louis David",
+    "Musical instruments in art",
+    "Neoclassical paintings",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings in the Musée de Tessé",
+    "Paintings of children"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Jacques-Louis David"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1800-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "harpsichord"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Musée de Tessé"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Neoclassicism"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "LM 10.288"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 2,
+  "articleChars": 4382,
+  "articleTitle": "Portrait of a Man and His Children",
+  "wikipedia": "https://en.wikipedia.org/wiki/Portrait_of_a_Man_and_His_Children",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Le_conventionnel_Michel_G%C3%A9rard_et_sa_famille.jpg/330px-Le_conventionnel_Michel_G%C3%A9rard_et_sa_famille.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-portrait-d-un-homme-et-de-ses-enfants-q3399398",
+  "collectedAt": "2026-12-30T08:01:29.567Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-portrait-d-un-homme-et-de-ses-enfants-q3399398.html",
+  "cite": "Rare Atlas. \"Portrait d'un homme et de ses enfants.\" Entry Q3399398, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/painting-portrait-d-un-homme-et-de-ses-enfants-q3399398.html. Sources: Wikidata Q3399398; Wikipedia, \"Portrait of a Man and His Children\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3399398",
+      "url": "https://www.wikidata.org/wiki/Q3399398",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Portrait of a Man and His Children",
+      "url": "https://en.wikipedia.org/wiki/Portrait_of_a_Man_and_His_Children",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

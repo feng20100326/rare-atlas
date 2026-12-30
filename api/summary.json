@@ -1,18 +1,18 @@
 {
  "site": "Rare Atlas",
  "baseUrl": "https://feng20100326.github.io/rare-atlas",
- "generatedAt": "2026-12-29T08:04:17.235Z",
- "totalEntries": 2097,
+ "generatedAt": "2026-12-30T08:04:03.083Z",
+ "totalEntries": 2183,
  "types": [
   {
    "type": "organisation",
    "label": "Organisation",
-   "count": 139
+   "count": 147
   },
   {
    "type": "newspaper",
    "label": "Newspaper",
-   "count": 154
+   "count": 155
   },
   {
    "type": "spacecraft",
@@ -22,12 +22,12 @@
   {
    "type": "ship",
    "label": "Ship",
-   "count": 156
+   "count": 163
   },
   {
    "type": "bridge",
    "label": "Bridge",
-   "count": 150
+   "count": 155
   },
   {
    "type": "instrument",
@@ -37,12 +37,12 @@
   {
    "type": "village",
    "label": "Village",
-   "count": 80
+   "count": 87
   },
   {
    "type": "person",
    "label": "Person",
-   "count": 89
+   "count": 92
   },
   {
    "type": "book",
@@ -57,17 +57,17 @@
   {
    "type": "castle",
    "label": "Castle",
-   "count": 154
+   "count": 162
   },
   {
    "type": "aircraft",
    "label": "Aircraft",
-   "count": 158
+   "count": 166
   },
   {
    "type": "journal",
    "label": "Academic journal",
-   "count": 61
+   "count": 63
   },
   {
    "type": "compound",
@@ -77,42 +77,42 @@
   {
    "type": "building",
    "label": "Building",
-   "count": 148
+   "count": 156
   },
   {
    "type": "film",
    "label": "Film",
-   "count": 31
+   "count": 32
   },
   {
    "type": "video-game",
    "label": "Video game",
-   "count": 63
+   "count": 66
   },
   {
    "type": "church",
    "label": "Church building",
-   "count": 139
+   "count": 146
   },
   {
    "type": "protected-area",
    "label": "Protected area",
-   "count": 61
+   "count": 65
   },
   {
    "type": "mountain",
    "label": "Mountain",
-   "count": 86
+   "count": 92
   },
   {
    "type": "painting",
    "label": "Painting",
-   "count": 37
+   "count": 39
   },
   {
    "type": "telescope",
    "label": "Telescope",
-   "count": 45
+   "count": 51
   }
  ],
  "days": [
@@ -199,7 +199,11 @@
   {
    "day": "2026-12-29",
    "count": 98
+  },
+  {
+   "day": "2026-12-30",
+   "count": 86
   }
  ],
- "latestDay": "2026-12-29"
+ "latestDay": "2026-12-30"
 }

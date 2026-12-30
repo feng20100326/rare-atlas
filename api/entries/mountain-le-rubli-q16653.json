@@ -1,0 +1,78 @@
+{
+  "id": "mountain/Q16653",
+  "qid": "Q16653",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Le Rubli",
+  "titleZh": null,
+  "description": "mountain in Bernese Alps",
+  "descriptionZh": null,
+  "extract": "Le Rubli is a 2,285 metre high mountain in the western Bernese Alps, overlooking Rougemont in the canton of Vaud, near the border with the canton of Berne. Le Rubli has steep faces and its summit is relatively difficult to access. A via ferrata starts near the gondola station of the Videmanette.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Bernese Alps",
+    "Coordinates on Wikidata",
+    "Mountains of Switzerland",
+    "Mountains of Vaud",
+    "Mountains of the Alps",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Vaud geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Vaud"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2285"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.4631°, 7.2107°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Vaud Prealps"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 8,
+  "articleChars": 1995,
+  "articleTitle": "Le Rubli",
+  "wikipedia": "https://en.wikipedia.org/wiki/Le_Rubli",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Le_Rubli.jpg/330px-Le_Rubli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-le-rubli-q16653",
+  "collectedAt": "2026-12-30T08:03:22.905Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-le-rubli-q16653.html",
+  "cite": "Rare Atlas. \"Le Rubli.\" Entry Q16653, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/mountain-le-rubli-q16653.html. Sources: Wikidata Q16653; Wikipedia, \"Le Rubli\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q16653",
+      "url": "https://www.wikidata.org/wiki/Q16653",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Le Rubli",
+      "url": "https://en.wikipedia.org/wiki/Le_Rubli",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

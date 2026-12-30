@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q7228150",
+  "qid": "Q7228150",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Ponte de Vilela",
+  "titleZh": null,
+  "description": "bridge in Portugal",
+  "descriptionZh": null,
+  "extract": "Ponte de Vilela is a medieval bridge in Portugal. It is located in Arcos de Valdevez, Viana do Castelo District.",
+  "categories": [
+    "All articles lacking sources",
+    "All stub articles",
+    "Arcos de Valdevez",
+    "Articles lacking sources from December 2026",
+    "Articles with short description",
+    "Bridges in Viana do Castelo District",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Listed bridges in Portugal",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Portugal"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Vilela, São Cosme e São Damião e Sá"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.9211°, -8.4425°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 8,
+  "articleChars": 1748,
+  "articleTitle": "Ponte de Vilela",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ponte_de_Vilela",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ponte_de_Vilela-02.jpg/330px-Ponte_de_Vilela-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ponte-de-vilela-q7228150",
+  "collectedAt": "2026-12-30T08:01:44.955Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-vilela-q7228150.html",
+  "cite": "Rare Atlas. \"Ponte de Vilela.\" Entry Q7228150, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/bridge-ponte-de-vilela-q7228150.html. Sources: Wikidata Q7228150; Wikipedia, \"Ponte de Vilela\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7228150",
+      "url": "https://www.wikidata.org/wiki/Q7228150",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ponte de Vilela",
+      "url": "https://en.wikipedia.org/wiki/Ponte_de_Vilela",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

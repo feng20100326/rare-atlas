@@ -1,0 +1,66 @@
+{
+  "id": "castle/Q1013547",
+  "qid": "Q1013547",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Rabeneck Castle",
+  "titleZh": null,
+  "description": "cultural heritage monument D-4-72-197-51 (0) in Waischenfeld, Bavaria",
+  "descriptionZh": null,
+  "extract": "Rabeneck Castle is a former high mediaeval aristocratic castle which stands high above the valley of the Wiesent in the Upper Franconian district of Bayreuth in the German state of Bavaria.",
+  "categories": [
+    "Articles containing German-language text",
+    "Bayreuth (district)",
+    "Castles in Bavaria",
+    "Commons link is locally defined",
+    "Coordinates on Wikidata",
+    "Franconian Switzerland",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Waischenfeld"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1250-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 7,
+  "articleChars": 11340,
+  "articleTitle": "Rabeneck Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rabeneck_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Burg-Rabeneck_2021-02-28_05.jpg/330px-Burg-Rabeneck_2021-02-28_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-rabeneck-castle-q1013547",
+  "collectedAt": "2026-12-30T08:01:57.580Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-rabeneck-castle-q1013547.html",
+  "cite": "Rare Atlas. \"Rabeneck Castle.\" Entry Q1013547, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/castle-rabeneck-castle-q1013547.html. Sources: Wikidata Q1013547; Wikipedia, \"Rabeneck Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013547",
+      "url": "https://www.wikidata.org/wiki/Q1013547",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rabeneck Castle",
+      "url": "https://en.wikipedia.org/wiki/Rabeneck_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

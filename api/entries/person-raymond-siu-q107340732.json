@@ -1,0 +1,69 @@
+{
+  "id": "person/Q107340732",
+  "qid": "Q107340732",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Raymond Siu",
+  "titleZh": "蕭澤頤",
+  "description": "former Commissioner of Police in Hong Kong Special Administrative Region",
+  "descriptionZh": "前任香港警務處處長",
+  "extract": "Raymond Siu Chak-yee is the former Commissioner of Police of the Hong Kong Police from 25 June 2021 to 2 April 2025. He previously served as Deputy Commissioner of Police (Operations) under his predecessor Chris Tang.",
+  "categories": [
+    "1966 births",
+    "Alumni of the University of Birmingham",
+    "Articles containing traditional Chinese-language text",
+    "Articles with hCards",
+    "Articles with short description",
+    "CS1 Chinese-language sources (zh)",
+    "Government officials of Hong Kong",
+    "Hong Kong Police commissioners",
+    "Living people",
+    "Police officers from British Hong Kong",
+    "Short description is different from Wikidata",
+    "Use dmy dates from August 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1966-04-02"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "British Hong Kong"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "police officer"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 22,
+  "articleChars": 17620,
+  "articleTitle": "Raymond Siu",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raymond_Siu",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Raymond_Siu_Chak-yee.jpg/330px-Raymond_Siu_Chak-yee.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-raymond-siu-q107340732",
+  "collectedAt": "2026-12-30T08:02:25.127Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-raymond-siu-q107340732.html",
+  "cite": "Rare Atlas. \"Raymond Siu.\" Entry Q107340732, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/person-raymond-siu-q107340732.html. Sources: Wikidata Q107340732; Wikipedia, \"Raymond Siu\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q107340732",
+      "url": "https://www.wikidata.org/wiki/Q107340732",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Raymond Siu",
+      "url": "https://en.wikipedia.org/wiki/Raymond_Siu",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q23992",
+  "qid": "Q23992",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Gunvalkyrie",
+  "titleZh": "鎗戰女武神",
+  "description": "2002 science fiction video game published by Sega for the Xbox",
+  "descriptionZh": null,
+  "extract": "Gunvalkyrie  is a third-person shooter video game developed by Smilebit and published by Sega for the Microsoft Xbox. It was released on March 19, 2002 in North America; March 21, 2002 in Japan; and May 17, 2002 in PAL regions. Set in an alternate history science fiction world where the British Empire rules Earth and various extrasolar planets, the game tasks the player with exterminating the giant insects that infest the colonies of the planet Tir na Nog. Originally in development for the Sega Dreamcast, the game was moved to the Xbox to take advantage of its improved hardware and controls.",
+  "categories": [
+    "2002 video games",
+    "All articles covered by WikiProject Wikify",
+    "All articles needing additional references",
+    "All articles to be expanded",
+    "All pages needing cleanup",
+    "Alternate history video games",
+    "Articles containing Japanese-language text",
+    "Articles covered by WikiProject Wikify from January 2013",
+    "Articles needing additional references from January 2009",
+    "Articles to be expanded from January 2013",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Sega Sports R&D"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2002-03-18"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Q132020"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "science fiction video game"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 23,
+  "articleChars": 12172,
+  "articleTitle": "Gunvalkyrie",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gunvalkyrie",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/22/Gunvalkyriecover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-gunvalkyrie-q23992",
+  "collectedAt": "2026-12-30T08:03:14.461Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-gunvalkyrie-q23992.html",
+  "cite": "Rare Atlas. \"Gunvalkyrie.\" Entry Q23992, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/video-game-gunvalkyrie-q23992.html. Sources: Wikidata Q23992; Wikipedia, \"Gunvalkyrie\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23992",
+      "url": "https://www.wikidata.org/wiki/Q23992",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gunvalkyrie",
+      "url": "https://en.wikipedia.org/wiki/Gunvalkyrie",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "organisation/Q119009",
+  "qid": "Q119009",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Instituto Antártico Chileno",
+  "titleZh": "智利南极研究所",
+  "description": "Chilean institute",
+  "descriptionZh": null,
+  "extract": "The Chilean Antarctic Institute, known as INACH, is a public service institution in charge of managing and coordinating scientific activities in the Chilean Antarctic Territory. It is the national Antarctic operator and has an active role in Antarctic affairs.",
+  "categories": [
+    "Antarctica research agencies",
+    "Articles containing Spanish-language text",
+    "Articles needing translation from Spanish Wikipedia",
+    "Articles with Spanish-language sources (es)",
+    "Articles with short description",
+    "CS1 Spanish-language sources (es)",
+    "Chile and the Antarctic",
+    "Chilean Antarctic Institute",
+    "Chilean Antarctic Territory",
+    "Commons category link is on Wikidata",
+    "Coordinates not on Wikidata",
+    "Official website different in Wikidata and Wikipedia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Chile"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1963-10-10"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Punta Arenas"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "COMNAP"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 240,
+  "articleChars": 8317,
+  "articleTitle": "Instituto Antártico Chileno",
+  "wikipedia": "https://en.wikipedia.org/wiki/Instituto_Ant%C3%A1rtico_Chileno",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/INACH.png/330px-INACH.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-instituto-antartico-chileno-q119009",
+  "collectedAt": "2026-12-30T08:03:55.912Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-instituto-antartico-chileno-q119009.html",
+  "cite": "Rare Atlas. \"Instituto Antártico Chileno.\" Entry Q119009, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/organisation-instituto-antartico-chileno-q119009.html. Sources: Wikidata Q119009; Wikipedia, \"Instituto Antártico Chileno\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q119009",
+      "url": "https://www.wikidata.org/wiki/Q119009",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Instituto Antártico Chileno",
+      "url": "https://en.wikipedia.org/wiki/Instituto_Ant%C3%A1rtico_Chileno",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

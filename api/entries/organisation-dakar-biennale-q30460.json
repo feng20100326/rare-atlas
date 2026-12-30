@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q30460",
+  "qid": "Q30460",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Dakar Biennale",
+  "titleZh": null,
+  "description": "art exhibition in Dakar, Senegal",
+  "descriptionZh": null,
+  "extract": "The Dakar Biennale, or Dak'Art - Biennale de l'Art Africain Contemporain, is a major contemporary art exhibition that takes place once every two years in Dakar, Senegal. Dak'Art's focus has been on Contemporary African Art since 1996.",
+  "categories": [
+    "1990 establishments in Senegal",
+    "All articles needing coordinates",
+    "Archives in Senegal",
+    "Art biennials",
+    "Art exhibitions in Senegal",
+    "Art festivals in Africa",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Arts organizations based in Africa",
+    "Arts organizations established in 1990",
+    "Buildings and structures in Dakar",
+    "Commons category link from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Senegal"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1990-01-01"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Abdou Diouf"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 167,
+  "articleChars": 9015,
+  "articleTitle": "Dakar Biennale",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dakar_Biennale",
+  "thumbnail": null,
+  "slug": "organisation-dakar-biennale-q30460",
+  "collectedAt": "2026-12-30T08:03:34.340Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-dakar-biennale-q30460.html",
+  "cite": "Rare Atlas. \"Dakar Biennale.\" Entry Q30460, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/organisation-dakar-biennale-q30460.html. Sources: Wikidata Q30460; Wikipedia, \"Dakar Biennale\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q30460",
+      "url": "https://www.wikidata.org/wiki/Q30460",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dakar Biennale",
+      "url": "https://en.wikipedia.org/wiki/Dakar_Biennale",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "building/Q2371922",
+  "qid": "Q2371922",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "AFLAC Tower",
+  "titleZh": "AFLAC電視塔",
+  "description": "building in Iowa, United States",
+  "descriptionZh": null,
+  "extract": "\n\nAFLAC Tower is a tall guyed mast located in Rowley, Iowa, in the United States. AFLAC Tower was completed in July 1984, and is 1,999 feet (609 m) tall with appurtenances and 1,866 feet (569 m) without appurtenances. The antenna appurtenance is 133 feet (41 m) tall.",
+  "categories": [
+    "1984 establishments in Iowa",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles with short description",
+    "Buildings and structures in Buchanan County, Iowa",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Radio masts and towers in the United States",
+    "Short description is different from Wikidata",
+    "Towers completed in 1984",
+    "Towers in Iowa",
+    "United States mast stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Iowa"
+    },
+    {
+      "prop": "P2048",
+      "label": "height",
+      "value": "609"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 10,
+  "articleChars": 1754,
+  "articleTitle": "AFLAC Tower",
+  "wikipedia": "https://en.wikipedia.org/wiki/AFLAC_Tower",
+  "thumbnail": null,
+  "slug": "building-aflac-tower-q2371922",
+  "collectedAt": "2026-12-30T08:02:18.448Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-aflac-tower-q2371922.html",
+  "cite": "Rare Atlas. \"AFLAC Tower.\" Entry Q2371922, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/building-aflac-tower-q2371922.html. Sources: Wikidata Q2371922; Wikipedia, \"AFLAC Tower\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2371922",
+      "url": "https://www.wikidata.org/wiki/Q2371922",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "AFLAC Tower",
+      "url": "https://en.wikipedia.org/wiki/AFLAC_Tower",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

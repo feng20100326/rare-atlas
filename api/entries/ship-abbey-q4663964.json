@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q4663964",
+  "qid": "Q4663964",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Abbey",
+  "titleZh": null,
+  "description": "wooden brigantine wrecked in New South Wales",
+  "descriptionZh": null,
+  "extract": "Abbey was a wooden brigantine that was wrecked at Crowdy Head, New South Wales in 1868.",
+  "categories": [
+    "1851–1870 ships of Australia",
+    "1853 ships",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Brigantines of Australia",
+    "Coastal trading vessels of Australia",
+    "Coordinates on Wikidata",
+    "Maritime incidents in February 1868",
+    "Pages using gadget WikiMiniAtlas",
+    "Ships built in Northern Ireland",
+    "Shipwrecks of the Mid North Coast Region",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 207,
+  "articleChars": 5257,
+  "articleTitle": "Abbey (1853)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Abbey_(1853)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Abbey_%281853%29.jpg/330px-Abbey_%281853%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-abbey-q4663964",
+  "collectedAt": "2026-12-30T08:01:14.515Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-abbey-q4663964.html",
+  "cite": "Rare Atlas. \"Abbey.\" Entry Q4663964, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/ship-abbey-q4663964.html. Sources: Wikidata Q4663964; Wikipedia, \"Abbey (1853)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4663964",
+      "url": "https://www.wikidata.org/wiki/Q4663964",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Abbey (1853)",
+      "url": "https://en.wikipedia.org/wiki/Abbey_(1853)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

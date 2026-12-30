@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q2392618",
+  "qid": "Q2392618",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Tanin",
+  "titleZh": null,
+  "description": "Turkish newspaper",
+  "descriptionZh": null,
+  "extract": "Tanin was a Turkish newspaper. It was founded in 1908 after the Young Turk Revolution, by Tevfik Fikret, the Ottoman poet who is considered the founder of the modern school of Turkish poetry. It became a strong supporter of the new progressive ruling party, the Committee of Union and Progress, and pluralism and diversity were reflected in the pages of Tanin.",
+  "categories": [
+    "1908 establishments in the Ottoman Empire",
+    "1947 disestablishments in Turkey",
+    "All stub articles",
+    "Articles containing Turkish-language text",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Defunct newspapers published in Turkey",
+    "Defunct newspapers published in the Ottoman Empire",
+    "Newspapers disestablished in 1947",
+    "Newspapers established in 1908",
+    "Newspapers published in Istanbul",
+    "Newspapers published in Turkey stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Ottoman Empire"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1908-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Ottoman Turkish"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 31,
+  "articleChars": 3525,
+  "articleTitle": "Tanin (newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tanin_(newspaper)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Tanin1944.jpg/330px-Tanin1944.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-tanin-q2392618",
+  "collectedAt": "2026-12-30T08:01:25.948Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-tanin-q2392618.html",
+  "cite": "Rare Atlas. \"Tanin.\" Entry Q2392618, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/newspaper-tanin-q2392618.html. Sources: Wikidata Q2392618; Wikipedia, \"Tanin (newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2392618",
+      "url": "https://www.wikidata.org/wiki/Q2392618",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tanin (newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Tanin_(newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "telescope/Q211813",
+  "qid": "Q211813",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "2010 TD54",
+  "titleZh": null,
+  "description": "asteroid-like object",
+  "descriptionZh": "小行星",
+  "extract": "2010 TD54 is a tiny asteroid and fast rotator, classified as a near-Earth object of the Apollo group, approximately 5 meters in diameter. It was first observed by the Mount Lemmon Survey in October 2010, when the asteroid crossed through the Earth-moon system and had a close encounter with Earth.",
+  "categories": [
+    "Apollo asteroids",
+    "Articles with short description",
+    "Earth-crossing asteroids",
+    "Fast rotating minor planets",
+    "Minor planet object articles (unnumbered)",
+    "Minor planets discovered in 2010",
+    "Near-Earth objects in 2010",
+    "Near-Earth objects removed from the Sentry Risk Table",
+    "Short description is different from Wikidata",
+    "Use dmy dates from February 2018",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "萊蒙山巡天數據"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 13,
+  "articleChars": 9524,
+  "articleTitle": "2010 TD54",
+  "wikipedia": "https://en.wikipedia.org/wiki/2010_TD54",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Asteroid_2010TD54_orbit.jpg/330px-Asteroid_2010TD54_orbit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "telescope-2010-td54-q211813",
+  "collectedAt": "2026-12-30T08:03:53.882Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-2010-td54-q211813.html",
+  "cite": "Rare Atlas. \"2010 TD54.\" Entry Q211813, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/telescope-2010-td54-q211813.html. Sources: Wikidata Q211813; Wikipedia, \"2010 TD54\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q211813",
+      "url": "https://www.wikidata.org/wiki/Q211813",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "2010 TD54",
+      "url": "https://en.wikipedia.org/wiki/2010_TD54",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

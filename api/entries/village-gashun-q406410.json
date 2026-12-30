@@ -1,0 +1,69 @@
+{
+  "id": "village/Q406410",
+  "qid": "Q406410",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Gashun",
+  "titleZh": null,
+  "description": "village in Iran",
+  "descriptionZh": null,
+  "extract": "Gashun is a village in Godeh Rural District, in the Central District of Bastak County, Hormozgan Province, Iran. At the 2006 census, its population was 76, in 15 families.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Bastak County geography stubs",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using infobox settlement with no coordinates",
+    "Pages using infobox settlement with no map",
+    "Pages using the Kartographer extension",
+    "Populated places in Bastak County",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Godeh Rural District"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "27.1480°, 54.8344°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 104,
+  "articleChars": 1874,
+  "articleTitle": "Gashun",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gashun",
+  "thumbnail": null,
+  "slug": "village-gashun-q406410",
+  "collectedAt": "2026-12-30T08:02:32.062Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-gashun-q406410.html",
+  "cite": "Rare Atlas. \"Gashun.\" Entry Q406410, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/village-gashun-q406410.html. Sources: Wikidata Q406410; Wikipedia, \"Gashun\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q406410",
+      "url": "https://www.wikidata.org/wiki/Q406410",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gashun",
+      "url": "https://en.wikipedia.org/wiki/Gashun",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

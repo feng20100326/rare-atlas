@@ -1,0 +1,64 @@
+{
+  "id": "building/Q2280751",
+  "qid": "Q2280751",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Siamsa Tíre",
+  "titleZh": null,
+  "description": "Theatre and Arts Centre in Tralee, Republic of Ireland",
+  "descriptionZh": null,
+  "extract": "Siamsa Tíre is a theatre and arts centre located in Tralee Town Park, Tralee, County Kerry in Ireland. The venue, which opened in 1991, has a 350-seat theatre, a rehearsal studio, a music room and gallery spaces. The centre's operating company, Siamsa Tíre CLG, is a registered charity which aims to promote \"Irish culture through the medium of theatre\". The organisation presents folk theatre productions and undertakes education and training programmes.",
+  "categories": [
+    "1974 establishments in Ireland",
+    "All Wikipedia articles written in British English",
+    "All articles lacking reliable references",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles lacking reliable references from January 2026",
+    "Articles needing additional references from January 2026",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Articles with unsourced statements from January 2023",
+    "Buildings and structures in Tralee",
+    "Coordinates on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Republic of Ireland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Tralee"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 76,
+  "articleChars": 4165,
+  "articleTitle": "Siamsa Tíre",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siamsa_T%C3%ADre",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Siamsa_T%C3%ADre_Theatre.jpg/330px-Siamsa_T%C3%ADre_Theatre.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-siamsa-tire-q2280751",
+  "collectedAt": "2026-12-30T08:01:21.425Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-siamsa-tire-q2280751.html",
+  "cite": "Rare Atlas. \"Siamsa Tíre.\" Entry Q2280751, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/building-siamsa-tire-q2280751.html. Sources: Wikidata Q2280751; Wikipedia, \"Siamsa Tíre\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2280751",
+      "url": "https://www.wikidata.org/wiki/Q2280751",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Siamsa Tíre",
+      "url": "https://en.wikipedia.org/wiki/Siamsa_T%C3%ADre",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

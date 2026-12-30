@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q16632",
+  "qid": "Q16632",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Kronberg",
+  "titleZh": "克龍山",
+  "description": "mountain of the Appenzell Alps",
+  "descriptionZh": null,
+  "extract": "The Kronberg is a mountain of the Appenzell Alps, in the Swiss canton of Appenzell Innerrhoden, located west of Appenzell and north of Säntis. Its summit, which features a restaurant, is at 1,663-metre-high (5,456 ft). It offers a scenic view of the Alpstein and Lake Constance.",
+  "categories": [
+    "Appenzell Alps",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Mountains of Appenzell Innerrhoden",
+    "Mountains of Switzerland",
+    "Mountains of the Alps",
+    "One-thousanders of Switzerland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Use dmy dates from October 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Appenzell Innerrhoden"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1662.8"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "47.2915°, 9.3293°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Appenzell Alps"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 16,
+  "articleChars": 2792,
+  "articleTitle": "Kronberg (mountain)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kronberg_(mountain)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Picswiss_AI-05-01.jpg/330px-Picswiss_AI-05-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-kronberg-q16632",
+  "collectedAt": "2026-12-30T08:03:48.589Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-kronberg-q16632.html",
+  "cite": "Rare Atlas. \"Kronberg.\" Entry Q16632, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/mountain-kronberg-q16632.html. Sources: Wikidata Q16632; Wikipedia, \"Kronberg (mountain)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q16632",
+      "url": "https://www.wikidata.org/wiki/Q16632",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kronberg (mountain)",
+      "url": "https://en.wikipedia.org/wiki/Kronberg_(mountain)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

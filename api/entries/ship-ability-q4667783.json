@@ -1,0 +1,59 @@
+{
+  "id": "ship/Q4667783",
+  "qid": "Q4667783",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Ability",
+  "titleZh": null,
+  "description": "ship from 1878",
+  "descriptionZh": null,
+  "extract": "Ability was a wooden ketch of 48 tons, owned by J. Breckenridge and built at William Woodward in 1878. She ran aground at Cape Hawke, New South Wales, Australia, in 1897.",
+  "categories": [
+    "1871–1900 ships of Australia",
+    "1878 ships",
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Individual ship or boat stubs",
+    "Ketches of Australia",
+    "Maritime incidents in 1897",
+    "Ships built in New South Wales",
+    "Shipwrecks of the Mid North Coast Region",
+    "Short description is different from Wikidata",
+    "Use Australian English from March 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 200,
+  "articleChars": 2695,
+  "articleTitle": "Ability (1878)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ability_(1878)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Galiote.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "ship-ability-q4667783",
+  "collectedAt": "2026-12-30T08:01:12.399Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ability-q4667783.html",
+  "cite": "Rare Atlas. \"Ability.\" Entry Q4667783, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/ship-ability-q4667783.html. Sources: Wikidata Q4667783; Wikipedia, \"Ability (1878)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4667783",
+      "url": "https://www.wikidata.org/wiki/Q4667783",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ability (1878)",
+      "url": "https://en.wikipedia.org/wiki/Ability_(1878)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

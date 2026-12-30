@@ -1,0 +1,55 @@
+{
+  "id": "ship/Q5635363",
+  "qid": "Q5635363",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "HNoMS Haakon VII",
+  "titleZh": null,
+  "description": "Royal Norwegian Navy training ship in commission from 1958 to 1974",
+  "descriptionZh": null,
+  "extract": "USS Gardiners Bay (AVP-39) was a United States Navy seaplane tender in commission from 1945 to 1958 that saw service in the latter stages of World War II and in the Korean War. After her decommissioning, she was transferred to Norway, and she served in the Royal Norwegian Navy as the training ship HNoMS Haakon VII (A537) from 1958 to 1974.",
+  "categories": [
+    "1944 ships",
+    "Naval ships commissioned in 1958",
+    "Naval ships decommissioned in 1974",
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Ships built at Lake Washington Shipyard",
+    "Ships transferred from the United States Navy to the Royal Norwegian Navy",
+    "Training ships of the Royal Norwegian Navy"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 8,
+  "articleChars": 443,
+  "articleTitle": "HNoMS Haakon VII (A537)",
+  "wikipedia": "https://en.wikipedia.org/wiki/HNoMS_Haakon_VII_(A537)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/USS_Gardiners_Bay_%28AVP-39%29_off_Houghton%2C_Washington_%28USA%29%2C_on_18_February_1945_%2819-N-85076%29.jpg/330px-USS_Gardiners_Bay_%28AVP-39%29_off_Houghton%2C_Washington_%28USA%29%2C_on_18_February_1945_%2819-N-85076%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-hnoms-haakon-vii-q5635363",
+  "collectedAt": "2026-12-30T08:01:16.318Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-hnoms-haakon-vii-q5635363.html",
+  "cite": "Rare Atlas. \"HNoMS Haakon VII.\" Entry Q5635363, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/ship-hnoms-haakon-vii-q5635363.html. Sources: Wikidata Q5635363; Wikipedia, \"HNoMS Haakon VII (A537)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5635363",
+      "url": "https://www.wikidata.org/wiki/Q5635363",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HNoMS Haakon VII (A537)",
+      "url": "https://en.wikipedia.org/wiki/HNoMS_Haakon_VII_(A537)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

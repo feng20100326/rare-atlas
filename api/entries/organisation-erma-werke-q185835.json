@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q185835",
+  "qid": "Q185835",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Erma Werke",
+  "titleZh": "埃爾馬兵工廠",
+  "description": "German arms manufacturing company",
+  "descriptionZh": null,
+  "extract": "The Erfurter Maschinenfabrik (ERMA) was a German weapons manufacturer founded in 1922 by Berthold Geipel. Prior to and during World War II it manufactured many firearms, including the Karabiner 98k, the MP40 and other submachine guns.",
+  "categories": [
+    "1922 establishments in Germany",
+    "All articles needing additional references",
+    "Articles needing additional references from December 2008",
+    "Articles with short description",
+    "Firearm manufacturers of Germany",
+    "History of Erfurt",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1922-01-01"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 31,
+  "articleChars": 9180,
+  "articleTitle": "Erma Werke",
+  "wikipedia": "https://en.wikipedia.org/wiki/Erma_Werke",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/MP_40_AYF_3.JPG/330px-MP_40_AYF_3.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-erma-werke-q185835",
+  "collectedAt": "2026-12-30T08:03:39.304Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-erma-werke-q185835.html",
+  "cite": "Rare Atlas. \"Erma Werke.\" Entry Q185835, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/organisation-erma-werke-q185835.html. Sources: Wikidata Q185835; Wikipedia, \"Erma Werke\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q185835",
+      "url": "https://www.wikidata.org/wiki/Q185835",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Erma Werke",
+      "url": "https://en.wikipedia.org/wiki/Erma_Werke",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

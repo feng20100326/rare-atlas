@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q3627",
+  "qid": "Q3627",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Chillagoe-Mungana Caves National Park",
+  "titleZh": null,
+  "description": "national park in Queensland Australia",
+  "descriptionZh": null,
+  "extract": "Chillagoe-Mungana Caves is a national park in Chillagoe, Shire of Mareeba, Queensland, Australia.",
+  "categories": [
+    "1995 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 maint: multiple names: authors list",
+    "Chillagoe, Queensland",
+    "Coordinates on Wikidata",
+    "Far North Queensland geography stubs",
+    "IUCN Category II",
+    "National parks of Far North Queensland",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2008-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-17.0917°, 144.3931°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "3.575"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 317,
+  "articleChars": 4065,
+  "articleTitle": "Chillagoe-Mungana Caves National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chillagoe-Mungana_Caves_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Chillagoe_Caves%2C_Chillagoe.jpg/330px-Chillagoe_Caves%2C_Chillagoe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-chillagoe-mungana-caves-national-park-q3627",
+  "collectedAt": "2026-12-30T08:03:28.751Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-chillagoe-mungana-caves-national-park-q3627.html",
+  "cite": "Rare Atlas. \"Chillagoe-Mungana Caves National Park.\" Entry Q3627, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/protected-area-chillagoe-mungana-caves-national-park-q3627.html. Sources: Wikidata Q3627; Wikipedia, \"Chillagoe-Mungana Caves National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3627",
+      "url": "https://www.wikidata.org/wiki/Q3627",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Chillagoe-Mungana Caves National Park",
+      "url": "https://en.wikipedia.org/wiki/Chillagoe-Mungana_Caves_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

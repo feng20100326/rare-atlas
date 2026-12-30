@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q156836",
+  "qid": "Q156836",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Ohrana",
+  "titleZh": null,
+  "description": "Bulgarian collaborationist units in Greek Macedonia during WWII",
+  "descriptionZh": null,
+  "extract": "Ohrana were armed collaborationist detachments organized by the former Internal Macedonian Revolutionary Organization (IMRO) structures, composed of Bulgarians in Axis-occupied Greek Macedonia during World War II and led by officers of the Bulgarian Army. Bulgaria was interested in acquiring Thessalonica and Western Macedonia, under Italian and German occupation and hoped to sway the allegiance of the 80,000 Slavs who lived there at the time. The appearance of Greek partisans in those areas persuaded the Axis to allow the formation of these collaborationist detachments. However, during late 1944, when the Axis appeared to be losing the war, many Bulgarian Nazi collaborators, Ohrana members and IMRO regiment volunteers fled to the opposite camp by joining the newly founded communist SNOF. The organization managed to recruit initially 1,000 up to 3,000 armed men from the Slavophone community that lived in the western part of Greek Macedonia.",
+  "categories": [
+    "1943 establishments in Greece",
+    "All articles with failed verification",
+    "All articles with unsourced statements",
+    "All pages needing factual verification",
+    "Articles containing Bulgarian-language text",
+    "Articles containing Greek-language text",
+    "Articles with failed verification from April 2012",
+    "Articles with short description",
+    "Articles with unsourced statements from April 2026",
+    "Articles with unsourced statements from June 2008",
+    "Bulgarian collaborators with Nazi Germany",
+    "Bulgarian occupation of Greece during World War II"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Greece"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 357,
+  "articleChars": 31401,
+  "articleTitle": "Ohrana",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ohrana",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Starichani_cheta_1943.jpg/330px-Starichani_cheta_1943.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-ohrana-q156836",
+  "collectedAt": "2026-12-30T08:03:37.731Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-ohrana-q156836.html",
+  "cite": "Rare Atlas. \"Ohrana.\" Entry Q156836, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/organisation-ohrana-q156836.html. Sources: Wikidata Q156836; Wikipedia, \"Ohrana\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q156836",
+      "url": "https://www.wikidata.org/wiki/Q156836",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ohrana",
+      "url": "https://en.wikipedia.org/wiki/Ohrana",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

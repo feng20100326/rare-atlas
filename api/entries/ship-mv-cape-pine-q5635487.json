@@ -1,0 +1,53 @@
+{
+  "id": "ship/Q5635487",
+  "qid": "Q5635487",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "MV Cape Pine",
+  "titleZh": null,
+  "description": "charter boat out of Vancouver, Canada; formerly a submarine chaser from the United States",
+  "descriptionZh": null,
+  "extract": "MV Cape Pine is a charter boat operated by the Maritime Heritage Society of Vancouver. She began life as USS SC-715, a SC-497-class submarine chaser of the United States Navy. She was later transferred to the United States Coast Guard and served under the name USCGC Air Killdeer . Finally sold into mercantile service, as the Cape Pine, she worked as a high-endurance fish packer in the fisheries of the Canadian coast, and was then sold to the Maritime Heritage Society of Vancouver.",
+  "categories": [
+    "1942 ships",
+    "IMO numbers",
+    "SC-497-class submarine chasers",
+    "Ships built in Detroit",
+    "Ships transferred from the United States Navy to the United States Coast Guard",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 25,
+  "articleChars": 7615,
+  "articleTitle": "MV Cape Pine",
+  "wikipedia": "https://en.wikipedia.org/wiki/MV_Cape_Pine",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/USS_SC-661.jpg/330px-USS_SC-661.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-mv-cape-pine-q5635487",
+  "collectedAt": "2026-12-30T08:01:19.873Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-mv-cape-pine-q5635487.html",
+  "cite": "Rare Atlas. \"MV Cape Pine.\" Entry Q5635487, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/ship-mv-cape-pine-q5635487.html. Sources: Wikidata Q5635487; Wikipedia, \"MV Cape Pine\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5635487",
+      "url": "https://www.wikidata.org/wiki/Q5635487",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "MV Cape Pine",
+      "url": "https://en.wikipedia.org/wiki/MV_Cape_Pine",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

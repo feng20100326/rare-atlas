@@ -1,0 +1,74 @@
+{
+  "id": "church/Q170567",
+  "qid": "Q170567",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Saint-Germain Cathedral",
+  "titleZh": null,
+  "description": "cathedral of the Roman Catholic Archdiocese of Rimouski",
+  "descriptionZh": null,
+  "extract": "St. Germain Cathedral is a Roman Catholic cathedral located in Rimouski (Québec). It is the mother church for the Roman Catholic Archdiocese of Rimouski.",
+  "categories": [
+    "19th-century Roman Catholic church buildings in Canada",
+    "All Wikipedia articles written in Canadian English",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from September 2023",
+    "Articles with short description",
+    "Articles with unsourced statements from September 2023",
+    "Basilica churches in Canada",
+    "Buildings and structures in Rimouski",
+    "CS1 maint: deprecated archival service",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Rimouski"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic Revival"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1850-01-01"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 7,
+  "articleChars": 4481,
+  "articleTitle": "Saint-Germain Cathedral",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saint-Germain_Cathedral",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cath%C3%A9drale_Saint-Germain_de_Rimouski_2.JPG/330px-Cath%C3%A9drale_Saint-Germain_de_Rimouski_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-saint-germain-cathedral-q170567",
+  "collectedAt": "2026-12-30T08:03:36.137Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-saint-germain-cathedral-q170567.html",
+  "cite": "Rare Atlas. \"Saint-Germain Cathedral.\" Entry Q170567, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/church-saint-germain-cathedral-q170567.html. Sources: Wikidata Q170567; Wikipedia, \"Saint-Germain Cathedral\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q170567",
+      "url": "https://www.wikidata.org/wiki/Q170567",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Saint-Germain Cathedral",
+      "url": "https://en.wikipedia.org/wiki/Saint-Germain_Cathedral",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q27296",
+  "qid": "Q27296",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Bio Miracle Bokutte Upa",
+  "titleZh": null,
+  "description": "1988 video game",
+  "descriptionZh": null,
+  "extract": "Bio Miracle Bokutte Upa  is a Konami video game that was first released for a Japan-exclusive market in 1988 for the Family Computer Disk System. It was later released as a cartridge in 1993 for the Family Computer itself.",
+  "categories": [
+    "1988 video games",
+    "Articles containing Japanese-language text",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Famicom Disk System games",
+    "Fantasy video games",
+    "I-mode games",
+    "Konami games",
+    "Nintendo Entertainment System games",
+    "Short description matches Wikidata",
+    "Single-player video games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Konami"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1988-04-22"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Nintendo Entertainment System"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "platform game"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 33,
+  "articleChars": 8892,
+  "articleTitle": "Bio Miracle Bokutte Upa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bio_Miracle_Bokutte_Upa",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a8/BioMiracleBokutteUpa_FDScover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-bio-miracle-bokutte-upa-q27296",
+  "collectedAt": "2026-12-30T08:03:12.562Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-bio-miracle-bokutte-upa-q27296.html",
+  "cite": "Rare Atlas. \"Bio Miracle Bokutte Upa.\" Entry Q27296, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/video-game-bio-miracle-bokutte-upa-q27296.html. Sources: Wikidata Q27296; Wikipedia, \"Bio Miracle Bokutte Upa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q27296",
+      "url": "https://www.wikidata.org/wiki/Q27296",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bio Miracle Bokutte Upa",
+      "url": "https://en.wikipedia.org/wiki/Bio_Miracle_Bokutte_Upa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

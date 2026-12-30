@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q1807231",
+  "qid": "Q1807231",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Avia BH-20",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Avia BH-20 was a civil trainer aircraft built in Czechoslovakia in 1924. It was a single-bay, unstaggered biplane of conventional configuration. The wings were braced with N-struts at around half-span. The pilot and instructor were seated in tandem, open cockpits.",
+  "categories": [
+    "1920s Czechoslovak civil trainer aircraft",
+    "Aircraft first flown in 1924",
+    "Articles needing translation from Czech Wikipedia",
+    "Avia aircraft",
+    "Biplanes",
+    "Commons category link is on Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Avia"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 52,
+  "articleChars": 2140,
+  "articleTitle": "Avia BH-20",
+  "wikipedia": "https://en.wikipedia.org/wiki/Avia_BH-20",
+  "thumbnail": null,
+  "slug": "aircraft-avia-bh-20-q1807231",
+  "collectedAt": "2026-12-30T08:02:03.939Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-avia-bh-20-q1807231.html",
+  "cite": "Rare Atlas. \"Avia BH-20.\" Entry Q1807231, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/aircraft-avia-bh-20-q1807231.html. Sources: Wikidata Q1807231; Wikipedia, \"Avia BH-20\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1807231",
+      "url": "https://www.wikidata.org/wiki/Q1807231",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Avia BH-20",
+      "url": "https://en.wikipedia.org/wiki/Avia_BH-20",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

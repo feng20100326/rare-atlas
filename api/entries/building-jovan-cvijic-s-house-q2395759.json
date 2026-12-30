@@ -1,0 +1,74 @@
+{
+  "id": "building/Q2395759",
+  "qid": "Q2395759",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Jovan Cvijić's house",
+  "titleZh": null,
+  "description": "house-museum in Serbia",
+  "descriptionZh": null,
+  "extract": "Jovan Cvijić House is situated in Belgrade, in 5 Jelena Ćetković Street. The house was built in 1905, on the site of the former garden of Мitropolit Mihailo of Belgrade, which in 1907 was transformed into the square. A couple of years later, more precisely in 1924, the square was named Коpitareva gradina after the famous Slavist and linguist, Јеrnej Kopitar. Many important figures of that time used to build their houses in this area: a sculptor Petar Palaviccini, a doctor and a writer Laza Lazarević, an architect Milan Antonović.",
+  "categories": [
+    "1905 establishments in Serbia",
+    "Articles with short description",
+    "Buildings and structures in Belgrade",
+    "Coordinates on Wikidata",
+    "Cultural Monuments of Great Importance (Serbia)",
+    "Houses completed in 1905",
+    "Houses in Serbia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Serbia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Belgrade"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "eclectic architecture"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Belgrade"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 5,
+  "articleChars": 7363,
+  "articleTitle": "Jovan Cvijić House",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jovan_Cviji%C4%87_House",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/House_of_Jovan_Cviji%C4%871.jpg/330px-House_of_Jovan_Cviji%C4%871.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-jovan-cvijic-s-house-q2395759",
+  "collectedAt": "2026-12-30T08:01:52.086Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-jovan-cvijic-s-house-q2395759.html",
+  "cite": "Rare Atlas. \"Jovan Cvijić's house.\" Entry Q2395759, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/building-jovan-cvijic-s-house-q2395759.html. Sources: Wikidata Q2395759; Wikipedia, \"Jovan Cvijić House\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2395759",
+      "url": "https://www.wikidata.org/wiki/Q2395759",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jovan Cvijić House",
+      "url": "https://en.wikipedia.org/wiki/Jovan_Cviji%C4%87_House",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

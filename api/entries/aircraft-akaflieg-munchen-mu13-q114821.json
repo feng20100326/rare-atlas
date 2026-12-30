@@ -1,0 +1,63 @@
+{
+  "id": "aircraft/Q114821",
+  "qid": "Q114821",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Akaflieg München Mü13",
+  "titleZh": null,
+  "description": "German single-seat glider, 1935",
+  "descriptionZh": null,
+  "extract": "The Akaflieg München Mü13 Merlin and Akaflieg München Mü13 Atalante were gliders designed and built in Germany from 1935. A motor-glider version of the Merlin was converted by the addition of a small engine in the nose, as the Mü13M Motormerlin. Post-war development as the Mü13E entered production as the Scheibe Bergfalke.",
+  "categories": [
+    "1930s German sailplanes",
+    "Aircraft first flown in 1935",
+    "Akaflieg München aircraft",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "CS1 errors: ISBN date",
+    "Commons category link from Wikidata",
+    "High-wing aircraft",
+    "Motor gliders",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Akaflieg München"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 45,
+  "articleChars": 9290,
+  "articleTitle": "Akaflieg München Mü13",
+  "wikipedia": "https://en.wikipedia.org/wiki/Akaflieg_M%C3%BCnchen_M%C3%BC13",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Akaflieg_Mue_13.jpg/330px-Akaflieg_Mue_13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-akaflieg-munchen-mu13-q114821",
+  "collectedAt": "2026-12-30T08:02:51.488Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-akaflieg-munchen-mu13-q114821.html",
+  "cite": "Rare Atlas. \"Akaflieg München Mü13.\" Entry Q114821, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/aircraft-akaflieg-munchen-mu13-q114821.html. Sources: Wikidata Q114821; Wikipedia, \"Akaflieg München Mü13\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q114821",
+      "url": "https://www.wikidata.org/wiki/Q114821",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Akaflieg München Mü13",
+      "url": "https://en.wikipedia.org/wiki/Akaflieg_M%C3%BCnchen_M%C3%BC13",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

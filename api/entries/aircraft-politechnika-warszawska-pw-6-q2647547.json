@@ -1,0 +1,62 @@
+{
+  "id": "aircraft/Q2647547",
+  "qid": "Q2647547",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Politechnika Warszawska PW-6",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Politechnika Warszawska PW-6U is a Polish two-seat training sailplane designed at the Warsaw University of Technology for basic flight instruction and transition training to the PW-5 single-seater. It was manufactured at PZL Świdnik from 2000 and at ZS Jezow from 2007.",
+  "categories": [
+    "1990s Polish sailplanes",
+    "Aircraft first flown in 1998",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Commons category link is on Wikidata",
+    "Glider aircraft",
+    "PZL aircraft",
+    "Short description is different from Wikidata",
+    "Shoulder-wing aircraft",
+    "Warsaw University of Technology"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "PZL"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 147,
+  "articleChars": 4527,
+  "articleTitle": "Politechnika Warszawska PW-6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Politechnika_Warszawska_PW-6",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/PW6U%2C_Mlada_Boleslav_airfield_%28AKMB%29%2C_Czech_Republic.JPG/330px-PW6U%2C_Mlada_Boleslav_airfield_%28AKMB%29%2C_Czech_Republic.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-politechnika-warszawska-pw-6-q2647547",
+  "collectedAt": "2026-12-30T08:01:55.792Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-politechnika-warszawska-pw-6-q2647547.html",
+  "cite": "Rare Atlas. \"Politechnika Warszawska PW-6.\" Entry Q2647547, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/aircraft-politechnika-warszawska-pw-6-q2647547.html. Sources: Wikidata Q2647547; Wikipedia, \"Politechnika Warszawska PW-6\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2647547",
+      "url": "https://www.wikidata.org/wiki/Q2647547",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Politechnika Warszawska PW-6",
+      "url": "https://en.wikipedia.org/wiki/Politechnika_Warszawska_PW-6",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

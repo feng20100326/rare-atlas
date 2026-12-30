@@ -1,0 +1,74 @@
+{
+  "id": "church/Q174646",
+  "qid": "Q174646",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Slidredomen",
+  "titleZh": null,
+  "description": "church building in Vestre Slidre, Innlandet, Norway",
+  "descriptionZh": null,
+  "extract": "Vestre Slidre Church is a parish church of the Church of Norway in Vestre Slidre Municipality in Innlandet county, Norway. It is located on a hill in the village of Slidre at the northern end of Slidrefjord. It is the church for the Slidre parish which is part of the Valdres prosti (deanery) in the Diocese of Hamar. The old stone church was built in a long church design around the year 1170 using plans drawn up by an unknown architect. The church seats about 200 people.",
+  "categories": [
+    "12th-century churches in Norway",
+    "12th-century establishments in Norway",
+    "Articles containing Norwegian-language text",
+    "Articles with short description",
+    "Buildings and structures completed in 1170",
+    "CS1 Norwegian-language sources (no)",
+    "Churches completed in the 1170s",
+    "Churches in Innlandet",
+    "Coordinates on Wikidata",
+    "Long churches in Norway",
+    "Norwegian election churches",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Norway"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Vestre Slidre Municipality"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1001-01-01"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 43,
+  "articleChars": 8248,
+  "articleTitle": "Slidredomen",
+  "wikipedia": "https://en.wikipedia.org/wiki/Slidredomen",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Slidredomen_church_Vestre_Slidre_Valdres_Norway_2017-03-29_05.jpg/330px-Slidredomen_church_Vestre_Slidre_Valdres_Norway_2017-03-29_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-slidredomen-q174646",
+  "collectedAt": "2026-12-30T08:03:32.450Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-slidredomen-q174646.html",
+  "cite": "Rare Atlas. \"Slidredomen.\" Entry Q174646, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/church-slidredomen-q174646.html. Sources: Wikidata Q174646; Wikipedia, \"Slidredomen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q174646",
+      "url": "https://www.wikidata.org/wiki/Q174646",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Slidredomen",
+      "url": "https://en.wikipedia.org/wiki/Slidredomen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

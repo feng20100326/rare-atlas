@@ -1,0 +1,74 @@
+{
+  "id": "church/Q195532",
+  "qid": "Q195532",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Saint-Louis-du-Louvre",
+  "titleZh": null,
+  "description": "former church located in Paris, in France",
+  "descriptionZh": null,
+  "extract": "Saint-Louis-du-Louvre, formerly Saint-Thomas-du-Louvre, was a medieval church in the 1st arrondissement of Paris located just west of the original Louvre Palace. It was founded as Saint-Thomas-du-Louvre in 1187 by Robert of Dreux as a Collegiate church. It had fallen into ruin by 1739 and was rebuilt as Saint-Louis-du-Louvre in 1744. The church was suppressed in 1790 during the French Revolution and turned over the next year for use as the first building dedicated to Protestant worship in the history of Paris, a role in which it continued until its demolition in 1811 to make way for Napoleon's expansion of the Louvre. The Reformed congregation was given l'Oratoire du Louvre as a replacement and saved the choir stalls from Saint-Louis-du-Louvre which are still in place at l'Oratoire.",
+  "categories": [
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Buildings and structures demolished in 1811",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Destroyed churches in France",
+    "Former buildings and structures in Paris",
+    "Former collegiate churches in France",
+    "Good articles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Reformed churches in Paris"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "1st arrondissement of Paris"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1744-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 41,
+  "articleChars": 16679,
+  "articleTitle": "Saint-Louis-du-Louvre",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saint-Louis-du-Louvre",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/L%27Entr%C3%A9e_Du_Mus%C3%A9e_Du_Louvre_Et_Les_Ruines_De_L%27Abside_De_Saint-Louis-Du-Louvre.jpg/330px-L%27Entr%C3%A9e_Du_Mus%C3%A9e_Du_Louvre_Et_Les_Ruines_De_L%27Abside_De_Saint-Louis-Du-Louvre.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-saint-louis-du-louvre-q195532",
+  "collectedAt": "2026-12-30T08:02:53.077Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-saint-louis-du-louvre-q195532.html",
+  "cite": "Rare Atlas. \"Saint-Louis-du-Louvre.\" Entry Q195532, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/church-saint-louis-du-louvre-q195532.html. Sources: Wikidata Q195532; Wikipedia, \"Saint-Louis-du-Louvre\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q195532",
+      "url": "https://www.wikidata.org/wiki/Q195532",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Saint-Louis-du-Louvre",
+      "url": "https://en.wikipedia.org/wiki/Saint-Louis-du-Louvre",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

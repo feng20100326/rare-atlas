@@ -1,0 +1,71 @@
+{
+  "id": "village/Q43536",
+  "qid": "Q43536",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Tol-e Qaleh",
+  "titleZh": null,
+  "description": "village in Central District, Bushehr Province, Iran",
+  "descriptionZh": null,
+  "extract": "Tol-e Qaleh is a village in Jam Rural District, in the Central District of Jam County, Bushehr Province, Iran. At the 2006 census, its population was 190, in 36 families.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Jam County geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Jam County",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Jam Rural District"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "214"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "27.8669°, 52.2856°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 83,
+  "articleChars": 1871,
+  "articleTitle": "Tol-e Qaleh",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tol-e_Qaleh",
+  "thumbnail": null,
+  "slug": "village-tol-e-qaleh-q43536",
+  "collectedAt": "2026-12-30T08:02:55.705Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-tol-e-qaleh-q43536.html",
+  "cite": "Rare Atlas. \"Tol-e Qaleh.\" Entry Q43536, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/village-tol-e-qaleh-q43536.html. Sources: Wikidata Q43536; Wikipedia, \"Tol-e Qaleh\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43536",
+      "url": "https://www.wikidata.org/wiki/Q43536",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tol-e Qaleh",
+      "url": "https://en.wikipedia.org/wiki/Tol-e_Qaleh",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

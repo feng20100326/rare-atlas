@@ -1,0 +1,67 @@
+{
+  "id": "village/Q43541",
+  "qid": "Q43541",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Murdi",
+  "titleZh": null,
+  "description": "village in Riz District, Bushehr Province, Iran",
+  "descriptionZh": null,
+  "extract": "Murdi is a village in Anarestan Rural District, Riz District, Jam County, Bushehr Province, Iran. At the 2006 census, its population was 38, in 10 families.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "CS1 Persian-language sources (fa)",
+    "Coordinates on Wikidata",
+    "Jam County geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Jam County",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Anarestan Rural District"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "28.0514°, 51.9786°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 81,
+  "articleChars": 1827,
+  "articleTitle": "Murdi, Bushehr",
+  "wikipedia": "https://en.wikipedia.org/wiki/Murdi,_Bushehr",
+  "thumbnail": null,
+  "slug": "village-murdi-q43541",
+  "collectedAt": "2026-12-30T08:03:06.947Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-murdi-q43541.html",
+  "cite": "Rare Atlas. \"Murdi.\" Entry Q43541, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/village-murdi-q43541.html. Sources: Wikidata Q43541; Wikipedia, \"Murdi, Bushehr\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43541",
+      "url": "https://www.wikidata.org/wiki/Q43541",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Murdi, Bushehr",
+      "url": "https://en.wikipedia.org/wiki/Murdi,_Bushehr",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

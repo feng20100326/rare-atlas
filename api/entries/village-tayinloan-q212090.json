@@ -1,0 +1,69 @@
+{
+  "id": "village/Q212090",
+  "qid": "Q212090",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Tayinloan",
+  "titleZh": null,
+  "description": "village in Argyll and Bute, Scotland, UK",
+  "descriptionZh": null,
+  "extract": "Tayinloan is a village situated on the west coast of the Kintyre peninsula in Argyll and Bute, Scotland. The village has a sub post office, general store and a small hotel, a village hall and a play park. There is a cafe bar situated beside the ferry car park which also offers self-catering or bed and breakfast accommodation. The nearest towns are Campbeltown and Tarbert.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Argyll and Bute geography stubs",
+    "Articles containing Scottish Gaelic-language text",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Pages with Scottish Gaelic IPA",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Argyll and Bute"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "55.6572°, -5.6647°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 36,
+  "articleChars": 2793,
+  "articleTitle": "Tayinloan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tayinloan",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Gigha_ferry_coming_in_to_Tayinloan.jpg/330px-Gigha_ferry_coming_in_to_Tayinloan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-tayinloan-q212090",
+  "collectedAt": "2026-12-30T08:02:41.748Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-tayinloan-q212090.html",
+  "cite": "Rare Atlas. \"Tayinloan.\" Entry Q212090, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/village-tayinloan-q212090.html. Sources: Wikidata Q212090; Wikipedia, \"Tayinloan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q212090",
+      "url": "https://www.wikidata.org/wiki/Q212090",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tayinloan",
+      "url": "https://en.wikipedia.org/wiki/Tayinloan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

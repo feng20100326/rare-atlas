@@ -1,0 +1,73 @@
+{
+  "id": "journal/Q186776",
+  "qid": "Q186776",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Journal of inorganic and general chemistry",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": "英语期刊",
+  "extract": "The Zeitschrift für anorganische und allgemeine Chemie is a semimonthly peer-reviewed scientific journal covering inorganic chemistry, published by Wiley-VCH. The editors-in-chief are Thomas F. Fässler, Christian Limberg, Guodong Qian, and David Scheschkewitz. Originally the journal was published in German, but nowadays it is completely in English.",
+  "categories": [
+    "Articles with outdated impact factors from 2022",
+    "Articles with short description",
+    "Biweekly journals",
+    "Chemistry journals",
+    "English-language journals",
+    "Official website different in Wikidata and Wikipedia",
+    "Publications established in 1892",
+    "Semi-monthly journals",
+    "Semi-monthly journals (infobox)",
+    "Short description is different from Wikidata",
+    "Wiley-VCH academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Wiley-VCH"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "German"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0863-1778"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Germany"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 118,
+  "articleChars": 2998,
+  "articleTitle": "Zeitschrift für anorganische und allgemeine Chemie",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zeitschrift_f%C3%BCr_anorganische_und_allgemeine_Chemie",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/06/Zeitschrift_f%C3%BCr_anorganische_und_allgemeine_Chemie_journal_cover_volume_648_issue_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-journal-of-inorganic-and-general-chemistry-q186776",
+  "collectedAt": "2026-12-30T08:02:23.562Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-inorganic-and-general-chemistry-q186776.html",
+  "cite": "Rare Atlas. \"Journal of inorganic and general chemistry.\" Entry Q186776, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/journal-journal-of-inorganic-and-general-chemistry-q186776.html. Sources: Wikidata Q186776; Wikipedia, \"Zeitschrift für anorganische und allgemeine Chemie\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q186776",
+      "url": "https://www.wikidata.org/wiki/Q186776",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zeitschrift für anorganische und allgemeine Chemie",
+      "url": "https://en.wikipedia.org/wiki/Zeitschrift_f%C3%BCr_anorganische_und_allgemeine_Chemie",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

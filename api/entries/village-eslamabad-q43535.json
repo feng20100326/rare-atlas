@@ -1,0 +1,66 @@
+{
+  "id": "village/Q43535",
+  "qid": "Q43535",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Eslamabad",
+  "titleZh": null,
+  "description": "village in Bushehr, Iran",
+  "descriptionZh": null,
+  "extract": "Eslamabad is a village in Jam Rural District, in the Central District of Jam County, Bushehr Province, Iran. At the 2006 census, its population was 513, in 125 families.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Jam County geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Jam County",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Jam Rural District"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "27.8028°, 52.3414°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 82,
+  "articleChars": 1861,
+  "articleTitle": "Eslamabad, Jam",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eslamabad,_Jam",
+  "thumbnail": null,
+  "slug": "village-eslamabad-q43535",
+  "collectedAt": "2026-12-30T08:02:34.012Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-eslamabad-q43535.html",
+  "cite": "Rare Atlas. \"Eslamabad.\" Entry Q43535, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/village-eslamabad-q43535.html. Sources: Wikidata Q43535; Wikipedia, \"Eslamabad, Jam\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43535",
+      "url": "https://www.wikidata.org/wiki/Q43535",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Eslamabad, Jam",
+      "url": "https://en.wikipedia.org/wiki/Eslamabad,_Jam",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

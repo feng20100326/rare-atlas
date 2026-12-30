@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q39100",
+  "qid": "Q39100",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "New Zealand Kennel Club",
+  "titleZh": null,
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "Dogs New Zealand, formerly the New Zealand Kennel Club, is the primary kennel club responsible for dog pedigree registration services in New Zealand. Formed in 1886, the club provides training services, judging for dog shows and many other services relating to dog showing. It adopted the Dogs New Zealand rebrand in 2017.",
+  "categories": [
+    "1886 establishments in New Zealand",
+    "All Wikipedia articles in need of updating",
+    "All Wikipedia articles written in New Zealand English",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "CS1 maint: url-status",
+    "Dogs in New Zealand",
+    "Fédération Cynologique Internationale",
+    "Kennel clubs",
+    "Organizations established in 1886",
+    "Pages that use sub-references",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "New Zealand"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1886-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Wellington"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 38,
+  "articleChars": 8837,
+  "articleTitle": "Dogs New Zealand",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dogs_New_Zealand",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/New_zealand_kennel_club.png/330px-New_zealand_kennel_club.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-new-zealand-kennel-club-q39100",
+  "collectedAt": "2026-12-30T08:03:04.017Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-new-zealand-kennel-club-q39100.html",
+  "cite": "Rare Atlas. \"New Zealand Kennel Club.\" Entry Q39100, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/organisation-new-zealand-kennel-club-q39100.html. Sources: Wikidata Q39100; Wikipedia, \"Dogs New Zealand\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q39100",
+      "url": "https://www.wikidata.org/wiki/Q39100",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Dogs New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Dogs_New_Zealand",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "painting/Q3399387",
+  "qid": "Q3399387",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Portrait of Isaak Abrahamsz. Massa",
+  "titleZh": "伊萨克·亚伯拉罕松·马萨肖像",
+  "description": "painting by Frans Hals, Art Gallery of Ontario",
+  "descriptionZh": null,
+  "extract": "Portrait of Isaak Abrahamsz. Massa is a 1626 oil-on-canvas painting by the Dutch artist Frans Hals that is in the collection of the Art Gallery of Ontario. It depicts Isaac Massa, a prosperous merchant and a close friend of Hals. Massa was the subject of an earlier work by Hals – Isaak Abrahamsz Massa and Beatrix van der Laen – which also featured his wife. Massa commissioned another portrait by Hals in 1635, which is in the San Diego Museum of Art.",
+  "categories": [
+    "1626 paintings",
+    "Articles with short description",
+    "Collection of the Art Gallery of Ontario",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Portraits by Frans Hals",
+    "Portraits of men",
+    "Short description is different from Wikidata",
+    "Stolen works of art"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "http://www.wikidata.org/.well-known/genid/2562a4b8170f56de368b997ef54d4c78"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1626-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "man"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Art Gallery of Ontario"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "54/31"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 103,
+  "articleChars": 6528,
+  "articleTitle": "Portrait of Isaak Abrahamsz. Massa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Portrait_of_Isaak_Abrahamsz._Massa",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Frans_Hals_-_Isaac_Abrahamsz._Massa_-_Google_Art_Project.jpg/330px-Frans_Hals_-_Isaac_Abrahamsz._Massa_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-portrait-of-isaak-abrahamsz-massa-q3399387",
+  "collectedAt": "2026-12-30T08:02:28.278Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-portrait-of-isaak-abrahamsz-massa-q3399387.html",
+  "cite": "Rare Atlas. \"Portrait of Isaak Abrahamsz. Massa.\" Entry Q3399387, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/painting-portrait-of-isaak-abrahamsz-massa-q3399387.html. Sources: Wikidata Q3399387; Wikipedia, \"Portrait of Isaak Abrahamsz. Massa\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3399387",
+      "url": "https://www.wikidata.org/wiki/Q3399387",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Portrait of Isaak Abrahamsz. Massa",
+      "url": "https://en.wikipedia.org/wiki/Portrait_of_Isaak_Abrahamsz._Massa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

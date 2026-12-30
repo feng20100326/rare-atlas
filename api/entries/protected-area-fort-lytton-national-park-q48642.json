@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q48642",
+  "qid": "Q48642",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Fort Lytton National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Fort Lytton National Park is a national park in Lytton, City of Brisbane, Queensland, Australia. Its main attraction is Fort Lytton Historic Military Precinct, providing guided tours of historic Fort Lytton, a museum and re-enactments. The park was created in 1990 as Queensland's first historic national park. It initially contained only heritage-listed Fort Lytton, a colonial coastal fort that continued to operate as a military base until after the Second World War. The park was extended in 1999 to include Lytton Quarantine Station which occupied adjacent land. The Quarantine Station is also heritage-listed, but is only open to the public on special occasions.",
+  "categories": [
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Buildings and structures in Brisbane",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Forts in Australia",
+    "Government buildings completed in 1881",
+    "IUCN Category II",
+    "Lytton, Queensland",
+    "Military and war museums in Australia",
+    "Military buildings and structures in Queensland",
+    "Museums in Queensland"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1990-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-27.4122°, 153.1500°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "0.128492441177368"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 357,
+  "articleChars": 9395,
+  "articleTitle": "Fort Lytton National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fort_Lytton_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Inside_Fort_Lytton_1a.jpg/330px-Inside_Fort_Lytton_1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-fort-lytton-national-park-q48642",
+  "collectedAt": "2026-12-30T08:03:50.460Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-fort-lytton-national-park-q48642.html",
+  "cite": "Rare Atlas. \"Fort Lytton National Park.\" Entry Q48642, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/protected-area-fort-lytton-national-park-q48642.html. Sources: Wikidata Q48642; Wikipedia, \"Fort Lytton National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q48642",
+      "url": "https://www.wikidata.org/wiki/Q48642",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Fort Lytton National Park",
+      "url": "https://en.wikipedia.org/wiki/Fort_Lytton_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

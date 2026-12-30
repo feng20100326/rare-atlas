@@ -1,0 +1,61 @@
+{
+  "id": "castle/Q1013769",
+  "qid": "Q1013769",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Ruppertstein Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Ruppertstein Castle is the ruins of a hill castle located at an elevation of 452 m above sea level (NN) near the village of Lemberg in the collective municipality of Pirmasens-Land in the county of Südwestpfalz in the German state of Rhineland-Palatinate. It is situated on top of the Ruppertstein hill south of the village of Ruppertsweiler.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Südwestpfalz",
+    "CS1 German-language sources (de)",
+    "Castles in Rhineland-Palatinate",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Lemberg"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 7,
+  "articleChars": 2589,
+  "articleTitle": "Ruppertstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ruppertstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ruppertstein_0051.JPG/330px-Ruppertstein_0051.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-ruppertstein-castle-q1013769",
+  "collectedAt": "2026-12-30T08:01:46.528Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-ruppertstein-castle-q1013769.html",
+  "cite": "Rare Atlas. \"Ruppertstein Castle.\" Entry Q1013769, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/castle-ruppertstein-castle-q1013769.html. Sources: Wikidata Q1013769; Wikipedia, \"Ruppertstein Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013769",
+      "url": "https://www.wikidata.org/wiki/Q1013769",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ruppertstein Castle",
+      "url": "https://en.wikipedia.org/wiki/Ruppertstein_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

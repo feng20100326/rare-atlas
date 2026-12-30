@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q51618",
+  "qid": "Q51618",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Guifi.net",
+  "titleZh": null,
+  "description": "Open, free and neutral telecommunications community network | A non-stopping free network",
+  "descriptionZh": null,
+  "extract": "Guifi.net is a free, open and neutral, mostly wireless community network, with over 37,000 active nodes and about 71,000 km of wireless links. The majority of these nodes are located in Catalonia and the Valencian Community, in Spain, but the network is growing in other parts of the world. The network is self-organized and operated by the users using unlicensed wireless links and open optical fiber links.",
+  "categories": [
+    "All articles with dead external links",
+    "Articles with Catalan-language sources (ca)",
+    "Articles with dead external links from October 2017",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "CS1 errors: dates",
+    "CS1 maint: article number as page number",
+    "CS1 maint: periodical has ISBN",
+    "Community networks",
+    "Guifi.net",
+    "Internet service providers of Spain",
+    "Mesh networking"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2004-01-01"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Association for Progressive Communications"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 45,
+  "articleChars": 13795,
+  "articleTitle": "Guifi.net",
+  "wikipedia": "https://en.wikipedia.org/wiki/Guifi.net",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Guifi.net_supernode_installation_2.jpg/330px-Guifi.net_supernode_installation_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-guifi-net-q51618",
+  "collectedAt": "2026-12-30T08:03:18.161Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-guifi-net-q51618.html",
+  "cite": "Rare Atlas. \"Guifi.net.\" Entry Q51618, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/organisation-guifi-net-q51618.html. Sources: Wikidata Q51618; Wikipedia, \"Guifi.net\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q51618",
+      "url": "https://www.wikidata.org/wiki/Q51618",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Guifi.net",
+      "url": "https://en.wikipedia.org/wiki/Guifi.net",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

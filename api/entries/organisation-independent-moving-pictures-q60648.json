@@ -1,0 +1,74 @@
+{
+  "id": "organisation/Q60648",
+  "qid": "Q60648",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Independent Moving Pictures",
+  "titleZh": null,
+  "description": "American film studio",
+  "descriptionZh": null,
+  "extract": "The Independent Moving Pictures Company (IMP) was a motion picture studio and production company founded in 1909 by Carl Laemmle. The company was based in New York City, with production facilities in Fort Lee, New Jersey. In 1912, IMP merged with several other production companies to form Universal Film Manufacturing Company, later renamed Universal Pictures Company with Laemmle as president.",
+  "categories": [
+    "1909 establishments in New York City",
+    "1912 disestablishments in New York (state)",
+    "1912 mergers and acquisitions",
+    "All Wikipedia articles written in American English",
+    "American companies disestablished in 1912",
+    "American companies established in 1909",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Defunct American film studios",
+    "Defunct companies based in New York City",
+    "Early film in Fort Lee, New Jersey",
+    "Independent Moving Pictures"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1909-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "New York City"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Carl Laemmle"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 499,
+  "articleChars": 7583,
+  "articleTitle": "Independent Moving Pictures",
+  "wikipedia": "https://en.wikipedia.org/wiki/Independent_Moving_Pictures",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Independent_Moving_Pictures_Company_of_American_logo_in_Moving_Picture_News_%281911%29_%28IA_movingpicturenew04unse%29_%28page_1152_crop%29.jpg/330px-Independent_Moving_Pictures_Company_of_American_logo_in_Moving_Picture_News_%281911%29_%28IA_movingpicturenew04unse%29_%28page_1152_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-independent-moving-pictures-q60648",
+  "collectedAt": "2026-12-30T08:03:08.785Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-independent-moving-pictures-q60648.html",
+  "cite": "Rare Atlas. \"Independent Moving Pictures.\" Entry Q60648, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/organisation-independent-moving-pictures-q60648.html. Sources: Wikidata Q60648; Wikipedia, \"Independent Moving Pictures\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q60648",
+      "url": "https://www.wikidata.org/wiki/Q60648",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Independent Moving Pictures",
+      "url": "https://en.wikipedia.org/wiki/Independent_Moving_Pictures",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

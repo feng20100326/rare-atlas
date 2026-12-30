@@ -1,0 +1,67 @@
+{
+  "id": "castle/Q1013131",
+  "qid": "Q1013131",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Mildenstein Castle",
+  "titleZh": null,
+  "description": "castle in Leisnig, Saxony",
+  "descriptionZh": null,
+  "extract": "Mildenstein Castle, in German Burg Mildenstein, also called Schloss Leisnig, is located in Leisnig in Landkreis Mittelsachsen, Saxony, Germany. It is a property of the Free State of Saxony and is administrated by the company State Palaces, Castles and Gardens of Saxony.",
+  "categories": [
+    "Buildings and structures in Mittelsachsen",
+    "CS1 German-language sources (de)",
+    "CS1 errors: URL",
+    "CS1 maint: location missing publisher",
+    "Castles in Saxony",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Museums in Saxony",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Leisnig"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "0900-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 11,
+  "articleChars": 12629,
+  "articleTitle": "Mildenstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mildenstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Burg_Mildenstein_an_der_Mulde.jpg/330px-Burg_Mildenstein_an_der_Mulde.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-mildenstein-castle-q1013131",
+  "collectedAt": "2026-12-30T08:02:12.628Z",
+  "day": "2026-12-30",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-mildenstein-castle-q1013131.html",
+  "cite": "Rare Atlas. \"Mildenstein Castle.\" Entry Q1013131, published 2026-12-30. https://feng20100326.github.io/rare-atlas/entries/castle-mildenstein-castle-q1013131.html. Sources: Wikidata Q1013131; Wikipedia, \"Mildenstein Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013131",
+      "url": "https://www.wikidata.org/wiki/Q1013131",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mildenstein Castle",
+      "url": "https://en.wikipedia.org/wiki/Mildenstein_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
