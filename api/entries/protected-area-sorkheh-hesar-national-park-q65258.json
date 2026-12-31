@@ -1,0 +1,74 @@
+{
+  "id": "protected-area/Q65258",
+  "qid": "Q65258",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Sorkheh Hesar National Park",
+  "titleZh": "索爾赫赫薩國家公園'",
+  "description": "national park in Tehran County, Iran",
+  "descriptionZh": null,
+  "extract": "Sorkheh Hesar National Park lies with an area of 9,380 hectares and stands at an altitude of 1,547 metres (5,075 ft) above sea-level, near by Ray - Tehran 20th District, Tehran, Iran. The whole of this forest park, except the northeastern part has been managed by Iran Environmental Protection Organization since 1980. The major portion of this territory is a base for migrating birds during winter.",
+  "categories": [
+    "All articles with dead external links",
+    "Articles containing Persian-language text",
+    "Articles with dead external links from May 2018",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Geography of Tehran province",
+    "National parks of Iran",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Parks in Tehran",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Tehran Province"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "35.6583°, 51.5750°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "8694"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 51,
+  "articleChars": 4008,
+  "articleTitle": "Sorkheh Hesar National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sorkheh_Hesar_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/1400011919550769622540634_%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA_%D8%AF%D9%88%DA%86%D8%B1%D8%AE%D9%87%E2%80%8C%D8%B3%D9%88%D8%A7%D8%B1%DB%8C_%D8%AC%D8%A7%D8%AF%D9%87_%D8%AC%D8%A7%DB%8C%D8%B2%D9%87_%D8%A8%D8%B2%D8%B1%DA%AF_%D8%B3%D8%B1%D8%AE%D9%87_%D8%AD%D8%B5%D8%A7%D8%B1_%DB%B2%DB%B0%DB%B2%DB%B1.jpg/330px-1400011919550769622540634_%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA_%D8%AF%D9%88%DA%86%D8%B1%D8%AE%D9%87%E2%80%8C%D8%B3%D9%88%D8%A7%D8%B1%DB%8C_%D8%AC%D8%A7%D8%AF%D9%87_%D8%AC%D8%A7%DB%8C%D8%B2%D9%87_%D8%A8%D8%B2%D8%B1%DA%AF_%D8%B3%D8%B1%D8%AE%D9%87_%D8%AD%D8%B5%D8%A7%D8%B1_%DB%B2%DB%B0%DB%B2%DB%B1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-sorkheh-hesar-national-park-q65258",
+  "collectedAt": "2026-12-31T08:03:32.133Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-sorkheh-hesar-national-park-q65258.html",
+  "cite": "Rare Atlas. \"Sorkheh Hesar National Park.\" Entry Q65258, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/protected-area-sorkheh-hesar-national-park-q65258.html. Sources: Wikidata Q65258; Wikipedia, \"Sorkheh Hesar National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q65258",
+      "url": "https://www.wikidata.org/wiki/Q65258",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sorkheh Hesar National Park",
+      "url": "https://en.wikipedia.org/wiki/Sorkheh_Hesar_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

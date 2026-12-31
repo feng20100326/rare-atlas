@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q6519943",
+  "qid": "Q6519943",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Leimert Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "Leimert Bridge is located in the Oakmore neighborhood of Oakland, California. It spans 357 ft (109 m) and is 117 ft (36 m) high above Sausal Creek. It is a cement and steel arch bridge. When it was built in 1926, it was the largest single-span bridge on the West Coast. The 714 ft (218 m) Bixby Creek Bridge with a span of 360 ft (110 m) on the California Big Sur coast opened four years later in 1932.",
+  "categories": [
+    "1926 establishments in California",
+    "All Wikipedia articles written in American English",
+    "Arch bridges in the United States",
+    "Articles with short description",
+    "Bridges completed in 1926",
+    "Bridges in Alameda County, California",
+    "Buildings and structures in Oakland, California",
+    "Concrete bridges in California",
+    "Coordinates on Wikidata",
+    "Oakland Designated Landmarks",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "California"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "37.8123°, -122.2130°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 397,
+  "articleChars": 4241,
+  "articleTitle": "Leimert Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leimert_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Leimert_Bridge.jpg/330px-Leimert_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-leimert-bridge-q6519943",
+  "collectedAt": "2026-12-31T08:01:20.231Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-leimert-bridge-q6519943.html",
+  "cite": "Rare Atlas. \"Leimert Bridge.\" Entry Q6519943, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/bridge-leimert-bridge-q6519943.html. Sources: Wikidata Q6519943; Wikipedia, \"Leimert Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6519943",
+      "url": "https://www.wikidata.org/wiki/Q6519943",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Leimert Bridge",
+      "url": "https://en.wikipedia.org/wiki/Leimert_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "church/Q247579",
+  "qid": "Q247579",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Rustavi Sioni",
+  "titleZh": null,
+  "description": "21st-century Georgian church",
+  "descriptionZh": null,
+  "extract": "The Rustavi church of the Assumption of Mary better known as Rustavi Sioni is a Georgian Orthodox church in Rustavi, Georgia. It was built in 2000–2011. The project was created by Besarion Menabde, Nikoloz Abashidze and Nikolos Dadiani. The building works were led by Temur Burkiashvili.",
+  "categories": [
+    "21st-century Eastern Orthodox church buildings",
+    "21st-century churches in Georgia (country)",
+    "All stub articles",
+    "Articles containing Georgian-language text",
+    "Articles with short description",
+    "Buildings and structures in Kvemo Kartli",
+    "Church buildings with domes in Georgia (country)",
+    "Churches completed in 2011",
+    "Coordinates on Wikidata",
+    "Europe Eastern Orthodox church stubs",
+    "Georgia (country) church stubs",
+    "Georgian Orthodox church buildings in Georgia (country)"
+  ],
+  "facts": [],
+  "sitelinks": 7,
+  "inboundLinks": 1,
+  "articleChars": 1597,
+  "articleTitle": "Rustavi Sioni",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rustavi_Sioni",
+  "thumbnail": null,
+  "slug": "church-rustavi-sioni-q247579",
+  "collectedAt": "2026-12-31T08:03:42.140Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-rustavi-sioni-q247579.html",
+  "cite": "Rare Atlas. \"Rustavi Sioni.\" Entry Q247579, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/church-rustavi-sioni-q247579.html. Sources: Wikidata Q247579; Wikipedia, \"Rustavi Sioni\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q247579",
+      "url": "https://www.wikidata.org/wiki/Q247579",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rustavi Sioni",
+      "url": "https://en.wikipedia.org/wiki/Rustavi_Sioni",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

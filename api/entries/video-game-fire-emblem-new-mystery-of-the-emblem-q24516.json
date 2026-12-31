@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q24516",
+  "qid": "Q24516",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Fire Emblem: New Mystery of the Emblem",
+  "titleZh": "火焰之纹章：新·纹章之谜 ～光与影的英雄～",
+  "description": "2010 video game",
+  "descriptionZh": "2010年電子遊戲",
+  "extract": "Fire Emblem: New Mystery of the Emblem is a 2010 tactical role-playing game developed by Intelligent Systems and published by Nintendo for the Nintendo DS. Released in Japan only in July 2010, It is the twelfth entry in the Fire Emblem series, and a remake of the Super Famicom title Fire Emblem: Mystery of the Emblem. The story is based on the original content from Mystery of the Emblem, while including a customizable Avatar as the main character alongside Marth, the protagonist of Shadow Dragon and the Blade of Light. New Mystery of the Emblem also adapts the story content from the Satellaview title BS Fire Emblem into four additional story episodes dubbed the \"New Archanea Chronicles\".",
+  "categories": [
+    "2010 video games",
+    "Articles containing Japanese-language text",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with Japanese-language sources (ja)",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "CS1 Japanese-language sources (ja)",
+    "CS1 uses Japanese-language script (ja)",
+    "Fire Emblem video games",
+    "Good articles"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Intelligent Systems"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2010-07-15"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Nintendo DS"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "tactical role-playing game"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 186,
+  "articleChars": 23787,
+  "articleTitle": "Fire Emblem: New Mystery of the Emblem",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fire_Emblem:_New_Mystery_of_the_Emblem",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/41/FE_New_Mystery_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-fire-emblem-new-mystery-of-the-emblem-q24516",
+  "collectedAt": "2026-12-31T08:03:30.605Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-fire-emblem-new-mystery-of-the-emblem-q24516.html",
+  "cite": "Rare Atlas. \"Fire Emblem: New Mystery of the Emblem.\" Entry Q24516, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/video-game-fire-emblem-new-mystery-of-the-emblem-q24516.html. Sources: Wikidata Q24516; Wikipedia, \"Fire Emblem: New Mystery of the Emblem\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q24516",
+      "url": "https://www.wikidata.org/wiki/Q24516",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Fire Emblem: New Mystery of the Emblem",
+      "url": "https://en.wikipedia.org/wiki/Fire_Emblem:_New_Mystery_of_the_Emblem",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

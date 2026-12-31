@@ -1,0 +1,65 @@
+{
+  "id": "castle/Q1013576",
+  "qid": "Q1013576",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Randeck",
+  "titleZh": null,
+  "description": "ruined hill castle in Mannweiler-Cölln, Palatinate, Germany",
+  "descriptionZh": null,
+  "extract": "Randeck Castle is a ruined hill castle on the Schlossberg roughly west of the wine growing village of Mannweiler-Cölln on the River Alsenz in the county of Donnersbergkreis in the German state of Rhineland-Palatinate. It was the family seat of the lords of Randeck.",
+  "categories": [
+    "Articles containing German-language text",
+    "Castles in Rhineland-Palatinate",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Donnersbergkreis",
+    "Heritage sites in Rhineland-Palatinate",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Mannweiler-Cölln"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1200-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 10,
+  "articleChars": 2888,
+  "articleTitle": "Randeck Castle (Palatinate)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Randeck_Castle_(Palatinate)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Randeck.JPG/330px-Randeck.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-randeck-q1013576",
+  "collectedAt": "2026-12-31T08:01:57.957Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-randeck-q1013576.html",
+  "cite": "Rare Atlas. \"Burg Randeck.\" Entry Q1013576, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/castle-burg-randeck-q1013576.html. Sources: Wikidata Q1013576; Wikipedia, \"Randeck Castle (Palatinate)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013576",
+      "url": "https://www.wikidata.org/wiki/Q1013576",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Randeck Castle (Palatinate)",
+      "url": "https://en.wikipedia.org/wiki/Randeck_Castle_(Palatinate)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

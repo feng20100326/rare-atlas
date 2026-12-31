@@ -1,0 +1,63 @@
+{
+  "id": "organisation/Q149611",
+  "qid": "Q149611",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Vancouver Film Critics Circle",
+  "titleZh": "温哥华影评人协会",
+  "description": "association of media professionals in Vancouver, British Columbia",
+  "descriptionZh": null,
+  "extract": "The Vancouver Film Critics Circle (VFCC) was founded in 2000 by David Spaner and Ian Caddell, in order to help promote Canadian films and the British Columbia film and television industry. Its membership includes print, radio, on-line, and television critics, either based in Vancouver or with Vancouver outlets. The current Chair of the VFCC is Jorge Ignacio Castillo, editor in chief of the web platform The Canadian Crew.",
+  "categories": [
+    "2000 establishments in British Columbia",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from February 2013",
+    "Articles with short description",
+    "Canadian film critics associations",
+    "Culture of Vancouver",
+    "Film organization stubs",
+    "Organizations based in Vancouver",
+    "Short description is different from Wikidata",
+    "Vancouver Film Critics Circle Awards"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2001-01-01"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 500,
+  "articleChars": 3919,
+  "articleTitle": "Vancouver Film Critics Circle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vancouver_Film_Critics_Circle",
+  "thumbnail": null,
+  "slug": "organisation-vancouver-film-critics-circle-q149611",
+  "collectedAt": "2026-12-31T08:04:03.609Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-vancouver-film-critics-circle-q149611.html",
+  "cite": "Rare Atlas. \"Vancouver Film Critics Circle.\" Entry Q149611, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/organisation-vancouver-film-critics-circle-q149611.html. Sources: Wikidata Q149611; Wikipedia, \"Vancouver Film Critics Circle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q149611",
+      "url": "https://www.wikidata.org/wiki/Q149611",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Vancouver Film Critics Circle",
+      "url": "https://en.wikipedia.org/wiki/Vancouver_Film_Critics_Circle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

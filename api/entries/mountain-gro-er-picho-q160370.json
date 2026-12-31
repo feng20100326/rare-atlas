@@ -1,0 +1,78 @@
+{
+  "id": "mountain/Q160370",
+  "qid": "Q160370",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Großer Picho",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Großer Picho is a mountain of Saxony, southeastern Germany.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Upper Sorbian-language text",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Lusatian Highlands",
+    "Mountains of Saxony",
+    "Mountains of the Sudetes",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Saxony geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bautzen District"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "498"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.1089°, 14.3531°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Lusatian Highlands"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 6,
+  "articleChars": 1058,
+  "articleTitle": "Großer Picho",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Picho",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Picho.jpg/330px-Picho.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-gro-er-picho-q160370",
+  "collectedAt": "2026-12-31T08:03:18.916Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-gro-er-picho-q160370.html",
+  "cite": "Rare Atlas. \"Großer Picho.\" Entry Q160370, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/mountain-gro-er-picho-q160370.html. Sources: Wikidata Q160370; Wikipedia, \"Großer Picho\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q160370",
+      "url": "https://www.wikidata.org/wiki/Q160370",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Großer Picho",
+      "url": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Picho",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

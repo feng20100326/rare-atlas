@@ -1,0 +1,69 @@
+{
+  "id": "church/Q435798",
+  "qid": "Q435798",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Sodankylä Old Church",
+  "titleZh": null,
+  "description": "church building in Sodankylä, Finland, built in 1689",
+  "descriptionZh": null,
+  "extract": "Sodankylä Old Church is a 17th-century wooden church located near the Kitinen River in the Sodankylä municipality in Lapland, Finland.",
+  "categories": [
+    "1689 establishments in Sweden",
+    "17th-century establishments in Finland",
+    "Articles containing Finnish-language text",
+    "Articles containing Northern Sami-language text",
+    "Articles with short description",
+    "Buildings and structures in Lapland (Finland)",
+    "CS1 Finnish-language sources (fi)",
+    "CS1 Northern Sami-language sources (se)",
+    "CS1 Swedish-language sources (sv)",
+    "CS1 maint: deprecated archival service",
+    "Churches completed in 1689",
+    "Commons category link is on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Finland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Sodankylä"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1689-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 25,
+  "articleChars": 11430,
+  "articleTitle": "Sodankylä Old Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sodankyl%C3%A4_Old_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/The_old_church_of_Sodankyl%C3%A4.jpg/330px-The_old_church_of_Sodankyl%C3%A4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-sodankyla-old-church-q435798",
+  "collectedAt": "2026-12-31T08:03:22.707Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-sodankyla-old-church-q435798.html",
+  "cite": "Rare Atlas. \"Sodankylä Old Church.\" Entry Q435798, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/church-sodankyla-old-church-q435798.html. Sources: Wikidata Q435798; Wikipedia, \"Sodankylä Old Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q435798",
+      "url": "https://www.wikidata.org/wiki/Q435798",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sodankylä Old Church",
+      "url": "https://en.wikipedia.org/wiki/Sodankyl%C3%A4_Old_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

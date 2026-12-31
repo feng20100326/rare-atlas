@@ -1,0 +1,53 @@
+{
+  "id": "organisation/Q105849",
+  "qid": "Q105849",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Tolkien Estate",
+  "titleZh": "托尔金不动产",
+  "description": "legal body which manages the property of the English writer J. R. R. Tolkien, including the copyright for most of his works",
+  "descriptionZh": "負責管理英國作家約翰·羅納德·魯埃爾·托爾金的財產的法律團體，包括他大部分作品的版權",
+  "extract": "The Tolkien Estate is the legal body which manages the property of the English writer J. R. R. Tolkien, including the copyright for most of his works. The individual copyrights have for the most part been assigned by the estate to subsidiary entities such as the J. R. R. Tolkien Discretionary Settlement and the Tolkien charitable trust. The various holdings of the Tolkien family, including the estate, have been organized under The Tolkien Company, the directors of which were Christopher Tolkien until August 2017 and his wife Baillie Tolkien, and J. R. R. Tolkien's grandson Michael George Tolkien. The executors of the estate were Christopher Tolkien, who was sole literary executor, and Cathleen Blackburn of Maier Blackburn, who has been the estate's solicitor for many years.",
+  "categories": [
+    "All Wikipedia articles written in British English with Oxford spelling",
+    "Articles with short description",
+    "Intellectual property organizations",
+    "J. R. R. Tolkien",
+    "Short description is different from Wikidata",
+    "Use Oxford spelling from November 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2011-11-01"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 278,
+  "articleChars": 14519,
+  "articleTitle": "Tolkien Estate",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tolkien_Estate",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8d/JRRT_logo.svg/330px-JRRT_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-tolkien-estate-q105849",
+  "collectedAt": "2026-12-31T08:03:46.905Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-tolkien-estate-q105849.html",
+  "cite": "Rare Atlas. \"Tolkien Estate.\" Entry Q105849, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/organisation-tolkien-estate-q105849.html. Sources: Wikidata Q105849; Wikipedia, \"Tolkien Estate\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q105849",
+      "url": "https://www.wikidata.org/wiki/Q105849",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tolkien Estate",
+      "url": "https://en.wikipedia.org/wiki/Tolkien_Estate",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

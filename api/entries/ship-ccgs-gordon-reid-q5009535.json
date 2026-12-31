@@ -1,0 +1,60 @@
+{
+  "id": "ship/Q5009535",
+  "qid": "Q5009535",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CCGS Gordon Reid",
+  "titleZh": null,
+  "description": "mid-shore patrol vessel",
+  "descriptionZh": null,
+  "extract": "CCGS Gordon Reid is an offshore fisheries patrol vessel of the Canadian Coast Guard. The vessel entered service in 1990 on the West Coast of Canada and is still in active service. In 2014, Gordon Reid responded to the distress signal of MV Simushur which had lost engine power off the coast of Haida Gwaii in British Columbia.",
+  "categories": [
+    "1990 ships",
+    "All Wikipedia articles written in Canadian English",
+    "IMO numbers",
+    "Patrol boats of the Canadian Coast Guard",
+    "Ships built in North Vancouver",
+    "Ships of the Canadian Coast Guard",
+    "Use Canadian English from September 2026",
+    "Use dmy dates from March 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Burrard Dry Dock"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 27,
+  "articleChars": 10535,
+  "articleTitle": "CCGS Gordon Reid",
+  "wikipedia": "https://en.wikipedia.org/wiki/CCGS_Gordon_Reid",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Gordon_Reid_and_seaplane_moored_at_Prince_Rupert.jpg/330px-Gordon_Reid_and_seaplane_moored_at_Prince_Rupert.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ccgs-gordon-reid-q5009535",
+  "collectedAt": "2026-12-31T08:01:47.511Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-gordon-reid-q5009535.html",
+  "cite": "Rare Atlas. \"CCGS Gordon Reid.\" Entry Q5009535, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-gordon-reid-q5009535.html. Sources: Wikidata Q5009535; Wikipedia, \"CCGS Gordon Reid\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5009535",
+      "url": "https://www.wikidata.org/wiki/Q5009535",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CCGS Gordon Reid",
+      "url": "https://en.wikipedia.org/wiki/CCGS_Gordon_Reid",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

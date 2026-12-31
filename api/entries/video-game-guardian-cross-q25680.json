@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q25680",
+  "qid": "Q25680",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Guardian Cross",
+  "titleZh": "守护者十字",
+  "description": "smart phone game",
+  "descriptionZh": null,
+  "extract": "Guardian Cross  is a smartphone game for iOS and Android, created by Square Enix. It was released on September 13, 2012, for iOS, and on August 5, 2013, for Android. In it, the player captures creatures to form a deck of cards that they use to battle human and computer opponents. Battles take place as turn-based matches on the device, while capturing creatures is a first person shooter mini-game. Although reviews were not complimentary towards the game, it sold well. The multiplayer servers for the game were shut down on January 10, 2017.",
+  "categories": [
+    "2012 video games",
+    "All articles with dead external links",
+    "Android (operating system) games",
+    "Articles containing Japanese-language text",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with dead external links from April 2026",
+    "Articles with dead external links from May 2025",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "CS1 Japanese-language sources (ja)",
+    "CS1 maint: numeric names: authors list"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Square Enix"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2012-09-13"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Android"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "card video game"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 15,
+  "articleChars": 14153,
+  "articleTitle": "Guardian Cross",
+  "wikipedia": "https://en.wikipedia.org/wiki/Guardian_Cross",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c6/The_official_logo_for_Guardian_Cross.png/330px-The_official_logo_for_Guardian_Cross.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "video-game-guardian-cross-q25680",
+  "collectedAt": "2026-12-31T08:01:42.483Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-guardian-cross-q25680.html",
+  "cite": "Rare Atlas. \"Guardian Cross.\" Entry Q25680, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/video-game-guardian-cross-q25680.html. Sources: Wikidata Q25680; Wikipedia, \"Guardian Cross\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25680",
+      "url": "https://www.wikidata.org/wiki/Q25680",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Guardian Cross",
+      "url": "https://en.wikipedia.org/wiki/Guardian_Cross",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

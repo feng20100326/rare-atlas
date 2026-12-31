@@ -1,0 +1,57 @@
+{
+  "id": "aircraft/Q2204787",
+  "qid": "Q2204787",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "SAI KZ IV",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The SAI KZ IV was a light twin-engined aircraft first built in Denmark in 1944 for use as an air ambulance.",
+  "categories": [
+    "1940s Danish civil utility aircraft",
+    "Aircraft first flown in 1944",
+    "Aircraft specs templates using more performance parameter",
+    "Aircraft with fixed conventional landing gear",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Low-wing aircraft",
+    "Short description is different from Wikidata",
+    "Skandinavisk Aero Industri aircraft",
+    "Twin piston-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 38,
+  "articleChars": 6368,
+  "articleTitle": "SAI KZ IV",
+  "wikipedia": "https://en.wikipedia.org/wiki/SAI_KZ_IV",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/OY-DIZ_SAI_KZ_IV_landing_Danish_Air_Show_2014-06-23.jpg/330px-OY-DIZ_SAI_KZ_IV_landing_Danish_Air_Show_2014-06-23.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-sai-kz-iv-q2204787",
+  "collectedAt": "2026-12-31T08:02:41.591Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-sai-kz-iv-q2204787.html",
+  "cite": "Rare Atlas. \"SAI KZ IV.\" Entry Q2204787, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/aircraft-sai-kz-iv-q2204787.html. Sources: Wikidata Q2204787; Wikipedia, \"SAI KZ IV\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2204787",
+      "url": "https://www.wikidata.org/wiki/Q2204787",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SAI KZ IV",
+      "url": "https://en.wikipedia.org/wiki/SAI_KZ_IV",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

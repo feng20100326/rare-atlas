@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q656003",
+  "qid": "Q656003",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "SZD-45 Ogar",
+  "titleZh": null,
+  "description": "Polish moto-glider",
+  "descriptionZh": null,
+  "extract": "The SZD-45 Ogar (Hound) is a T-tailed cantilever high-wing monoplane of wooden, aluminium and fibreglass construction designed and manufactured in Poland.",
+  "categories": [
+    "1970s Polish sailplanes",
+    "Aircraft first flown in 1973",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "CS1 Russian-language sources (ru)",
+    "Commons category link is on Wikidata",
+    "High-wing aircraft",
+    "Motor gliders",
+    "PZL aircraft",
+    "SZD aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined pusher aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "PZL"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 144,
+  "articleChars": 10460,
+  "articleTitle": "SZD-45 Ogar",
+  "wikipedia": "https://en.wikipedia.org/wiki/SZD-45_Ogar",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ogar_at_egtp.JPG/330px-Ogar_at_egtp.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-szd-45-ogar-q656003",
+  "collectedAt": "2026-12-31T08:01:49.073Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-szd-45-ogar-q656003.html",
+  "cite": "Rare Atlas. \"SZD-45 Ogar.\" Entry Q656003, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/aircraft-szd-45-ogar-q656003.html. Sources: Wikidata Q656003; Wikipedia, \"SZD-45 Ogar\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q656003",
+      "url": "https://www.wikidata.org/wiki/Q656003",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SZD-45 Ogar",
+      "url": "https://en.wikipedia.org/wiki/SZD-45_Ogar",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

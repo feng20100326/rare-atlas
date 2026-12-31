@@ -1,0 +1,79 @@
+{
+  "id": "painting/Q323155",
+  "qid": "Q323155",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Marienaltar",
+  "titleZh": "圣马利亚祭坛",
+  "description": "1420 altarpiece by Conrad von Soest",
+  "descriptionZh": null,
+  "extract": "The Marienaltar by Conrad von Soest is a late Gothic altar retable located in the Marienkirche in Dortmund, Germany, dating from around 1420. Executed as a triptych, it is regarded as the painter's most important surviving work and the main altar of the church. The altarpiece, completed shortly before von Soest’s death, is a major example of the International Gothic or courtly style in northern German painting, notable for its refined use of color, gilding, and narrative scenes from the life of the Virgin Mary. Although originally a richly detailed winged altar, the work has been significantly altered over time—particularly in 1720, when it was cut down and incorporated into a Baroque altar structure, resulting in the loss of substantial portions of the original panels. Despite these changes, the surviving fragments are considered a masterpiece of medieval art and remain central to the artistic heritage of Dortmund.",
+  "categories": [
+    "1410s paintings",
+    "1420s paintings",
+    "All accuracy disputes",
+    "All articles covered by WikiProject Wikify",
+    "All articles with incomplete citations",
+    "All pages needing cleanup",
+    "Articles covered by WikiProject Wikify from September 2024",
+    "Articles with disputed statements from September 2024",
+    "Articles with incomplete citations from September 2024",
+    "Articles with short description",
+    "German paintings",
+    "International Gothic"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Conrad von Soest"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1420-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "infant"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Marienkirche"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "International Gothic"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 8,
+  "articleChars": 31794,
+  "articleTitle": "Marienaltar (Conrad von Soest)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marienaltar_(Conrad_von_Soest)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Marienaltar-Mensa-IMG_1328_b.jpg/330px-Marienaltar-Mensa-IMG_1328_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-marienaltar-q323155",
+  "collectedAt": "2026-12-31T08:02:57.356Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-marienaltar-q323155.html",
+  "cite": "Rare Atlas. \"Marienaltar.\" Entry Q323155, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/painting-marienaltar-q323155.html. Sources: Wikidata Q323155; Wikipedia, \"Marienaltar (Conrad von Soest)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q323155",
+      "url": "https://www.wikidata.org/wiki/Q323155",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Marienaltar (Conrad von Soest)",
+      "url": "https://en.wikipedia.org/wiki/Marienaltar_(Conrad_von_Soest)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

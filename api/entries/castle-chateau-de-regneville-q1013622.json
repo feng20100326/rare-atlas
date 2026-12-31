@@ -1,0 +1,69 @@
+{
+  "id": "castle/Q1013622",
+  "qid": "Q1013622",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château de Regnéville",
+  "titleZh": null,
+  "description": "castle in Normandy (France)",
+  "descriptionZh": null,
+  "extract": "The Château de Regnéville is a ruined 14th-century castle in the commune of Regnéville-sur-Mer in the Manche département of France. Built at the edge of the Sienne river estuary, it was intended to protect the important dry harbour of Regnéville-sur-Mer, one of the most active of the Cotentin Peninsula from the Middle Ages until the 17th century. Partly dismantled at the end of the Hundred Years' War, it was much altered during the 17th and 18th centuries. Today it is the property of the département. Archaeological excavations and restoration work are gradually bringing it back to life.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "All articles needing additional references",
+    "Articles lacking in-text citations from April 2009",
+    "Articles needing additional references from July 2015",
+    "Articles with French-language sources (fr)",
+    "Articles with multiple maintenance issues",
+    "Articles with short description",
+    "Castles in Manche",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Manche",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages with French IPA"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Regnéville-sur-Mer"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1400-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 11,
+  "articleChars": 5132,
+  "articleTitle": "Château de Regnéville",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Regn%C3%A9ville",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Regneville.jpg/330px-Regneville.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-de-regneville-q1013622",
+  "collectedAt": "2026-12-31T08:02:08.328Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-regneville-q1013622.html",
+  "cite": "Rare Atlas. \"Château de Regnéville.\" Entry Q1013622, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-regneville-q1013622.html. Sources: Wikidata Q1013622; Wikipedia, \"Château de Regnéville\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013622",
+      "url": "https://www.wikidata.org/wiki/Q1013622",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château de Regnéville",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Regn%C3%A9ville",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

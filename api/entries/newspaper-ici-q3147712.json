@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q3147712",
+  "qid": "Q3147712",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Ici",
+  "titleZh": null,
+  "description": "Canadian newspaper",
+  "descriptionZh": null,
+  "extract": "\nici was an alternative weekly French language magazine distributed in print in Montreal, Quebec, and online through the Canoe.ca network from 1997 to 2009.",
+  "categories": [
+    "1990s establishments in Montreal",
+    "1997 establishments in Quebec",
+    "2009 disestablishments in Quebec",
+    "All stub articles",
+    "Alternative magazines",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "CS1 maint: deprecated archival service",
+    "Defunct magazines published in Montreal",
+    "French-language magazines published in Canada",
+    "Local interest magazine stubs",
+    "Local interest magazines published in Canada"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1997-09-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 20,
+  "articleChars": 2086,
+  "articleTitle": "Ici (magazine)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ici_(magazine)",
+  "thumbnail": null,
+  "slug": "newspaper-ici-q3147712",
+  "collectedAt": "2026-12-31T08:01:30.287Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-ici-q3147712.html",
+  "cite": "Rare Atlas. \"Ici.\" Entry Q3147712, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/newspaper-ici-q3147712.html. Sources: Wikidata Q3147712; Wikipedia, \"Ici (magazine)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3147712",
+      "url": "https://www.wikidata.org/wiki/Q3147712",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ici (magazine)",
+      "url": "https://en.wikipedia.org/wiki/Ici_(magazine)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

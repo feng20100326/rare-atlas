@@ -1,0 +1,76 @@
+{
+  "id": "mountain/Q125939",
+  "qid": "Q125939",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Schareck",
+  "titleZh": "沙雷克山",
+  "description": "mountain in the Goldberg Group at the border Carinthia / Salzburg",
+  "descriptionZh": null,
+  "extract": "The Schareck, a mountain with a height of 3,123 m (AA), lies in the Goldberg Group of the High Tauern in Austria.",
+  "categories": [
+    "Alpine three-thousanders",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Goldberg Group",
+    "Mountains of Carinthia",
+    "Mountains of Salzburg (state)",
+    "Mountains of the Alps",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bad Gastein"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "3123"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "47.0414°, 13.0178°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Goldberg Group"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 8,
+  "articleChars": 4495,
+  "articleTitle": "Schareck",
+  "wikipedia": "https://en.wikipedia.org/wiki/Schareck",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Schareck_from_NW.jpg/330px-Schareck_from_NW.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-schareck-q125939",
+  "collectedAt": "2026-12-31T08:03:01.149Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-schareck-q125939.html",
+  "cite": "Rare Atlas. \"Schareck.\" Entry Q125939, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/mountain-schareck-q125939.html. Sources: Wikidata Q125939; Wikipedia, \"Schareck\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q125939",
+      "url": "https://www.wikidata.org/wiki/Q125939",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Schareck",
+      "url": "https://en.wikipedia.org/wiki/Schareck",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q120765",
+  "qid": "Q120765",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Hinchinbrook Island National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Hinchinbrook Island National Park is Australia's largest island national park. It is situated along the Cassowary Coast in Queensland, Australia, with the state capital of Brisbane approximately 1,240 km to the south. Lucinda is 135 km or approximately 1.5 hours' drive north of Townsville, being the closest North Queensland provincial city. Cairns, a Far North Queensland provincial city, is 2.5–3 hours' drive north of Cardwell. The main geographical features in the park are the rugged Hinchinbrook Island, including Mount Bowen, The Thumb, Mount Diamantina and Mount Straloch.",
+  "categories": [
+    "1932 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "Islands of Far North Queensland",
+    "National parks of Far North Queensland",
+    "Official website different in Wikidata and Wikipedia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1932"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Queensland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1932-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-18.3819°, 146.2470°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "397.6928125"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 308,
+  "articleChars": 5114,
+  "articleTitle": "Hinchinbrook Island National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hinchinbrook_Island_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hinchinbrook-island-from-mainland-queensland-australia.jpg/330px-Hinchinbrook-island-from-mainland-queensland-australia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-hinchinbrook-island-national-park-q120765",
+  "collectedAt": "2026-12-31T08:03:27.892Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-hinchinbrook-island-national-park-q120765.html",
+  "cite": "Rare Atlas. \"Hinchinbrook Island National Park.\" Entry Q120765, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/protected-area-hinchinbrook-island-national-park-q120765.html. Sources: Wikidata Q120765; Wikipedia, \"Hinchinbrook Island National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q120765",
+      "url": "https://www.wikidata.org/wiki/Q120765",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hinchinbrook Island National Park",
+      "url": "https://en.wikipedia.org/wiki/Hinchinbrook_Island_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

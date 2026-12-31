@@ -1,0 +1,69 @@
+{
+  "id": "building/Q2983738",
+  "qid": "Q2983738",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "St Mary's College, Oscott",
+  "titleZh": null,
+  "description": "Roman Catholic seminary in Birmingham, West Midlands, England",
+  "descriptionZh": null,
+  "extract": "St Mary's College in New Oscott, Birmingham, sometimes called Oscott College, is the Roman Catholic seminary of the Archdiocese of Birmingham in England and one of two seminaries of the Catholic Church in England and Wales in England, with Allen Hall Seminary in London.",
+  "categories": [
+    "1794 establishments in England",
+    "All Wikipedia articles written in British English",
+    "Articles containing Latin-language text",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Augustus Pugin buildings",
+    "Buildings and structures in Birmingham, West Midlands",
+    "Coordinates on Wikidata",
+    "Education in Birmingham, West Midlands",
+    "Educational institutions established in 1794",
+    "Grade II* listed buildings in the West Midlands (county)",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Birmingham"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic Revival"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 232,
+  "articleChars": 13566,
+  "articleTitle": "St Mary's College, Oscott",
+  "wikipedia": "https://en.wikipedia.org/wiki/St_Mary%27s_College,_Oscott",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Oscott.jpg/330px-Oscott.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-st-mary-s-college-oscott-q2983738",
+  "collectedAt": "2026-12-31T08:02:10.479Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-st-mary-s-college-oscott-q2983738.html",
+  "cite": "Rare Atlas. \"St Mary's College, Oscott.\" Entry Q2983738, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/building-st-mary-s-college-oscott-q2983738.html. Sources: Wikidata Q2983738; Wikipedia, \"St Mary's College, Oscott\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2983738",
+      "url": "https://www.wikidata.org/wiki/Q2983738",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "St Mary's College, Oscott",
+      "url": "https://en.wikipedia.org/wiki/St_Mary%27s_College,_Oscott",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

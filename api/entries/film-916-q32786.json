@@ -1,0 +1,69 @@
+{
+  "id": "film/Q32786",
+  "qid": "Q32786",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "916",
+  "titleZh": null,
+  "description": "2012 film by M. Mohanan",
+  "descriptionZh": null,
+  "extract": "916  is a 2012 Indian Malayalam-language drama film written and directed by M. Mohanan, starring Anoop Menon,Mukesh, Asif Ali, Malavika Menon and Monica. The film is about maintaining the sanctity of familial relationships.",
+  "categories": [
+    "2012 Indian films",
+    "2012 Malayalam-language films",
+    "2012 drama films",
+    "2012 films",
+    "All Wikipedia articles written in Indian English",
+    "All articles with dead external links",
+    "Articles with dead external links from September 2026",
+    "Articles with short description",
+    "Films scored by M. Jayachandran",
+    "Indian drama films",
+    "Short description is different from Wikidata",
+    "Template film date with 1 release date"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "M. Mohanan"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2012-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Asif Ali"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 40,
+  "articleChars": 4844,
+  "articleTitle": "916 (film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/916_(film)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9f/916_film.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-916-q32786",
+  "collectedAt": "2026-12-31T08:02:52.051Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-916-q32786.html",
+  "cite": "Rare Atlas. \"916.\" Entry Q32786, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/film-916-q32786.html. Sources: Wikidata Q32786; Wikipedia, \"916 (film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q32786",
+      "url": "https://www.wikidata.org/wiki/Q32786",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "916 (film)",
+      "url": "https://en.wikipedia.org/wiki/916_(film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

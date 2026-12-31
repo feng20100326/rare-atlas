@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q721099",
+  "qid": "Q721099",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "LWD Junak",
+  "titleZh": null,
+  "description": "aircraft",
+  "descriptionZh": null,
+  "extract": "The LWD/WSK Junak was a Polish trainer aircraft, used from 1952 to 1961 by the Polish Air Force and until 1972 by Polish civilian operators. It was designed by the LWD bureau and produced by the WSK Warszawa-Okęcie factory.",
+  "categories": [
+    "1940s Polish civil trainer aircraft",
+    "1940s Polish military trainer aircraft",
+    "Aircraft first flown in 1948",
+    "Aircraft specs templates using more performance parameter",
+    "Articles with Polish-language sources (pl)",
+    "Articles with short description",
+    "CS1 Polish-language sources (pl)",
+    "Commons category link is on Wikidata",
+    "LWD aircraft",
+    "Low-wing aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined piston aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "PZL"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 136,
+  "articleChars": 10472,
+  "articleTitle": "LWD Junak",
+  "wikipedia": "https://en.wikipedia.org/wiki/LWD_Junak",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Junak3.jpg/330px-Junak3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-lwd-junak-q721099",
+  "collectedAt": "2026-12-31T08:03:03.782Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-lwd-junak-q721099.html",
+  "cite": "Rare Atlas. \"LWD Junak.\" Entry Q721099, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/aircraft-lwd-junak-q721099.html. Sources: Wikidata Q721099; Wikipedia, \"LWD Junak\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q721099",
+      "url": "https://www.wikidata.org/wiki/Q721099",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "LWD Junak",
+      "url": "https://en.wikipedia.org/wiki/LWD_Junak",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

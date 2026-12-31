@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q6433949",
+  "qid": "Q6433949",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Kotezi Viaduct",
+  "titleZh": null,
+  "description": "bridge in Croatia",
+  "descriptionZh": null,
+  "extract": "The 1,227-metre (4,026 ft) Kotezi Viaduct is part of the A1 motorway in Croatia, located between Ravča and Vrgorac interchanges. It is the second-longest viaduct found along the motorway. Construction and opening of the motorway section and the Kotezi Viaduct was marked by a naming dispute, causing the viaduct to be renamed twice in the month before the opening. The local population expressed concerns about the viaduct's effects on the drainage of floodwater from the karst polje it spans and on groundwater levels in the area.",
+  "categories": [
+    "Articles with short description",
+    "Bridges completed in 2011",
+    "Buildings and structures in Split-Dalmatia County",
+    "CS1 Croatian-language sources (hr)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Toll bridges in Croatia",
+    "Transport in Split-Dalmatia County",
+    "Use mdy dates from August 2011",
+    "Viaducts in Croatia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Croatia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2011-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.1935°, 17.3449°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 16,
+  "articleChars": 7351,
+  "articleTitle": "Kotezi Viaduct",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kotezi_Viaduct",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/A1-work2.JPG/330px-A1-work2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-kotezi-viaduct-q6433949",
+  "collectedAt": "2026-12-31T08:01:12.828Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-kotezi-viaduct-q6433949.html",
+  "cite": "Rare Atlas. \"Kotezi Viaduct.\" Entry Q6433949, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/bridge-kotezi-viaduct-q6433949.html. Sources: Wikidata Q6433949; Wikipedia, \"Kotezi Viaduct\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6433949",
+      "url": "https://www.wikidata.org/wiki/Q6433949",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kotezi Viaduct",
+      "url": "https://en.wikipedia.org/wiki/Kotezi_Viaduct",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

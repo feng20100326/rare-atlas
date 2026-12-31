@@ -1,0 +1,59 @@
+{
+  "id": "castle/Q1012182",
+  "qid": "Q1012182",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Hammerstein",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Hammerstein Castle is the ruin of a 10th-century mountain castle in Rhineland-Palatinate, Germany, the oldest in this entire Middle Rhine Valley. The ruin of one of its watchtowers still overlooks the Rhine at an altitude of 195 m, near the village of Hammerstein. The Rheinsteig hiking trail passes close to the ruins which can be reached via a small path.",
+  "categories": [
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Castles in Rhineland-Palatinate",
+    "Coordinates on Wikidata",
+    "Hammerstein family (Germany)",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hammerstein"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 7,
+  "articleChars": 4354,
+  "articleTitle": "Hammerstein castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hammerstein_castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ruine_Hammerstein_08_2020.jpg/330px-Ruine_Hammerstein_08_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-hammerstein-q1012182",
+  "collectedAt": "2026-12-31T08:02:13.571Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-hammerstein-q1012182.html",
+  "cite": "Rare Atlas. \"Burg Hammerstein.\" Entry Q1012182, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/castle-burg-hammerstein-q1012182.html. Sources: Wikidata Q1012182; Wikipedia, \"Hammerstein castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012182",
+      "url": "https://www.wikidata.org/wiki/Q1012182",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hammerstein castle",
+      "url": "https://en.wikipedia.org/wiki/Hammerstein_castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "building/Q3014797",
+  "qid": "Q3014797",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "One Corporate Centre",
+  "titleZh": null,
+  "description": "office in Pasig, Philippines",
+  "descriptionZh": null,
+  "extract": "One Corporate Centre is an office skyscraper in Pasig, Metro Manila, Philippines. It is the 13th-tallest building in the country and Metro Manila as well with a height of 202 metres from ground to tip of architectural antenna. The building has 45 floors above ground including 7 floors for commercial purposes, and 9 basement levels for parking.",
+  "categories": [
+    "All Wikipedia articles written in Philippine English",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Office buildings completed in 2009",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Skyscraper office buildings in Metro Manila",
+    "Skyscrapers in Ortigas Center",
+    "Use Philippine English from January 2023",
+    "Use mdy dates from January 2023"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Philippines"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pasig"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 123,
+  "articleChars": 4354,
+  "articleTitle": "One Corporate Centre (Manila)",
+  "wikipedia": "https://en.wikipedia.org/wiki/One_Corporate_Centre_(Manila)",
+  "thumbnail": null,
+  "slug": "building-one-corporate-centre-q3014797",
+  "collectedAt": "2026-12-31T08:02:28.895Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-one-corporate-centre-q3014797.html",
+  "cite": "Rare Atlas. \"One Corporate Centre.\" Entry Q3014797, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/building-one-corporate-centre-q3014797.html. Sources: Wikidata Q3014797; Wikipedia, \"One Corporate Centre (Manila)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3014797",
+      "url": "https://www.wikidata.org/wiki/Q3014797",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "One Corporate Centre (Manila)",
+      "url": "https://en.wikipedia.org/wiki/One_Corporate_Centre_(Manila)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

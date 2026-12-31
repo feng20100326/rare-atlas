@@ -1,0 +1,74 @@
+{
+  "id": "film/Q15618",
+  "qid": "Q15618",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Oxygen",
+  "titleZh": "極速殺陣",
+  "description": "1999 film by Richard Shepard",
+  "descriptionZh": null,
+  "extract": "Oxygen is a 1999 thriller film, directed and written by Richard Shepard. The film follows a troubled cop, Madeline Foster as she pursues a kidnapper who calls himself Harry Houdini. The film was shot on location in New York City.",
+  "categories": [
+    "1999 American films",
+    "1999 English-language films",
+    "1999 crime thriller films",
+    "1999 films",
+    "1999 psychological thriller films",
+    "All Wikipedia articles written in American English",
+    "American crime thriller films",
+    "Articles with short description",
+    "English-language crime thriller films",
+    "Films directed by Richard Shepard",
+    "Films scored by Rolfe Kent",
+    "Films set in New York City"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Richard Shepard"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1999-05-13"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Adrien Brody"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "90"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 31,
+  "articleChars": 5049,
+  "articleTitle": "Oxygen (1999 film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oxygen_(1999_film)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e9/OxygenPoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-oxygen-q15618",
+  "collectedAt": "2026-12-31T08:03:44.197Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-oxygen-q15618.html",
+  "cite": "Rare Atlas. \"Oxygen.\" Entry Q15618, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/film-oxygen-q15618.html. Sources: Wikidata Q15618; Wikipedia, \"Oxygen (1999 film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q15618",
+      "url": "https://www.wikidata.org/wiki/Q15618",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Oxygen (1999 film)",
+      "url": "https://en.wikipedia.org/wiki/Oxygen_(1999_film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

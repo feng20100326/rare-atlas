@@ -1,0 +1,64 @@
+{
+  "id": "building/Q798181",
+  "qid": "Q798181",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Bach House",
+  "titleZh": null,
+  "description": "building in Köthen, Germany",
+  "descriptionZh": null,
+  "extract": "The Bach House is an historic house museum dedicated to composer Johann Sebastian Bach, in Köthen, Germany. Bach lived at two addresses during his stay in Köthen, while he was working for Prince Leopold of Anhalt-Köthen. The first of these properties has been demolished, so the Bach House normally refers to the extant building which the composer occupied in the period 1719–23. This property is on Wallstraße and was completed in 1719: Bach is assumed to have been the first tenant of the house. Documentary evidence of the allowances paid to Bach suggests that the house was also used by the court orchestra.",
+  "categories": [
+    "1719 establishments in the Holy Roman Empire",
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Buildings and structures in Anhalt-Bitterfeld",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "History of Anhalt",
+    "Houses completed in 1719",
+    "Johann Sebastian Bach",
+    "Köthen (Anhalt)",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Köthen"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 83,
+  "articleChars": 2180,
+  "articleTitle": "Bach House (Köthen)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bach_House_(K%C3%B6then)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2.K%C3%B6thenerBachhausMitBachdenkmal.JPG/330px-2.K%C3%B6thenerBachhausMitBachdenkmal.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-bach-house-q798181",
+  "collectedAt": "2026-12-31T08:01:53.608Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-bach-house-q798181.html",
+  "cite": "Rare Atlas. \"Bach House.\" Entry Q798181, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/building-bach-house-q798181.html. Sources: Wikidata Q798181; Wikipedia, \"Bach House (Köthen)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q798181",
+      "url": "https://www.wikidata.org/wiki/Q798181",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bach House (Köthen)",
+      "url": "https://en.wikipedia.org/wiki/Bach_House_(K%C3%B6then)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

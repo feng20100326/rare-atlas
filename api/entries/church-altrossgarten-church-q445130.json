@@ -1,0 +1,69 @@
+{
+  "id": "church/Q445130",
+  "qid": "Q445130",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Altrossgarten Church",
+  "titleZh": null,
+  "description": "church in Königsberg",
+  "descriptionZh": null,
+  "extract": "Altrossgarten Church was a Protestant church in northeastern Königsberg. Johann Friedrich Schultz, an Enlightenment, Protestant, theologian, mathematician and philosopher was Deacon of the church in 1775.",
+  "categories": [
+    "1623 establishments in Europe",
+    "17th-century Lutheran churches in Germany",
+    "1944 disestablishments in Germany",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Baroque church buildings in Germany",
+    "Buildings and structures in Germany destroyed during World War II",
+    "CS1 German-language sources (de)",
+    "Churches completed in 1624",
+    "Coordinates on Wikidata",
+    "Destroyed churches in Germany",
+    "Lutheran churches in Königsberg"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Königsberg"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1623-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 21,
+  "articleChars": 4964,
+  "articleTitle": "Altrossgarten Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Altrossgarten_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/AltrossgaerterKirche.jpg/330px-AltrossgaerterKirche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-altrossgarten-church-q445130",
+  "collectedAt": "2026-12-31T08:03:13.364Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-altrossgarten-church-q445130.html",
+  "cite": "Rare Atlas. \"Altrossgarten Church.\" Entry Q445130, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/church-altrossgarten-church-q445130.html. Sources: Wikidata Q445130; Wikipedia, \"Altrossgarten Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q445130",
+      "url": "https://www.wikidata.org/wiki/Q445130",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Altrossgarten Church",
+      "url": "https://en.wikipedia.org/wiki/Altrossgarten_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

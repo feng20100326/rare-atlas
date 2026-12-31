@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q17724",
+  "qid": "Q17724",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Spectromancer",
+  "titleZh": "魔幻卡牌",
+  "description": "2008 video game",
+  "descriptionZh": null,
+  "extract": "Spectromancer is a computer game developed by Apus Software and Three Donkeys LLC. The game was released in October 2008. The expansions League of Heroes, Truth & Beauty, and Gathering of Power are upgrades to the game rather than stand-alone expansions and, were released in 2010, 2011, and 2013, respectively.",
+  "categories": [
+    "2008 video games",
+    "All stub articles",
+    "Articles containing Russian-language text",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Commercial video games with freely available source code",
+    "Digital collectible card games",
+    "IOS games",
+    "Indie games",
+    "Multiplayer and single-player video games",
+    "Open-source video games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Apus Software"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2008-10-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Q48493"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "turn-based strategy video game"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 15,
+  "articleChars": 4187,
+  "articleTitle": "Spectromancer",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spectromancer",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/67/Spectromancer.jpg/330px-Spectromancer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "video-game-spectromancer-q17724",
+  "collectedAt": "2026-12-31T08:03:40.156Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-spectromancer-q17724.html",
+  "cite": "Rare Atlas. \"Spectromancer.\" Entry Q17724, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/video-game-spectromancer-q17724.html. Sources: Wikidata Q17724; Wikipedia, \"Spectromancer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q17724",
+      "url": "https://www.wikidata.org/wiki/Q17724",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Spectromancer",
+      "url": "https://en.wikipedia.org/wiki/Spectromancer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

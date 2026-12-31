@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q160379",
+  "qid": "Q160379",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Mönchswalder Berg",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Mönchswalder Berg is a hill belonging to the district of Bautzen in Saxony, Germany. It is a part of the Lusatian Highlands and lays approximately 3 km North of Wilthen.",
+  "categories": [
+    "All articles lacking sources",
+    "All stub articles",
+    "Articles containing Upper Sorbian-language text",
+    "Articles lacking sources from April 2026",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Hills of Saxony",
+    "Lusatian Highlands",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Bautzen District"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "448"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.1135°, 14.4123°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Lusatian Highlands"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 7,
+  "articleChars": 1767,
+  "articleTitle": "Mönchswalder Berg",
+  "wikipedia": "https://en.wikipedia.org/wiki/M%C3%B6nchswalder_Berg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/M%C3%B6nchswalder06.jpg/330px-M%C3%B6nchswalder06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-monchswalder-berg-q160379",
+  "collectedAt": "2026-12-31T08:02:55.194Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-monchswalder-berg-q160379.html",
+  "cite": "Rare Atlas. \"Mönchswalder Berg.\" Entry Q160379, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/mountain-monchswalder-berg-q160379.html. Sources: Wikidata Q160379; Wikipedia, \"Mönchswalder Berg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q160379",
+      "url": "https://www.wikidata.org/wiki/Q160379",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mönchswalder Berg",
+      "url": "https://en.wikipedia.org/wiki/M%C3%B6nchswalder_Berg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

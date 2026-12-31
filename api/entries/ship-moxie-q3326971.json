@@ -1,0 +1,51 @@
+{
+  "id": "ship/Q3326971",
+  "qid": "Q3326971",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Moxie",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "Moxie is a historic trimaran sailboat. It was custom designed by Dick Newick and built by Walter Greene to the 46 ft (14 m) OSTAR race waterline length limit at Handy Boat, Cousins River, Yarmouth, Maine. It was launched in 1980.",
+  "categories": [
+    "1980s sailing yachts",
+    "All stub articles",
+    "Sailing stubs",
+    "Trimarans"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 6,
+  "articleChars": 1140,
+  "articleTitle": "Moxie (trimaran)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Moxie_(trimaran)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Moxie.jpg/330px-Moxie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-moxie-q3326971",
+  "collectedAt": "2026-12-31T08:01:56.152Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-moxie-q3326971.html",
+  "cite": "Rare Atlas. \"Moxie.\" Entry Q3326971, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/ship-moxie-q3326971.html. Sources: Wikidata Q3326971; Wikipedia, \"Moxie (trimaran)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3326971",
+      "url": "https://www.wikidata.org/wiki/Q3326971",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Moxie (trimaran)",
+      "url": "https://en.wikipedia.org/wiki/Moxie_(trimaran)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

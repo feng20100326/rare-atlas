@@ -1,0 +1,64 @@
+{
+  "id": "bridge/Q6463423",
+  "qid": "Q6463423",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "La Linda International Bridge",
+  "titleZh": null,
+  "description": "bridge in Mexico",
+  "descriptionZh": null,
+  "extract": "La Linda International Bridge is a border crossing over the Rio Grande, connecting the United States–Mexico border. It connects Brewster County, US, with the village of La Linda in Acuña, Coahuila, Mexico. It is about 5 mi (8.0 km) east of Big Bend National Park.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Bridges completed in 1964",
+    "Buildings and structures in Brewster County, Texas",
+    "Coahuila–United States bridges",
+    "Coordinates on Wikidata",
+    "Former toll bridges",
+    "Former toll bridges in Texas",
+    "Mexico–United States border crossings",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with id",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Mexico"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "29.4490°, -102.8235°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 41,
+  "articleChars": 11421,
+  "articleTitle": "La Linda International Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/La_Linda_International_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/La_Linda_International_Bridge_April_26_2014.JPG/330px-La_Linda_International_Bridge_April_26_2014.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-la-linda-international-bridge-q6463423",
+  "collectedAt": "2026-12-31T08:01:07.672Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-la-linda-international-bridge-q6463423.html",
+  "cite": "Rare Atlas. \"La Linda International Bridge.\" Entry Q6463423, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/bridge-la-linda-international-bridge-q6463423.html. Sources: Wikidata Q6463423; Wikipedia, \"La Linda International Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6463423",
+      "url": "https://www.wikidata.org/wiki/Q6463423",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "La Linda International Bridge",
+      "url": "https://en.wikipedia.org/wiki/La_Linda_International_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

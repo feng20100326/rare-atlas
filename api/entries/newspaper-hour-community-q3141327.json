@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q3141327",
+  "qid": "Q3141327",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Hour Community",
+  "titleZh": null,
+  "description": "former English weekly newspaper in Montreal",
+  "descriptionZh": null,
+  "extract": "Hour was an English-language urban news weekly paper published in Montreal, Quebec, Canada, by Communications Voir. Its president-publisher was Pierre Paquet, the editor-in-chief was Kevin Laforest. The first issue was published on February 4, 1993. It catered to Montreal's anglophone community and was published every Thursday. The news features \"expose readers to new ideas and alternative policies\". News coverage centered on film, arts, and nightlife. In 2011, the magazine was renamed Hour Community.",
+  "categories": [
+    "1993 establishments in Quebec",
+    "2012 disestablishments in Quebec",
+    "All articles needing additional references",
+    "All stub articles",
+    "Alternative weekly newspapers published in Canada",
+    "Articles needing additional references from January 2012",
+    "Articles with short description",
+    "Defunct newspapers published in Quebec",
+    "Defunct weekly newspapers",
+    "English-language newspapers published in Quebec",
+    "Montreal stubs",
+    "Newspapers disestablished in 2012"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1996-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 59,
+  "articleChars": 3454,
+  "articleTitle": "Hour Community",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hour_Community",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/47/Hour_front_page.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-hour-community-q3141327",
+  "collectedAt": "2026-12-31T08:01:21.847Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-hour-community-q3141327.html",
+  "cite": "Rare Atlas. \"Hour Community.\" Entry Q3141327, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/newspaper-hour-community-q3141327.html. Sources: Wikidata Q3141327; Wikipedia, \"Hour Community\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3141327",
+      "url": "https://www.wikidata.org/wiki/Q3141327",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Hour Community",
+      "url": "https://en.wikipedia.org/wiki/Hour_Community",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q2440",
+  "qid": "Q2440",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Freedom Force vs the 3rd Reich",
+  "titleZh": "自由武力vs第三帝国",
+  "description": "2005 real-time tactical role-playing game",
+  "descriptionZh": null,
+  "extract": "Freedom Force vs the 3rd Reich is a real-time tactical role-playing game developed and published by Irrational Games. The sequel to Freedom Force, the player guides a team of superheroes as they travel back in time, and help overthrow Nazi Germany and its allies during World War II. In the game, players take control of a team of up to four characters and battle their way through completely destructible 3D maps in a series of missions based on classic superhero comics.",
+  "categories": [
+    "2005 video games",
+    "2K games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Digital Jesters games",
+    "Electronic Arts games",
+    "Gamebryo games",
+    "Irrational Games",
+    "Multiplayer and single-player video games",
+    "Python (programming language)-scripted video games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Irrational Games"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2005-03-08"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Microsoft Windows"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "tactical role-playing game"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 30,
+  "articleChars": 10523,
+  "articleTitle": "Freedom Force vs the 3rd Reich",
+  "wikipedia": "https://en.wikipedia.org/wiki/Freedom_Force_vs_the_3rd_Reich",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/54/Freedom_Force_vs_The_3rd_Reich_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-freedom-force-vs-the-3rd-reich-q2440",
+  "collectedAt": "2026-12-31T08:04:05.566Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-freedom-force-vs-the-3rd-reich-q2440.html",
+  "cite": "Rare Atlas. \"Freedom Force vs the 3rd Reich.\" Entry Q2440, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/video-game-freedom-force-vs-the-3rd-reich-q2440.html. Sources: Wikidata Q2440; Wikipedia, \"Freedom Force vs the 3rd Reich\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2440",
+      "url": "https://www.wikidata.org/wiki/Q2440",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Freedom Force vs the 3rd Reich",
+      "url": "https://en.wikipedia.org/wiki/Freedom_Force_vs_the_3rd_Reich",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

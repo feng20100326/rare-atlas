@@ -1,0 +1,70 @@
+{
+  "id": "village/Q38613",
+  "qid": "Q38613",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Sovetskoye",
+  "titleZh": null,
+  "description": "village in Magaramkent, Dagestan",
+  "descriptionZh": null,
+  "extract": "Sovetskoye is a rural locality in Magaramkentsky District, Republic of Dagestan, Russia. The population was 4,217 as of 2010. There are 37 streets.",
+  "categories": [
+    "Articles containing Judeo-Tat-language text",
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Places of settlement of Mountain Jews",
+    "Rural localities in Magaramkentsky District",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Selo Sovetskoye"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "1244"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.7256°, 48.3244°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 32,
+  "articleChars": 5531,
+  "articleTitle": "Sovetskoye, Magaramkentsky District, Republic of Dagestan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sovetskoye,_Magaramkentsky_District,_Republic_of_Dagestan",
+  "thumbnail": null,
+  "slug": "village-sovetskoye-q38613",
+  "collectedAt": "2026-12-31T08:03:09.955Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-sovetskoye-q38613.html",
+  "cite": "Rare Atlas. \"Sovetskoye.\" Entry Q38613, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/village-sovetskoye-q38613.html. Sources: Wikidata Q38613; Wikipedia, \"Sovetskoye, Magaramkentsky District, Republic of Dagestan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q38613",
+      "url": "https://www.wikidata.org/wiki/Q38613",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sovetskoye, Magaramkentsky District, Republic of Dagestan",
+      "url": "https://en.wikipedia.org/wiki/Sovetskoye,_Magaramkentsky_District,_Republic_of_Dagestan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

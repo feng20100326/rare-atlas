@@ -1,0 +1,65 @@
+{
+  "id": "telescope/Q287623",
+  "qid": "Q287623",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "(16472) 1990 OE5",
+  "titleZh": "小行星16472",
+  "description": "main-belt minor planet",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1990",
+    "Discoveries by Henry E. Holt",
+    "Dora asteroids",
+    "Minor planet object redirects (numbered)",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Henry E. Holt"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Palomar Observatory"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 7,
+  "articleChars": 240,
+  "articleTitle": "(16472) 1990 OE5",
+  "wikipedia": "https://en.wikipedia.org/wiki/(16472)_1990_OE5",
+  "thumbnail": null,
+  "slug": "telescope-16472-1990-oe5-q287623",
+  "collectedAt": "2026-12-31T08:03:58.636Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-16472-1990-oe5-q287623.html",
+  "cite": "Rare Atlas. \"(16472) 1990 OE5.\" Entry Q287623, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/telescope-16472-1990-oe5-q287623.html. Sources: Wikidata Q287623; Wikipedia, \"(16472) 1990 OE5\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q287623",
+      "url": "https://www.wikidata.org/wiki/Q287623",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "(16472) 1990 OE5",
+      "url": "https://en.wikipedia.org/wiki/(16472)_1990_OE5",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

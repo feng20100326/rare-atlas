@@ -1,0 +1,60 @@
+{
+  "id": "aircraft/Q495567",
+  "qid": "Q495567",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Latécoère 25",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Latécoère 25 is a French airliner built in 1925 for use on Latécoère's own airline and its subsidiaries. Essentially a refined version of the Latécoère 17 with an enlarged wingspan, it supplanted that type in production and then in service.",
+  "categories": [
+    "1920s French airliners",
+    "Aircraft first flown in 1926",
+    "All articles with unsourced statements",
+    "Articles with unsourced statements from March 2019",
+    "Commons category link is on Wikidata",
+    "High-wing aircraft",
+    "Latécoère aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Latécoère"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 52,
+  "articleChars": 6203,
+  "articleTitle": "Latécoère 25",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lat%C3%A9co%C3%A8re_25",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Late01.jpg/330px-Late01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-latecoere-25-q495567",
+  "collectedAt": "2026-12-31T08:02:45.011Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-latecoere-25-q495567.html",
+  "cite": "Rare Atlas. \"Latécoère 25.\" Entry Q495567, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/aircraft-latecoere-25-q495567.html. Sources: Wikidata Q495567; Wikipedia, \"Latécoère 25\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q495567",
+      "url": "https://www.wikidata.org/wiki/Q495567",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Latécoère 25",
+      "url": "https://en.wikipedia.org/wiki/Lat%C3%A9co%C3%A8re_25",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

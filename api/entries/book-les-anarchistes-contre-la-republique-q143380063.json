@@ -1,0 +1,53 @@
+{
+  "id": "book/Q143380063",
+  "qid": "Q143380063",
+  "type": "book",
+  "typeLabel": "Book",
+  "title": "Les anarchistes contre la République",
+  "titleZh": null,
+  "description": "2009 book by Vivien Bouhey",
+  "descriptionZh": null,
+  "extract": "Les anarchistes contre la République is a 2009 book by Vivien Bouhey on the French anarchist movement in the Third Republic.",
+  "categories": [
+    "2009 non-fiction books",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Anarchism book stubs",
+    "Articles with short description",
+    "Books with missing cover",
+    "French-language books",
+    "Non-fiction book stubs",
+    "Portal templates with redlinked portals",
+    "Presses Universitaires de Rennes books",
+    "Short description matches Wikidata",
+    "Use American English from December 2026"
+  ],
+  "facts": [],
+  "sitelinks": 1,
+  "inboundLinks": 9,
+  "articleChars": 4314,
+  "articleTitle": "Les anarchistes contre la République",
+  "wikipedia": "https://en.wikipedia.org/wiki/Les_anarchistes_contre_la_R%C3%A9publique",
+  "thumbnail": null,
+  "slug": "book-les-anarchistes-contre-la-republique-q143380063",
+  "collectedAt": "2026-12-31T08:01:32.164Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/book-les-anarchistes-contre-la-republique-q143380063.html",
+  "cite": "Rare Atlas. \"Les anarchistes contre la République.\" Entry Q143380063, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/book-les-anarchistes-contre-la-republique-q143380063.html. Sources: Wikidata Q143380063; Wikipedia, \"Les anarchistes contre la République\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q143380063",
+      "url": "https://www.wikidata.org/wiki/Q143380063",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Les anarchistes contre la République",
+      "url": "https://en.wikipedia.org/wiki/Les_anarchistes_contre_la_R%C3%A9publique",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

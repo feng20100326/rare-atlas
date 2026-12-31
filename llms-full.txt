@@ -18798,3 +18798,794 @@ cast member: Yelena Solovey
 production company: Mosfilm
 duration: 125
 Anna Karamazoff is a 1991 Soviet-French drama film directed by Rustam Khamdamov. It was entered into the 1991 Cannes Film Festival.
+
+## Le Grand Bridge
+QID: Q6506991 | Type: Bridge | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-le-grand-bridge-q6506991.html
+Description: bridge in United States of America
+country: United States
+located in: Iowa
+coordinates: 42.0297°, -92.7831°
+The Le Grand Bridge is an abandoned concrete girder bridge built in 1914–1915. It is an early example of concrete-girder work by the Iowa State Highway Commission.
+
+## La Linda International Bridge
+QID: Q6463423 | Type: Bridge | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-la-linda-international-bridge-q6463423.html
+Description: bridge in Mexico
+country: Mexico
+coordinates: 29.4490°, -102.8235°
+La Linda International Bridge is a border crossing over the Rio Grande, connecting the United States–Mexico border. It connects Brewster County, US, with the village of La Linda in Acuña, Coahuila, Mexico. It is about 5 mi (8.0 km) east of Big Bend National Park.
+
+## Leechburg Bridge
+QID: Q6515770 | Type: Bridge | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-leechburg-bridge-q6515770.html
+Description: bridge in United States of America
+country: United States
+located in: Pennsylvania
+coordinates: 40.6258°, -79.6087°
+The Leechburg Bridge, officially the Veterans Memorial Bridge, is a 1935 truss bridge that crosses the Kiskiminetas River between West Leechburg in Westmoreland County and Leechburg in Armstrong County, Pennsylvania, United States. It carries State Route 4093 and connects with Pennsylvania Route 66 just after the Leechburg approach.
+
+## Kotezi Viaduct
+QID: Q6433949 | Type: Bridge | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-kotezi-viaduct-q6433949.html
+Description: bridge in Croatia
+country: Croatia
+inception: 2011-01-01
+coordinates: 43.1935°, 17.3449°
+The 1,227-metre (4,026 ft) Kotezi Viaduct is part of the A1 motorway in Croatia, located between Ravča and Vrgorac interchanges. It is the second-longest viaduct found along the motorway. Construction and opening of the motorway section and the Kotezi Viaduct was marked by a naming dispute, causing the viaduct to be renamed twice in the month before the opening. The local population expressed concerns about the viaduct's effects on the drainage of floodwater from the karst polje it spans and on groundwater levels in the area.
+
+## Sandgate Flyover
+QID: Q7416226 | Type: Bridge | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-sandgate-flyover-q7416226.html
+Description: bridge in Australia
+country: Australia
+located in: New South Wales
+inception: 2006-11-14
+coordinates: -32.8720°, 151.7027°
+The Sandgate Flyover is a grade-separated railway flyover that carries the Main North Line across the Kooragang Island line, located in Sandgate, in the City of Newcastle local government area of New South Wales, Australia.
+
+## Rouge River Bridge
+QID: Q7370774 | Type: Bridge | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-rouge-river-bridge-q7370774.html
+Description: bridge in Canada
+country: Canada
+located in: Ontario
+inception: 1994-01-01
+coordinates: 43.8040°, -79.1350°
+Rouge River Bridge is a series of 170 metres (560 ft) spans carrying traffic on Highway 401 (Ontario) over the Rouge River (Ontario).
+
+## Leimert Bridge
+QID: Q6519943 | Type: Bridge | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-leimert-bridge-q6519943.html
+Description: bridge in United States of America
+country: United States
+located in: California
+coordinates: 37.8123°, -122.2130°
+Leimert Bridge is located in the Oakmore neighborhood of Oakland, California. It spans 357 ft (109 m) and is 117 ft (36 m) high above Sausal Creek. It is a cement and steel arch bridge. When it was built in 1926, it was the largest single-span bridge on the West Coast. The 714 ft (218 m) Bixby Creek Bridge with a span of 360 ft (110 m) on the California Big Sur coast opened four years later in 1932.
+
+## Hour Community
+QID: Q3141327 | Type: Newspaper | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-hour-community-q3141327.html
+Description: former English weekly newspaper in Montreal
+country: Canada
+inception: 1996-01-01
+language of work: English
+Hour was an English-language urban news weekly paper published in Montreal, Quebec, Canada, by Communications Voir. Its president-publisher was Pierre Paquet, the editor-in-chief was Kevin Laforest. The first issue was published on February 4, 1993. It catered to Montreal's anglophone community and was published every Thursday. The news features "expose readers to new ideas and alternative policies". News coverage centered on film, arts, and nightlife. In 2011, the magazine was renamed Hour Community.
+
+## Ici Paris
+QID: Q3147715 | Type: Newspaper | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-ici-paris-q3147715.html
+Description: weekly French magazine, founded in 1941, focusing on celebrity and entertainment news
+inception: 1945-01-01
+language of work: French
+
+
+Ici Paris is a French magazine, founded in 1941. During World War II it was a journal of the resistance with editors such as Raymond Burgard, Émile Coornaert, Suzanne Feingold, Marietta Martin, Henri de Montfort and Paul Petit. In 1986 it had a circulation of 700,000 copies and in 2006, a more modest circulation of 405,000 copies.
+
+## Saint John River High Level Crossing
+QID: Q7401469 | Type: Bridge | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-saint-john-river-high-level-crossing-q7401469.html
+Description: bridge in Canada
+country: Canada
+located in: New Brunswick
+coordinates: 45.8354°, -66.1858°
+The Saint John River High Level Crossing is a steel girder bridge crossing the Saint John River at Coytown, New Brunswick, Canada.
+
+## CCGS Frederick G. Creed
+QID: Q3334391 | Type: Ship | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-frederick-g-creed-q3334391.html
+Description: ship built in 1988
+instance of: ship
+CCGS Frederick G. Creed was a hydrographic survey vessel operated by the Canadian Coast Guard on behalf of the Canadian Hydrographic Service, a scientific agency of the Department of Fisheries and Oceans. The ship was built in 1988 by Swath Ocean Systems Incorporated of San Diego, California and entered service the same year. The ship was taken out of service in March 2020 and sold for scrap.
+
+## Ici
+QID: Q3147712 | Type: Newspaper | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-ici-q3147712.html
+Description: Canadian newspaper
+country: Canada
+inception: 1997-09-01
+language of work: French
+
+ici was an alternative weekly French language magazine distributed in print in Montreal, Quebec, and online through the Canoe.ca network from 1997 to 2009.
+
+## Les anarchistes contre la République
+QID: Q143380063 | Type: Book | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/book-les-anarchistes-contre-la-republique-q143380063.html
+Description: 2009 book by Vivien Bouhey
+
+Les anarchistes contre la République is a 2009 book by Vivien Bouhey on the French anarchist movement in the Third Republic.
+
+## CCGS Cygnus
+QID: Q5009530 | Type: Ship | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-cygnus-q5009530.html
+Description: ship built in 1982
+instance of: ship
+CCGS Cygnus is a Cape Roger-class fisheries patrol vessel of the Canadian Coast Guard. The ship entered service in 1981 and is used to monitor the fisheries along the Atlantic coast of Canada. During the Turbot War, Cygnus was among the Coast Guard vessels sent to monitor the European fishing fleet on the Grand Banks.
+
+## Landing Craft L-50
+QID: Q3375684 | Type: Ship | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-landing-craft-l-50-q3375684.html
+Description: Swedish Navy landing craft
+instance of: ship
+The Landing Craft L-50 was a mechanized landing craft used by the Swedish Navy and the Swedish Coastal Artillery from the 1950s to the 1980s.
+
+## Burgruine
+QID: Q1013599 | Type: Castle | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-burgruine-q1013599.html
+Description: cultural heritage monument D-6-74-130-137 (0) in Ebern, Bavaria
+country: Germany
+located in: Ebern
+Rauheneck Castle is a ruined administrative castle of the Bishopric of Würzburg in the Haßberge in the county of Haßberge, Lower Franconia, Bavaria (Germany). The site, which was badly in need of repair, was closed until 2006 due to the danger of collapse but has been accessible again since the start of, as yet unfinished, emergency repair work.
+
+## Rabenstein Castle
+QID: Q1013552 | Type: Castle | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-rabenstein-castle-q1013552.html
+Description: castle in the Saxon city of Chemnitz
+country: Germany
+located in: Chemnitz
+inception: 1170-01-01
+height: 16
+Rabenstein Castle is the smallest Medieval castle in Saxony. It is located in the Chemnitz suburb of Rabenstein and belongs to the Chemnitz Castle Hill Museum.
+
+## Guardian Cross
+QID: Q25680 | Type: Video game | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-guardian-cross-q25680.html
+Description: smart phone game
+developer: Square Enix
+date of publication: 2012-09-13
+platform: Android
+genre: card video game
+Guardian Cross  is a smartphone game for iOS and Android, created by Square Enix. It was released on September 13, 2012, for iOS, and on August 5, 2013, for Android. In it, the player captures creatures to form a deck of cards that they use to battle human and computer opponents. Battles take place as turn-based matches on the device, while capturing creatures is a first person shooter mini-game. Although reviews were not complimentary towards the game, it sold well. The multiplayer servers for the game were shut down on January 10, 2017.
+
+## Debauve & Gallais
+QID: Q3020794 | Type: Building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/building-debauve-gallais-q3020794.html
+Description: building in France
+country: France
+located in: 7th arrondissement of Paris
+Debauve & Gallais is a French chocolate manufacturer founded by Sulpice Debauve in 1800. After his nephew Antoine Gallais joined the company in 1823, the company adopted their current name. In 1819 the company received the royal warrant as purveyors to the French court, and was the official chocolate supplier for Emperor Napoleon and of kings Louis XVIII, Charles X, and Louis Philippe I.
+
+## Ebisu Prime Square Tower
+QID: Q3046835 | Type: Building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/building-ebisu-prime-square-tower-q3046835.html
+Description: building in Tokyo, Japan
+country: Japan
+located in: Tokyo
+NexTone Inc. is a Japanese copyright collective that stands between copyright holders and users of music, not only managing music works and contents, but also promoting the use of music through digital content distribution and casting businesses, system development, and services for music publishers. It also promotes the use of music through digital content distribution and casting businesses, system development, and services for music publishers. Its headquarters is located in Hiroo, Shibuya, Tokyo, Japan. Major shareholders include Amuse Inc. and Faith, Inc.
+
+## CCGS Gordon Reid
+QID: Q5009535 | Type: Ship | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-gordon-reid-q5009535.html
+Description: mid-shore patrol vessel
+instance of: ship
+manufacturer: Burrard Dry Dock
+CCGS Gordon Reid is an offshore fisheries patrol vessel of the Canadian Coast Guard. The vessel entered service in 1990 on the West Coast of Canada and is still in active service. In 2014, Gordon Reid responded to the distress signal of MV Simushur which had lost engine power off the coast of Haida Gwaii in British Columbia.
+
+## SZD-45 Ogar
+QID: Q656003 | Type: Aircraft | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-szd-45-ogar-q656003.html
+Description: Polish moto-glider
+instance of: aircraft
+manufacturer: PZL
+The SZD-45 Ogar (Hound) is a T-tailed cantilever high-wing monoplane of wooden, aluminium and fibreglass construction designed and manufactured in Poland.
+
+## Pajrek
+QID: Q1013457 | Type: Castle | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-pajrek-q1013457.html
+Description: castle
+country: Czech Republic
+located in: Nýrsko
+architectural style: Gothic architecture
+inception: 1400-01-01
+The ruins of the Pajrek Castle lie in the Czech Republic above the town of Nýrsko, in the western part of the Bohemian Forest at a height of 505 metres above sea level.
+
+## Bach House
+QID: Q798181 | Type: Building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/building-bach-house-q798181.html
+Description: building in Köthen, Germany
+country: Germany
+located in: Köthen
+The Bach House is an historic house museum dedicated to composer Johann Sebastian Bach, in Köthen, Germany. Bach lived at two addresses during his stay in Köthen, while he was working for Prince Leopold of Anhalt-Köthen. The first of these properties has been demolished, so the Bach House normally refers to the extant building which the composer occupied in the period 1719–23. This property is on Wallstraße and was completed in 1719: Bach is assumed to have been the first tenant of the house. Documentary evidence of the allowances paid to Bach suggests that the house was also used by the court orchestra.
+
+## Moxie
+QID: Q3326971 | Type: Ship | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-moxie-q3326971.html
+Description: ship
+instance of: ship
+Moxie is a historic trimaran sailboat. It was custom designed by Dick Newick and built by Walter Greene to the 46 ft (14 m) OSTAR race waterline length limit at Handy Boat, Cousins River, Yarmouth, Maine. It was launched in 1980.
+
+## Burg Randeck
+QID: Q1013576 | Type: Castle | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-burg-randeck-q1013576.html
+Description: ruined hill castle in Mannweiler-Cölln, Palatinate, Germany
+country: Germany
+located in: Mannweiler-Cölln
+inception: 1200-01-01
+Randeck Castle is a ruined hill castle on the Schlossberg roughly west of the wine growing village of Mannweiler-Cölln on the River Alsenz in the county of Donnersbergkreis in the German state of Rhineland-Palatinate. It was the family seat of the lords of Randeck.
+
+## Motor Torpedo Boat PT-41
+QID: Q3359896 | Type: Ship | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-motor-torpedo-boat-pt-41-q3359896.html
+Description: torpedo boat of the United States Navy
+instance of: ship
+manufacturer: Electric Launch Company
+P607: World War II
+Patrol torpedo boat PT-41 was a PT-20-class motor torpedo boat of the United States Navy, built by the Electric Launch Company of Bayonne, New Jersey. The boat was laid down as Motor Boat Submarine Chaser PTC-21, but was reclassified as PT-41 prior to its launch on 8 July 1941, and was completed on 23 July 1941. It was used to evacuate General Douglas MacArthur from Corregidor at the beginning of the war in the Pacific in World War II.
+
+## String Quartet No. 4
+QID: Q7623940 | Type: Musical work | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/musical-work-string-quartet-no-4-q7623940.html
+Description: string quartet by Felix Mendelssohn Bartholdy
+composer: Felix Mendelssohn
+date of publication: 1839-06-01
+The String Quartet No. 4 in E minor, Op. 44, No. 2, was composed by Felix Mendelssohn in 1837, and revised in 1839.
+
+## Helfenstein Castle
+QID: Q1012286 | Type: Castle | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-helfenstein-castle-q1012286.html
+Description: castle
+country: Germany
+located in: Geislingen an der Steige
+Helfenstein Castle represents the remnants of the fortified castle (burg) Helfenstein of the counts of Helfenstein located above the city of Geislingen an der Steige, Baden-Württemberg, Germany. It was destroyed in 1552.
+
+## Indian Country Today
+QID: Q3150076 | Type: Newspaper | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-indian-country-today-q3150076.html
+Description: Website and former weekly online newsletter for and about indigenous people, especially Native Americans
+inception: 1981-01-01
+ICT is a nonprofit, multimedia news platform that covers the Indigenous world, with a particular focus on American Indian, Alaska Native and First Nations communities across North America.
+
+## Aumeister
+QID: Q773271 | Type: Building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/building-aumeister-q773271.html
+Description: cultural heritage monument in Bavaria, Germany
+country: Germany
+located in: Munich
+Aumeister is a pub and beer garden in Munich, Germany, with 2500 guest places. It is located at the northern end of the Englischer Garten in the meadow south of the Föhringer Ring and east of the Studentenstadt area in the Kulturheim neighbourhood of the Freimann district.
+
+## Château de Regnéville
+QID: Q1013622 | Type: Castle | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-regneville-q1013622.html
+Description: castle in Normandy (France)
+country: France
+located in: Regnéville-sur-Mer
+inception: 1400-01-01
+The Château de Regnéville is a ruined 14th-century castle in the commune of Regnéville-sur-Mer in the Manche département of France. Built at the edge of the Sienne river estuary, it was intended to protect the important dry harbour of Regnéville-sur-Mer, one of the most active of the Cotentin Peninsula from the Middle Ages until the 17th century. Partly dismantled at the end of the Hundred Years' War, it was much altered during the 17th and 18th centuries. Today it is the property of the département. Archaeological excavations and restoration work are gradually bringing it back to life.
+
+## St Mary's College, Oscott
+QID: Q2983738 | Type: Building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/building-st-mary-s-college-oscott-q2983738.html
+Description: Roman Catholic seminary in Birmingham, West Midlands, England
+country: United Kingdom
+located in: Birmingham
+architectural style: Gothic Revival
+St Mary's College in New Oscott, Birmingham, sometimes called Oscott College, is the Roman Catholic seminary of the Archdiocese of Birmingham in England and one of two seminaries of the Catholic Church in England and Wales in England, with Allen Hall Seminary in London.
+
+## Gößweinstein Castle
+QID: Q1012138 | Type: Castle | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-go-weinstein-castle-q1012138.html
+Description: cultural heritage monument D-4-74-129-10 (0) in Gößweinstein, Bavaria
+country: Germany
+located in: Gößweinstein
+inception: 1076-01-01
+Gößweinstein Castle, also called Schloss Gößweinstein, is a mediaeval hilltop castle in Gößweinstein in the county of Forchheim in the German state of Bavaria. It towers high above the market town and the River Wiesent and may have been the inspiration for Richard Wagner's grail castle in his opera, Parsifal. The castle is a Bavarian listed building, no. D-4-74-129-10.
+
+## Burg Hammerstein
+QID: Q1012182 | Type: Castle | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-burg-hammerstein-q1012182.html
+Description: castle
+country: Germany
+located in: Hammerstein
+Hammerstein Castle is the ruin of a 10th-century mountain castle in Rhineland-Palatinate, Germany, the oldest in this entire Middle Rhine Valley. The ruin of one of its watchtowers still overlooks the Rhine at an altitude of 195 m, near the village of Hammerstein. The Rheinsteig hiking trail passes close to the ruins which can be reached via a small path.
+
+## New Altstadt Church
+QID: Q445853 | Type: Church building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/church-new-altstadt-church-q445853.html
+Description: former church in Königsberg
+country: Russia
+located in: Königsberg
+architectural style: Gothic Revival
+The New Altstadt Church, also known simply as Altstadt Church, was a Protestant church in the Altstadt quarter of Königsberg, Germany. It was built as a replacement for the dismantled medieval Altstadt Church.
+
+## Soumaya Keynes
+QID: Q56677304 | Type: Person | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/person-soumaya-keynes-q56677304.html
+Description: British economist
+date of birth: 1989-07-31
+occupation: economist
+citizenship: United Kingdom
+Soumaya Anne Keynes is a British economist and journalist and current columnist at the Financial Times.
+
+## String Quartet No. 5
+QID: Q3413866 | Type: Musical work | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/musical-work-string-quartet-no-5-q3413866.html
+Description: string quartet by Felix Mendelssohn
+composer: Felix Mendelssohn
+date of publication: 1839-01-01
+Felix Mendelssohn's String Quartet No. 5 in E♭ major, Op. 44, No. 3, was composed in 1837–38 and completed on February 6, 1838. The piece is part of the Op. 44 set of three string quartets that Mendelssohn dedicated to the Crown Prince of Sweden.
+
+## Bede BD-4
+QID: Q2893546 | Type: Aircraft | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-bede-bd-4-q2893546.html
+Description: type of aircraft
+instance of: aircraft
+The Bede BD-4 is an American light aircraft, designed by Jim Bede for homebuilding and available since 1968. It was one of the first homebuilt aircraft to be offered in kit form. It remains one of the world's most popular homebuilts with thousands of plans sold and hundreds of examples completed to date.
+
+## Green Bay Press-Gazette
+QID: Q3116075 | Type: Newspaper | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-green-bay-press-gazette-q3116075.html
+Description: daily newspaper in Green Bay, Wisconsin
+country: United States
+inception: 1866-01-01
+language of work: English
+The Green Bay Press-Gazette is a newspaper whose primary coverage is northeastern Wisconsin, including Green Bay.
+
+## Corum
+QID: Q2998146 | Type: Building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/building-corum-q2998146.html
+Description: building located in Montpellier, France
+country: France
+located in: Montpellier
+height: 33.4
+The Corum is a convention center in the city of Montpellier, in southern France. The building is also home to an opera house, the Opéra Berlioz, one of the two venues for the Opéra Orchestre national Montpellier, alongside the Opéra Comédie located at Place de la Comédie. The opera house, which regularly hosts concerts and performances beyond those of the orchestra, can accommodate an audience of 2,000 people seated.
+
+## Lecture Notes in Computer Science
+QID: Q924044 | Type: Academic journal | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-lecture-notes-in-computer-science-q924044.html
+Description: book series by Springer publishing
+publisher: Springer Science+Business Media
+language of work: multiple languages
+ISSN: 0302-9743
+country of origin: Switzerland
+Lecture Notes in Computer Science is a series of computer science books published by Springer Science+Business Media since 1973.
+
+## One Corporate Centre
+QID: Q3014797 | Type: Building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/building-one-corporate-centre-q3014797.html
+Description: office in Pasig, Philippines
+country: Philippines
+located in: Pasig
+One Corporate Centre is an office skyscraper in Pasig, Metro Manila, Philippines. It is the 13th-tallest building in the country and Metro Manila as well with a height of 202 metres from ground to tip of architectural antenna. The building has 45 floors above ground including 7 floors for commercial purposes, and 9 basement levels for parking.
+
+## Argus As 292
+QID: Q652139 | Type: Aircraft | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-argus-as-292-q652139.html
+Description: Early German UAV
+instance of: aircraft
+manufacturer: Argus Motoren
+The Argus As 292 was originally developed in 1939 as a small, remote-controlled unmanned anti-aircraft target drone. A short-range reconnaissance version was also developed. The success of the project led to the Argus Fernfeuer UAV proposal.
+
+## USS Leedstown
+QID: Q3372599 | Type: Ship | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-uss-leedstown-q3372599.html
+Description: U.S. Navy amphibious assault ship
+instance of: ship
+manufacturer: Federal Shipbuilding and Drydock Company
+P607: World War II
+USS Leedstown (AP-73), built as the Grace Line passenger and cargo ocean liner SS Santa Lucia, served as a United States Navy amphibious assault ship in World War II. The ship had first been turned over to the War Shipping Administration (WSA) and operated by Grace Line as the WSA agent from February to August 1942 in the Pacific. In August the ship, at New York, was turned over to the Navy under sub-bareboat charter from WSA. She was sunk 9 November 1942 off the Algerian coast by a German submarine after German bombers caused damage the day before.
+
+## Docks
+QID: Q3033477 | Type: Building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/building-docks-q3033477.html
+Description: historical building in La Joliette, Marseille, France
+country: France
+located in: La Joliette
+Les Docks de Marseille is a historical building in the heart of La Joliette, a business district in Marseille, France. The building is home to 220 companies employing some 3,500 people. Various corporate headquarters, regional branches, restaurants, and services are located inside.
+
+## Aviastroitel AC-4 Russia
+QID: Q2874276 | Type: Aircraft | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-aviastroitel-ac-4-russia-q2874276.html
+Description: Russian glider
+instance of: aircraft
+manufacturer: Aviastroitel
+The Aviastroitel AC-4 Russia is a Russian mid-wing, single-seat glider designed by Vladimir Egorovich Fedorov and produced by Aircraft Cooperative Mechta, which became Aviastroitel, now Glider Air Craft.
+
+## Investir
+QID: Q3153914 | Type: Newspaper | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-investir-q3153914.html
+Description: French news website and weekly newspaper
+inception: 1974-01-01
+language of work: French
+Investir was a monthly business magazine published in Paris between 1974 and 2011. The magazine merged with Le Journal des Finances to create a new weekly, Investir-Le Journal des Finances in late January 2011.
+
+## String Quartet No. 3
+QID: Q6502965 | Type: Musical work | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/musical-work-string-quartet-no-3-q6502965.html
+Description: string quartet by Felix Mendelssohn
+composer: Felix Mendelssohn
+date of publication: 1840-01-01
+The String Quartet No. 3 in D major, Op. 44, No. 1, MWV R 30 was composed by Felix Mendelssohn in July 1838 at the age of 29. It premiered in 1839, then was published later in 1840. It is a traditional string quartet, comprising two violins, a viola, and a cello. The piece is part of the Op. 44 set of three string quartets that Mendelssohn dedicated to the Crown Prince of Sweden.
+
+## SAI KZ IV
+QID: Q2204787 | Type: Aircraft | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-sai-kz-iv-q2204787.html
+Description: type of aircraft
+instance of: aircraft
+The SAI KZ IV was a light twin-engined aircraft first built in Denmark in 1944 for use as an air ambulance.
+
+## LWD Żuraw
+QID: Q652913 | Type: Aircraft | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-lwd-zuraw-q652913.html
+Description: 1950s Polish utility aircraft
+instance of: aircraft
+manufacturer: Lotnicze Warsztaty Doświadczalne
+The LWD Żuraw was a Polish utility and liaison aircraft prototype of 1951, a high-wing monoplane with single engine, that did not enter production. The name means crane.
+
+## Latécoère 25
+QID: Q495567 | Type: Aircraft | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-latecoere-25-q495567.html
+Description: type of aircraft
+instance of: aircraft
+manufacturer: Latécoère
+The Latécoère 25 is a French airliner built in 1925 for use on Latécoère's own airline and its subsidiaries. Essentially a refined version of the Latécoère 17 with an enlarged wingspan, it supplanted that type in production and then in service.
+
+## Intelligence Online
+QID: Q3153004 | Type: Newspaper | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-intelligence-online-q3153004.html
+Description: online newspaper about intelligence services
+inception: 1980-01-01
+language of work: French
+Intelligence Online is an independent French investigative journalism website reporting on the activity of intelligence services, competitive intelligence, foreign relations and diplomacy.
+
+## CCGS Cove Isle
+QID: Q5009528 | Type: Ship | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-cove-isle-q5009528.html
+Description: navigation aids tender in the Canadian Coast Guard
+instance of: ship
+CCGS Cove Isle is a navigation aids tender in the Canadian Coast Guard. Cove Isle is assigned to the Canadian Coast Guard's Central and Arctic Region and is based out of CGS Base Parry Sound, Ontario, on Georgian Bay.
+
+## The Journal of Byelorussian Studies
+QID: Q59079 | Type: Academic journal | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-the-journal-of-byelorussian-studies-q59079.html
+Description: journal of Anglo-Belarusian society in the UK
+language of work: English
+ISSN: 2052-6512
+country of origin: United Kingdom
+The Journal of Belarusian Studies is an English language academic journal in the field of Belarusian studies. It was described as “one of the longest lasting Belarusian publishing projects in Great Britain and one of the most authoritative periodicals in the field of Belarusian studies in the world”.
+
+## 916
+QID: Q32786 | Type: Film | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/film-916-q32786.html
+Description: 2012 film by M. Mohanan
+director: M. Mohanan
+date of publication: 2012-01-01
+cast member: Asif Ali
+916  is a 2012 Indian Malayalam-language drama film written and directed by M. Mohanan, starring Anoop Menon,Mukesh, Asif Ali, Malavika Menon and Monica. The film is about maintaining the sanctity of familial relationships.
+
+## Mönchswalder Berg
+QID: Q160379 | Type: Mountain | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-monchswalder-berg-q160379.html
+Description: mountain
+country: Germany
+located in: Bautzen District
+elevation: 448
+coordinates: 51.1135°, 14.4123°
+mountain range: Lusatian Highlands
+Mönchswalder Berg is a hill belonging to the district of Bautzen in Saxony, Germany. It is a part of the Lusatian Highlands and lays approximately 3 km North of Wilthen.
+
+## Marienaltar
+QID: Q323155 | Type: Painting | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-marienaltar-q323155.html
+Description: 1420 altarpiece by Conrad von Soest
+creator: Conrad von Soest
+inception: 1420-01-01
+depicts: infant
+location: Marienkirche
+movement: International Gothic
+The Marienaltar by Conrad von Soest is a late Gothic altar retable located in the Marienkirche in Dortmund, Germany, dating from around 1420. Executed as a triptych, it is regarded as the painter's most important surviving work and the main altar of the church. The altarpiece, completed shortly before von Soest’s death, is a major example of the International Gothic or courtly style in northern German painting, notable for its refined use of color, gilding, and narrative scenes from the life of the Virgin Mary. Although originally a richly detailed winged altar, the work has been significantly altered over time—particularly in 1720, when it was cut down and incorporated into a Baroque altar structure, resulting in the loss of substantial portions of the original panels. Despite these changes, the surviving fragments are considered a masterpiece of medieval art and remain central to the artistic heritage of Dortmund.
+
+## Maurice Loustau-Lalanne
+QID: Q56380785 | Type: Person | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/person-maurice-loustau-lalanne-q56380785.html
+Description: Seychellois government minister
+date of birth: 1955-01-01
+occupation: politician
+Maurice Jean Leonard Loustau-Lalanne is a Seychellois politician who served as the Minister of Finance, Trade, Investment and Economic Planning. He was appointed by President Danny Faure on 26 April 2018 and served until 29 October 2020. He was previously the Minister of Tourism in January 2016.
+
+## Schareck
+QID: Q125939 | Type: Mountain | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-schareck-q125939.html
+Description: mountain in the Goldberg Group at the border Carinthia / Salzburg
+country: Austria
+located in: Bad Gastein
+elevation: 3123
+coordinates: 47.0414°, 13.0178°
+mountain range: Goldberg Group
+The Schareck, a mountain with a height of 3,123 m (AA), lies in the Goldberg Group of the High Tauern in Austria.
+
+## LWD Junak
+QID: Q721099 | Type: Aircraft | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-lwd-junak-q721099.html
+Description: aircraft
+instance of: aircraft
+manufacturer: PZL
+The LWD/WSK Junak was a Polish trainer aircraft, used from 1952 to 1961 by the Polish Air Force and until 1972 by Polish civilian operators. It was designed by the LWD bureau and produced by the WSK Warszawa-Okęcie factory.
+
+## Geissflue
+QID: Q15239 | Type: Mountain | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-geissflue-q15239.html
+Description: mountain in Switzerland
+country: Switzerland
+located in: Canton of Basel-Landschaft
+elevation: 963
+coordinates: 47.4199°, 7.9567°
+mountain range: Jura Mountains
+The Geissflue is a hill of the eastern Jura Mountains, located between the Swiss cantons of Basel-Landschaft and Solothurn. The border with the canton of Aargau runs east of the summit on the Geissfluegrat.
+
+## Sovetskoye
+QID: Q38613 | Type: Village | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/village-sovetskoye-q38613.html
+Description: village in Magaramkent, Dagestan
+country: Russia
+located in: Selo Sovetskoye
+population: 1244
+coordinates: 41.7256°, 48.3244°
+Sovetskoye is a rural locality in Magaramkentsky District, Republic of Dagestan, Russia. The population was 4,217 as of 2010. There are 37 streets.
+
+## Frontiers Media
+QID: Q80796 | Type: Organisation | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-frontiers-media-q80796.html
+Description: academic publisher of peer-reviewed, open access journals
+country: Switzerland
+inception: 2007-01-01
+headquarters: Lausanne
+member of: Open Access Scholarly Publishing Association
+Frontiers Media SA is a publisher of peer-reviewed, open access, scientific journals currently active in science, technology, and medicine. It was founded in 2007 by Kamila and Henry Markram. Frontiers is based in Lausanne, Switzerland, with offices in the United Kingdom, Spain, and China. In 2022, Frontiers employed more than 1,400 people, across 14 countries. All Frontiers journals are published under a Creative Commons Attribution License.
+
+## Altrossgarten Church
+QID: Q445130 | Type: Church building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/church-altrossgarten-church-q445130.html
+Description: church in Königsberg
+country: Russia
+located in: Königsberg
+inception: 1623-01-01
+Altrossgarten Church was a Protestant church in northeastern Königsberg. Johann Friedrich Schultz, an Enlightenment, Protestant, theologian, mathematician and philosopher was Deacon of the church in 1775.
+
+## French Union of Film Critics
+QID: Q187347 | Type: Organisation | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-french-union-of-film-critics-q187347.html
+Description: annual film awards in France
+country: France
+inception: 1946-01-01
+headquarters: Paris
+The French Syndicate of Cinema Critics has, each year since 1946, awarded a prize, the Prix Méliès, to the best French film of the preceding year. More awards have been added over time: the Prix Léon Moussinac for the best foreign film, added in 1967; the Prix Novaïs-Texeira for the best short film, added in 1999; prizes for the best first French and best first foreign films, added in 2001 and 2014, respectively; etc.
+
+## Großer Picho
+QID: Q160370 | Type: Mountain | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-gro-er-picho-q160370.html
+Description: mountain
+country: Germany
+located in: Bautzen District
+elevation: 498
+coordinates: 51.1089°, 14.3531°
+mountain range: Lusatian Highlands
+Großer Picho is a mountain of Saxony, southeastern Germany.
+
+## Brit Shalom
+QID: Q175005 | Type: Organisation | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-brit-shalom-q175005.html
+Description: political group of Jewish Zionist intellectuals in Mandatory Palestine
+inception: 1925-01-01
+Brit Shalom was a group of Jewish Zionist intellectuals in Mandatory Palestine, founded in 1925.
+
+## Sodankylä Old Church
+QID: Q435798 | Type: Church building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/church-sodankyla-old-church-q435798.html
+Description: church building in Sodankylä, Finland, built in 1689
+country: Finland
+located in: Sodankylä
+inception: 1689-01-01
+Sodankylä Old Church is a 17th-century wooden church located near the Kitinen River in the Sodankylä municipality in Lapland, Finland.
+
+## Håhellerskarvet
+QID: Q118723 | Type: Mountain | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-hahellerskarvet-q118723.html
+Description: mountain in Antarctica
+located in: Antarctic Treaty area
+elevation: 2910
+coordinates: -71.9500°, 6.1333°
+mountain range: Mühlig-Hofmann Mountains
+Håhellerskarvet, meaning "shark cave mountain" in Norwegian, is a 2,910 metres (9,550 ft) high partially ice-covered mountain between Austreskorve Glacier and Lunde Glacier in the Mühlig-Hofmann Mountains of Queen Maud Land, East Antarctica. Other nearby geographic features include Håhelleren Cove, indenting the north side of Håhellerskarvet, Håhelleregga Ridge, an irregular rock ridge just north of Håhellerskarvet, Håhellerbotnen Cirque, a large cirque on the east side of Håhelleregga Ridge, and Jøkulkyrkja, a broad, ice-topped mountain located east of Lunde Glacier. All of these geographic features were plotted from surveys and air photos by the Sixth Norwegian Antarctic Expedition (1956–60).
+
+## Hinchinbrook Island National Park
+QID: Q120765 | Type: Protected area | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-hinchinbrook-island-national-park-q120765.html
+Description: national park in Australia
+country: Australia
+located in: Queensland
+inception: 1932-01-01
+coordinates: -18.3819°, 146.2470°
+area: 397.6928125
+Hinchinbrook Island National Park is Australia's largest island national park. It is situated along the Cassowary Coast in Queensland, Australia, with the state capital of Brisbane approximately 1,240 km to the south. Lucinda is 135 km or approximately 1.5 hours' drive north of Townsville, being the closest North Queensland provincial city. Cairns, a Far North Queensland provincial city, is 2.5–3 hours' drive north of Cardwell. The main geographical features in the park are the rugged Hinchinbrook Island, including Mount Bowen, The Thumb, Mount Diamantina and Mount Straloch.
+
+## Fire Emblem: New Mystery of the Emblem
+QID: Q24516 | Type: Video game | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-fire-emblem-new-mystery-of-the-emblem-q24516.html
+Description: 2010 video game
+developer: Intelligent Systems
+date of publication: 2010-07-15
+platform: Nintendo DS
+genre: tactical role-playing game
+Fire Emblem: New Mystery of the Emblem is a 2010 tactical role-playing game developed by Intelligent Systems and published by Nintendo for the Nintendo DS. Released in Japan only in July 2010, It is the twelfth entry in the Fire Emblem series, and a remake of the Super Famicom title Fire Emblem: Mystery of the Emblem. The story is based on the original content from Mystery of the Emblem, while including a customizable Avatar as the main character alongside Marth, the protagonist of Shadow Dragon and the Blade of Light. New Mystery of the Emblem also adapts the story content from the Satellaview title BS Fire Emblem into four additional story episodes dubbed the "New Archanea Chronicles".
+
+## Sorkheh Hesar National Park
+QID: Q65258 | Type: Protected area | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-sorkheh-hesar-national-park-q65258.html
+Description: national park in Tehran County, Iran
+country: Iran
+located in: Tehran Province
+coordinates: 35.6583°, 51.5750°
+area: 8694
+Sorkheh Hesar National Park lies with an area of 9,380 hectares and stands at an altitude of 1,547 metres (5,075 ft) above sea-level, near by Ray - Tehran 20th District, Tehran, Iran. The whole of this forest park, except the northeastern part has been managed by Iran Environmental Protection Organization since 1980. The major portion of this territory is a base for migrating birds during winter.
+
+## Kutschenberg
+QID: Q118631 | Type: Mountain | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-kutschenberg-q118631.html
+Description: mountain
+country: Germany
+located in: Großkmehlen
+elevation: 201
+coordinates: 51.3653°, 13.7272°
+mountain range: Kmehlener Berge
+The Kutschenberg is the highest hill in Brandenburg, Germany. It is part of the low hill range of the Kmehlener Berge and rises near Großkmehlen in the county of Oberspreewald-Lausitz. It is 201 m above sea level (NHN) and located only a few metres from the state border with Saxony.
+
+## Herzogenburg Priory
+QID: Q368261 | Type: Church building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/church-herzogenburg-priory-q368261.html
+Description: Monastery of Augustinian Canons
+country: Austria
+located in: Herzogenburg
+architectural style: Gothic architecture
+inception: 1101-01-01
+Herzogenburg Monastery is an Augustinian monastery located in Herzogenburg in Lower Austria. Founded in 1112 by Augustinian Canons, the monastery was refurbished in the Baroque style in 1714 by Jakob Prandtauer, Johann Bernhard Fischer von Erlach, and Josef Munggenast.
+
+## Spectromancer
+QID: Q17724 | Type: Video game | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-spectromancer-q17724.html
+Description: 2008 video game
+developer: Apus Software
+date of publication: 2008-10-01
+platform: Q48493
+genre: turn-based strategy video game
+Spectromancer is a computer game developed by Apus Software and Three Donkeys LLC. The game was released in October 2008. The expansions League of Heroes, Truth & Beauty, and Gathering of Power are upgrades to the game rather than stand-alone expansions and, were released in 2010, 2011, and 2013, respectively.
+
+## Rustavi Sioni
+QID: Q247579 | Type: Church building | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/church-rustavi-sioni-q247579.html
+Description: 21st-century Georgian church
+
+The Rustavi church of the Assumption of Mary better known as Rustavi Sioni is a Georgian Orthodox church in Rustavi, Georgia. It was built in 2000–2011. The project was created by Besarion Menabde, Nikoloz Abashidze and Nikolos Dadiani. The building works were led by Temur Burkiashvili.
+
+## Oxygen
+QID: Q15618 | Type: Film | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/film-oxygen-q15618.html
+Description: 1999 film by Richard Shepard
+director: Richard Shepard
+date of publication: 1999-05-13
+cast member: Adrien Brody
+duration: 90
+Oxygen is a 1999 thriller film, directed and written by Richard Shepard. The film follows a troubled cop, Madeline Foster as she pursues a kidnapper who calls himself Harry Houdini. The film was shot on location in New York City.
+
+## Tolkien Estate
+QID: Q105849 | Type: Organisation | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-tolkien-estate-q105849.html
+Description: legal body which manages the property of the English writer J. R. R. Tolkien, including the copyright for most of his works
+inception: 2011-11-01
+The Tolkien Estate is the legal body which manages the property of the English writer J. R. R. Tolkien, including the copyright for most of his works. The individual copyrights have for the most part been assigned by the estate to subsidiary entities such as the J. R. R. Tolkien Discretionary Settlement and the Tolkien charitable trust. The various holdings of the Tolkien family, including the estate, have been organized under The Tolkien Company, the directors of which were Christopher Tolkien until August 2017 and his wife Baillie Tolkien, and J. R. R. Tolkien's grandson Michael George Tolkien. The executors of the estate were Christopher Tolkien, who was sole literary executor, and Cathleen Blackburn of Maier Blackburn, who has been the estate's solicitor for many years.
+
+## 55418 Bianciardi
+QID: Q285757 | Type: Telescope | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-55418-bianciardi-q285757.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Luciano Tesi
+astronomical code: Pistoia Mountains Astronomical Observatory
+
+
+## 2012 BX34
+QID: Q307666 | Type: Telescope | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-2012-bx34-q307666.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: 卡特林那巡天系統
+2012 BX34 is a small Aten asteroid that made one of the closest recorded asteroid close approaches of Earth on 27 January 2012. It passed within 0.0004371 AU (65,390 km; 40,630 mi) of Earth during its closest approach at 15:25 GMT. 2012 BX34 measures around 8 meters (26 ft) across; if it had impacted in 2012, it would have been too small to pass through Earth's atmosphere intact.
+
+## (12048) 1997 GW29
+QID: Q285053 | Type: Telescope | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-12048-1997-gw29-q285053.html
+Description: main-belt minor planet
+instance of: asteroid
+discoverer or inventor: Beijing Schmidt CCD Asteroid Program
+astronomical code: Xinglong Station
+
+
+## 113214 Vinkó
+QID: Q389602 | Type: Telescope | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-113214-vinko-q389602.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Krisztián Sárneczky
+astronomical code: Piszkéstető Station
+
+
+## (19174) 1991 NS6
+QID: Q284405 | Type: Telescope | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-19174-1991-ns6-q284405.html
+Description: main-belt minor planet
+instance of: asteroid
+discoverer or inventor: Henri Debehogne
+astronomical code: La Silla Observatory
+
+
+## (16472) 1990 OE5
+QID: Q287623 | Type: Telescope | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-16472-1990-oe5-q287623.html
+Description: main-belt minor planet
+instance of: asteroid
+discoverer or inventor: Henry E. Holt
+astronomical code: Palomar Observatory
+
+
+## 116446 McDermid
+QID: Q303983 | Type: Telescope | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-116446-mcdermid-q303983.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: James Whitney Young
+astronomical code: Table Mountain Observatory
+
+
+## Vancouver Film Critics Circle
+QID: Q149611 | Type: Organisation | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-vancouver-film-critics-circle-q149611.html
+Description: association of media professionals in Vancouver, British Columbia
+country: Canada
+inception: 2001-01-01
+The Vancouver Film Critics Circle (VFCC) was founded in 2000 by David Spaner and Ian Caddell, in order to help promote Canadian films and the British Columbia film and television industry. Its membership includes print, radio, on-line, and television critics, either based in Vancouver or with Vancouver outlets. The current Chair of the VFCC is Jorge Ignacio Castillo, editor in chief of the web platform The Canadian Crew.
+
+## Freedom Force vs the 3rd Reich
+QID: Q2440 | Type: Video game | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-freedom-force-vs-the-3rd-reich-q2440.html
+Description: 2005 real-time tactical role-playing game
+developer: Irrational Games
+date of publication: 2005-03-08
+platform: Microsoft Windows
+genre: tactical role-playing game
+Freedom Force vs the 3rd Reich is a real-time tactical role-playing game developed and published by Irrational Games. The sequel to Freedom Force, the player guides a team of superheroes as they travel back in time, and help overthrow Nazi Germany and its allies during World War II. In the game, players take control of a team of up to four characters and battle their way through completely destructible 3D maps in a series of missions based on classic superhero comics.
+
+## Violin Romance No. 1 (Beethoven)
+QID: Q163686 | Type: Musical work | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/musical-work-violin-romance-no-1-beethoven-q163686.html
+Description: violin concerto
+composer: Ludwig van Beethoven
+date of publication: 1803-12-01
+The Romance No. 1 for violin and orchestra in G major, Op. 40, was composed by Ludwig van Beethoven, one of two such compositions, the other being Romance No. 2 in F major, Op. 50. It was written about 1801, after the second Romance, and was published in 1803, two years before the publication of the second. Thus, this romance was designated as Beethoven's first.
+
+## BBC Trust
+QID: Q44230 | Type: Organisation | Day: 2026-12-31
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-bbc-trust-q44230.html
+Description: organization
+country: United Kingdom
+inception: 2007-01-01
+headquarters: London
+The BBC Trust was the governing body of the British Broadcasting Corporation (BBC) between 2007 and 2017. It was operationally independent of BBC management and external bodies, and its stated aim was to make decisions in the best interests of licence-fee payers. On 12 May 2016, it was announced in the House of Commons that, under the next royal charter, the regulatory functions of the BBC Trust were to be transferred to Ofcom.

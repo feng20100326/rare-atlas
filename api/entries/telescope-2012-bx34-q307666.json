@@ -1,0 +1,60 @@
+{
+  "id": "telescope/Q307666",
+  "qid": "Q307666",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "2012 BX34",
+  "titleZh": "2012 BX34",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "2012 BX34 is a small Aten asteroid that made one of the closest recorded asteroid close approaches of Earth on 27 January 2012. It passed within 0.0004371 AU (65,390 km; 40,630 mi) of Earth during its closest approach at 15:25 GMT. 2012 BX34 measures around 8 meters (26 ft) across; if it had impacted in 2012, it would have been too small to pass through Earth's atmosphere intact.",
+  "categories": [
+    "Articles with short description",
+    "Aten asteroids",
+    "JPL Small-Body Database ID same as Wikidata",
+    "Minor planet object articles (unnumbered)",
+    "Minor planets discovered in 2012",
+    "Near-Earth objects in 2012",
+    "Short description is different from Wikidata",
+    "Use dmy dates from May 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "卡特林那巡天系統"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 80,
+  "articleChars": 6772,
+  "articleTitle": "2012 BX34",
+  "wikipedia": "https://en.wikipedia.org/wiki/2012_BX34",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Animation_of_2012_BX34_orbit_around_Sun.gif/330px-Animation_of_2012_BX34_orbit_around_Sun.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "telescope-2012-bx34-q307666",
+  "collectedAt": "2026-12-31T08:03:51.206Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-2012-bx34-q307666.html",
+  "cite": "Rare Atlas. \"2012 BX34.\" Entry Q307666, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/telescope-2012-bx34-q307666.html. Sources: Wikidata Q307666; Wikipedia, \"2012 BX34\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q307666",
+      "url": "https://www.wikidata.org/wiki/Q307666",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "2012 BX34",
+      "url": "https://en.wikipedia.org/wiki/2012_BX34",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "newspaper/Q3153004",
+  "qid": "Q3153004",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Intelligence Online",
+  "titleZh": null,
+  "description": "online newspaper about intelligence services",
+  "descriptionZh": null,
+  "extract": "Intelligence Online is an independent French investigative journalism website reporting on the activity of intelligence services, competitive intelligence, foreign relations and diplomacy.",
+  "categories": [
+    "1980 establishments in France",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "English-language websites",
+    "French-language websites",
+    "Investigative journalism",
+    "Magazines established in 1980",
+    "Magazines published in Paris",
+    "Multilingual magazines",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1980-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 82,
+  "articleChars": 4289,
+  "articleTitle": "Intelligence Online",
+  "wikipedia": "https://en.wikipedia.org/wiki/Intelligence_Online",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Logo_Intelligence_Online.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-intelligence-online-q3153004",
+  "collectedAt": "2026-12-31T08:02:46.580Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-intelligence-online-q3153004.html",
+  "cite": "Rare Atlas. \"Intelligence Online.\" Entry Q3153004, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/newspaper-intelligence-online-q3153004.html. Sources: Wikidata Q3153004; Wikipedia, \"Intelligence Online\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3153004",
+      "url": "https://www.wikidata.org/wiki/Q3153004",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Intelligence Online",
+      "url": "https://en.wikipedia.org/wiki/Intelligence_Online",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

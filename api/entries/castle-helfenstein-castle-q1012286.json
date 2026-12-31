@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q1012286",
+  "qid": "Q1012286",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Helfenstein Castle",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Helfenstein Castle represents the remnants of the fortified castle (burg) Helfenstein of the counts of Helfenstein located above the city of Geislingen an der Steige, Baden-Württemberg, Germany. It was destroyed in 1552.",
+  "categories": [
+    "All stub articles",
+    "Articles with German-language sources (de)",
+    "Baden-Württemberg building and structure stubs",
+    "Castles in Göppingen (district)",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "German castle stubs",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruined castles in Germany",
+    "Swabian Jura",
+    "Use dmy dates from September 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Geislingen an der Steige"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 16,
+  "articleChars": 1297,
+  "articleTitle": "Helfenstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Helfenstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Adam_W%C3%BCrttemberg_Stich_26_Helfenstein.jpg/330px-Adam_W%C3%BCrttemberg_Stich_26_Helfenstein.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-helfenstein-castle-q1012286",
+  "collectedAt": "2026-12-31T08:02:02.945Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-helfenstein-castle-q1012286.html",
+  "cite": "Rare Atlas. \"Helfenstein Castle.\" Entry Q1012286, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/castle-helfenstein-castle-q1012286.html. Sources: Wikidata Q1012286; Wikipedia, \"Helfenstein Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012286",
+      "url": "https://www.wikidata.org/wiki/Q1012286",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Helfenstein Castle",
+      "url": "https://en.wikipedia.org/wiki/Helfenstein_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

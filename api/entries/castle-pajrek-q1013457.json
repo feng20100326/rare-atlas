@@ -1,0 +1,74 @@
+{
+  "id": "castle/Q1013457",
+  "qid": "Q1013457",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Pajrek",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The ruins of the Pajrek Castle lie in the Czech Republic above the town of Nýrsko, in the western part of the Bohemian Forest at a height of 505 metres above sea level.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles needing additional references from May 2024",
+    "Articles with short description",
+    "Bohemian Forest",
+    "Castles in the Plzeň Region",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Czech castle stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruined castles in the Czech Republic"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Czech Republic"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Nýrsko"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1400-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 2,
+  "articleChars": 1490,
+  "articleTitle": "Pajrek Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pajrek_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Pajrek_hrad.jpg/330px-Pajrek_hrad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-pajrek-q1013457",
+  "collectedAt": "2026-12-31T08:01:51.366Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-pajrek-q1013457.html",
+  "cite": "Rare Atlas. \"Pajrek.\" Entry Q1013457, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/castle-pajrek-q1013457.html. Sources: Wikidata Q1013457; Wikipedia, \"Pajrek Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013457",
+      "url": "https://www.wikidata.org/wiki/Q1013457",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pajrek Castle",
+      "url": "https://en.wikipedia.org/wiki/Pajrek_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "organisation/Q187347",
+  "qid": "Q187347",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "French Union of Film Critics",
+  "titleZh": "法國影評人聯合會",
+  "description": "annual film awards in France",
+  "descriptionZh": null,
+  "extract": "The French Syndicate of Cinema Critics has, each year since 1946, awarded a prize, the Prix Méliès, to the best French film of the preceding year. More awards have been added over time: the Prix Léon Moussinac for the best foreign film, added in 1967; the Prix Novaïs-Texeira for the best short film, added in 1999; prizes for the best first French and best first foreign films, added in 2001 and 2014, respectively; etc.",
+  "categories": [
+    "1946 establishments in France",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles containing French-language text",
+    "Articles needing additional references from September 2025",
+    "Articles with short description",
+    "Articles with unsourced statements from September 2025",
+    "Awards established in 1946",
+    "Film organisations in France",
+    "French film awards",
+    "French film critics associations",
+    "Non-profit organisations based in France"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1946-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Paris"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 342,
+  "articleChars": 20949,
+  "articleTitle": "French Syndicate of Cinema Critics",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_Syndicate_of_Cinema_Critics",
+  "thumbnail": null,
+  "slug": "organisation-french-union-of-film-critics-q187347",
+  "collectedAt": "2026-12-31T08:03:15.783Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-french-union-of-film-critics-q187347.html",
+  "cite": "Rare Atlas. \"French Union of Film Critics.\" Entry Q187347, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/organisation-french-union-of-film-critics-q187347.html. Sources: Wikidata Q187347; Wikipedia, \"French Syndicate of Cinema Critics\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q187347",
+      "url": "https://www.wikidata.org/wiki/Q187347",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French Syndicate of Cinema Critics",
+      "url": "https://en.wikipedia.org/wiki/French_Syndicate_of_Cinema_Critics",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

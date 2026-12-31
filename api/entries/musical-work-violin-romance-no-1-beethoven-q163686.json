@@ -1,0 +1,62 @@
+{
+  "id": "musical-work/Q163686",
+  "qid": "Q163686",
+  "type": "musical-work",
+  "typeLabel": "Musical work",
+  "title": "Violin Romance No. 1 (Beethoven)",
+  "titleZh": "G大调浪漫曲",
+  "description": "violin concerto",
+  "descriptionZh": null,
+  "extract": "The Romance No. 1 for violin and orchestra in G major, Op. 40, was composed by Ludwig van Beethoven, one of two such compositions, the other being Romance No. 2 in F major, Op. 50. It was written about 1801, after the second Romance, and was published in 1803, two years before the publication of the second. Thus, this romance was designated as Beethoven's first.",
+  "categories": [
+    "1802 compositions",
+    "All stub articles",
+    "Articles with International Music Score Library Project links",
+    "Classical composition stubs",
+    "Compositions for violin and orchestra",
+    "Compositions in G major",
+    "Concertante works by Ludwig van Beethoven",
+    "Pages using the Score extension",
+    "Romance (music)",
+    "Works with IMSLP links"
+  ],
+  "facts": [
+    {
+      "prop": "P86",
+      "label": "composer",
+      "value": "Ludwig van Beethoven"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1803-12-01"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 34,
+  "articleChars": 2145,
+  "articleTitle": "Romance No. 1 (Beethoven)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Romance_No._1_(Beethoven)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/M%C3%A4hler_-_Ludwig_van_Beethoven%2C_um_1804-1805.png/330px-M%C3%A4hler_-_Ludwig_van_Beethoven%2C_um_1804-1805.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "musical-work-violin-romance-no-1-beethoven-q163686",
+  "collectedAt": "2026-12-31T08:04:07.519Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/musical-work-violin-romance-no-1-beethoven-q163686.html",
+  "cite": "Rare Atlas. \"Violin Romance No. 1 (Beethoven).\" Entry Q163686, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/musical-work-violin-romance-no-1-beethoven-q163686.html. Sources: Wikidata Q163686; Wikipedia, \"Romance No. 1 (Beethoven)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q163686",
+      "url": "https://www.wikidata.org/wiki/Q163686",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Romance No. 1 (Beethoven)",
+      "url": "https://en.wikipedia.org/wiki/Romance_No._1_(Beethoven)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q15239",
+  "qid": "Q15239",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Geissflue",
+  "titleZh": null,
+  "description": "mountain in Switzerland",
+  "descriptionZh": null,
+  "extract": "The Geissflue is a hill of the eastern Jura Mountains, located between the Swiss cantons of Basel-Landschaft and Solothurn. The border with the canton of Aargau runs east of the summit on the Geissfluegrat.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Basel-Landschaft–Solothurn border",
+    "Coordinates on Wikidata",
+    "Mountains of Basel-Landschaft",
+    "Mountains of Switzerland",
+    "Mountains of Switzerland under 1000 metres",
+    "Mountains of the Jura",
+    "Mountains of the canton of Solothurn",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Basel-Landschaft"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "963"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "47.4199°, 7.9567°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Jura Mountains"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 3,
+  "articleChars": 1515,
+  "articleTitle": "Geissflue",
+  "wikipedia": "https://en.wikipedia.org/wiki/Geissflue",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Geissfluegrat2.jpg/330px-Geissfluegrat2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-geissflue-q15239",
+  "collectedAt": "2026-12-31T08:03:07.810Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-geissflue-q15239.html",
+  "cite": "Rare Atlas. \"Geissflue.\" Entry Q15239, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/mountain-geissflue-q15239.html. Sources: Wikidata Q15239; Wikipedia, \"Geissflue\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q15239",
+      "url": "https://www.wikidata.org/wiki/Q15239",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Geissflue",
+      "url": "https://en.wikipedia.org/wiki/Geissflue",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

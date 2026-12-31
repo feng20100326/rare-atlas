@@ -1,0 +1,64 @@
+{
+  "id": "newspaper/Q3153914",
+  "qid": "Q3153914",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Investir",
+  "titleZh": "投资",
+  "description": "French news website and weekly newspaper",
+  "descriptionZh": null,
+  "extract": "Investir was a monthly business magazine published in Paris between 1974 and 2011. The magazine merged with Le Journal des Finances to create a new weekly, Investir-Le Journal des Finances in late January 2011.",
+  "categories": [
+    "1974 establishments in France",
+    "2011 disestablishments in France",
+    "Articles with short description",
+    "Business magazines published in France",
+    "CS1 French-language sources (fr)",
+    "CS1 maint: deprecated archival service",
+    "Defunct French-language magazines",
+    "Defunct business magazines",
+    "Defunct magazines published in Paris",
+    "LVMH brands",
+    "Magazines disestablished in 2011",
+    "Magazines established in 1974"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1974-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 165,
+  "articleChars": 7809,
+  "articleTitle": "Investir",
+  "wikipedia": "https://en.wikipedia.org/wiki/Investir",
+  "thumbnail": null,
+  "slug": "newspaper-investir-q3153914",
+  "collectedAt": "2026-12-31T08:02:38.461Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-investir-q3153914.html",
+  "cite": "Rare Atlas. \"Investir.\" Entry Q3153914, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/newspaper-investir-q3153914.html. Sources: Wikidata Q3153914; Wikipedia, \"Investir\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3153914",
+      "url": "https://www.wikidata.org/wiki/Q3153914",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Investir",
+      "url": "https://en.wikipedia.org/wiki/Investir",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

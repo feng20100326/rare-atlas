@@ -1,0 +1,66 @@
+{
+  "id": "castle/Q1012138",
+  "qid": "Q1012138",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Gößweinstein Castle",
+  "titleZh": null,
+  "description": "cultural heritage monument D-4-74-129-10 (0) in Gößweinstein, Bavaria",
+  "descriptionZh": null,
+  "extract": "Gößweinstein Castle, also called Schloss Gößweinstein, is a mediaeval hilltop castle in Gößweinstein in the county of Forchheim in the German state of Bavaria. It towers high above the market town and the River Wiesent and may have been the inspiration for Richard Wagner's grail castle in his opera, Parsifal. The castle is a Bavarian listed building, no. D-4-74-129-10.",
+  "categories": [
+    "Articles containing German-language text",
+    "Buildings and structures in Forchheim (district)",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Gößweinstein",
+    "Hill castles",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Registered historic buildings and monuments in Bavaria"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gößweinstein"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1076-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 54,
+  "articleChars": 5067,
+  "articleTitle": "Gößweinstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/G%C3%B6%C3%9Fweinstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/G%C3%B6%C3%9Fweinstein_Luftbild_Burg-20260802-RM-160347.jpg/330px-G%C3%B6%C3%9Fweinstein_Luftbild_Burg-20260802-RM-160347.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-go-weinstein-castle-q1012138",
+  "collectedAt": "2026-12-31T08:02:12.018Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-go-weinstein-castle-q1012138.html",
+  "cite": "Rare Atlas. \"Gößweinstein Castle.\" Entry Q1012138, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/castle-go-weinstein-castle-q1012138.html. Sources: Wikidata Q1012138; Wikipedia, \"Gößweinstein Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1012138",
+      "url": "https://www.wikidata.org/wiki/Q1012138",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gößweinstein Castle",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6%C3%9Fweinstein_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

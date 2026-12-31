@@ -1,0 +1,57 @@
+{
+  "id": "ship/Q5009528",
+  "qid": "Q5009528",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CCGS Cove Isle",
+  "titleZh": null,
+  "description": "navigation aids tender in the Canadian Coast Guard",
+  "descriptionZh": null,
+  "extract": "CCGS Cove Isle is a navigation aids tender in the Canadian Coast Guard. Cove Isle is assigned to the Canadian Coast Guard's Central and Arctic Region and is based out of CGS Base Parry Sound, Ontario, on Georgian Bay.",
+  "categories": [
+    "1980 ships",
+    "All Wikipedia articles written in Canadian English",
+    "Articles with short description",
+    "Cove Isle-class navaids tenders",
+    "Ships articles with undated status",
+    "Ships built in Kingston, Ontario",
+    "Ships of the Canadian Coast Guard",
+    "Short description matches Wikidata",
+    "Use Canadian English from September 2026",
+    "Use dmy dates from September 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 16,
+  "articleChars": 3898,
+  "articleTitle": "CCGS Cove Isle",
+  "wikipedia": "https://en.wikipedia.org/wiki/CCGS_Cove_Isle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Canadian_Coast_Guard_vessels%2C_Owen_Sound_2.jpg/330px-Canadian_Coast_Guard_vessels%2C_Owen_Sound_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ccgs-cove-isle-q5009528",
+  "collectedAt": "2026-12-31T08:02:48.607Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-cove-isle-q5009528.html",
+  "cite": "Rare Atlas. \"CCGS Cove Isle.\" Entry Q5009528, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-cove-isle-q5009528.html. Sources: Wikidata Q5009528; Wikipedia, \"CCGS Cove Isle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5009528",
+      "url": "https://www.wikidata.org/wiki/Q5009528",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CCGS Cove Isle",
+      "url": "https://en.wikipedia.org/wiki/CCGS_Cove_Isle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

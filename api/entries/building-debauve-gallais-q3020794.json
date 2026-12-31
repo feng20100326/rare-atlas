@@ -1,0 +1,64 @@
+{
+  "id": "building/Q3020794",
+  "qid": "Q3020794",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Debauve & Gallais",
+  "titleZh": null,
+  "description": "building in France",
+  "descriptionZh": null,
+  "extract": "Debauve & Gallais is a French chocolate manufacturer founded by Sulpice Debauve in 1800. After his nephew Antoine Gallais joined the company in 1823, the company adopted their current name. In 1819 the company received the royal warrant as purveyors to the French court, and was the official chocolate supplier for Emperor Napoleon and of kings Louis XVIII, Charles X, and Louis Philippe I.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from November 2010",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2014",
+    "CS1 French-language sources (fr)",
+    "Food and drink companies established in 1800",
+    "French Royal Warrant holders",
+    "French brands",
+    "French chocolate companies",
+    "French companies established in 1800",
+    "Manufacturing companies based in Paris"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "7th arrondissement of Paris"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 9,
+  "articleChars": 11170,
+  "articleTitle": "Debauve & Gallais",
+  "wikipedia": "https://en.wikipedia.org/wiki/Debauve_%26_Gallais",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c0/Debauve-et-gallais.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "building-debauve-gallais-q3020794",
+  "collectedAt": "2026-12-31T08:01:44.037Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-debauve-gallais-q3020794.html",
+  "cite": "Rare Atlas. \"Debauve & Gallais.\" Entry Q3020794, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/building-debauve-gallais-q3020794.html. Sources: Wikidata Q3020794; Wikipedia, \"Debauve & Gallais\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3020794",
+      "url": "https://www.wikidata.org/wiki/Q3020794",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Debauve & Gallais",
+      "url": "https://en.wikipedia.org/wiki/Debauve_%26_Gallais",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

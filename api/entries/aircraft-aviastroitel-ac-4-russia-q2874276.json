@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q2874276",
+  "qid": "Q2874276",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Aviastroitel AC-4 Russia",
+  "titleZh": null,
+  "description": "Russian glider",
+  "descriptionZh": null,
+  "extract": "The Aviastroitel AC-4 Russia is a Russian mid-wing, single-seat glider designed by Vladimir Egorovich Fedorov and produced by Aircraft Cooperative Mechta, which became Aviastroitel, now Glider Air Craft.",
+  "categories": [
+    "1980s Soviet sailplanes",
+    "Aircraft with fixed bicycle landing gear",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Aviastroitel aircraft",
+    "Commons category link is on Wikidata",
+    "Glider aircraft",
+    "Mid-wing aircraft",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description matches Wikidata",
+    "T-tail aircraft",
+    "Use American English from January 2022"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Aviastroitel"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 34,
+  "articleChars": 12073,
+  "articleTitle": "Aviastroitel AC-4 Russia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aviastroitel_AC-4_Russia",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Russian_glider_AC-4_%22Russian%22_%2810273762066%29.jpg/330px-Russian_glider_AC-4_%22Russian%22_%2810273762066%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-aviastroitel-ac-4-russia-q2874276",
+  "collectedAt": "2026-12-31T08:02:36.878Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-aviastroitel-ac-4-russia-q2874276.html",
+  "cite": "Rare Atlas. \"Aviastroitel AC-4 Russia.\" Entry Q2874276, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/aircraft-aviastroitel-ac-4-russia-q2874276.html. Sources: Wikidata Q2874276; Wikipedia, \"Aviastroitel AC-4 Russia\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2874276",
+      "url": "https://www.wikidata.org/wiki/Q2874276",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Aviastroitel AC-4 Russia",
+      "url": "https://en.wikipedia.org/wiki/Aviastroitel_AC-4_Russia",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

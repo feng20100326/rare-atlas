@@ -1,0 +1,58 @@
+{
+  "id": "ship/Q3334391",
+  "qid": "Q3334391",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CCGS Frederick G. Creed",
+  "titleZh": null,
+  "description": "ship built in 1988",
+  "descriptionZh": null,
+  "extract": "CCGS Frederick G. Creed was a hydrographic survey vessel operated by the Canadian Coast Guard on behalf of the Canadian Hydrographic Service, a scientific agency of the Department of Fisheries and Oceans. The ship was built in 1988 by Swath Ocean Systems Incorporated of San Diego, California and entered service the same year. The ship was taken out of service in March 2020 and sold for scrap.",
+  "categories": [
+    "1988 ships",
+    "All Wikipedia articles written in Canadian English",
+    "Articles with short description",
+    "IMO numbers",
+    "Military catamarans",
+    "Ships built in San Diego",
+    "Ships of the Canadian Coast Guard",
+    "Short description is different from Wikidata",
+    "Small waterplane area twin hull vessels",
+    "Use Canadian English from September 2026",
+    "Use dmy dates from September 2026"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 17,
+  "articleChars": 5821,
+  "articleTitle": "CCGS Frederick G. Creed",
+  "wikipedia": "https://en.wikipedia.org/wiki/CCGS_Frederick_G._Creed",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Creed2.jpg/330px-Creed2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ccgs-frederick-g-creed-q3334391",
+  "collectedAt": "2026-12-31T08:01:28.750Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-frederick-g-creed-q3334391.html",
+  "cite": "Rare Atlas. \"CCGS Frederick G. Creed.\" Entry Q3334391, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-frederick-g-creed-q3334391.html. Sources: Wikidata Q3334391; Wikipedia, \"CCGS Frederick G. Creed\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3334391",
+      "url": "https://www.wikidata.org/wiki/Q3334391",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CCGS Frederick G. Creed",
+      "url": "https://en.wikipedia.org/wiki/CCGS_Frederick_G._Creed",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "ship/Q3372599",
+  "qid": "Q3372599",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS Leedstown",
+  "titleZh": null,
+  "description": "U.S. Navy amphibious assault ship",
+  "descriptionZh": null,
+  "extract": "USS Leedstown (AP-73), built as the Grace Line passenger and cargo ocean liner SS Santa Lucia, served as a United States Navy amphibious assault ship in World War II. The ship had first been turned over to the War Shipping Administration (WSA) and operated by Grace Line as the WSA agent from February to August 1942 in the Pacific. In August the ship, at New York, was turned over to the Navy under sub-bareboat charter from WSA. She was sunk 9 November 1942 off the Algerian coast by a German submarine after German bombers caused damage the day before.",
+  "categories": [
+    "1933 ships",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Maritime incidents in November 1942",
+    "Naval ships commissioned in 1942",
+    "Pages using gadget WikiMiniAtlas",
+    "Passenger ships of the United States",
+    "Ships built in Kearny, New Jersey",
+    "Ships sunk by German submarines in World War II",
+    "Short description is different from Wikidata",
+    "Steam turbine-powered ships",
+    "Steamships of the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Federal Shipbuilding and Drydock Company"
+    },
+    {
+      "prop": "P607",
+      "label": "P607",
+      "value": "World War II"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 249,
+  "articleChars": 15873,
+  "articleTitle": "USS Leedstown (AP-73)",
+  "wikipedia": "https://en.wikipedia.org/wiki/USS_Leedstown_(AP-73)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/USS_Leedstown_%28AP-73%29.jpg/330px-USS_Leedstown_%28AP-73%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-uss-leedstown-q3372599",
+  "collectedAt": "2026-12-31T08:02:33.439Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-leedstown-q3372599.html",
+  "cite": "Rare Atlas. \"USS Leedstown.\" Entry Q3372599, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/ship-uss-leedstown-q3372599.html. Sources: Wikidata Q3372599; Wikipedia, \"USS Leedstown (AP-73)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3372599",
+      "url": "https://www.wikidata.org/wiki/Q3372599",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "USS Leedstown (AP-73)",
+      "url": "https://en.wikipedia.org/wiki/USS_Leedstown_(AP-73)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

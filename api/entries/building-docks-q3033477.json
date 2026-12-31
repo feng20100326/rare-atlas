@@ -1,0 +1,63 @@
+{
+  "id": "building/Q3033477",
+  "qid": "Q3033477",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Docks",
+  "titleZh": "马赛码头大厦",
+  "description": "historical building in La Joliette, Marseille, France",
+  "descriptionZh": null,
+  "extract": "Les Docks de Marseille is a historical building in the heart of La Joliette, a business district in Marseille, France. The building is home to 220 companies employing some 3,500 people. Various corporate headquarters, regional branches, restaurants, and services are located inside.",
+  "categories": [
+    "2nd arrondissement of Marseille",
+    "All articles needing additional references",
+    "Articles containing Occitan (post 1500)-language text",
+    "Articles needing additional references from February 2024",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Buildings and structures in Marseille",
+    "CS1 French-language sources (fr)",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "La Joliette"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 69,
+  "articleChars": 3383,
+  "articleTitle": "Docks (Marseille)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Docks_(Marseille)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/H%C3%B4tel_de_Direction_des_Docks_de_Marseille.jpg/330px-H%C3%B4tel_de_Direction_des_Docks_de_Marseille.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-docks-q3033477",
+  "collectedAt": "2026-12-31T08:02:35.009Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-docks-q3033477.html",
+  "cite": "Rare Atlas. \"Docks.\" Entry Q3033477, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/building-docks-q3033477.html. Sources: Wikidata Q3033477; Wikipedia, \"Docks (Marseille)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3033477",
+      "url": "https://www.wikidata.org/wiki/Q3033477",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Docks (Marseille)",
+      "url": "https://en.wikipedia.org/wiki/Docks_(Marseille)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

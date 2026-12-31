@@ -1,0 +1,67 @@
+{
+  "id": "journal/Q59079",
+  "qid": "Q59079",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "The Journal of Byelorussian Studies",
+  "titleZh": null,
+  "description": "journal of Anglo-Belarusian society in the UK",
+  "descriptionZh": null,
+  "extract": "The Journal of Belarusian Studies is an English language academic journal in the field of Belarusian studies. It was described as “one of the longest lasting Belarusian publishing projects in Great Britain and one of the most authoritative periodicals in the field of Belarusian studies in the world”.",
+  "categories": [
+    "Articles with short description",
+    "Belarusian diaspora in Europe",
+    "Belarus–United Kingdom relations",
+    "Biannual journals",
+    "Biannual journals (infobox)",
+    "CS1 Belarusian-language sources (be)",
+    "English-language journals",
+    "Hybrid open access journals (infobox)",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "2052-6512"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 48,
+  "articleChars": 9748,
+  "articleTitle": "The Journal of Belarusian Studies",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Journal_of_Belarusian_Studies",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Journal_of_Byelorussian_Studies_-_cover_page_of_the_first_issue_%281965%29.jpg/330px-The_Journal_of_Byelorussian_Studies_-_cover_page_of_the_first_issue_%281965%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "journal-the-journal-of-byelorussian-studies-q59079",
+  "collectedAt": "2026-12-31T08:02:50.156Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-the-journal-of-byelorussian-studies-q59079.html",
+  "cite": "Rare Atlas. \"The Journal of Byelorussian Studies.\" Entry Q59079, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/journal-the-journal-of-byelorussian-studies-q59079.html. Sources: Wikidata Q59079; Wikipedia, \"The Journal of Belarusian Studies\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q59079",
+      "url": "https://www.wikidata.org/wiki/Q59079",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "The Journal of Belarusian Studies",
+      "url": "https://en.wikipedia.org/wiki/The_Journal_of_Belarusian_Studies",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

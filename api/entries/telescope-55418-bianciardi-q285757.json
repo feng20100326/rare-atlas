@@ -1,0 +1,67 @@
+{
+  "id": "telescope/Q285757",
+  "qid": "Q285757",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "55418 Bianciardi",
+  "titleZh": "小行星55418",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 2001",
+    "Discoveries by Luciano Tesi",
+    "Discoveries by Maura Tombelli",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "San Marcello asteroids",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Luciano Tesi"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Pistoia Mountains Astronomical Observatory"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 16,
+  "articleChars": 325,
+  "articleTitle": "55418 Bianciardi",
+  "wikipedia": "https://en.wikipedia.org/wiki/55418_Bianciardi",
+  "thumbnail": null,
+  "slug": "telescope-55418-bianciardi-q285757",
+  "collectedAt": "2026-12-31T08:03:49.094Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-55418-bianciardi-q285757.html",
+  "cite": "Rare Atlas. \"55418 Bianciardi.\" Entry Q285757, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/telescope-55418-bianciardi-q285757.html. Sources: Wikidata Q285757; Wikipedia, \"55418 Bianciardi\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q285757",
+      "url": "https://www.wikidata.org/wiki/Q285757",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "55418 Bianciardi",
+      "url": "https://en.wikipedia.org/wiki/55418_Bianciardi",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

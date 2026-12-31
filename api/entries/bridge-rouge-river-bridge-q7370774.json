@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q7370774",
+  "qid": "Q7370774",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Rouge River Bridge",
+  "titleZh": null,
+  "description": "bridge in Canada",
+  "descriptionZh": null,
+  "extract": "Rouge River Bridge is a series of 170 metres (560 ft) spans carrying traffic on Highway 401 (Ontario) over the Rouge River (Ontario).",
+  "categories": [
+    "1974 establishments in Ontario",
+    "All Wikipedia articles written in Canadian English",
+    "All articles needing additional references",
+    "Articles needing additional references from June 2010",
+    "Articles with short description",
+    "Bridges completed in 1974",
+    "Bridges completed in 1994",
+    "Bridges in Toronto",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges in Ontario"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ontario"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1994-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.8040°, -79.1350°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 6,
+  "articleChars": 3052,
+  "articleTitle": "Rouge River Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rouge_River_Bridge",
+  "thumbnail": null,
+  "slug": "bridge-rouge-river-bridge-q7370774",
+  "collectedAt": "2026-12-31T08:01:18.168Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-rouge-river-bridge-q7370774.html",
+  "cite": "Rare Atlas. \"Rouge River Bridge.\" Entry Q7370774, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/bridge-rouge-river-bridge-q7370774.html. Sources: Wikidata Q7370774; Wikipedia, \"Rouge River Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7370774",
+      "url": "https://www.wikidata.org/wiki/Q7370774",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rouge River Bridge",
+      "url": "https://en.wikipedia.org/wiki/Rouge_River_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

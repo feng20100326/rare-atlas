@@ -1,0 +1,51 @@
+{
+  "id": "ship/Q3375684",
+  "qid": "Q3375684",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Landing Craft L-50",
+  "titleZh": null,
+  "description": "Swedish Navy landing craft",
+  "descriptionZh": null,
+  "extract": "The Landing Craft L-50 was a mechanized landing craft used by the Swedish Navy and the Swedish Coastal Artillery from the 1950s to the 1980s.",
+  "categories": [
+    "Articles with Swedish-language sources (sv)",
+    "Landing craft",
+    "Naval ships of Sweden",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 3792,
+  "articleTitle": "Landing Craft L-50",
+  "wikipedia": "https://en.wikipedia.org/wiki/Landing_Craft_L-50",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Landing_Craft_L51.png/330px-Landing_Craft_L51.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-landing-craft-l-50-q3375684",
+  "collectedAt": "2026-12-31T08:01:36.838Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-landing-craft-l-50-q3375684.html",
+  "cite": "Rare Atlas. \"Landing Craft L-50.\" Entry Q3375684, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/ship-landing-craft-l-50-q3375684.html. Sources: Wikidata Q3375684; Wikipedia, \"Landing Craft L-50\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3375684",
+      "url": "https://www.wikidata.org/wiki/Q3375684",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Landing Craft L-50",
+      "url": "https://en.wikipedia.org/wiki/Landing_Craft_L-50",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

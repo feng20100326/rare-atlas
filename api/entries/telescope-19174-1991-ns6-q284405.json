@@ -1,0 +1,65 @@
+{
+  "id": "telescope/Q284405",
+  "qid": "Q284405",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "(19174) 1991 NS6",
+  "titleZh": "小行星19174",
+  "description": "main-belt minor planet",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1991",
+    "Background asteroids",
+    "Discoveries by Henri Debehogne",
+    "Minor planet object redirects (numbered)",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Henri Debehogne"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "La Silla Observatory"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 6,
+  "articleChars": 248,
+  "articleTitle": "(19174) 1991 NS6",
+  "wikipedia": "https://en.wikipedia.org/wiki/(19174)_1991_NS6",
+  "thumbnail": null,
+  "slug": "telescope-19174-1991-ns6-q284405",
+  "collectedAt": "2026-12-31T08:03:56.956Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-19174-1991-ns6-q284405.html",
+  "cite": "Rare Atlas. \"(19174) 1991 NS6.\" Entry Q284405, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/telescope-19174-1991-ns6-q284405.html. Sources: Wikidata Q284405; Wikipedia, \"(19174) 1991 NS6\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q284405",
+      "url": "https://www.wikidata.org/wiki/Q284405",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "(19174) 1991 NS6",
+      "url": "https://en.wikipedia.org/wiki/(19174)_1991_NS6",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "organisation/Q80796",
+  "qid": "Q80796",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Frontiers Media",
+  "titleZh": null,
+  "description": "academic publisher of peer-reviewed, open access journals",
+  "descriptionZh": null,
+  "extract": "Frontiers Media SA is a publisher of peer-reviewed, open access, scientific journals currently active in science, technology, and medicine. It was founded in 2007 by Kamila and Henry Markram. Frontiers is based in Lausanne, Switzerland, with offices in the United Kingdom, Spain, and China. In 2022, Frontiers employed more than 1,400 people, across 14 countries. All Frontiers journals are published under a Creative Commons Attribution License.",
+  "categories": [
+    "All articles containing potentially dated statements",
+    "All articles lacking reliable references",
+    "All articles with unsourced statements",
+    "Articles containing Chinese-language text",
+    "Articles containing potentially dated statements from 2023",
+    "Articles intentionally citing retracted publications",
+    "Articles lacking reliable references from November 2023",
+    "Articles with short description",
+    "Articles with unsourced statements from August 2022",
+    "Articles with unsourced statements from February 2024",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2007-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Lausanne"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Open Access Scholarly Publishing Association"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 500,
+  "articleChars": 54424,
+  "articleTitle": "Frontiers Media",
+  "wikipedia": "https://en.wikipedia.org/wiki/Frontiers_Media",
+  "thumbnail": null,
+  "slug": "organisation-frontiers-media-q80796",
+  "collectedAt": "2026-12-31T08:03:11.747Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-frontiers-media-q80796.html",
+  "cite": "Rare Atlas. \"Frontiers Media.\" Entry Q80796, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/organisation-frontiers-media-q80796.html. Sources: Wikidata Q80796; Wikipedia, \"Frontiers Media\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q80796",
+      "url": "https://www.wikidata.org/wiki/Q80796",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Frontiers Media",
+      "url": "https://en.wikipedia.org/wiki/Frontiers_Media",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

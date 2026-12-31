@@ -1,0 +1,59 @@
+{
+  "id": "organisation/Q175005",
+  "qid": "Q175005",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Brit Shalom",
+  "titleZh": null,
+  "description": "political group of Jewish Zionist intellectuals in Mandatory Palestine",
+  "descriptionZh": null,
+  "extract": "Brit Shalom was a group of Jewish Zionist intellectuals in Mandatory Palestine, founded in 1925.",
+  "categories": [
+    "1925 establishments in Mandatory Palestine",
+    "1930s disestablishments in Mandatory Palestine",
+    "All articles with unsourced statements",
+    "Articles containing Arabic-language text",
+    "Articles containing Hebrew-language text",
+    "Articles with short description",
+    "Articles with unsourced statements from July 2025",
+    "Binational Zionism",
+    "Defunct Zionist organizations in Asia",
+    "Jewish organisations in Mandatory Palestine",
+    "Jewish political movements",
+    "Middle East peace efforts"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1925-01-01"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 61,
+  "articleChars": 5239,
+  "articleTitle": "Brit Shalom (political organization)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brit_Shalom_(political_organization)",
+  "thumbnail": null,
+  "slug": "organisation-brit-shalom-q175005",
+  "collectedAt": "2026-12-31T08:03:20.468Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-brit-shalom-q175005.html",
+  "cite": "Rare Atlas. \"Brit Shalom.\" Entry Q175005, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/organisation-brit-shalom-q175005.html. Sources: Wikidata Q175005; Wikipedia, \"Brit Shalom (political organization)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q175005",
+      "url": "https://www.wikidata.org/wiki/Q175005",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Brit Shalom (political organization)",
+      "url": "https://en.wikipedia.org/wiki/Brit_Shalom_(political_organization)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

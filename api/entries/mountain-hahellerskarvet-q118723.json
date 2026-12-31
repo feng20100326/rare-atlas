@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q118723",
+  "qid": "Q118723",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Håhellerskarvet",
+  "titleZh": "霍赫勒斯卡韋特山",
+  "description": "mountain in Antarctica",
+  "descriptionZh": null,
+  "extract": "Håhellerskarvet, meaning \"shark cave mountain\" in Norwegian, is a 2,910 metres (9,550 ft) high partially ice-covered mountain between Austreskorve Glacier and Lunde Glacier in the Mühlig-Hofmann Mountains of Queen Maud Land, East Antarctica. Other nearby geographic features include Håhelleren Cove, indenting the north side of Håhellerskarvet, Håhelleregga Ridge, an irregular rock ridge just north of Håhellerskarvet, Håhellerbotnen Cirque, a large cirque on the east side of Håhelleregga Ridge, and Jøkulkyrkja, a broad, ice-topped mountain located east of Lunde Glacier. All of these geographic features were plotted from surveys and air photos by the Sixth Norwegian Antarctic Expedition (1956–60).",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Cirques of Queen Maud Land",
+    "Coordinates on Wikidata",
+    "Coves of Queen Maud Land",
+    "Mountains of Queen Maud Land",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Princess Astrid Coast",
+    "Princess Astrid Coast geography stubs",
+    "Ridges of Queen Maud Land",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Antarctic Treaty area"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2910"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-71.9500°, 6.1333°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Mühlig-Hofmann Mountains"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 17,
+  "articleChars": 1840,
+  "articleTitle": "Håhellerskarvet",
+  "wikipedia": "https://en.wikipedia.org/wiki/H%C3%A5hellerskarvet",
+  "thumbnail": null,
+  "slug": "mountain-hahellerskarvet-q118723",
+  "collectedAt": "2026-12-31T08:03:25.000Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-hahellerskarvet-q118723.html",
+  "cite": "Rare Atlas. \"Håhellerskarvet.\" Entry Q118723, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/mountain-hahellerskarvet-q118723.html. Sources: Wikidata Q118723; Wikipedia, \"Håhellerskarvet\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q118723",
+      "url": "https://www.wikidata.org/wiki/Q118723",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Håhellerskarvet",
+      "url": "https://en.wikipedia.org/wiki/H%C3%A5hellerskarvet",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

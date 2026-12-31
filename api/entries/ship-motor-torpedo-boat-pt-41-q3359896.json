@@ -1,0 +1,65 @@
+{
+  "id": "ship/Q3359896",
+  "qid": "Q3359896",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Motor Torpedo Boat PT-41",
+  "titleZh": "PT-41號魚雷艇",
+  "description": "torpedo boat of the United States Navy",
+  "descriptionZh": null,
+  "extract": "Patrol torpedo boat PT-41 was a PT-20-class motor torpedo boat of the United States Navy, built by the Electric Launch Company of Bayonne, New Jersey. The boat was laid down as Motor Boat Submarine Chaser PTC-21, but was reclassified as PT-41 prior to its launch on 8 July 1941, and was completed on 23 July 1941. It was used to evacuate General Douglas MacArthur from Corregidor at the beginning of the war in the Pacific in World War II.",
+  "categories": [
+    "1941 ships",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "PT boats",
+    "Short description is different from Wikidata",
+    "Use American English from October 2024",
+    "Use dmy dates from October 2024",
+    "World War II patrol boats of the United States"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Electric Launch Company"
+    },
+    {
+      "prop": "P607",
+      "label": "P607",
+      "value": "World War II"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 82,
+  "articleChars": 6596,
+  "articleTitle": "Patrol torpedo boat PT-41",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patrol_torpedo_boat_PT-41",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/A_motor_torpedo_boat_patrolling_off_coast_of_New_Guinea._-_NARA_-_520620.tif/lossy-page1-330px-A_motor_torpedo_boat_patrolling_off_coast_of_New_Guinea._-_NARA_-_520620.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-motor-torpedo-boat-pt-41-q3359896",
+  "collectedAt": "2026-12-31T08:01:59.855Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-motor-torpedo-boat-pt-41-q3359896.html",
+  "cite": "Rare Atlas. \"Motor Torpedo Boat PT-41.\" Entry Q3359896, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/ship-motor-torpedo-boat-pt-41-q3359896.html. Sources: Wikidata Q3359896; Wikipedia, \"Patrol torpedo boat PT-41\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3359896",
+      "url": "https://www.wikidata.org/wiki/Q3359896",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Patrol torpedo boat PT-41",
+      "url": "https://en.wikipedia.org/wiki/Patrol_torpedo_boat_PT-41",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

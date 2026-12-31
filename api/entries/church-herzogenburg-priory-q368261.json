@@ -1,0 +1,71 @@
+{
+  "id": "church/Q368261",
+  "qid": "Q368261",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Herzogenburg Priory",
+  "titleZh": null,
+  "description": "Monastery of Augustinian Canons",
+  "descriptionZh": null,
+  "extract": "Herzogenburg Monastery is an Augustinian monastery located in Herzogenburg in Lower Austria. Founded in 1112 by Augustinian Canons, the monastery was refurbished in the Baroque style in 1714 by Jakob Prandtauer, Johann Bernhard Fischer von Erlach, and Josef Munggenast.",
+  "categories": [
+    "1112 establishments in Europe",
+    "Articles containing German-language text",
+    "Articles with German-language sources (de)",
+    "Augustinian monasteries in Austria",
+    "Christian monasteries established in the 1110s",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Monasteries in Lower Austria",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Herzogenburg"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1101-01-01"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 8,
+  "articleChars": 7293,
+  "articleTitle": "Herzogenburg Monastery",
+  "wikipedia": "https://en.wikipedia.org/wiki/Herzogenburg_Monastery",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Herzogenburg_-_Stift.JPG/330px-Herzogenburg_-_Stift.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-herzogenburg-priory-q368261",
+  "collectedAt": "2026-12-31T08:03:37.760Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-herzogenburg-priory-q368261.html",
+  "cite": "Rare Atlas. \"Herzogenburg Priory.\" Entry Q368261, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/church-herzogenburg-priory-q368261.html. Sources: Wikidata Q368261; Wikipedia, \"Herzogenburg Monastery\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q368261",
+      "url": "https://www.wikidata.org/wiki/Q368261",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Herzogenburg Monastery",
+      "url": "https://en.wikipedia.org/wiki/Herzogenburg_Monastery",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

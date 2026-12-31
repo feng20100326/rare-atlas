@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q6506991",
+  "qid": "Q6506991",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Le Grand Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Le Grand Bridge is an abandoned concrete girder bridge built in 1914–1915. It is an early example of concrete-girder work by the Iowa State Highway Commission.",
+  "categories": [
+    "1914 establishments in Iowa",
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1914",
+    "Bridges in Marshall County, Iowa",
+    "Central Iowa Registered Historic Place stubs",
+    "Concrete bridges in the United States",
+    "Coordinates on Wikidata",
+    "Girder bridges in the United States",
+    "Iowa bridge (structure) stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Iowa"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "42.0297°, -92.7831°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 30,
+  "articleChars": 2398,
+  "articleTitle": "Le Grand Bridge (1914)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Le_Grand_Bridge_(1914)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Le_Grande_Bridge_%281914%29.jpg/330px-Le_Grande_Bridge_%281914%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-le-grand-bridge-q6506991",
+  "collectedAt": "2026-12-31T08:01:04.613Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-le-grand-bridge-q6506991.html",
+  "cite": "Rare Atlas. \"Le Grand Bridge.\" Entry Q6506991, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/bridge-le-grand-bridge-q6506991.html. Sources: Wikidata Q6506991; Wikipedia, \"Le Grand Bridge (1914)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6506991",
+      "url": "https://www.wikidata.org/wiki/Q6506991",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Le Grand Bridge (1914)",
+      "url": "https://en.wikipedia.org/wiki/Le_Grand_Bridge_(1914)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

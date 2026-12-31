@@ -1,0 +1,56 @@
+{
+  "id": "building/Q3046835",
+  "qid": "Q3046835",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Ebisu Prime Square Tower",
+  "titleZh": null,
+  "description": "building in Tokyo, Japan",
+  "descriptionZh": null,
+  "extract": "NexTone Inc. is a Japanese copyright collective that stands between copyright holders and users of music, not only managing music works and contents, but also promoting the use of music through digital content distribution and casting businesses, system development, and services for music publishers. It also promotes the use of music through digital content distribution and casting businesses, system development, and services for music publishers. Its headquarters is located in Hiroo, Shibuya, Tokyo, Japan. Major shareholders include Amuse Inc. and Faith, Inc.",
+  "categories": [
+    "Buildings and structures completed in 1996",
+    "Buildings and structures in Shibuya",
+    "Redirects connected to a Wikidata item",
+    "Redirects with history"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Japan"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Tokyo"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 147,
+  "articleTitle": "Ebisu Prime Square Tower",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ebisu_Prime_Square_Tower",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Ebisu_Prime_Square_Tower.JPG/330px-Ebisu_Prime_Square_Tower.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-ebisu-prime-square-tower-q3046835",
+  "collectedAt": "2026-12-31T08:01:45.606Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-ebisu-prime-square-tower-q3046835.html",
+  "cite": "Rare Atlas. \"Ebisu Prime Square Tower.\" Entry Q3046835, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/building-ebisu-prime-square-tower-q3046835.html. Sources: Wikidata Q3046835; Wikipedia, \"Ebisu Prime Square Tower\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3046835",
+      "url": "https://www.wikidata.org/wiki/Q3046835",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ebisu Prime Square Tower",
+      "url": "https://en.wikipedia.org/wiki/Ebisu_Prime_Square_Tower",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

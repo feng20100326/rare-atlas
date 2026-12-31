@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q7416226",
+  "qid": "Q7416226",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Sandgate Flyover",
+  "titleZh": "山閘快線",
+  "description": "bridge in Australia",
+  "descriptionZh": null,
+  "extract": "The Sandgate Flyover is a grade-separated railway flyover that carries the Main North Line across the Kooragang Island line, located in Sandgate, in the City of Newcastle local government area of New South Wales, Australia.",
+  "categories": [
+    "2006 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All articles with dead external links",
+    "Articles with dead external links from September 2023",
+    "Articles with short description",
+    "Bridges completed in 2006",
+    "CS1 errors: missing periodical",
+    "Concrete bridges in Australia",
+    "Coordinates on Wikidata",
+    "Main Northern railway line",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "New South Wales"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2006-11-14"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-32.8720°, 151.7027°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 122,
+  "articleChars": 8082,
+  "articleTitle": "Sandgate Flyover",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sandgate_Flyover",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/SandgateRailOverpass.JPG/330px-SandgateRailOverpass.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-sandgate-flyover-q7416226",
+  "collectedAt": "2026-12-31T08:01:15.877Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-sandgate-flyover-q7416226.html",
+  "cite": "Rare Atlas. \"Sandgate Flyover.\" Entry Q7416226, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/bridge-sandgate-flyover-q7416226.html. Sources: Wikidata Q7416226; Wikipedia, \"Sandgate Flyover\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q7416226",
+      "url": "https://www.wikidata.org/wiki/Q7416226",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sandgate Flyover",
+      "url": "https://en.wikipedia.org/wiki/Sandgate_Flyover",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

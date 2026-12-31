@@ -1,0 +1,72 @@
+{
+  "id": "castle/Q1013552",
+  "qid": "Q1013552",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Rabenstein Castle",
+  "titleZh": null,
+  "description": "castle in the Saxon city of Chemnitz",
+  "descriptionZh": null,
+  "extract": "Rabenstein Castle is the smallest Medieval castle in Saxony. It is located in the Chemnitz suburb of Rabenstein and belongs to the Chemnitz Castle Hill Museum.",
+  "categories": [
+    "All articles lacking sources",
+    "Articles lacking sources from April 2026",
+    "Articles with short description",
+    "Buildings and structures in Chemnitz",
+    "Castles in Saxony",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Tourist attractions in Chemnitz"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Chemnitz"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1170-01-01"
+    },
+    {
+      "prop": "P2048",
+      "label": "height",
+      "value": "16"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 6,
+  "articleChars": 1445,
+  "articleTitle": "Rabenstein Castle (Saxony)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rabenstein_Castle_(Saxony)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Castle_Rabenstein_1_%28aka%29.jpg/330px-Castle_Rabenstein_1_%28aka%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-rabenstein-castle-q1013552",
+  "collectedAt": "2026-12-31T08:01:40.604Z",
+  "day": "2026-12-31",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-rabenstein-castle-q1013552.html",
+  "cite": "Rare Atlas. \"Rabenstein Castle.\" Entry Q1013552, published 2026-12-31. https://feng20100326.github.io/rare-atlas/entries/castle-rabenstein-castle-q1013552.html. Sources: Wikidata Q1013552; Wikipedia, \"Rabenstein Castle (Saxony)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013552",
+      "url": "https://www.wikidata.org/wiki/Q1013552",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rabenstein Castle (Saxony)",
+      "url": "https://en.wikipedia.org/wiki/Rabenstein_Castle_(Saxony)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
