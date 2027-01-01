@@ -1,0 +1,67 @@
+{
+  "id": "organisation/Q622025",
+  "qid": "Q622025",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "April Group",
+  "titleZh": "April集团",
+  "description": "organization",
+  "descriptionZh": null,
+  "extract": "April Group is a French insurance Managing General Agent company, headquartered in Lyon, France.",
+  "categories": [
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from October 2026",
+    "CS1 French-language sources (fr)",
+    "CS1 maint: numeric names: authors list",
+    "Companies based in Lyon",
+    "French companies established in 1988",
+    "Insurance companies of France",
+    "Short description is different from Wikidata",
+    "Use dmy dates from November 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1988-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Lyon"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 6,
+  "articleChars": 14458,
+  "articleTitle": "April Group",
+  "wikipedia": "https://en.wikipedia.org/wiki/April_Group",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/APRIL_Group_logo_2021.png/330px-APRIL_Group_logo_2021.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-april-group-q622025",
+  "collectedAt": "2027-01-01T08:02:49.169Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-april-group-q622025.html",
+  "cite": "Rare Atlas. \"April Group.\" Entry Q622025, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/organisation-april-group-q622025.html. Sources: Wikidata Q622025; Wikipedia, \"April Group\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q622025",
+      "url": "https://www.wikidata.org/wiki/Q622025",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "April Group",
+      "url": "https://en.wikipedia.org/wiki/April_Group",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

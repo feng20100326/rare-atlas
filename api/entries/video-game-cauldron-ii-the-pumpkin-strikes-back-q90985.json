@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q90985",
+  "qid": "Q90985",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Cauldron II: The Pumpkin Strikes Back",
+  "titleZh": null,
+  "description": "1986 video game",
+  "descriptionZh": null,
+  "extract": "Cauldron II: The Pumpkin Strikes Back is a video game developed and published by British developer Palace Software as a sequel to their 1985 game Cauldron. The 2D platform game was released in 1986 for the ZX Spectrum, Commodore 64, and Amstrad CPC home computers. Players control a bouncing pumpkin that is on a quest of vengeance against the \"Witch Queen\". The roles of the two were reversed from the first game, in which the witch defeated a monstrous pumpkin.",
+  "categories": [
+    "1986 video games",
+    "Amstrad CPC games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "CS1 Italian-language sources (it)",
+    "Commodore 64 games",
+    "Europe-exclusive video games",
+    "Good articles",
+    "Halloween video games",
+    "Palace Software games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Palace Software"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1986-06-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "Amstrad CPC"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "action-adventure game"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 53,
+  "articleChars": 18626,
+  "articleTitle": "Cauldron II: The Pumpkin Strikes Back",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cauldron_II:_The_Pumpkin_Strikes_Back",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d2/Cauldron2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-cauldron-ii-the-pumpkin-strikes-back-q90985",
+  "collectedAt": "2027-01-01T08:02:04.527Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-cauldron-ii-the-pumpkin-strikes-back-q90985.html",
+  "cite": "Rare Atlas. \"Cauldron II: The Pumpkin Strikes Back.\" Entry Q90985, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/video-game-cauldron-ii-the-pumpkin-strikes-back-q90985.html. Sources: Wikidata Q90985; Wikipedia, \"Cauldron II: The Pumpkin Strikes Back\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q90985",
+      "url": "https://www.wikidata.org/wiki/Q90985",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cauldron II: The Pumpkin Strikes Back",
+      "url": "https://en.wikipedia.org/wiki/Cauldron_II:_The_Pumpkin_Strikes_Back",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

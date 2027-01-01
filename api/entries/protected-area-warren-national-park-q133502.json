@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q133502",
+  "qid": "Q133502",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Warren National Park",
+  "titleZh": null,
+  "description": "national park in Western Australia",
+  "descriptionZh": null,
+  "extract": "Warren National Park is a national park in the South West region of Western Australia, 287 km (178 mi) south of Perth and 15 km (9.3 mi) south of Pemberton.",
+  "categories": [
+    "1977 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Forests of Western Australia",
+    "IUCN Category II",
+    "National parks of Western Australia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1977",
+    "Sclerophyll forests"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Western Australia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1990-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-34.5006°, 115.9560°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "13.7190295410156"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 127,
+  "articleChars": 3762,
+  "articleTitle": "Warren National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Warren_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Karri_forest_3_Warren_NP_XII-2015.jpeg/330px-Karri_forest_3_Warren_NP_XII-2015.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-warren-national-park-q133502",
+  "collectedAt": "2027-01-01T08:04:36.097Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-warren-national-park-q133502.html",
+  "cite": "Rare Atlas. \"Warren National Park.\" Entry Q133502, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/protected-area-warren-national-park-q133502.html. Sources: Wikidata Q133502; Wikipedia, \"Warren National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q133502",
+      "url": "https://www.wikidata.org/wiki/Q133502",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Warren National Park",
+      "url": "https://en.wikipedia.org/wiki/Warren_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "ship/Q5014266",
+  "qid": "Q5014266",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS beufert",
+  "titleZh": null,
+  "description": "Confederate Navy gunboat",
+  "descriptionZh": null,
+  "extract": "The CSS Beaufort was an iron-hull gunboat that served in North Carolina and Virginia during the American Civil War. Originally launched as Caledonia at Wilmington, Delaware, in 1854, the ship was owned by James Cathcart Johnston. It saw use as a tugboat on the Dismal Swamp Canal. On July 9, 1861, Beaufort was commissioned into the navy of the state of North Carolina for use in the American Civil War. First serving on the North Carolina coast, Beaufort was present at the battles of Roanoke Island and Elizabeth City in February 1862. Escaping the Confederate defeat at Elizabeth City via the Dismal Swamp Canal, Beaufort reached Norfolk, Virginia, where she joined the James River Squadron.",
+  "categories": [
+    "1854 ships",
+    "Articles with short description",
+    "Good articles",
+    "Gunboats of the Confederate States Navy",
+    "Maritime incidents in April 1865",
+    "Ship infoboxes without an image",
+    "Ships built by Pusey and Jones",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 204,
+  "articleChars": 21026,
+  "articleTitle": "CSS Beaufort",
+  "wikipedia": "https://en.wikipedia.org/wiki/CSS_Beaufort",
+  "thumbnail": null,
+  "slug": "ship-uss-beufert-q5014266",
+  "collectedAt": "2027-01-01T08:01:58.774Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-beufert-q5014266.html",
+  "cite": "Rare Atlas. \"USS beufert.\" Entry Q5014266, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/ship-uss-beufert-q5014266.html. Sources: Wikidata Q5014266; Wikipedia, \"CSS Beaufort\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5014266",
+      "url": "https://www.wikidata.org/wiki/Q5014266",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CSS Beaufort",
+      "url": "https://en.wikipedia.org/wiki/CSS_Beaufort",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

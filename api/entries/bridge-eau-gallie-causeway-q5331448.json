@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q5331448",
+  "qid": "Q5331448",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Eau Gallie Causeway",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The Eau Gallie Causeway connects Eau Gallie, Florida, with SR A1A near Indian Harbour Beach, across the Indian River Lagoon. Located entirely within the Melbourne city limits, the causeway consists of a main bridge crossing over the Intracoastal Waterway and a relief bridge. The bridge is a key link in SR 518, Eau Gallie Boulevard, of which the causeway is a part.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from November 2015",
+    "Bridges completed in 1988",
+    "Bridges in Brevard County, Florida",
+    "Bridges over the Indian River (Florida)",
+    "Buildings and structures in Melbourne, Florida",
+    "Causeways in Florida",
+    "Coordinates on Wikidata",
+    "Eau Gallie, Florida",
+    "Indian River Lagoon"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Florida"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "28.1328°, -80.6181°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 116,
+  "articleChars": 3661,
+  "articleTitle": "Eau Gallie Causeway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eau_Gallie_Causeway",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Eau_Gallie_Causeway_1.jpg/330px-Eau_Gallie_Causeway_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-eau-gallie-causeway-q5331448",
+  "collectedAt": "2027-01-01T08:01:36.948Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-eau-gallie-causeway-q5331448.html",
+  "cite": "Rare Atlas. \"Eau Gallie Causeway.\" Entry Q5331448, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/bridge-eau-gallie-causeway-q5331448.html. Sources: Wikidata Q5331448; Wikipedia, \"Eau Gallie Causeway\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5331448",
+      "url": "https://www.wikidata.org/wiki/Q5331448",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Eau Gallie Causeway",
+      "url": "https://en.wikipedia.org/wiki/Eau_Gallie_Causeway",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

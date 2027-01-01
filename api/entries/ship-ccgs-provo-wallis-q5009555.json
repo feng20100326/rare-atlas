@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q5009555",
+  "qid": "Q5009555",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CCGS Provo Wallis",
+  "titleZh": null,
+  "description": "ship built in 1969",
+  "descriptionZh": null,
+  "extract": "CCGS Provo Wallis is a Provo Wallis-class buoy tender that served with the Canadian Coast Guard. The vessel entered service in 1969 and was classed as a Medium-endurance Multi-tasked Vessel. Provo Wallis spent the majority of her career on the Atlantic Coast of Canada before transferring to the West Coast. Ice-strengthened, the ship was used mainly for maintaining navaids in shipping lanes. The vessel was taken out of service in 2011 and laid up.",
+  "categories": [
+    "1969 ships",
+    "All Wikipedia articles written in Canadian English",
+    "All articles with unsourced statements",
+    "Articles with unsourced statements from December 2016",
+    "IMO numbers",
+    "Navaids tenders of the Canadian Coast Guard",
+    "Provo Wallis-class navaids tenders",
+    "Ship infoboxes without an image",
+    "Ships built in Sorel-Tracy",
+    "Use Canadian English from November 2018"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Marine Industries Limited"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 14,
+  "articleChars": 6595,
+  "articleTitle": "CCGS Provo Wallis",
+  "wikipedia": "https://en.wikipedia.org/wiki/CCGS_Provo_Wallis",
+  "thumbnail": null,
+  "slug": "ship-ccgs-provo-wallis-q5009555",
+  "collectedAt": "2027-01-01T08:02:35.040Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-provo-wallis-q5009555.html",
+  "cite": "Rare Atlas. \"CCGS Provo Wallis.\" Entry Q5009555, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-provo-wallis-q5009555.html. Sources: Wikidata Q5009555; Wikipedia, \"CCGS Provo Wallis\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5009555",
+      "url": "https://www.wikidata.org/wiki/Q5009555",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CCGS Provo Wallis",
+      "url": "https://en.wikipedia.org/wiki/CCGS_Provo_Wallis",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

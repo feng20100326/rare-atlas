@@ -1,0 +1,78 @@
+{
+  "id": "mountain/Q136840",
+  "qid": "Q136840",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Pointe d'Otemma",
+  "titleZh": null,
+  "description": "mountain of the Swiss Pennine Alps",
+  "descriptionZh": null,
+  "extract": "The Pointe d'Otemma is a mountain of the Swiss Pennine Alps, located south of the lake of Mauvoisin in the canton of Valais. It lies at western end of the chain separating the Brenay Glacier from the Otemma Glacier.",
+  "categories": [
+    "All stub articles",
+    "Alpine three-thousanders",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Mountains of Switzerland",
+    "Mountains of Valais",
+    "Mountains of the Alps",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Valais geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Valais"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "3403"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "45.9435°, 7.3978°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Pennine Alps"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 7,
+  "articleChars": 1388,
+  "articleTitle": "Pointe d'Otemma",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pointe_d%27Otemma",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/1_1_a_pointe_otemma_ete_2023.jpg/330px-1_1_a_pointe_otemma_ete_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-pointe-d-otemma-q136840",
+  "collectedAt": "2027-01-01T08:04:10.716Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-pointe-d-otemma-q136840.html",
+  "cite": "Rare Atlas. \"Pointe d'Otemma.\" Entry Q136840, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/mountain-pointe-d-otemma-q136840.html. Sources: Wikidata Q136840; Wikipedia, \"Pointe d'Otemma\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q136840",
+      "url": "https://www.wikidata.org/wiki/Q136840",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Pointe d'Otemma",
+      "url": "https://en.wikipedia.org/wiki/Pointe_d%27Otemma",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

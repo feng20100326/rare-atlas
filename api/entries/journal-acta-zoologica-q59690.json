@@ -1,0 +1,74 @@
+{
+  "id": "journal/Q59690",
+  "qid": "Q59690",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Acta Zoologica",
+  "titleZh": "動物學報",
+  "description": "peer-reviewed scientific journal",
+  "descriptionZh": null,
+  "extract": "Acta Zoologica is a peer-reviewed scientific journal published by Wiley-Blackwell on behalf of the Royal Swedish Academy of Sciences and the Royal Danish Academy of Sciences and Letters. It is one of the world's leading zoological journals and focuses on animal development, structure, and function, including physiological organization. It primarily publishes original research papers, but occasionally also publishes review articles.",
+  "categories": [
+    "1920 establishments in Sweden",
+    "Academic journals established in 1920",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "CS1 Swedish-language sources (sv)",
+    "English-language journals",
+    "Hybrid open access journals (infobox)",
+    "Quarterly journals",
+    "Quarterly journals (infobox)",
+    "Royal Swedish Academy of Sciences",
+    "Short description is different from Wikidata",
+    "Wiley-Blackwell academic journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Royal Swedish Academy of Sciences"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1463-6395"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 55,
+  "articleChars": 5289,
+  "articleTitle": "Acta Zoologica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Acta_Zoologica",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d2/Acta_Zoologica_journal_cover_volume_103_issue_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-acta-zoologica-q59690",
+  "collectedAt": "2027-01-01T08:03:52.304Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-acta-zoologica-q59690.html",
+  "cite": "Rare Atlas. \"Acta Zoologica.\" Entry Q59690, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/journal-acta-zoologica-q59690.html. Sources: Wikidata Q59690; Wikipedia, \"Acta Zoologica\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q59690",
+      "url": "https://www.wikidata.org/wiki/Q59690",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Acta Zoologica",
+      "url": "https://en.wikipedia.org/wiki/Acta_Zoologica",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

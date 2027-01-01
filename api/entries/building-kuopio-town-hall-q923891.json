@@ -1,0 +1,74 @@
+{
+  "id": "building/Q923891",
+  "qid": "Q923891",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Kuopio Town Hall",
+  "titleZh": null,
+  "description": "building",
+  "descriptionZh": null,
+  "extract": "Kuopio City Hall is a town hall in center of the Kuopio, Finland, near the Kuopio Market Square. It was designed by Finnish architects F. A. Sjöström and Josef Stenbäck, and was completed in 1886. Stylistically, the city hall is of the Neo-Renaissance of the second half of the 19th century. The current exterior coloring of the house dates back to 1974. In the most beautiful municipal buildings poll, in 2009 Kuopio City Hall was chosen among the three most beautiful municipal buildings. When completed, it sovereignly controlled the northern edge of the market square, the area around the square was still completely wooden at that time. Spatial changes were common in the first decades of the house. The first floor of the house had a restaurant and a public library.",
+  "categories": [
+    "Articles with short description",
+    "Buildings and structures completed in 1886",
+    "Buildings and structures in Kuopio",
+    "CS1 Finnish-language sources (fi)",
+    "City and town halls in Finland",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Renaissance Revival architecture in Finland",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Finland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kuopio"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Renaissance Revival architecture"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Multimäki"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 32,
+  "articleChars": 5663,
+  "articleTitle": "Kuopio City Hall",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kuopio_City_Hall",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Kuopio_Town_Hall_2.jpg/330px-Kuopio_Town_Hall_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-kuopio-town-hall-q923891",
+  "collectedAt": "2027-01-01T08:02:53.776Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-kuopio-town-hall-q923891.html",
+  "cite": "Rare Atlas. \"Kuopio Town Hall.\" Entry Q923891, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/building-kuopio-town-hall-q923891.html. Sources: Wikidata Q923891; Wikipedia, \"Kuopio City Hall\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q923891",
+      "url": "https://www.wikidata.org/wiki/Q923891",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kuopio City Hall",
+      "url": "https://en.wikipedia.org/wiki/Kuopio_City_Hall",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

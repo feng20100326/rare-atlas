@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q5328335",
+  "qid": "Q5328335",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "East Farleigh Bridge",
+  "titleZh": null,
+  "description": "Grade I listed bridge in Kent, England, UK",
+  "descriptionZh": null,
+  "extract": "East Farleigh Bridge is a road bridge across the River Medway in East Farleigh, Kent, England.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Borough of Maidstone",
+    "Bridges in Kent",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Grade I listed bridges in England",
+    "Grade I listed buildings in Kent",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges in England",
+    "Scheduled monuments in Kent"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Barming"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "51.2546°, 0.4847°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 12,
+  "articleChars": 3212,
+  "articleTitle": "East Farleigh Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/East_Farleigh_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/East_Farleigh_Bridge%2C_Station_Road%2C_Barming%2C_Kent_-_geograph.org.uk_-_1331891.jpg/330px-East_Farleigh_Bridge%2C_Station_Road%2C_Barming%2C_Kent_-_geograph.org.uk_-_1331891.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-east-farleigh-bridge-q5328335",
+  "collectedAt": "2027-01-01T08:01:42.675Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-east-farleigh-bridge-q5328335.html",
+  "cite": "Rare Atlas. \"East Farleigh Bridge.\" Entry Q5328335, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/bridge-east-farleigh-bridge-q5328335.html. Sources: Wikidata Q5328335; Wikipedia, \"East Farleigh Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5328335",
+      "url": "https://www.wikidata.org/wiki/Q5328335",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "East Farleigh Bridge",
+      "url": "https://en.wikipedia.org/wiki/East_Farleigh_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

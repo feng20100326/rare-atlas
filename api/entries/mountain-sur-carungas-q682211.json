@@ -1,0 +1,78 @@
+{
+  "id": "mountain/Q682211",
+  "qid": "Q682211",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Sur Carungas",
+  "titleZh": "南卡倫加斯山",
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Sur Carungas is a mountain of the Oberhalbstein Alps, located between Ausserferrera and Savognin in the Swiss canton of Graubünden. It lies on the range separating the valleys of Ferrera (west) and Sursés (east), south of Piz Curvér.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Grisons geography stubs",
+    "Mountains of Switzerland",
+    "Mountains of the Alps",
+    "Mountains of the Grisons",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Two-thousanders of Switzerland"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of the Grisons"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2829"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.5641°, 9.5016°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Oberhalbstein Alps"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 2,
+  "articleChars": 1361,
+  "articleTitle": "Sur Carungas",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sur_Carungas",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sur_Carungas_Nord.jpg/330px-Sur_Carungas_Nord.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-sur-carungas-q682211",
+  "collectedAt": "2027-01-01T08:04:07.094Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-sur-carungas-q682211.html",
+  "cite": "Rare Atlas. \"Sur Carungas.\" Entry Q682211, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/mountain-sur-carungas-q682211.html. Sources: Wikidata Q682211; Wikipedia, \"Sur Carungas\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q682211",
+      "url": "https://www.wikidata.org/wiki/Q682211",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sur Carungas",
+      "url": "https://en.wikipedia.org/wiki/Sur_Carungas",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

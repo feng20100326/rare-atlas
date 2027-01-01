@@ -1,0 +1,84 @@
+{
+  "id": "painting/Q219271",
+  "qid": "Q219271",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis",
+  "titleZh": null,
+  "description": "painting by William Turner",
+  "descriptionZh": null,
+  "extract": "Light and Colour – The Morning after the Deluge – Moses Writing the Book of Genesis is an oil painting by the English painter Joseph Mallord William Turner (1775–1851), which first appeared at the Royal Academy Exhibition of 1843.",
+  "categories": [
+    "1843 paintings",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Artworks exhibited at the Royal Academy Exhibition of 1843",
+    "Books in art",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings based on the Book of Genesis",
+    "Paintings by J. M. W. Turner",
+    "Paintings in the Tate galleries",
+    "Short description is different from Wikidata",
+    "Stolen works of art"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "J. M. W. Turner"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1843-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "serpent"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Tate Britain"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Romantic painting"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "N00532"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 218,
+  "articleChars": 7814,
+  "articleTitle": "Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis",
+  "wikipedia": "https://en.wikipedia.org/wiki/Light_and_Colour_(Goethe%27s_Theory)_%E2%80%93_The_Morning_after_the_Deluge_%E2%80%93_Moses_Writing_the_Book_of_Genesis",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Unmatinapresledeluge.jpg/330px-Unmatinapresledeluge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-light-and-colour-goethe-s-theory-the-morning-after-the-deluge-moses-writing-the--q219271",
+  "collectedAt": "2027-01-01T08:04:39.251Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-light-and-colour-goethe-s-theory-the-morning-after-the-deluge-moses-writing-the--q219271.html",
+  "cite": "Rare Atlas. \"Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis.\" Entry Q219271, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/painting-light-and-colour-goethe-s-theory-the-morning-after-the-deluge-moses-writing-the--q219271.html. Sources: Wikidata Q219271; Wikipedia, \"Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q219271",
+      "url": "https://www.wikidata.org/wiki/Q219271",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis",
+      "url": "https://en.wikipedia.org/wiki/Light_and_Colour_(Goethe%27s_Theory)_%E2%80%93_The_Morning_after_the_Deluge_%E2%80%93_Moses_Writing_the_Book_of_Genesis",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

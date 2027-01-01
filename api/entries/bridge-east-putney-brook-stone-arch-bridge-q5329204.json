@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q5329204",
+  "qid": "Q5329204",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "East Putney Brook Stone Arch Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The East Putney Brook Stone Arch Bridge is a historic stone arch bridge in eastern Putney, Vermont. Built in 1902, it is a rare statewide example of a 20th-century stone bridge, and one of a number of such area bridges built by Townshend farmer and mason James Otis Follett. It was listed on the U.S. National Register of Historic Places in 1976. The bridge is located just west (upstream) of the present alignment of River Road, which it formerly carried.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1902",
+    "Bridges in Windham County, Vermont",
+    "Buildings and structures in Putney, Vermont",
+    "Coordinates on Wikidata",
+    "National Register of Historic Places in Windham County, Vermont",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges on the National Register of Historic Places in Vermont",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Vermont"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "42.9858°, -72.4692°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 106,
+  "articleChars": 3552,
+  "articleTitle": "East Putney Brook Stone Arch Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/East_Putney_Brook_Stone_Arch_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/PutneyVT_EastPutneyBrookStoneArchBridge.jpg/330px-PutneyVT_EastPutneyBrookStoneArchBridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-east-putney-brook-stone-arch-bridge-q5329204",
+  "collectedAt": "2027-01-01T08:01:45.299Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-east-putney-brook-stone-arch-bridge-q5329204.html",
+  "cite": "Rare Atlas. \"East Putney Brook Stone Arch Bridge.\" Entry Q5329204, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/bridge-east-putney-brook-stone-arch-bridge-q5329204.html. Sources: Wikidata Q5329204; Wikipedia, \"East Putney Brook Stone Arch Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5329204",
+      "url": "https://www.wikidata.org/wiki/Q5329204",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "East Putney Brook Stone Arch Bridge",
+      "url": "https://en.wikipedia.org/wiki/East_Putney_Brook_Stone_Arch_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

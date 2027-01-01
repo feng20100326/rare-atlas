@@ -1,0 +1,54 @@
+{
+  "id": "ship/Q5014265",
+  "qid": "Q5014265",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CSS Archer",
+  "titleZh": null,
+  "description": "fishing schooner captured during the American Civil War",
+  "descriptionZh": null,
+  "extract": "CSS Archer was originally a fishing schooner captured by the Confederate cruiser CSS Tacony during the American Civil War and converted into a Confederate cruiser for commerce raiding.",
+  "categories": [
+    "Articles with short description",
+    "Captured ships",
+    "Cruisers of the Confederate States Navy",
+    "Raids of the American Civil War",
+    "Ship infoboxes without an image",
+    "Short description matches Wikidata",
+    "Wikipedia articles incorporating text from the Dictionary of American Naval Fighting Ships"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 26,
+  "articleChars": 3960,
+  "articleTitle": "CSS Archer",
+  "wikipedia": "https://en.wikipedia.org/wiki/CSS_Archer",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Caleb-cushing.jpg/330px-Caleb-cushing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-css-archer-q5014265",
+  "collectedAt": "2027-01-01T08:02:01.135Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-css-archer-q5014265.html",
+  "cite": "Rare Atlas. \"CSS Archer.\" Entry Q5014265, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/ship-css-archer-q5014265.html. Sources: Wikidata Q5014265; Wikipedia, \"CSS Archer\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5014265",
+      "url": "https://www.wikidata.org/wiki/Q5014265",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CSS Archer",
+      "url": "https://en.wikipedia.org/wiki/CSS_Archer",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

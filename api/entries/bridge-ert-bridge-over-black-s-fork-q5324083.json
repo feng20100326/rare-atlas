@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q5324083",
+  "qid": "Q5324083",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "ERT Bridge over Black's Fork",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The ERT Bridge over Blacks Fork near Fort Bridger, Wyoming, was listed on the National Register of Historic Places in 1985 as part of a thematic study on early 20th century steel truss bridges in Wyoming. The ERT Bridge is a Warren pony truss bridge spanning 80 feet (24 m) with a width of 15.75 feet (4.80 m). Set on concrete abutments, the ERT Bridge was built around 1920 by Uinta County. It is an example of a transitional design from locally built bridges to standardized State designs",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All stub articles",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1920",
+    "Buildings and structures in Uinta County, Wyoming",
+    "Coordinates on Wikidata",
+    "Historic American Engineering Record in Wyoming",
+    "National Register of Historic Places in Uinta County, Wyoming",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Road bridges on the National Register of Historic Places in Wyoming"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Wyoming"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.3017°, -110.3914°"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 28,
+  "articleChars": 2572,
+  "articleTitle": "ERT Bridge over Black's Fork",
+  "wikipedia": "https://en.wikipedia.org/wiki/ERT_Bridge_over_Black%27s_Fork",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/ERT_Bridge_over_Blacks_Fork.jpg/330px-ERT_Bridge_over_Blacks_Fork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-ert-bridge-over-black-s-fork-q5324083",
+  "collectedAt": "2027-01-01T08:01:32.106Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-ert-bridge-over-black-s-fork-q5324083.html",
+  "cite": "Rare Atlas. \"ERT Bridge over Black's Fork.\" Entry Q5324083, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/bridge-ert-bridge-over-black-s-fork-q5324083.html. Sources: Wikidata Q5324083; Wikipedia, \"ERT Bridge over Black's Fork\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5324083",
+      "url": "https://www.wikidata.org/wiki/Q5324083",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "ERT Bridge over Black's Fork",
+      "url": "https://en.wikipedia.org/wiki/ERT_Bridge_over_Black%27s_Fork",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

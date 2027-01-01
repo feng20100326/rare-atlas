@@ -1,0 +1,74 @@
+{
+  "id": "church/Q975997",
+  "qid": "Q975997",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Quednau Church",
+  "titleZh": null,
+  "description": "former church in Königsberg, Germany (now Kaliningrad, Russia)",
+  "descriptionZh": null,
+  "extract": "Quednau Church was a Protestant church in northern Königsberg, Germany.",
+  "categories": [
+    "1268 establishments in Europe",
+    "13th-century churches in Germany",
+    "1945 disestablishments in Germany",
+    "All articles lacking in-text citations",
+    "All stub articles",
+    "Articles containing German-language text",
+    "Articles lacking in-text citations from December 2012",
+    "Articles with short description",
+    "Buildings and structures in Germany destroyed during World War II",
+    "CS1 German-language sources (de)",
+    "Churches completed in the 1260s",
+    "Coordinates on Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Russia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kaliningrad"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Gothic art"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1201-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 2,
+  "articleChars": 3563,
+  "articleTitle": "Quednau Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Quednau_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Quednaukirche.jpg/330px-Quednaukirche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-quednau-church-q975997",
+  "collectedAt": "2027-01-01T08:03:29.161Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-quednau-church-q975997.html",
+  "cite": "Rare Atlas. \"Quednau Church.\" Entry Q975997, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/church-quednau-church-q975997.html. Sources: Wikidata Q975997; Wikipedia, \"Quednau Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q975997",
+      "url": "https://www.wikidata.org/wiki/Q975997",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Quednau Church",
+      "url": "https://en.wikipedia.org/wiki/Quednau_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

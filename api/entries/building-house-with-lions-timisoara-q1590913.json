@@ -1,0 +1,64 @@
+{
+  "id": "building/Q1590913",
+  "qid": "Q1590913",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "House with Lions, Timișoara",
+  "titleZh": null,
+  "description": "building in Romania",
+  "descriptionZh": null,
+  "extract": "The House with Lions is a neo-Baroque palace in the northwestern part of the Union Square in Timișoara, Romania. It is classified as a historical monument, being part of the urban site of Timișoara Fortress. After its former owners, the palace is also known as Lajos Weisz House or Sándor Weisz House.",
+  "categories": [
+    "Articles containing Romanian-language text",
+    "Articles containing explicitly cited English-language text",
+    "Articles with short description",
+    "Baroque Revival architecture in Romania",
+    "Buildings and structures in Timișoara",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Historic monuments in Timiș County",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Romania"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Timișoara"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 151,
+  "articleChars": 5567,
+  "articleTitle": "House with Lions",
+  "wikipedia": "https://en.wikipedia.org/wiki/House_with_Lions",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Casa_cu_Lei_Timisoara.JPG/330px-Casa_cu_Lei_Timisoara.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-house-with-lions-timisoara-q1590913",
+  "collectedAt": "2027-01-01T08:02:51.850Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-house-with-lions-timisoara-q1590913.html",
+  "cite": "Rare Atlas. \"House with Lions, Timișoara.\" Entry Q1590913, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/building-house-with-lions-timisoara-q1590913.html. Sources: Wikidata Q1590913; Wikipedia, \"House with Lions\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1590913",
+      "url": "https://www.wikidata.org/wiki/Q1590913",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "House with Lions",
+      "url": "https://en.wikipedia.org/wiki/House_with_Lions",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

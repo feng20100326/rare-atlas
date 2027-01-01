@@ -1,0 +1,68 @@
+{
+  "id": "newspaper/Q1089750",
+  "qid": "Q1089750",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Church Times",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "The Church Times is an independent Anglican weekly newspaper based in London and published in the United Kingdom on Fridays.\nIts offices are based in London. The printed paper is published in the UK on Fridays.",
+  "categories": [
+    "All articles with self-published sources",
+    "All articles with unsourced statements",
+    "Anglican newspapers",
+    "Articles with self-published sources from November 2025",
+    "Articles with short description",
+    "Articles with unsourced statements from November 2025",
+    "Church of England publications",
+    "Newspapers established in 1863",
+    "Newspapers published in London",
+    "Short description is different from Wikidata",
+    "Weekly newspapers published in the United Kingdom"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1863-02-07"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 500,
+  "articleChars": 18435,
+  "articleTitle": "Church Times",
+  "wikipedia": "https://en.wikipedia.org/wiki/Church_Times",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/26/Church_Times_cover_10_January_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-church-times-q1089750",
+  "collectedAt": "2027-01-01T08:01:49.244Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-church-times-q1089750.html",
+  "cite": "Rare Atlas. \"Church Times.\" Entry Q1089750, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/newspaper-church-times-q1089750.html. Sources: Wikidata Q1089750; Wikipedia, \"Church Times\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1089750",
+      "url": "https://www.wikidata.org/wiki/Q1089750",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Church Times",
+      "url": "https://en.wikipedia.org/wiki/Church_Times",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

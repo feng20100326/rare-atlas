@@ -1,0 +1,69 @@
+{
+  "id": "church/Q973373",
+  "qid": "Q973373",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Nuestra Señora de Dorleta",
+  "titleZh": null,
+  "description": "sanctuary in Gipuzkoa, Spain",
+  "descriptionZh": null,
+  "extract": "The Sanctuary of Our Lady of Dorleta is in the village of Leintz Gatzaga in the Gipuzkoa province of the Basque Country in Spain, near the Arlaban pass. The sanctuary has been documented since the Middle Ages, but most of the current structure is Baroque. Our Lady of Dorleta is considered the patron saint of cyclists in Spain.",
+  "categories": [
+    "Articles containing Basque-language text",
+    "Articles containing Spanish-language text",
+    "Articles with short description",
+    "Buildings and structures in Gipuzkoa",
+    "CS1 Spanish-language sources (es)",
+    "Churches in the Basque Country (autonomous community)",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Cycling in Spain",
+    "Debagoiena",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Spain"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Leintz Gatzaga"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 5,
+  "articleChars": 4022,
+  "articleTitle": "Nuestra Señora de Dorleta",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Dorleta",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/DorletakoSantutegia.jpg/330px-DorletakoSantutegia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-nuestra-senora-de-dorleta-q973373",
+  "collectedAt": "2027-01-01T08:02:18.321Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-nuestra-senora-de-dorleta-q973373.html",
+  "cite": "Rare Atlas. \"Nuestra Señora de Dorleta.\" Entry Q973373, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/church-nuestra-senora-de-dorleta-q973373.html. Sources: Wikidata Q973373; Wikipedia, \"Nuestra Señora de Dorleta\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q973373",
+      "url": "https://www.wikidata.org/wiki/Q973373",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Nuestra Señora de Dorleta",
+      "url": "https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Dorleta",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "painting/Q23946",
+  "qid": "Q23946",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Visitation",
+  "titleZh": "圣母往见 (基兰达奥)",
+  "description": "painting by the Italian Renaissance painter Domenico Ghirlandaio",
+  "descriptionZh": null,
+  "extract": "The Visitation is a painting by the Italian Renaissance painter Domenico Ghirlandaio, dating from 1491. It now is in the Louvre Museum, Paris, France.",
+  "categories": [
+    "1491 paintings",
+    "Articles with short description",
+    "Pages using infobox mapframe with missing coordinates",
+    "Pages with numeric Bible version references",
+    "Paintings by Domenico Ghirlandaio",
+    "Paintings in the Louvre by Italian artists",
+    "Paintings of the Visitation",
+    "Panel painting",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Domenico Ghirlandaio"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1491-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Mary"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Room 710"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Italian Renaissance"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "MR 240"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 291,
+  "articleChars": 3644,
+  "articleTitle": "Visitation (Ghirlandaio)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Visitation_(Ghirlandaio)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/La_Visitation_avec_Marie-Jacobie_et_Marie-Salom%C3%A9_-_Domenico_Ghirlandaio_-_Mus%C3%A9e_du_Louvre_Peintures_INV_297_%3B_MR_240.jpg/330px-La_Visitation_avec_Marie-Jacobie_et_Marie-Salom%C3%A9_-_Domenico_Ghirlandaio_-_Mus%C3%A9e_du_Louvre_Peintures_INV_297_%3B_MR_240.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-visitation-q23946",
+  "collectedAt": "2027-01-01T08:04:41.352Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-visitation-q23946.html",
+  "cite": "Rare Atlas. \"Visitation.\" Entry Q23946, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/painting-visitation-q23946.html. Sources: Wikidata Q23946; Wikipedia, \"Visitation (Ghirlandaio)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23946",
+      "url": "https://www.wikidata.org/wiki/Q23946",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Visitation (Ghirlandaio)",
+      "url": "https://en.wikipedia.org/wiki/Visitation_(Ghirlandaio)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

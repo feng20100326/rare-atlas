@@ -1,0 +1,61 @@
+{
+  "id": "ship/Q5009562",
+  "qid": "Q5009562",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CCGS Simon Fraser",
+  "titleZh": null,
+  "description": "ship built in 1960",
+  "descriptionZh": null,
+  "extract": "CCGS Simon Fraser was a buoy tender operated by the Canadian Coast Guard. The vessel entered service in 1960 with the Department of Transport's Marine Fleet, before being transferred to the newly formed Canadian Coast Guard in 1962. The buoy tender served on both coasts of Canada and was used for search and rescue duties along the West Coast of Canada. The ship was loaned to the Royal Canadian Mounted Police in 2000 and transited the Northwest Passage, circumnavigating North America in the process. The ship was taken out of service in 2001 and sold to private interests. In 2006, the vessel reappeared as a yacht using the same name.",
+  "categories": [
+    "1960 ships",
+    "All Wikipedia articles written in Canadian English",
+    "IMO numbers",
+    "Navaids tenders of the Canadian Coast Guard",
+    "Ship infoboxes without an image",
+    "Ships built in North Vancouver",
+    "Ships of the Canadian Coast Guard",
+    "Use Canadian English from September 2026",
+    "Use dmy dates from May 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Burrard Dry Dock"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 26,
+  "articleChars": 8538,
+  "articleTitle": "CCGS Simon Fraser",
+  "wikipedia": "https://en.wikipedia.org/wiki/CCGS_Simon_Fraser",
+  "thumbnail": null,
+  "slug": "ship-ccgs-simon-fraser-q5009562",
+  "collectedAt": "2027-01-01T08:01:39.600Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-simon-fraser-q5009562.html",
+  "cite": "Rare Atlas. \"CCGS Simon Fraser.\" Entry Q5009562, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-simon-fraser-q5009562.html. Sources: Wikidata Q5009562; Wikipedia, \"CCGS Simon Fraser\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5009562",
+      "url": "https://www.wikidata.org/wiki/Q5009562",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CCGS Simon Fraser",
+      "url": "https://en.wikipedia.org/wiki/CCGS_Simon_Fraser",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

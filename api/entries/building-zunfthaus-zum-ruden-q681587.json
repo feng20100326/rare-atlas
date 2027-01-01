@@ -1,0 +1,64 @@
+{
+  "id": "building/Q681587",
+  "qid": "Q681587",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Zunfthaus zum Rüden",
+  "titleZh": null,
+  "description": "building",
+  "descriptionZh": null,
+  "extract": "The Haus zum Rüden building is the assembly hall of the Gesellschaft zur Constaffel and one of the historically notable buildings in Zürich, Switzerland. It is situated at the Limmatquai promenade in Zürich, Switzerland, opposite of the Münsterhof plaza respectively the Zunfthaus zur Meisen, and neighboured by the Zimmerleuten, Kämbel and Saffran guild houses.",
+  "categories": [
+    "Altstadt (Zurich)",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Cultural property of national significance in the canton of Zurich",
+    "Guild houses in Zurich",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Tourist attractions in Zurich"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Zurich"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 199,
+  "articleChars": 8907,
+  "articleTitle": "Haus zum Rüden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Haus_zum_R%C3%BCden",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Limmatquai_-_R%C3%BCden_%26_Zimmerleuten_-_Grossm%C3%BCnster_-_Limmat_-_W%C3%BChre_2012-09-17_17-25-32_%28P7000%29.JPG/330px-Limmatquai_-_R%C3%BCden_%26_Zimmerleuten_-_Grossm%C3%BCnster_-_Limmat_-_W%C3%BChre_2012-09-17_17-25-32_%28P7000%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-zunfthaus-zum-ruden-q681587",
+  "collectedAt": "2027-01-01T08:03:58.450Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-zunfthaus-zum-ruden-q681587.html",
+  "cite": "Rare Atlas. \"Zunfthaus zum Rüden.\" Entry Q681587, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/building-zunfthaus-zum-ruden-q681587.html. Sources: Wikidata Q681587; Wikipedia, \"Haus zum Rüden\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q681587",
+      "url": "https://www.wikidata.org/wiki/Q681587",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Haus zum Rüden",
+      "url": "https://en.wikipedia.org/wiki/Haus_zum_R%C3%BCden",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

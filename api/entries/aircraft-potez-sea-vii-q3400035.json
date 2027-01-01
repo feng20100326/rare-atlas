@@ -1,0 +1,60 @@
+{
+  "id": "aircraft/Q3400035",
+  "qid": "Q3400035",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Potez SEA VII",
+  "titleZh": null,
+  "description": "1910s French airliner",
+  "descriptionZh": null,
+  "extract": "The Potez SEA VII, otherwise known simply as the Potez VII, was an early airliner developed in France shortly after the First World War.",
+  "categories": [
+    "1910s French airliners",
+    "Aircraft first flown in 1919",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Commons category link is on Wikidata",
+    "Marcel Dassault",
+    "Potez aircraft",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Potez"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 67,
+  "articleChars": 5575,
+  "articleTitle": "Potez SEA VII",
+  "wikipedia": "https://en.wikipedia.org/wiki/Potez_SEA_VII",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Potez_VII_L%27A%C3%A9ronautique_September_1921.jpg/330px-Potez_VII_L%27A%C3%A9ronautique_September_1921.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-potez-sea-vii-q3400035",
+  "collectedAt": "2027-01-01T08:03:24.064Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-potez-sea-vii-q3400035.html",
+  "cite": "Rare Atlas. \"Potez SEA VII.\" Entry Q3400035, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/aircraft-potez-sea-vii-q3400035.html. Sources: Wikidata Q3400035; Wikipedia, \"Potez SEA VII\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3400035",
+      "url": "https://www.wikidata.org/wiki/Q3400035",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Potez SEA VII",
+      "url": "https://en.wikipedia.org/wiki/Potez_SEA_VII",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

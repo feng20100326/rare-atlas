@@ -1,0 +1,65 @@
+{
+  "id": "telescope/Q263159",
+  "qid": "Q263159",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "(16422) 1988 BT3",
+  "titleZh": "小行星16422",
+  "description": "main-belt minor planet",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1988",
+    "Discoveries by Henri Debehogne",
+    "Flora asteroids",
+    "Minor planet object redirects (numbered)",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Henri Debehogne"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "La Silla Observatory"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 7,
+  "articleChars": 243,
+  "articleTitle": "(16422) 1988 BT3",
+  "wikipedia": "https://en.wikipedia.org/wiki/(16422)_1988_BT3",
+  "thumbnail": null,
+  "slug": "telescope-16422-1988-bt3-q263159",
+  "collectedAt": "2027-01-01T08:04:31.911Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-16422-1988-bt3-q263159.html",
+  "cite": "Rare Atlas. \"(16422) 1988 BT3.\" Entry Q263159, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/telescope-16422-1988-bt3-q263159.html. Sources: Wikidata Q263159; Wikipedia, \"(16422) 1988 BT3\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q263159",
+      "url": "https://www.wikidata.org/wiki/Q263159",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "(16422) 1988 BT3",
+      "url": "https://en.wikipedia.org/wiki/(16422)_1988_BT3",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

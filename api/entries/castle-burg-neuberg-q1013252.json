@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q1013252",
+  "qid": "Q1013252",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Burg Neuberg",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "Burg Neuberg is a castle in Styria, Austria. Burg Neuberg is 513 metres (1,683 ft) above sea level.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Austrian castle stubs",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Castles in Styria",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Styria geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hartberg Umgebung"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 210,
+  "articleChars": 1459,
+  "articleTitle": "Burg Neuberg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burg_Neuberg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Burg_Neuberg_from_SE.jpg/330px-Burg_Neuberg_from_SE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-burg-neuberg-q1013252",
+  "collectedAt": "2027-01-01T08:03:39.575Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-burg-neuberg-q1013252.html",
+  "cite": "Rare Atlas. \"Burg Neuberg.\" Entry Q1013252, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/castle-burg-neuberg-q1013252.html. Sources: Wikidata Q1013252; Wikipedia, \"Burg Neuberg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013252",
+      "url": "https://www.wikidata.org/wiki/Q1013252",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burg Neuberg",
+      "url": "https://en.wikipedia.org/wiki/Burg_Neuberg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

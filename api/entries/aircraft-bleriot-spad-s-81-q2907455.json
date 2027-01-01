@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q2907455",
+  "qid": "Q2907455",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Blériot-SPAD S.81",
+  "titleZh": null,
+  "description": "1923 French fighter aircraft",
+  "descriptionZh": null,
+  "extract": "The Blériot-SPAD S.81 was a French fighter aircraft developed in 1923 to a requirement by the French Air Force. It was flown competitively against the Dewoitine D.1 and was selected over that aircraft due to the Dewoitine's more radical design, leading to an order for 80 aircraft. The S.81 was a single-bay biplane of conventional configuration with I-shaped interplane struts and lacking Herbemont's usual swept upper wing. It featured a wooden fuselage of monocoque construction and metal wings skinned in fabric. Production versions differed from the prototypes in having a lengthened fuselage and larger tail fin.",
+  "categories": [
+    "1920s French fighter aircraft",
+    "Aircraft first flown in 1923",
+    "Biplanes",
+    "Blériot aircraft",
+    "CS1 French-language sources (fr)",
+    "Racing aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Blériot"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 112,
+  "articleChars": 5245,
+  "articleTitle": "Blériot-SPAD S.81",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bl%C3%A9riot-SPAD_S.81",
+  "thumbnail": null,
+  "slug": "aircraft-bleriot-spad-s-81-q2907455",
+  "collectedAt": "2027-01-01T08:03:35.456Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-bleriot-spad-s-81-q2907455.html",
+  "cite": "Rare Atlas. \"Blériot-SPAD S.81.\" Entry Q2907455, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/aircraft-bleriot-spad-s-81-q2907455.html. Sources: Wikidata Q2907455; Wikipedia, \"Blériot-SPAD S.81\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2907455",
+      "url": "https://www.wikidata.org/wiki/Q2907455",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Blériot-SPAD S.81",
+      "url": "https://en.wikipedia.org/wiki/Bl%C3%A9riot-SPAD_S.81",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

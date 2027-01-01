@@ -1,0 +1,69 @@
+{
+  "id": "village/Q391320",
+  "qid": "Q391320",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Eles",
+  "titleZh": null,
+  "description": "village in Tunisia",
+  "descriptionZh": null,
+  "extract": "Eles is a village in the Siliana Governorate, Tunisia. It is located around 35°56′55″N 9°5′50″E, about 13 km northwest of Maktar in Siliana Governorate.",
+  "categories": [
+    "All stub articles",
+    "Ancient Berber cities",
+    "Archaeoastronomy",
+    "Archaeological sites in Tunisia",
+    "Articles with short description",
+    "CS1: unfit URL",
+    "Catholic titular sees in Africa",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Roman towns and cities in Tunisia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Tunisia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Siliana Governorate"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "35.9486°, 9.0972°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 16,
+  "articleChars": 8780,
+  "articleTitle": "Eles, Tunisia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eles,_Tunisia",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/23r.jpg/330px-23r.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-eles-q391320",
+  "collectedAt": "2027-01-01T08:04:24.233Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-eles-q391320.html",
+  "cite": "Rare Atlas. \"Eles.\" Entry Q391320, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/village-eles-q391320.html. Sources: Wikidata Q391320; Wikipedia, \"Eles, Tunisia\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q391320",
+      "url": "https://www.wikidata.org/wiki/Q391320",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Eles, Tunisia",
+      "url": "https://en.wikipedia.org/wiki/Eles,_Tunisia",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "newspaper/Q1034634",
+  "qid": "Q1034634",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Capital",
+  "titleZh": null,
+  "description": "Bulgarian weekly newspaper",
+  "descriptionZh": null,
+  "extract": "Capital is a weekly newspaper in Bulgaria.",
+  "categories": [
+    "1992 establishments in Bulgaria",
+    "All stub articles",
+    "Articles containing Bulgarian-language text",
+    "Articles with short description",
+    "Bulgarian-language newspapers",
+    "Business newspapers",
+    "Mass media in Bulgaria stubs",
+    "Mass media in Sofia",
+    "Newspapers established in 1993",
+    "Newspapers published in Europe stubs",
+    "Short description matches Wikidata",
+    "Use dmy dates from January 2024"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Bulgaria"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1992-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Bulgarian"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 60,
+  "articleChars": 2566,
+  "articleTitle": "Capital (Bulgarian newspaper)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Capital_(Bulgarian_newspaper)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/37/Capital-20101210-frontpage.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-capital-q1034634",
+  "collectedAt": "2027-01-01T08:02:22.944Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-capital-q1034634.html",
+  "cite": "Rare Atlas. \"Capital.\" Entry Q1034634, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/newspaper-capital-q1034634.html. Sources: Wikidata Q1034634; Wikipedia, \"Capital (Bulgarian newspaper)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1034634",
+      "url": "https://www.wikidata.org/wiki/Q1034634",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Capital (Bulgarian newspaper)",
+      "url": "https://en.wikipedia.org/wiki/Capital_(Bulgarian_newspaper)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

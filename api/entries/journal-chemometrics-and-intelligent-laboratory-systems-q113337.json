@@ -1,0 +1,72 @@
+{
+  "id": "journal/Q113337",
+  "qid": "Q113337",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Chemometrics and Intelligent Laboratory Systems",
+  "titleZh": null,
+  "description": "peer-reviewed scientific journal",
+  "descriptionZh": "英语期刊",
+  "extract": "Chemometrics and Intelligent Laboratory Systems is a peer-reviewed scientific journal sponsored by the Chemometrics Society and published since 1986 by Elsevier. The current editor-in-chief is R. Tauler.",
+  "categories": [
+    "10 times per year journals",
+    "10 times per year journals (infobox)",
+    "Academic journals established in 1986",
+    "Articles with outdated impact factors from 2020",
+    "Articles with short description",
+    "Chemistry journals",
+    "Elsevier academic journals",
+    "English-language journals",
+    "Short description is different from Wikidata",
+    "Statistics journals"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Elsevier"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "1381-141X"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "Netherlands"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 34,
+  "articleChars": 3112,
+  "articleTitle": "Chemometrics and Intelligent Laboratory Systems",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chemometrics_and_Intelligent_Laboratory_Systems",
+  "thumbnail": null,
+  "slug": "journal-chemometrics-and-intelligent-laboratory-systems-q113337",
+  "collectedAt": "2027-01-01T08:02:55.326Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-chemometrics-and-intelligent-laboratory-systems-q113337.html",
+  "cite": "Rare Atlas. \"Chemometrics and Intelligent Laboratory Systems.\" Entry Q113337, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/journal-chemometrics-and-intelligent-laboratory-systems-q113337.html. Sources: Wikidata Q113337; Wikipedia, \"Chemometrics and Intelligent Laboratory Systems\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q113337",
+      "url": "https://www.wikidata.org/wiki/Q113337",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Chemometrics and Intelligent Laboratory Systems",
+      "url": "https://en.wikipedia.org/wiki/Chemometrics_and_Intelligent_Laboratory_Systems",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

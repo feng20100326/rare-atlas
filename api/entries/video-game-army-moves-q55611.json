@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q55611",
+  "qid": "Q55611",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Army Moves",
+  "titleZh": null,
+  "description": "1986 video game",
+  "descriptionZh": null,
+  "extract": "Army Moves is a scrolling shooter game developed by Dinamic Software and released for the Amiga, Amstrad CPC, Atari ST, Commodore 64, MSX and ZX Spectrum. It is the first installment in the Moves Trilogy and was followed by Navy Moves in 1987 and Arctic Moves in 1995. It was first released in 1986 and published by Dinamic in Spain and by Imagine Software. Dinamic Software also developed an MS-DOS version of the game, published in 1989 in Spain.",
+  "categories": [
+    "1986 video games",
+    "Amiga games",
+    "Amstrad CPC games",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Video game reviews template in single platform mode",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Atari ST games",
+    "Commodore 64 games",
+    "DOS games",
+    "Dinamic Software games",
+    "Europe-exclusive video games"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "Dinamic Software"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1986-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "雅達利ST電腦"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "action game"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 26,
+  "articleChars": 3745,
+  "articleTitle": "Army Moves",
+  "wikipedia": "https://en.wikipedia.org/wiki/Army_Moves",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/79/Army_Moves_ZX_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-army-moves-q55611",
+  "collectedAt": "2027-01-01T08:04:22.660Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-army-moves-q55611.html",
+  "cite": "Rare Atlas. \"Army Moves.\" Entry Q55611, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/video-game-army-moves-q55611.html. Sources: Wikidata Q55611; Wikipedia, \"Army Moves\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q55611",
+      "url": "https://www.wikidata.org/wiki/Q55611",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Army Moves",
+      "url": "https://en.wikipedia.org/wiki/Army_Moves",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

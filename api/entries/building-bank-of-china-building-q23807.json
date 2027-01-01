@@ -1,0 +1,69 @@
+{
+  "id": "building/Q23807",
+  "qid": "Q23807",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Bank of China Building",
+  "titleZh": "中国银行大楼",
+  "description": "building in Shanghai, China",
+  "descriptionZh": null,
+  "extract": "The Bank of China Building is a tower located at No. 23 on the Bund, in Shanghai, People's Republic of China. Previously the headquarters of the Bank of China, it now houses the Shanghai Branch of the Bank of China.",
+  "categories": [
+    "1937 in Shanghai",
+    "All articles with unsourced statements",
+    "Art Deco architecture in Shanghai",
+    "Articles with short description",
+    "Articles with unsourced statements from June 2025",
+    "Bank headquarters in China",
+    "Bank of China",
+    "Coordinates on Wikidata",
+    "Office buildings completed in 1937",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description matches Wikidata",
+    "The Bund"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "People's Republic of China"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Huangpu District"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Art Deco"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 69,
+  "articleChars": 6448,
+  "articleTitle": "Bank of China Building, Shanghai",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bank_of_China_Building,_Shanghai",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bank_of_China_Building%2C_Shanghai_20250501.jpg/330px-Bank_of_China_Building%2C_Shanghai_20250501.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-bank-of-china-building-q23807",
+  "collectedAt": "2027-01-01T08:03:09.972Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-bank-of-china-building-q23807.html",
+  "cite": "Rare Atlas. \"Bank of China Building.\" Entry Q23807, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/building-bank-of-china-building-q23807.html. Sources: Wikidata Q23807; Wikipedia, \"Bank of China Building, Shanghai\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23807",
+      "url": "https://www.wikidata.org/wiki/Q23807",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bank of China Building, Shanghai",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_China_Building,_Shanghai",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

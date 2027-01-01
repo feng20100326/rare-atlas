@@ -1,0 +1,74 @@
+{
+  "id": "film/Q4479",
+  "qid": "Q4479",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Mirageman",
+  "titleZh": null,
+  "description": "2007 film directed by Ernesto Díaz Espinoza",
+  "descriptionZh": null,
+  "extract": "Mirageman is a 2007 Chilean superhero film written and directed by Ernesto Díaz Espinoza. Starring Marko Zaror and María Elena Swett. It competed for the AMD Next Wave Award for Best Feature and won the bronze medal and Audience Award at the 3rd Fantastic Fest.",
+  "categories": [
+    "2007 Chilean films",
+    "2007 Spanish-language films",
+    "2007 action films",
+    "2007 films",
+    "2007 martial arts films",
+    "2007 superhero films",
+    "Articles with short description",
+    "CS1 Spanish-language sources (es)",
+    "Chilean action films",
+    "Chilean martial arts films",
+    "Chilean superhero films",
+    "Films about brothers"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Ernesto Díaz Espinoza"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "2007-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Ariel Mateluna"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "90"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 12,
+  "articleChars": 8563,
+  "articleTitle": "Mirageman",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mirageman",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/8a/Mirageman_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-mirageman-q4479",
+  "collectedAt": "2027-01-01T08:03:08.086Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-mirageman-q4479.html",
+  "cite": "Rare Atlas. \"Mirageman.\" Entry Q4479, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/film-mirageman-q4479.html. Sources: Wikidata Q4479; Wikipedia, \"Mirageman\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4479",
+      "url": "https://www.wikidata.org/wiki/Q4479",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mirageman",
+      "url": "https://en.wikipedia.org/wiki/Mirageman",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

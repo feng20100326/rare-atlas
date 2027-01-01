@@ -1,0 +1,64 @@
+{
+  "id": "building/Q954769",
+  "qid": "Q954769",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Richards Medical Research Laboratories",
+  "titleZh": "理查茲醫學研究實驗室",
+  "description": "construction",
+  "descriptionZh": null,
+  "extract": "The Richards Medical Research Laboratories, located on the campus of the University of Pennsylvania in Philadelphia, were designed by architect Louis Kahn and are considered to have been a breakthrough in his career. The building is configured as a group of laboratory towers with a central service tower. Brick shafts on the periphery hold stairwells and air ducts, producing an effect reminiscent of the ancient Italian towers that Kahn had painted several years earlier.",
+  "categories": [
+    "1960 establishments in Pennsylvania",
+    "All Wikipedia articles written in American English",
+    "Articles with short description",
+    "Buildings and structures on the National Register of Historic Places in Philadelphia",
+    "CS1 errors: ISBN date",
+    "CS1 errors: missing periodical",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Individually listed contributing properties to historic districts on the National Register in Pennsylvania",
+    "Louis Kahn buildings",
+    "Modernist architecture in Pennsylvania",
+    "NRHP infobox with nocat"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Philadelphia"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 342,
+  "articleChars": 30449,
+  "articleTitle": "Richards Medical Research Laboratories",
+  "wikipedia": "https://en.wikipedia.org/wiki/Richards_Medical_Research_Laboratories",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Richards_Labs_Penn.JPG/330px-Richards_Labs_Penn.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-richards-medical-research-laboratories-q954769",
+  "collectedAt": "2027-01-01T08:03:02.964Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-richards-medical-research-laboratories-q954769.html",
+  "cite": "Rare Atlas. \"Richards Medical Research Laboratories.\" Entry Q954769, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/building-richards-medical-research-laboratories-q954769.html. Sources: Wikidata Q954769; Wikipedia, \"Richards Medical Research Laboratories\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q954769",
+      "url": "https://www.wikidata.org/wiki/Q954769",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Richards Medical Research Laboratories",
+      "url": "https://en.wikipedia.org/wiki/Richards_Medical_Research_Laboratories",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

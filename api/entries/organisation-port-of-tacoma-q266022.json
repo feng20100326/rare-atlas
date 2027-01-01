@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q266022",
+  "qid": "Q266022",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Port of Tacoma",
+  "titleZh": "塔科马港",
+  "description": "port",
+  "descriptionZh": null,
+  "extract": "The Port of Tacoma is an independent seaport in Tacoma, Washington. The port was created by a vote of Pierce County citizens on November 5, 1918. The port's marine cargo operations was merged with the Port of Seattle's in 2015 to form the Northwest Seaport Alliance. As of 2025, the port is the 6th busiest container port in North America and one of the 25 busiest in the world.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All articles containing potentially dated statements",
+    "All articles with unsourced statements",
+    "Articles containing potentially dated statements from 2025",
+    "Articles with short description",
+    "Articles with unsourced statements from February 2021",
+    "Articles with unsourced statements from May 2011",
+    "Container terminals",
+    "Coordinates on Wikidata",
+    "Economy of Tacoma, Washington",
+    "Geography of Pierce County, Washington",
+    "Geography of Tacoma, Washington"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Tacoma"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 143,
+  "articleChars": 14683,
+  "articleTitle": "Port of Tacoma",
+  "wikipedia": "https://en.wikipedia.org/wiki/Port_of_Tacoma",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Port_of_Tacoma_NW.jpg/330px-Port_of_Tacoma_NW.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-port-of-tacoma-q266022",
+  "collectedAt": "2027-01-01T08:03:41.153Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-port-of-tacoma-q266022.html",
+  "cite": "Rare Atlas. \"Port of Tacoma.\" Entry Q266022, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/organisation-port-of-tacoma-q266022.html. Sources: Wikidata Q266022; Wikipedia, \"Port of Tacoma\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q266022",
+      "url": "https://www.wikidata.org/wiki/Q266022",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Port of Tacoma",
+      "url": "https://en.wikipedia.org/wiki/Port_of_Tacoma",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

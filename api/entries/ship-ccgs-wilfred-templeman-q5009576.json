@@ -1,0 +1,57 @@
+{
+  "id": "ship/Q5009576",
+  "qid": "Q5009576",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CCGS Wilfred Templeman",
+  "titleZh": null,
+  "description": "ship built in 1982",
+  "descriptionZh": null,
+  "extract": "CCGS Wilfred Templeman was a Canadian Coast Guard fisheries research vessel that entered service 1981 with the Department of Fisheries and Oceans. In 1995 the Fisheries and Oceans and Canadian Coast Guard fleets were amalgamated and Wilfred Templeman joined the Canadian Coast Guard. The research vessel patrolled the coast off Newfoundland and Labrador. In 2011, the vessel was taken out of service, sold to commercial interests and renamed Blain M.",
+  "categories": [
+    "1980 ships",
+    "Alfred Needler-class fisheries research ships",
+    "All Wikipedia articles written in Canadian English",
+    "IMO numbers",
+    "Ship infoboxes without an image",
+    "Ships articles with undated status",
+    "Ships built in Nova Scotia",
+    "Ships of the Canadian Coast Guard",
+    "Use Canadian English from April 2020",
+    "Use dmy dates from April 2020"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 17,
+  "articleChars": 7680,
+  "articleTitle": "CCGS Wilfred Templeman",
+  "wikipedia": "https://en.wikipedia.org/wiki/CCGS_Wilfred_Templeman",
+  "thumbnail": null,
+  "slug": "ship-ccgs-wilfred-templeman-q5009576",
+  "collectedAt": "2027-01-01T08:01:26.885Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-wilfred-templeman-q5009576.html",
+  "cite": "Rare Atlas. \"CCGS Wilfred Templeman.\" Entry Q5009576, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-wilfred-templeman-q5009576.html. Sources: Wikidata Q5009576; Wikipedia, \"CCGS Wilfred Templeman\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5009576",
+      "url": "https://www.wikidata.org/wiki/Q5009576",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CCGS Wilfred Templeman",
+      "url": "https://en.wikipedia.org/wiki/CCGS_Wilfred_Templeman",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

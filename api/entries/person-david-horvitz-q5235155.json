@@ -1,0 +1,74 @@
+{
+  "id": "person/Q5235155",
+  "qid": "Q5235155",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "David Horvitz",
+  "titleZh": null,
+  "description": "American artist",
+  "descriptionZh": null,
+  "extract": "David Horvitz is an American artist who uses art books, photography, performance art, and mail art as media for his work. He is known for his work in the virtual sphere. Horvitz is a graduate from Bard College.",
+  "categories": [
+    "1984 births",
+    "21st-century American male painters",
+    "21st-century American painters",
+    "American contemporary painters",
+    "American modern artists",
+    "American performance artists",
+    "American watercolorists",
+    "Articles with hCards",
+    "Articles with short description",
+    "Artists from Los Angeles",
+    "Bard College alumni",
+    "CS1 German-language sources (de)"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1981-01-01"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Los Angeles"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "conceptual artist"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 87,
+  "articleChars": 17549,
+  "articleTitle": "David Horvitz",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Horvitz",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/David_Horvitz.jpg/330px-David_Horvitz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-david-horvitz-q5235155",
+  "collectedAt": "2027-01-01T08:02:31.159Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-david-horvitz-q5235155.html",
+  "cite": "Rare Atlas. \"David Horvitz.\" Entry Q5235155, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/person-david-horvitz-q5235155.html. Sources: Wikidata Q5235155; Wikipedia, \"David Horvitz\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5235155",
+      "url": "https://www.wikidata.org/wiki/Q5235155",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "David Horvitz",
+      "url": "https://en.wikipedia.org/wiki/David_Horvitz",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

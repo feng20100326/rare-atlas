@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q136821",
+  "qid": "Q136821",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Grande Pointe des Planereuses",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "The Grande Pointe des Planereuses is a mountain of the Mont Blanc massif, located west of Praz de Fort in the canton of Valais, Switzerland. It lies on the range south of the Saleina Glacier.",
+  "categories": [
+    "All stub articles",
+    "Alpine three-thousanders",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Mont Blanc massif",
+    "Mountains of Switzerland",
+    "Mountains of Valais",
+    "Mountains of the Alps",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Valais geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Valais"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "3151"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "45.9682°, 7.0723°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Mont Blanc massif"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 137,
+  "articleChars": 1313,
+  "articleTitle": "Grande Pointe des Planereuses",
+  "wikipedia": "https://en.wikipedia.org/wiki/Grande_Pointe_des_Planereuses",
+  "thumbnail": null,
+  "slug": "mountain-grande-pointe-des-planereuses-q136821",
+  "collectedAt": "2027-01-01T08:04:02.867Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-grande-pointe-des-planereuses-q136821.html",
+  "cite": "Rare Atlas. \"Grande Pointe des Planereuses.\" Entry Q136821, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/mountain-grande-pointe-des-planereuses-q136821.html. Sources: Wikidata Q136821; Wikipedia, \"Grande Pointe des Planereuses\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q136821",
+      "url": "https://www.wikidata.org/wiki/Q136821",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Grande Pointe des Planereuses",
+      "url": "https://en.wikipedia.org/wiki/Grande_Pointe_des_Planereuses",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

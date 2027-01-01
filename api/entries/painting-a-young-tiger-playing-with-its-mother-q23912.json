@@ -1,0 +1,78 @@
+{
+  "id": "painting/Q23912",
+  "qid": "Q23912",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "A Young Tiger Playing with its Mother",
+  "titleZh": null,
+  "description": "painting by Eugène Delacroix",
+  "descriptionZh": null,
+  "extract": "A Young Tiger Playing with its Mother is an 1830–1831 painting by French artist Eugène Delacroix depicting two enormous tigers \"playing\" with each other. Painted early in his career, it shows how the artist was attracted to animal subjects in this period. The painting was exhibited at the Salon of 1831, and archives of Delacroix's will executor, Achille Piron, revealed that the painter had paid 1,200 francs to insure it. It belonged to M. Maurice Cottier and now is on display at Room 77 of the Louvre in Paris.",
+  "categories": [
+    "1831 paintings",
+    "Articles with short description",
+    "Artworks exhibited at the Salon of 1831",
+    "CS1 French-language sources (fr)",
+    "Oil paintings on canvas",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Eugène Delacroix",
+    "Paintings in the Louvre by French artists",
+    "Paintings of tigers",
+    "Short description is different from Wikidata",
+    "Use dmy dates from October 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Eugène Delacroix"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1830-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "tiger"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Louvre"
+    },
+    {
+      "prop": "P217",
+      "label": "inventory number",
+      "value": "RF 1943"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 336,
+  "articleChars": 5352,
+  "articleTitle": "A Young Tiger Playing with Its Mother",
+  "wikipedia": "https://en.wikipedia.org/wiki/A_Young_Tiger_Playing_with_Its_Mother",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Young_tiger_playing_with_its_mother.jpg/330px-Young_tiger_playing_with_its_mother.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-a-young-tiger-playing-with-its-mother-q23912",
+  "collectedAt": "2027-01-01T08:03:45.666Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-a-young-tiger-playing-with-its-mother-q23912.html",
+  "cite": "Rare Atlas. \"A Young Tiger Playing with its Mother.\" Entry Q23912, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/painting-a-young-tiger-playing-with-its-mother-q23912.html. Sources: Wikidata Q23912; Wikipedia, \"A Young Tiger Playing with Its Mother\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23912",
+      "url": "https://www.wikidata.org/wiki/Q23912",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "A Young Tiger Playing with Its Mother",
+      "url": "https://en.wikipedia.org/wiki/A_Young_Tiger_Playing_with_Its_Mother",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

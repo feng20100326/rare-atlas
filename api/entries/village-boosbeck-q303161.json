@@ -1,0 +1,69 @@
+{
+  "id": "village/Q303161",
+  "qid": "Q303161",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Boosbeck",
+  "titleZh": null,
+  "description": "village in North Yorkshire, England, UK",
+  "descriptionZh": null,
+  "extract": "Boosbeck is a village in the borough of Redcar and Cleveland and the ceremonial county of North Yorkshire, England.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All stub articles",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "North Yorkshire geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Places in the Tees Valley",
+    "Redcar and Cleveland",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Redcar and Cleveland"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.5423°, -0.9807°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 88,
+  "articleChars": 2870,
+  "articleTitle": "Boosbeck",
+  "wikipedia": "https://en.wikipedia.org/wiki/Boosbeck",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Boosbeck.jpg/330px-Boosbeck.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-boosbeck-q303161",
+  "collectedAt": "2027-01-01T08:02:46.860Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-boosbeck-q303161.html",
+  "cite": "Rare Atlas. \"Boosbeck.\" Entry Q303161, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/village-boosbeck-q303161.html. Sources: Wikidata Q303161; Wikipedia, \"Boosbeck\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q303161",
+      "url": "https://www.wikidata.org/wiki/Q303161",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Boosbeck",
+      "url": "https://en.wikipedia.org/wiki/Boosbeck",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

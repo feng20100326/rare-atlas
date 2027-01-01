@@ -1,0 +1,69 @@
+{
+  "id": "castle/Q1013243",
+  "qid": "Q1013243",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Neu-Thierstein Castle",
+  "titleZh": null,
+  "description": "castle ruin in Büsserach in the canton of Solothurn, Switzerland",
+  "descriptionZh": null,
+  "extract": "Neu-Thierstein Castle is a castle ruin in the Swiss municipality of Büsserach in the canton of Solothurn, Switzerland. Also referred to as Schloss Thierstein, it is a symbolic landmark of the Lüsseltal valley and the Schwarzbubenland area.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Building and structure articles needing translation from German Wikipedia",
+    "CS1 German-language sources (de)",
+    "CS1 errors: dates",
+    "CS1 maint: url-status",
+    "Castles in the canton of Solothurn",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Switzerland",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Büsserach"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1180-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 18,
+  "articleChars": 4677,
+  "articleTitle": "Neu-Thierstein Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neu-Thierstein_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Burg_Neu-Thierstein_2.jpeg/330px-Burg_Neu-Thierstein_2.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-neu-thierstein-castle-q1013243",
+  "collectedAt": "2027-01-01T08:03:16.979Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-neu-thierstein-castle-q1013243.html",
+  "cite": "Rare Atlas. \"Neu-Thierstein Castle.\" Entry Q1013243, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/castle-neu-thierstein-castle-q1013243.html. Sources: Wikidata Q1013243; Wikipedia, \"Neu-Thierstein Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013243",
+      "url": "https://www.wikidata.org/wiki/Q1013243",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Neu-Thierstein Castle",
+      "url": "https://en.wikipedia.org/wiki/Neu-Thierstein_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

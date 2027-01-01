@@ -1,0 +1,65 @@
+{
+  "id": "telescope/Q223287",
+  "qid": "Q223287",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "(16539) 1991 PY12",
+  "titleZh": "小行星16539",
+  "description": "main-belt minor planet",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1991",
+    "Discoveries by Henry E. Holt",
+    "Eunomia asteroids",
+    "Minor planet object redirects (numbered)",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Henry E. Holt"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Palomar Observatory"
+    }
+  ],
+  "sitelinks": 10,
+  "inboundLinks": 6,
+  "articleChars": 244,
+  "articleTitle": "(16539) 1991 PY12",
+  "wikipedia": "https://en.wikipedia.org/wiki/(16539)_1991_PY12",
+  "thumbnail": null,
+  "slug": "telescope-16539-1991-py12-q223287",
+  "collectedAt": "2027-01-01T08:04:48.685Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-16539-1991-py12-q223287.html",
+  "cite": "Rare Atlas. \"(16539) 1991 PY12.\" Entry Q223287, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/telescope-16539-1991-py12-q223287.html. Sources: Wikidata Q223287; Wikipedia, \"(16539) 1991 PY12\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q223287",
+      "url": "https://www.wikidata.org/wiki/Q223287",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "(16539) 1991 PY12",
+      "url": "https://en.wikipedia.org/wiki/(16539)_1991_PY12",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

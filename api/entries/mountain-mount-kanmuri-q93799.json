@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q93799",
+  "qid": "Q93799",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Mount Kanmuri",
+  "titleZh": null,
+  "description": "mountain in Hiroshima Prefecture, Japan",
+  "descriptionZh": null,
+  "extract": "Mount Kanmuri , also known as Mount Yoshiwa Kanmuri , is a mountain located in the Yoshiwa District of Hatsukaichi, Hiroshima Prefecture, Japan. \"Kanmuri\" is a common name for mountains in Japan; Hiroshima Prefecture has six mountains by this name alone, hence the modifier \"Yoshiwa\".",
+  "categories": [
+    "Articles containing Japanese-language text",
+    "Articles with Japanese-language sources (ja)",
+    "Articles with short description",
+    "CS1 Japanese-language sources (ja)",
+    "Coordinates on Wikidata",
+    "Mountains of Hiroshima Prefecture",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mountain with language parameter",
+    "Pages using the Kartographer extension",
+    "Pages with Japanese IPA",
+    "Short description is different from Wikidata",
+    "Tourist attractions in Hiroshima Prefecture"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Japan"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Hiroshima Prefecture"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1339"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "34.4692°, 132.0756°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Chugoku Mountains"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 7,
+  "articleChars": 3541,
+  "articleTitle": "Mount Kanmuri (Hatsukaichi, Hiroshima)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mount_Kanmuri_(Hatsukaichi,_Hiroshima)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Mt.Kanmuriyama.jpg/330px-Mt.Kanmuriyama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-mount-kanmuri-q93799",
+  "collectedAt": "2027-01-01T08:04:18.699Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-mount-kanmuri-q93799.html",
+  "cite": "Rare Atlas. \"Mount Kanmuri.\" Entry Q93799, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/mountain-mount-kanmuri-q93799.html. Sources: Wikidata Q93799; Wikipedia, \"Mount Kanmuri (Hatsukaichi, Hiroshima)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q93799",
+      "url": "https://www.wikidata.org/wiki/Q93799",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mount Kanmuri (Hatsukaichi, Hiroshima)",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kanmuri_(Hatsukaichi,_Hiroshima)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

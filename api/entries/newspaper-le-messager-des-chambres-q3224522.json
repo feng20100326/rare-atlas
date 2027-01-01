@@ -1,0 +1,55 @@
+{
+  "id": "newspaper/Q3224522",
+  "qid": "Q3224522",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Le Messager des Chambres",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "Le Messager des Chambres was a French newspaper whose founder was the vicount de Martignac, ultra-royalist who fought against the laws of censorship in France under the July Monarchy.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Defunct newspapers published in France",
+    "Mass media in France stubs",
+    "Newspapers established in 1830",
+    "Newspapers published in Paris",
+    "Publications disestablished in 1852",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1830-01-01"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 6,
+  "articleChars": 1155,
+  "articleTitle": "Le Messager des Chambres",
+  "wikipedia": "https://en.wikipedia.org/wiki/Le_Messager_des_Chambres",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Le_Messager_des_Chambres.jpg/330px-Le_Messager_des_Chambres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "newspaper-le-messager-des-chambres-q3224522",
+  "collectedAt": "2027-01-01T08:01:51.514Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-le-messager-des-chambres-q3224522.html",
+  "cite": "Rare Atlas. \"Le Messager des Chambres.\" Entry Q3224522, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/newspaper-le-messager-des-chambres-q3224522.html. Sources: Wikidata Q3224522; Wikipedia, \"Le Messager des Chambres\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3224522",
+      "url": "https://www.wikidata.org/wiki/Q3224522",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Le Messager des Chambres",
+      "url": "https://en.wikipedia.org/wiki/Le_Messager_des_Chambres",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "building/Q959586",
+  "qid": "Q959586",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Palacio de los Leones",
+  "titleZh": null,
+  "description": "building in Rosario, Argentina",
+  "descriptionZh": null,
+  "extract": "Palacio de los Leones is the name of the main municipal building of the city of Rosario, Argentina. The Palace is the seat of the executive branch of the municipal government. It is located at the corner of Buenos Aires and Santa Fe Streets, in front of Plaza 25 de Mayo, and separated from the Cathedral by the promenade known as Pasaje Juramento, which leads to the National Flag Memorial.",
+  "categories": [
+    "All stub articles",
+    "Argentine building and structure stubs",
+    "Articles with short description",
+    "Buildings and structures in Rosario, Santa Fe",
+    "City and town halls in Argentina",
+    "Coordinates on Wikidata",
+    "Government buildings completed in 1898",
+    "Pages using gadget WikiMiniAtlas",
+    "Palaces in Argentina",
+    "Renaissance Revival architecture in Argentina",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Argentina"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Rosario Department"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Italianate architecture"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Rosario"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 15,
+  "articleChars": 2051,
+  "articleTitle": "Palacio de los Leones",
+  "wikipedia": "https://en.wikipedia.org/wiki/Palacio_de_los_Leones",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Palacio_de_los_Leones_5.jpg/330px-Palacio_de_los_Leones_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-palacio-de-los-leones-q959586",
+  "collectedAt": "2027-01-01T08:03:11.498Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-palacio-de-los-leones-q959586.html",
+  "cite": "Rare Atlas. \"Palacio de los Leones.\" Entry Q959586, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/building-palacio-de-los-leones-q959586.html. Sources: Wikidata Q959586; Wikipedia, \"Palacio de los Leones\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q959586",
+      "url": "https://www.wikidata.org/wiki/Q959586",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Palacio de los Leones",
+      "url": "https://en.wikipedia.org/wiki/Palacio_de_los_Leones",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

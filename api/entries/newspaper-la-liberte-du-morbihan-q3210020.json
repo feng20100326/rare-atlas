@@ -1,0 +1,53 @@
+{
+  "id": "newspaper/Q3210020",
+  "qid": "Q3210020",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "La Liberté du Morbihan",
+  "titleZh": null,
+  "description": "newspaper",
+  "descriptionZh": null,
+  "extract": "\nLa Liberté du Morbihan is the title under which, on 18 August 1944, the evening newspaper of Le Morbihan Libéré was published, in support of the French Resistance. The first issue was published on 5 August and dated the 6th. The last issue appeared on 28 October 1995.",
+  "categories": [
+    "Newspapers established in 1944"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1944-08-18"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 4,
+  "articleChars": 3035,
+  "articleTitle": "La Liberté du Morbihan",
+  "wikipedia": "https://en.wikipedia.org/wiki/La_Libert%C3%A9_du_Morbihan",
+  "thumbnail": null,
+  "slug": "newspaper-la-liberte-du-morbihan-q3210020",
+  "collectedAt": "2027-01-01T08:01:56.562Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-la-liberte-du-morbihan-q3210020.html",
+  "cite": "Rare Atlas. \"La Liberté du Morbihan.\" Entry Q3210020, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/newspaper-la-liberte-du-morbihan-q3210020.html. Sources: Wikidata Q3210020; Wikipedia, \"La Liberté du Morbihan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3210020",
+      "url": "https://www.wikidata.org/wiki/Q3210020",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "La Liberté du Morbihan",
+      "url": "https://en.wikipedia.org/wiki/La_Libert%C3%A9_du_Morbihan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "village/Q302496",
+  "qid": "Q302496",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Carmel",
+  "titleZh": null,
+  "description": "village in Gwynedd, Wales, UK",
+  "descriptionZh": null,
+  "extract": "Carmel is a small village near Y Fron in Gwynedd, north-west Wales. The village is built up mainly of Victorian homes, with a more modern area. The village contains a number of chapels, which are gradually closing down and some being converted into homes. The Victorian village school and post office have also been closed. The last of the village's shops closed in 2014. There are a number of other businesses including a driving school, coal merchant and a garage. Nearby villages are Penygroes and Groeslon. Notable residents have included Dafydd Glyn Jones, Sir Thomas Parry (1904–1985), Principal of University College of Wales, Aberystwyth, from 1958 to 1969 and the artist Ifor Pritchard.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from March 2016",
+    "Articles with OS grid coordinates",
+    "Articles with short description",
+    "Biblical place-names in Wales",
+    "Coordinates on Wikidata",
+    "Gwynedd geography stubs",
+    "Llandwrog",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Gwynedd"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "53.0708°, -4.2497°"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 228,
+  "articleChars": 2736,
+  "articleTitle": "Carmel, Gwynedd",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carmel,_Gwynedd",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Carmel_village_-_geograph.org.uk_-_141351.jpg/330px-Carmel_village_-_geograph.org.uk_-_141351.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-carmel-q302496",
+  "collectedAt": "2027-01-01T08:02:57.381Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-carmel-q302496.html",
+  "cite": "Rare Atlas. \"Carmel.\" Entry Q302496, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/village-carmel-q302496.html. Sources: Wikidata Q302496; Wikipedia, \"Carmel, Gwynedd\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q302496",
+      "url": "https://www.wikidata.org/wiki/Q302496",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Carmel, Gwynedd",
+      "url": "https://en.wikipedia.org/wiki/Carmel,_Gwynedd",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

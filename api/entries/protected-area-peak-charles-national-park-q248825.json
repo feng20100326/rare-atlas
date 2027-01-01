@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q248825",
+  "qid": "Q248825",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Peak Charles National Park",
+  "titleZh": null,
+  "description": "national park in Western Australia",
+  "descriptionZh": null,
+  "extract": "Peak Charles National Park is a national park in Western Australia, 507 kilometres (315 mi) east of Perth and 170 km (110 mi) north west of Esperance.",
+  "categories": [
+    "1979 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Goldfields–Esperance",
+    "Great Western Woodlands",
+    "IUCN Category II",
+    "National parks of Western Australia",
+    "Official website not in Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1979"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Western Australia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1979-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-32.9097°, 121.1070°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "400"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 169,
+  "articleChars": 5578,
+  "articleTitle": "Peak Charles National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peak_Charles_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Peak_Charles_10_Peak_Charles_NP_V-2013.jpeg/330px-Peak_Charles_10_Peak_Charles_NP_V-2013.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-peak-charles-national-park-q248825",
+  "collectedAt": "2027-01-01T08:03:33.519Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-peak-charles-national-park-q248825.html",
+  "cite": "Rare Atlas. \"Peak Charles National Park.\" Entry Q248825, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/protected-area-peak-charles-national-park-q248825.html. Sources: Wikidata Q248825; Wikipedia, \"Peak Charles National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q248825",
+      "url": "https://www.wikidata.org/wiki/Q248825",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Peak Charles National Park",
+      "url": "https://en.wikipedia.org/wiki/Peak_Charles_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

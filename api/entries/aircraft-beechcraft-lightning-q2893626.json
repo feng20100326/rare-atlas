@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q2893626",
+  "qid": "Q2893626",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Beechcraft Lightning",
+  "titleZh": null,
+  "description": "experimental civilian turboprop aircraft",
+  "descriptionZh": null,
+  "extract": "The Beechcraft Model 38P Lightning was an experimental turboprop aircraft built and tested by Beechcraft in the 1980s.",
+  "categories": [
+    "1980s United States civil utility aircraft",
+    "Abandoned civil aircraft projects of the United States",
+    "Aircraft first flown in 1982",
+    "Aircraft with retractable tricycle landing gear",
+    "All articles with unsourced statements",
+    "Articles with short description",
+    "Articles with unsourced statements from March 2026",
+    "Beechcraft aircraft",
+    "Commons category link from Wikidata",
+    "Low-wing aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Beechcraft"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 68,
+  "articleChars": 6108,
+  "articleTitle": "Beechcraft Lightning",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beechcraft_Lightning",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Baylescraft_Lightning_%28N241FS%2C_cn_RB01%29_%2812-12-2023%29.jpg/330px-Baylescraft_Lightning_%28N241FS%2C_cn_RB01%29_%2812-12-2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-beechcraft-lightning-q2893626",
+  "collectedAt": "2027-01-01T08:04:21.014Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-beechcraft-lightning-q2893626.html",
+  "cite": "Rare Atlas. \"Beechcraft Lightning.\" Entry Q2893626, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/aircraft-beechcraft-lightning-q2893626.html. Sources: Wikidata Q2893626; Wikipedia, \"Beechcraft Lightning\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2893626",
+      "url": "https://www.wikidata.org/wiki/Q2893626",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Beechcraft Lightning",
+      "url": "https://en.wikipedia.org/wiki/Beechcraft_Lightning",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

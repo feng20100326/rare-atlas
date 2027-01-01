@@ -1,0 +1,61 @@
+{
+  "id": "organisation/Q675337",
+  "qid": "Q675337",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Drakkar Productions",
+  "titleZh": null,
+  "description": "French record label",
+  "descriptionZh": null,
+  "extract": "Drakkar Productions is a French record label that has released many recordings of black metal bands throughout the world, on CD, cassette and vinyl. They have usually limited the prints to 1,000 copies or less, but some have been known to vary. The label is now notorious for its Les Légions Noires releases, as well as other black metal bands that are known throughout the world.",
+  "categories": [
+    "Articles with short description",
+    "Black metal record labels",
+    "CS1 French-language sources (fr)",
+    "Death metal record labels",
+    "French independent record labels",
+    "Record labels established in 1994",
+    "Short description is different from Wikidata",
+    "Short description matches Wikidata",
+    "Use dmy dates from May 2021"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1994-01-01"
+    }
+  ],
+  "sitelinks": 1,
+  "inboundLinks": 56,
+  "articleChars": 41487,
+  "articleTitle": "Drakkar Productions",
+  "wikipedia": "https://en.wikipedia.org/wiki/Drakkar_Productions",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/54/Drakkarproductions.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "organisation-drakkar-productions-q675337",
+  "collectedAt": "2027-01-01T08:01:25.327Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-drakkar-productions-q675337.html",
+  "cite": "Rare Atlas. \"Drakkar Productions.\" Entry Q675337, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/organisation-drakkar-productions-q675337.html. Sources: Wikidata Q675337; Wikipedia, \"Drakkar Productions\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q675337",
+      "url": "https://www.wikidata.org/wiki/Q675337",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Drakkar Productions",
+      "url": "https://en.wikipedia.org/wiki/Drakkar_Productions",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

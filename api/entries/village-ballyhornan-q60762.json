@@ -1,0 +1,69 @@
+{
+  "id": "village/Q60762",
+  "qid": "Q60762",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Ballyhornan",
+  "titleZh": null,
+  "description": "village in County Down, Northern Ireland, UK",
+  "descriptionZh": null,
+  "extract": "Ballyhornan is a small village and townland in eastern County Down, Northern Ireland. It is located along the Irish Sea coast, less than 10 miles from Downpatrick. The village had a population of 455 at the 2021 census. It lies near the site of the former RAF Bishopscourt installation, which closed in 1990, and much of the housing outside the boundaries of the traditional settlement was used by RAF airmen.",
+  "categories": [
+    "All articles with dead external links",
+    "Articles containing Irish-language text",
+    "Articles with dead external links from May 2015",
+    "Articles with short description",
+    "CS1 errors: bare URL",
+    "CS1 errors: missing title",
+    "CS1 maint: deprecated archival service",
+    "Civil parish of Dunsfort, County Down",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Northern Ireland"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.3000°, -5.5500°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 256,
+  "articleChars": 10656,
+  "articleTitle": "Ballyhornan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ballyhornan",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Ballyhornan1.jpg/330px-Ballyhornan1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-ballyhornan-q60762",
+  "collectedAt": "2027-01-01T08:03:20.970Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-ballyhornan-q60762.html",
+  "cite": "Rare Atlas. \"Ballyhornan.\" Entry Q60762, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/village-ballyhornan-q60762.html. Sources: Wikidata Q60762; Wikipedia, \"Ballyhornan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q60762",
+      "url": "https://www.wikidata.org/wiki/Q60762",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ballyhornan",
+      "url": "https://en.wikipedia.org/wiki/Ballyhornan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

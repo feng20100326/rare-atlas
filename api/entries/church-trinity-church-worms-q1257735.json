@@ -1,0 +1,70 @@
+{
+  "id": "church/Q1257735",
+  "qid": "Q1257735",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Trinity Church, Worms",
+  "titleZh": null,
+  "description": "church building in Rhineland-Palatinate, Germany",
+  "descriptionZh": null,
+  "extract": "The Holy Trinity Church, full name Reformation Memorial Church of the Holy Trinity is the largest Protestant church in Worms. The baroque hall building is centrally located on the market square of the city and is now under conservation.",
+  "categories": [
+    "All articles lacking sources",
+    "Articles lacking sources from October 2013",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Churches in Worms, Germany",
+    "Coordinates on Wikidata",
+    "Heritage sites in Rhineland-Palatinate",
+    "Pages using gadget WikiMiniAtlas",
+    "Protestant churches in Rhineland-Palatinate"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Worms"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "baroque architecture"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1725-07-31"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 5,
+  "articleChars": 822,
+  "articleTitle": "Trinity Church, Worms",
+  "wikipedia": "https://en.wikipedia.org/wiki/Trinity_Church,_Worms",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Worms-Dreifaltigkeitskirche.jpg/330px-Worms-Dreifaltigkeitskirche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-trinity-church-worms-q1257735",
+  "collectedAt": "2027-01-01T08:02:25.616Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-trinity-church-worms-q1257735.html",
+  "cite": "Rare Atlas. \"Trinity Church, Worms.\" Entry Q1257735, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/church-trinity-church-worms-q1257735.html. Sources: Wikidata Q1257735; Wikipedia, \"Trinity Church, Worms\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1257735",
+      "url": "https://www.wikidata.org/wiki/Q1257735",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Trinity Church, Worms",
+      "url": "https://en.wikipedia.org/wiki/Trinity_Church,_Worms",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

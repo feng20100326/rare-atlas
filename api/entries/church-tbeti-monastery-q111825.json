@@ -1,0 +1,62 @@
+{
+  "id": "church/Q111825",
+  "qid": "Q111825",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Tbeti Monastery",
+  "titleZh": null,
+  "description": "former Georgian Orthodox monastery in Artvin Province, Turkey",
+  "descriptionZh": null,
+  "extract": "The Monastery of the Virgin Mary of Tbeti is a ruined medieval Georgian Orthodox monastery. It was built in the historical territory of Georgia, and is now found in Turkey. It is located on the banks of the Imerkhevi river, and is 15 kilometres (9.3 mi) away from the present-day city of Şavşat. The Tbeti Monastery was an important cultural and literary center of medieval Georgia, where many hagiographic works were written by the monks living in the monastery. The monastery was made up of several buildings, of which only the ruins of the main temple remain to this day. A Muslim mosque was also operated within the temple grounds, until the end of the 19th century.",
+  "categories": [
+    "Articles with short description",
+    "CS1 Georgian-language sources (ka)",
+    "CS1 maint: publisher location",
+    "Coordinates on Wikidata",
+    "Medieval architecture",
+    "Medieval buildings and structures",
+    "Monasteries in Turkey",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Turkey"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Cevizli"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 33,
+  "articleChars": 13550,
+  "articleTitle": "Tbeti Monastery",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tbeti_Monastery",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tbethi.jpg/330px-Tbethi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-tbeti-monastery-q111825",
+  "collectedAt": "2027-01-01T08:03:37.377Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-tbeti-monastery-q111825.html",
+  "cite": "Rare Atlas. \"Tbeti Monastery.\" Entry Q111825, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/church-tbeti-monastery-q111825.html. Sources: Wikidata Q111825; Wikipedia, \"Tbeti Monastery\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q111825",
+      "url": "https://www.wikidata.org/wiki/Q111825",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Tbeti Monastery",
+      "url": "https://en.wikipedia.org/wiki/Tbeti_Monastery",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

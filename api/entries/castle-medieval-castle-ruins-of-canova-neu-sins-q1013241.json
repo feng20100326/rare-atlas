@@ -1,0 +1,68 @@
+{
+  "id": "castle/Q1013241",
+  "qid": "Q1013241",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Medieval Castle Ruins of Canova (Neu-Sins)",
+  "titleZh": null,
+  "description": "castle ruins in Paspels, in the canton of Grisons, Switzerland",
+  "descriptionZh": null,
+  "extract": "Neu-Süns Castle, Neu-Sins Castle or Canova is a ruined castle in the municipality of Domleschg in the Viamala Region of the canton of Graubünden in Switzerland.",
+  "categories": [
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Castles in the Grisons",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Cultural property of regional significance in the Grisons",
+    "HDS not on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Switzerland",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Domleschg"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1250-01-01"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 4264,
+  "articleTitle": "Neu-Süns Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neu-S%C3%BCns_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Canova_Turm.jpg/330px-Canova_Turm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-medieval-castle-ruins-of-canova-neu-sins-q1013241",
+  "collectedAt": "2027-01-01T08:02:27.480Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-medieval-castle-ruins-of-canova-neu-sins-q1013241.html",
+  "cite": "Rare Atlas. \"Medieval Castle Ruins of Canova (Neu-Sins).\" Entry Q1013241, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/castle-medieval-castle-ruins-of-canova-neu-sins-q1013241.html. Sources: Wikidata Q1013241; Wikipedia, \"Neu-Süns Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013241",
+      "url": "https://www.wikidata.org/wiki/Q1013241",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Neu-Süns Castle",
+      "url": "https://en.wikipedia.org/wiki/Neu-S%C3%BCns_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

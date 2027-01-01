@@ -1,0 +1,66 @@
+{
+  "id": "village/Q43544",
+  "qid": "Q43544",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Qaleh Bagh",
+  "titleZh": null,
+  "description": "village in Riz District, Bushehr Province, Iran",
+  "descriptionZh": null,
+  "extract": "Qaleh Bagh is a village in Anarestan Rural District, Riz District, Jam County, Bushehr Province, Iran. At the 2006 census, its population was 109, in 18 families.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Persian-language text",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Jam County geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Jam County",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Iran"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Anarestan Rural District"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "28.0411°, 52.0600°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 81,
+  "articleChars": 1874,
+  "articleTitle": "Qaleh Bagh",
+  "wikipedia": "https://en.wikipedia.org/wiki/Qaleh_Bagh",
+  "thumbnail": null,
+  "slug": "village-qaleh-bagh-q43544",
+  "collectedAt": "2027-01-01T08:04:13.250Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-qaleh-bagh-q43544.html",
+  "cite": "Rare Atlas. \"Qaleh Bagh.\" Entry Q43544, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/village-qaleh-bagh-q43544.html. Sources: Wikidata Q43544; Wikipedia, \"Qaleh Bagh\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q43544",
+      "url": "https://www.wikidata.org/wiki/Q43544",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Qaleh Bagh",
+      "url": "https://en.wikipedia.org/wiki/Qaleh_Bagh",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

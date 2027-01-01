@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q5011001",
+  "qid": "Q5011001",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CGS Simcoe",
+  "titleZh": null,
+  "description": "Canadian lighthouse supply and buoy vessel",
+  "descriptionZh": null,
+  "extract": "CGS Simcoe was a lighthouse supply and buoy vessel of the Canadian government acquired for service on the Great Lakes. Entering service in 1909, Simcoe was active until 1917 when the vessel foundered while transiting to Saint John, New Brunswick with the loss of 44 persons.",
+  "categories": [
+    "1909 ships",
+    "All Wikipedia articles written in Canadian English",
+    "All articles needing coordinates",
+    "Articles missing coordinates without coordinates on Wikidata",
+    "Articles with short description",
+    "Atlantic Ocean articles missing geocoordinate data",
+    "Canadian Government Ship",
+    "Maritime incidents in December 1917",
+    "Navaids tenders of the Canadian Coast Guard",
+    "Ships built by Swan Hunter",
+    "Shipwrecks in the Gulf of Saint Lawrence",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Swan Hunter"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 208,
+  "articleChars": 4785,
+  "articleTitle": "CGS Simcoe",
+  "wikipedia": "https://en.wikipedia.org/wiki/CGS_Simcoe",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/CGS_Simcoe_%281909%29.jpg/330px-CGS_Simcoe_%281909%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-cgs-simcoe-q5011001",
+  "collectedAt": "2027-01-01T08:01:54.404Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-cgs-simcoe-q5011001.html",
+  "cite": "Rare Atlas. \"CGS Simcoe.\" Entry Q5011001, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/ship-cgs-simcoe-q5011001.html. Sources: Wikidata Q5011001; Wikipedia, \"CGS Simcoe\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5011001",
+      "url": "https://www.wikidata.org/wiki/Q5011001",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CGS Simcoe",
+      "url": "https://en.wikipedia.org/wiki/CGS_Simcoe",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

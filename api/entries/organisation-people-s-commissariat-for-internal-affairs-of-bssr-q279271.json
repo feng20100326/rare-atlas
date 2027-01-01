@@ -1,0 +1,62 @@
+{
+  "id": "organisation/Q279271",
+  "qid": "Q279271",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "People's Commissariat for Internal Affairs of BSSR",
+  "titleZh": null,
+  "description": "state body of the Byelorussian SSR (1920–1946)",
+  "descriptionZh": null,
+  "extract": "The People's Commissariat for Internal Affairs of the Byelorussian SSR was a republican state administration body responsible for combating crime and maintaining public order. It was directly involved in the deployment and implementation of mass repressions and killings in the BSSR.",
+  "categories": [
+    "Articles containing Belarusian-language text",
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "CS1 Russian-language sources (ru)",
+    "CS1 uses Russian-language script (ru)",
+    "Government agencies disestablished in 1946",
+    "Government agencies established in 1920",
+    "Government agencies established in 1934",
+    "NKVD",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Soviet Union"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1920-12-17"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 6,
+  "articleChars": 7883,
+  "articleTitle": "NKUS BSSR",
+  "wikipedia": "https://en.wikipedia.org/wiki/NKUS_BSSR",
+  "thumbnail": null,
+  "slug": "organisation-people-s-commissariat-for-internal-affairs-of-bssr-q279271",
+  "collectedAt": "2027-01-01T08:03:14.706Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-people-s-commissariat-for-internal-affairs-of-bssr-q279271.html",
+  "cite": "Rare Atlas. \"People's Commissariat for Internal Affairs of BSSR.\" Entry Q279271, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/organisation-people-s-commissariat-for-internal-affairs-of-bssr-q279271.html. Sources: Wikidata Q279271; Wikipedia, \"NKUS BSSR\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q279271",
+      "url": "https://www.wikidata.org/wiki/Q279271",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "NKUS BSSR",
+      "url": "https://en.wikipedia.org/wiki/NKUS_BSSR",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q5322892",
+  "qid": "Q5322892",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "EDZ Irigary Bridge",
+  "titleZh": null,
+  "description": "bridge in United States of America",
+  "descriptionZh": null,
+  "extract": "The EDZ Irigary Bridge is a historic Pennsylvania truss bridge in southeastern Johnson County, Wyoming. The bridge was built in 1913 at Sussex, Wyoming, and moved in 1963 to Irigary Road. The bridge was listed on the National Register of Historic Places in 1985 as part of a Multiple Property Submission devoted to historic bridges in Wyoming.",
+  "categories": [
+    "1913 establishments in Wyoming",
+    "All Wikipedia articles written in American English",
+    "Articles using NRISref without a reference number",
+    "Articles with short description",
+    "Bridges completed in 1913",
+    "Buildings and structures in Johnson County, Wyoming",
+    "Canton Bridge Company",
+    "Coordinates on Wikidata",
+    "Historic American Engineering Record in Wyoming",
+    "National Register of Historic Places in Johnson County, Wyoming",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Wyoming"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.9422°, -106.1561°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 34,
+  "articleChars": 5239,
+  "articleTitle": "EDZ Irigary Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/EDZ_Irigary_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Irigrary_Powder_River_Bridge.jpg/330px-Irigrary_Powder_River_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-edz-irigary-bridge-q5322892",
+  "collectedAt": "2027-01-01T08:02:06.717Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-edz-irigary-bridge-q5322892.html",
+  "cite": "Rare Atlas. \"EDZ Irigary Bridge.\" Entry Q5322892, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/bridge-edz-irigary-bridge-q5322892.html. Sources: Wikidata Q5322892; Wikipedia, \"EDZ Irigary Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5322892",
+      "url": "https://www.wikidata.org/wiki/Q5322892",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "EDZ Irigary Bridge",
+      "url": "https://en.wikipedia.org/wiki/EDZ_Irigary_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

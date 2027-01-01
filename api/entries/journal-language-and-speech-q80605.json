@@ -1,0 +1,73 @@
+{
+  "id": "journal/Q80605",
+  "qid": "Q80605",
+  "type": "journal",
+  "typeLabel": "Academic journal",
+  "title": "Language and Speech",
+  "titleZh": null,
+  "description": "journal",
+  "descriptionZh": null,
+  "extract": "Language and Speech is a peer-reviewed academic journal that publishes papers in the fields of linguistics, experimental psychology, audiology and speech-language pathology. The journal's editors are Cynthia Clopper and Holger Mitterer. It has been in publication since 1958. It was first published by Kingston Press Services, and Sage Publications has been the publisher since 2008.",
+  "categories": [
+    "All stub articles",
+    "Articles with outdated impact factors from 2016",
+    "Articles with short description",
+    "CS1 errors: periodical ignored",
+    "English-language journals",
+    "Linguistics journal stubs",
+    "Official website different in Wikidata and Wikipedia",
+    "Quarterly journals",
+    "Quarterly journals (infobox)",
+    "Sage Publishing academic journals",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P123",
+      "label": "publisher",
+      "value": "Sage Publishing"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    },
+    {
+      "prop": "P236",
+      "label": "ISSN",
+      "value": "0023-8309"
+    },
+    {
+      "prop": "P495",
+      "label": "country of origin",
+      "value": "United Kingdom"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 21,
+  "articleChars": 3803,
+  "articleTitle": "Language and Speech",
+  "wikipedia": "https://en.wikipedia.org/wiki/Language_and_Speech",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/cc/Language_and_Speech.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "journal-language-and-speech-q80605",
+  "collectedAt": "2027-01-01T08:02:40.254Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/journal-language-and-speech-q80605.html",
+  "cite": "Rare Atlas. \"Language and Speech.\" Entry Q80605, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/journal-language-and-speech-q80605.html. Sources: Wikidata Q80605; Wikipedia, \"Language and Speech\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q80605",
+      "url": "https://www.wikidata.org/wiki/Q80605",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Language and Speech",
+      "url": "https://en.wikipedia.org/wiki/Language_and_Speech",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

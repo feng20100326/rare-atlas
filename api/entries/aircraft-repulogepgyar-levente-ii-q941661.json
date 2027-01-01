@@ -1,0 +1,59 @@
+{
+  "id": "aircraft/Q941661",
+  "qid": "Q941661",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Repülőgépgyár Levente II",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Repülőgépgyár Levente series is a Hungarian two-seat trainer and liaison aircraft from World War II. Thanks to the simple, easy-to-repair design, despite the seemingly rudimentary appearance, the type was well suited to army co-operation and liaison tasks, and Levente IIs withstood damage well, thus they could survive the fire of contemporary aircraft such as the Lavochkin La-5 and Ilyushin Il-2.",
+  "categories": [
+    "1940s Hungarian military utility aircraft",
+    "Aircraft first flown in 1940",
+    "Aircraft with fixed conventional landing gear",
+    "All articles lacking in-text citations",
+    "All articles with unsourced statements",
+    "Articles lacking in-text citations from September 2014",
+    "Articles with short description",
+    "Articles with unsourced statements from March 2020",
+    "CS1 Hungarian-language sources (hu)",
+    "Commons category link is on Wikidata",
+    "Parasol-wing aircraft",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 80,
+  "articleChars": 9575,
+  "articleTitle": "Repülőgépgyár Levente II",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rep%C3%BCl%C5%91g%C3%A9pgy%C3%A1r_Levente_II",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Az_utols%C3%B3k%C3%A9nt_fennmaradt_Levente_II._a_magyar_K%C3%B6zleked%C3%A9si_M%C3%BAzeum_t%C3%A1rlat%C3%A1ban.jpg/330px-Az_utols%C3%B3k%C3%A9nt_fennmaradt_Levente_II._a_magyar_K%C3%B6zleked%C3%A9si_M%C3%BAzeum_t%C3%A1rlat%C3%A1ban.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-repulogepgyar-levente-ii-q941661",
+  "collectedAt": "2027-01-01T08:04:26.096Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-repulogepgyar-levente-ii-q941661.html",
+  "cite": "Rare Atlas. \"Repülőgépgyár Levente II.\" Entry Q941661, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/aircraft-repulogepgyar-levente-ii-q941661.html. Sources: Wikidata Q941661; Wikipedia, \"Repülőgépgyár Levente II\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q941661",
+      "url": "https://www.wikidata.org/wiki/Q941661",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Repülőgépgyár Levente II",
+      "url": "https://en.wikipedia.org/wiki/Rep%C3%BCl%C5%91g%C3%A9pgy%C3%A1r_Levente_II",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

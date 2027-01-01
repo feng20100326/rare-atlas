@@ -1,0 +1,74 @@
+{
+  "id": "film/Q4733",
+  "qid": "Q4733",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Bloodbath at the House of Death",
+  "titleZh": "死屋血浴",
+  "description": "1983 film directed by Ray Cameron",
+  "descriptionZh": null,
+  "extract": "Bloodbath at the House of Death is a 1984 British comedy horror film directed by Ray Cameron and starring Kenny Everett, Pamela Stephenson and Vincent Price. It is an over-the-top spoof loosely inspired by The Amityville Horror and other horror films of the era, including Alien, The Exorcist and Poltergeist, among others, concerning the investigation by a pair of scientists of a manor house under the control of Satanist monks.",
+  "categories": [
+    "1980s ghost films",
+    "1980s haunted house films",
+    "1980s parody films",
+    "1984 British films",
+    "1984 English-language films",
+    "1984 comedy horror films",
+    "1984 films",
+    "1984 supernatural films",
+    "Articles with short description",
+    "British comedy horror films",
+    "British haunted house films",
+    "British parody films"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Ray Cameron"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1984-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Gareth Hunt"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "88"
+    }
+  ],
+  "sitelinks": 11,
+  "inboundLinks": 53,
+  "articleChars": 8308,
+  "articleTitle": "Bloodbath at the House of Death",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bloodbath_at_the_House_of_Death",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/2f/Bloodbath_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-bloodbath-at-the-house-of-death-q4733",
+  "collectedAt": "2027-01-01T08:04:42.876Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-bloodbath-at-the-house-of-death-q4733.html",
+  "cite": "Rare Atlas. \"Bloodbath at the House of Death.\" Entry Q4733, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/film-bloodbath-at-the-house-of-death-q4733.html. Sources: Wikidata Q4733; Wikipedia, \"Bloodbath at the House of Death\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4733",
+      "url": "https://www.wikidata.org/wiki/Q4733",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bloodbath at the House of Death",
+      "url": "https://en.wikipedia.org/wiki/Bloodbath_at_the_House_of_Death",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

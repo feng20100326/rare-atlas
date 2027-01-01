@@ -1,0 +1,61 @@
+{
+  "id": "ship/Q5009554",
+  "qid": "Q5009554",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "CCGS Private Robertson V.C.",
+  "titleZh": null,
+  "description": "ship built in 2012",
+  "descriptionZh": null,
+  "extract": "CCGS Private Robertson V.C. is the first vessel of the Canadian Coast Guard's Hero-class patrol vessels. The ship entered service in 2012, tasked with enforcing Canadian maritime law within Canada's nautical borders. The ship is in active service and is based at the Bedford Institute of Oceanography in Dartmouth, Nova Scotia. It was previously based at CCG Patricia Bay in Sidney, British Columbia.",
+  "categories": [
+    "2012 ships",
+    "All Wikipedia articles written in Canadian English",
+    "Hero-class patrol boats",
+    "IMO numbers",
+    "Patrol boats of the Canadian Coast Guard",
+    "Ships built by Irving Shipbuilding",
+    "Ships built in Nova Scotia",
+    "Use Canadian English from September 2026",
+    "Use dmy dates from May 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Halifax Shipyard"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 26,
+  "articleChars": 8766,
+  "articleTitle": "CCGS Private Robertson V.C.",
+  "wikipedia": "https://en.wikipedia.org/wiki/CCGS_Private_Robertson_V.C.",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/CCGS_Private_Robertson_V.C.jpg/330px-CCGS_Private_Robertson_V.C.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ccgs-private-robertson-v-c-q5009554",
+  "collectedAt": "2027-01-01T08:02:33.478Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-private-robertson-v-c-q5009554.html",
+  "cite": "Rare Atlas. \"CCGS Private Robertson V.C..\" Entry Q5009554, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/ship-ccgs-private-robertson-v-c-q5009554.html. Sources: Wikidata Q5009554; Wikipedia, \"CCGS Private Robertson V.C.\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q5009554",
+      "url": "https://www.wikidata.org/wiki/Q5009554",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "CCGS Private Robertson V.C.",
+      "url": "https://en.wikipedia.org/wiki/CCGS_Private_Robertson_V.C.",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

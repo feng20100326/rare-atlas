@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q273630",
+  "qid": "Q273630",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "École supérieure de biotechnologie Strasbourg",
+  "titleZh": null,
+  "description": "school",
+  "descriptionZh": null,
+  "extract": "The French École supérieure de biotechnologie Strasbourg, also called European School of Biotechnology, Strasbourg (ESBS) is a scientific college situated in Illkirch. It was founded in 1982 as an autonomous institute within the University of Strasbourg and offers an international biotechnology program.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from August 2024",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "University of Strasbourg"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1982-01-01"
+    },
+    {
+      "prop": "P112",
+      "label": "founder",
+      "value": "Pierre Chambon"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 219,
+  "articleChars": 3490,
+  "articleTitle": "École supérieure de biotechnologie Strasbourg",
+  "wikipedia": "https://en.wikipedia.org/wiki/%C3%89cole_sup%C3%A9rieure_de_biotechnologie_Strasbourg",
+  "thumbnail": null,
+  "slug": "organisation-ecole-superieure-de-biotechnologie-strasbourg-q273630",
+  "collectedAt": "2027-01-01T08:02:37.133Z",
+  "day": "2027-01-01",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-ecole-superieure-de-biotechnologie-strasbourg-q273630.html",
+  "cite": "Rare Atlas. \"École supérieure de biotechnologie Strasbourg.\" Entry Q273630, published 2027-01-01. https://feng20100326.github.io/rare-atlas/entries/organisation-ecole-superieure-de-biotechnologie-strasbourg-q273630.html. Sources: Wikidata Q273630; Wikipedia, \"École supérieure de biotechnologie Strasbourg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q273630",
+      "url": "https://www.wikidata.org/wiki/Q273630",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "École supérieure de biotechnologie Strasbourg",
+      "url": "https://en.wikipedia.org/wiki/%C3%89cole_sup%C3%A9rieure_de_biotechnologie_Strasbourg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
