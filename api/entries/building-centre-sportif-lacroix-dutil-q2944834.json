@@ -1,0 +1,69 @@
+{
+  "id": "building/Q2944834",
+  "qid": "Q2944834",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Centre Sportif Lacroix-Dutil",
+  "titleZh": null,
+  "description": "sports complex in Saint-Georges, Quebec, Canada",
+  "descriptionZh": null,
+  "extract": "The Centre Sportif Lacroix-Dutil is a multi-purpose arena in Saint-Georges, Quebec, Canada. It has a capacity of 2,476.",
+  "categories": [
+    "1968 establishments in Quebec",
+    "All Wikipedia articles written in Canadian English",
+    "All stub articles",
+    "Articles with short description",
+    "Buildings and structures in Chaudière-Appalaches",
+    "CS1 Canadian French-language sources (fr-ca)",
+    "CS1 French-language sources (fr)",
+    "Canadian ice hockey venue stubs",
+    "Coordinates on Wikidata",
+    "Ice hockey venues in Quebec",
+    "Indoor arenas in Quebec",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Saint-Georges"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Parc des Bâtisseurs"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 18,
+  "articleChars": 2711,
+  "articleTitle": "Centre Sportif Lacroix-Dutil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Centre_Sportif_Lacroix-Dutil",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Centre_sportif_Lacroix-Dutil.JPG/330px-Centre_sportif_Lacroix-Dutil.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-centre-sportif-lacroix-dutil-q2944834",
+  "collectedAt": "2027-01-02T08:01:22.337Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-centre-sportif-lacroix-dutil-q2944834.html",
+  "cite": "Rare Atlas. \"Centre Sportif Lacroix-Dutil.\" Entry Q2944834, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/building-centre-sportif-lacroix-dutil-q2944834.html. Sources: Wikidata Q2944834; Wikipedia, \"Centre Sportif Lacroix-Dutil\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2944834",
+      "url": "https://www.wikidata.org/wiki/Q2944834",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Centre Sportif Lacroix-Dutil",
+      "url": "https://en.wikipedia.org/wiki/Centre_Sportif_Lacroix-Dutil",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

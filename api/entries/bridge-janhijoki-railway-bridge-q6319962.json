@@ -1,0 +1,68 @@
+{
+  "id": "bridge/Q6319962",
+  "qid": "Q6319962",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Jänhijoki railway bridge",
+  "titleZh": null,
+  "description": "bridge in Finland",
+  "descriptionZh": null,
+  "extract": "Jänhijoki railway bridge is a railway bridge in the village of Minkiö railway station in Jokioinen municipality, in the Kanta-Häme region of Finland. The bridge crosses the Jänhijoki river approximately 0.5 kilometres (0.3 mi) south of Minkiö railway station on the narrow gauge Jokioinen Museum Railway.",
+  "categories": [
+    "All articles lacking in-text citations",
+    "Articles lacking in-text citations from August 2017",
+    "Articles with short description",
+    "Bridges completed in 1898",
+    "Buildings and structures in Kanta-Häme",
+    "CS1 Finnish-language sources (fi)",
+    "Coordinates on Wikidata",
+    "Jokioinen",
+    "Pages using gadget WikiMiniAtlas",
+    "Railway bridges in Finland",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Finland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Jokioinen"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "60.8589°, 23.4392°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 20,
+  "articleChars": 2500,
+  "articleTitle": "Jänhijoki railway bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/J%C3%A4nhijoki_railway_bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/J%C3%A4nhijoki_railway_bridge_Jokioinen_Finland.jpg/330px-J%C3%A4nhijoki_railway_bridge_Jokioinen_Finland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-janhijoki-railway-bridge-q6319962",
+  "collectedAt": "2027-01-02T08:01:41.743Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-janhijoki-railway-bridge-q6319962.html",
+  "cite": "Rare Atlas. \"Jänhijoki railway bridge.\" Entry Q6319962, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/bridge-janhijoki-railway-bridge-q6319962.html. Sources: Wikidata Q6319962; Wikipedia, \"Jänhijoki railway bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6319962",
+      "url": "https://www.wikidata.org/wiki/Q6319962",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jänhijoki railway bridge",
+      "url": "https://en.wikipedia.org/wiki/J%C3%A4nhijoki_railway_bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

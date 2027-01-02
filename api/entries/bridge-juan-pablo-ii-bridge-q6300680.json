@@ -1,0 +1,64 @@
+{
+  "id": "bridge/Q6300680",
+  "qid": "Q6300680",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Juan Pablo II Bridge",
+  "titleZh": null,
+  "description": "bridge in Chile",
+  "descriptionZh": null,
+  "extract": "The John Paul II Bridge, also known as the New Bridge, is a bridge in Chile connecting Concepción and Talcahuano with San Pedro de la Paz, through the Biobío River. Since completion in 1974 it has remained the longest bridge in the country. It was significantly damaged in the 8.8 magnitude February 27, 2010 Chile earthquake.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles containing Spanish-language text",
+    "Articles needing additional references from March 2026",
+    "Articles with short description",
+    "Bridges completed in 1974",
+    "Bridges in Chile",
+    "Buildings and structures in Biobío Region",
+    "Chile transport stubs",
+    "Chilean building and structure stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Chile"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-36.8239°, -73.0917°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 157,
+  "articleChars": 2460,
+  "articleTitle": "John Paul II Bridge (Chile)",
+  "wikipedia": "https://en.wikipedia.org/wiki/John_Paul_II_Bridge_(Chile)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Juan_Pablo_II_Bridge.JPG/330px-Juan_Pablo_II_Bridge.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-juan-pablo-ii-bridge-q6300680",
+  "collectedAt": "2027-01-02T08:01:33.928Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-juan-pablo-ii-bridge-q6300680.html",
+  "cite": "Rare Atlas. \"Juan Pablo II Bridge.\" Entry Q6300680, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/bridge-juan-pablo-ii-bridge-q6300680.html. Sources: Wikidata Q6300680; Wikipedia, \"John Paul II Bridge (Chile)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6300680",
+      "url": "https://www.wikidata.org/wiki/Q6300680",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "John Paul II Bridge (Chile)",
+      "url": "https://en.wikipedia.org/wiki/John_Paul_II_Bridge_(Chile)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

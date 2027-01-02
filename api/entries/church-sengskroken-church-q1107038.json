@@ -1,0 +1,69 @@
+{
+  "id": "church/Q1107038",
+  "qid": "Q1107038",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Sengskroken Church",
+  "titleZh": null,
+  "description": "church in Karlsøy, Norway",
+  "descriptionZh": null,
+  "extract": "Sengskroken Church is a parish church of the Church of Norway in Karlsøy Municipality in Troms county, Norway. It is located on the western coast of the island of Vanna. It is an annex church for the Karlsøy parish which is part of the Tromsø domprosti (arch-deanery) in the Diocese of Nord-Hålogaland. The white, wooden church was built in a long church style in 1962 by the architect Knut P. Bugge. The church seats about 225 people.",
+  "categories": [
+    "1962 establishments in Norway",
+    "20th-century Church of Norway church buildings",
+    "Articles containing Norwegian-language text",
+    "Articles with short description",
+    "CS1 Norwegian-language sources (no)",
+    "Churches completed in 1962",
+    "Churches in Troms",
+    "Coordinates on Wikidata",
+    "Karlsøy Municipality",
+    "Long churches in Norway",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Norway"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Karlsøy Municipality"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1962-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 20,
+  "articleChars": 3706,
+  "articleTitle": "Sengskroken Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sengskroken_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Sengskroken_kapell.jpg/330px-Sengskroken_kapell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-sengskroken-church-q1107038",
+  "collectedAt": "2027-01-02T08:04:02.262Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-sengskroken-church-q1107038.html",
+  "cite": "Rare Atlas. \"Sengskroken Church.\" Entry Q1107038, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/church-sengskroken-church-q1107038.html. Sources: Wikidata Q1107038; Wikipedia, \"Sengskroken Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1107038",
+      "url": "https://www.wikidata.org/wiki/Q1107038",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Sengskroken Church",
+      "url": "https://en.wikipedia.org/wiki/Sengskroken_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

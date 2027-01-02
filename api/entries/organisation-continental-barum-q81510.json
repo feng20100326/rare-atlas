@@ -1,0 +1,74 @@
+{
+  "id": "organisation/Q81510",
+  "qid": "Q81510",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Continental Barum",
+  "titleZh": null,
+  "description": "company in the Czech Republic",
+  "descriptionZh": null,
+  "extract": "Continental Barum s.r.o. is a Czech tyre manufacturer based in Otrokovice and part of the Continental group. The Otrokovice factory makes tyres for cars, trucks and industrial vehicles for several brands, including Barum and Continental. The Otrokovice plant is one of Continental's largest tyre production sites worldwide.",
+  "categories": [
+    "1948 establishments in Czechoslovakia",
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Czech-language sources (cs)",
+    "Commons category link is on Wikidata",
+    "Continental AG",
+    "Czech brands",
+    "Czech company stubs",
+    "Manufacturing companies established in 1948",
+    "Manufacturing companies of Czechoslovakia",
+    "Official website different in Wikidata and Wikipedia",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Czech Republic"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1924-01-01"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Otrokovice"
+    },
+    {
+      "prop": "P463",
+      "label": "member of",
+      "value": "Czech Automotive Industry Association"
+    }
+  ],
+  "sitelinks": 11,
+  "inboundLinks": 40,
+  "articleChars": 9158,
+  "articleTitle": "Barum (company)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barum_(company)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Otrokovice%2C_Barum.jpg/330px-Otrokovice%2C_Barum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-continental-barum-q81510",
+  "collectedAt": "2027-01-02T08:04:29.800Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-continental-barum-q81510.html",
+  "cite": "Rare Atlas. \"Continental Barum.\" Entry Q81510, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/organisation-continental-barum-q81510.html. Sources: Wikidata Q81510; Wikipedia, \"Barum (company)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q81510",
+      "url": "https://www.wikidata.org/wiki/Q81510",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Barum (company)",
+      "url": "https://en.wikipedia.org/wiki/Barum_(company)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

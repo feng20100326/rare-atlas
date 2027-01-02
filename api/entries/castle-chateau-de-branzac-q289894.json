@@ -1,0 +1,62 @@
+{
+  "id": "castle/Q289894",
+  "qid": "Q289894",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Château de Branzac",
+  "titleZh": null,
+  "description": "castle",
+  "descriptionZh": null,
+  "extract": "The Château de Branzac is a ruined 15th century castle in the commune of Pleaux in the Cantal département of France. Being a massive keep with corner towers, the castle is a picturesque ruin on the end of a promontory.",
+  "categories": [
+    "All stub articles",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Auvergne-Rhône-Alpes castle stubs",
+    "Châteaux in Cantal",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Cantal",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruined castles in Auvergne-Rhône-Alpes",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Pleaux"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 8,
+  "articleChars": 1794,
+  "articleTitle": "Château de Branzac",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Branzac",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Chateau_branzac_tour_octogo.jpg/330px-Chateau_branzac_tour_octogo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-chateau-de-branzac-q289894",
+  "collectedAt": "2027-01-02T08:03:05.821Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-branzac-q289894.html",
+  "cite": "Rare Atlas. \"Château de Branzac.\" Entry Q289894, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-branzac-q289894.html. Sources: Wikidata Q289894; Wikipedia, \"Château de Branzac\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q289894",
+      "url": "https://www.wikidata.org/wiki/Q289894",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Château de Branzac",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Branzac",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

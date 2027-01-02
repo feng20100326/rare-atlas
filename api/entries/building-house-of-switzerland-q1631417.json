@@ -1,0 +1,50 @@
+{
+  "id": "building/Q1631417",
+  "qid": "Q1631417",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "House of Switzerland",
+  "titleZh": null,
+  "description": "Olympic guesthouse of the Swiss Confederation",
+  "descriptionZh": null,
+  "extract": "The House of Switzerland is the official guesthouse of the Swiss Confederation, which is built, furnished and operated for the duration of the Olympic Games and the Paralympic Games. It is the official meeting point of the Swiss Olympic Team and the venue for the official medal celebrations of the Swiss medalists.",
+  "categories": [
+    "2013 establishments in Switzerland",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Federal Department of Foreign Affairs",
+    "Foreign relations of Switzerland",
+    "Short description matches Wikidata",
+    "Use British English from February 2014",
+    "Use dmy dates from April 2025"
+  ],
+  "facts": [],
+  "sitelinks": 3,
+  "inboundLinks": 19,
+  "articleChars": 39250,
+  "articleTitle": "House of Switzerland",
+  "wikipedia": "https://en.wikipedia.org/wiki/House_of_Switzerland",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/House_of_Switzerland_2024_at_H%C3%B4tel_de_Besenval_Paris.jpg/330px-House_of_Switzerland_2024_at_H%C3%B4tel_de_Besenval_Paris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "building-house-of-switzerland-q1631417",
+  "collectedAt": "2027-01-02T08:01:45.201Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-house-of-switzerland-q1631417.html",
+  "cite": "Rare Atlas. \"House of Switzerland.\" Entry Q1631417, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/building-house-of-switzerland-q1631417.html. Sources: Wikidata Q1631417; Wikipedia, \"House of Switzerland\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1631417",
+      "url": "https://www.wikidata.org/wiki/Q1631417",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "House of Switzerland",
+      "url": "https://en.wikipedia.org/wiki/House_of_Switzerland",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

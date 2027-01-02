@@ -1,0 +1,74 @@
+{
+  "id": "video-game/Q1068006",
+  "qid": "Q1068006",
+  "type": "video-game",
+  "typeLabel": "Video game",
+  "title": "Darklands",
+  "titleZh": null,
+  "description": "1992 video game",
+  "descriptionZh": null,
+  "extract": "Darklands is a historical fantasy role-playing video game developed and published by MicroProse in 1992 for MS-DOS. The game is set in the Holy Roman Empire during the 15th century. While the geographic setting is historically accurate, the game features many supernatural elements.",
+  "categories": [
+    "1992 video games",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Arnold Hendrick games",
+    "Articles needing additional references from August 2026",
+    "Articles using Infobox video game using locally defined parameters",
+    "Articles using Wikidata infoboxes with locally defined images",
+    "Articles with short description",
+    "Articles with unsourced statements from August 2026",
+    "Articles with unsourced statements from January 2018",
+    "Baphomet",
+    "CS1: unfit URL"
+  ],
+  "facts": [
+    {
+      "prop": "P178",
+      "label": "developer",
+      "value": "MicroProse"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1992-01-01"
+    },
+    {
+      "prop": "P400",
+      "label": "platform",
+      "value": "macOS"
+    },
+    {
+      "prop": "P136",
+      "label": "genre",
+      "value": "role-playing video game"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 38,
+  "articleChars": 16597,
+  "articleTitle": "Darklands (video game)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Darklands_(video_game)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c7/Darklandscover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "video-game-darklands-q1068006",
+  "collectedAt": "2027-01-02T08:03:43.433Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/video-game-darklands-q1068006.html",
+  "cite": "Rare Atlas. \"Darklands.\" Entry Q1068006, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/video-game-darklands-q1068006.html. Sources: Wikidata Q1068006; Wikipedia, \"Darklands (video game)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1068006",
+      "url": "https://www.wikidata.org/wiki/Q1068006",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Darklands (video game)",
+      "url": "https://en.wikipedia.org/wiki/Darklands_(video_game)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

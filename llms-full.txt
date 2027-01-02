@@ -20434,3 +20434,896 @@ instance of: asteroid
 discoverer or inventor: Henry E. Holt
 astronomical code: Palomar Observatory
 
+
+## Bakchich
+QID: Q2880205 | Type: Newspaper | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-bakchich-q2880205.html
+Description: newspaper
+inception: 2006-01-01
+language of work: French
+Bakchich was a French news website founded in May 2006.
+
+## Antilla
+QID: Q2853248 | Type: Newspaper | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-antilla-q2853248.html
+Description: magazine
+country: France
+inception: 1981-01-01
+language of work: French
+Antilla is a weekly French-language political and economic magazine from Martinique. The founder of the magazine, Henri Pied, has headed it since its creation in 1981. From 1990 until his death in 2024, Tony Delsham was its editor-in-chief. Written in French, the articles often have Creole headlines. However, the publication occasionally prints solely Creole articles.
+
+## American Journal of Audiology
+QID: Q72236 | Type: Academic journal | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-american-journal-of-audiology-q72236.html
+Description: journal
+publisher: American Speech–Language–Hearing Association
+language of work: English
+ISSN: 1558-9137
+country of origin: United States
+The American Journal of Audiology is a peer-reviewed medical journal published biannually by the American Speech–Language–Hearing Association. It publishes articles related to clinical practice in audiology, including various clinical techniques, professional issues, and administration.
+
+## European Journal of Anaesthesiology
+QID: Q72223 | Type: Academic journal | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-european-journal-of-anaesthesiology-q72223.html
+Description: journal
+publisher: Lippincott Williams & Wilkins
+language of work: English
+ISSN: 0265-0215
+country of origin: United States
+The European Journal of Anaesthesiology is a peer-reviewed medical journal published on behalf of the European Society of Anaesthesiology that focuses on research related to anaesthesiology. It was established in 1984 and initially published by Blackwell Science and then from 2005 until 2008 by Cambridge University Press. Currently it is published by Lippincott Williams & Wilkins.
+
+## Mariners Centre
+QID: Q2944843 | Type: Building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/building-mariners-centre-q2944843.html
+Description: building in Nova Scotia, Canada
+country: Canada
+located in: Nova Scotia
+The Mariners Centre is a multi-purpose, double-ice-surface arena and recreation complex in Yarmouth, Nova Scotia, Canada. It serves as the home arena for the Yarmouth Mariners of the Maritime Junior Hockey League (MHL) and functions as the main hub for sporting events, concerts, trade shows, and community gatherings in southwestern Nova Scotia.
+
+## Centre Sportif Lacroix-Dutil
+QID: Q2944834 | Type: Building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/building-centre-sportif-lacroix-dutil-q2944834.html
+Description: sports complex in Saint-Georges, Quebec, Canada
+country: Canada
+located in: Saint-Georges
+location: Parc des Bâtisseurs
+The Centre Sportif Lacroix-Dutil is a multi-purpose arena in Saint-Georges, Quebec, Canada. It has a capacity of 2,476.
+
+## Art Press
+QID: Q2864718 | Type: Newspaper | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-art-press-q2864718.html
+Description: bilingial monthly art magazine in France
+country: France
+inception: 1972-01-01
+language of work: French
+art press is a monthly international review of contemporary art. Its first issue was for December 1972–January 1973. The original branding, which has hardly changed since, was by Roger Tallon. Articles are in French and English.
+
+## Priory House
+QID: Q972533 | Type: Building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/building-priory-house-q972533.html
+Description: building in Monmouth, Wales
+country: United Kingdom
+located in: Monmouth
+location: Monmouth
+Priory House is a Grade II Listed building in Monmouth, Wales.
+
+## Scarborough
+QID: Q1626223 | Type: Ship | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-scarborough-q1626223.html
+Description: British ship
+instance of: ship
+inception: 1782-01-01
+Scarborough was a double-decked, three-masted, ship-rigged, copper-sheathed, barque that participated in the First Fleet, assigned to transport convicts for the European colonisation of Australia in 1788. Also, the British East India company (EIC) chartered Scarborough to take a cargo of tea back to Britain after her two voyages transporting convicts. She spent much of her career as a West Indiaman, trading between London and the West Indies, but did perform a third voyage in 1801–02 to Bengal for the EIC. In January 1805 she repelled a French privateer of superior force in a single-ship action, before foundering in April.
+
+## Centre Mario Gosselin
+QID: Q2944845 | Type: Building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/building-centre-mario-gosselin-q2944845.html
+Description: building in Quebec, Canada
+country: Canada
+located in: Quebec
+The Centre Mario Gosselin is a multi-purpose arena in Thetford Mines, Quebec. It was built in 1964 and has a capacity of 2,500. It was first called the Centre des Loisirs but, in the middle of the 80's, it was renamed for NHL and Team Canada goalie Mario Gosselin, who was born in Thetford Mines and helped Canada finish fourth at the 1984 Winter Olympics. It is home to the Thetford Assurancia of the Ligue Nord-Américaine de Hockey.
+
+## Juan Pablo II Bridge
+QID: Q6300680 | Type: Bridge | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-juan-pablo-ii-bridge-q6300680.html
+Description: bridge in Chile
+country: Chile
+coordinates: -36.8239°, -73.0917°
+The John Paul II Bridge, also known as the New Bridge, is a bridge in Chile connecting Concepción and Talcahuano with San Pedro de la Paz, through the Biobío River. Since completion in 1974 it has remained the longest bridge in the country. It was significantly damaged in the 8.8 magnitude February 27, 2010 Chile earthquake.
+
+## Arcisstraße 4
+QID: Q1621600 | Type: Building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/building-arcisstra-e-4-q1621600.html
+Description: demolished building in Munich, Germany
+country: Germany
+located in: Munich
+location: Maxvorstadt
+Wohnhaus Reinemann is located in Maxvorstadt, Munich, Bavaria, Germany.
+
+## Jesus Lock
+QID: Q6188205 | Type: Bridge | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-jesus-lock-q6188205.html
+Description: bridge in Cambridge, Cambridgeshire, England, UK
+country: United Kingdom
+located in: Cambridge
+coordinates: 52.2127°, 0.1208°
+Jesus Lock is a lock on the River Cam in the north of central Cambridge, England. This is Lock No. 1 on the navigable portion of the River Cam. It was built in 1836 and is the only lock in the city. Jesus Green Lock Cottage, the former lock-keeper's cottage, is by the lock on Jesus Green. It was formerly owned by the Conservators of the River Cam and rented out to students. In 2016 permission to convert it into a café was refused; it was sold in 2021 to private buyers.
+
+## James MacDonald Bridge
+QID: Q6138627 | Type: Bridge | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-james-macdonald-bridge-q6138627.html
+Description: bridge in Edmonton, Alberta, Canada
+country: Canada
+located in: Edmonton
+coordinates: 53.5358°, -113.4881°
+The James MacDonald Bridge is a bridge that spans the North Saskatchewan River in Edmonton, Alberta, Canada. Construction of the bridge began in the early 1960s and was completed in October 1971. The bridge was named after city engineer James Dugald Alexander MacDonald.
+
+## Jänhijoki railway bridge
+QID: Q6319962 | Type: Bridge | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-janhijoki-railway-bridge-q6319962.html
+Description: bridge in Finland
+country: Finland
+located in: Jokioinen
+coordinates: 60.8589°, 23.4392°
+Jänhijoki railway bridge is a railway bridge in the village of Minkiö railway station in Jokioinen municipality, in the Kanta-Häme region of Finland. The bridge crosses the Jänhijoki river approximately 0.5 kilometres (0.3 mi) south of Minkiö railway station on the narrow gauge Jokioinen Museum Railway.
+
+## Cogglesford Mill
+QID: Q5141111 | Type: Bridge | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-cogglesford-mill-q5141111.html
+Description: grade II listed building in Lincolnshire, England, UK
+country: United Kingdom
+located in: Sleaford
+coordinates: 53.0017°, -0.4001°
+Cogglesford Mill is a Grade II listed working watermill in Sleaford, Lincolnshire. It is possibly the last working Sheriff's Mill in England.
+
+## House of Switzerland
+QID: Q1631417 | Type: Building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/building-house-of-switzerland-q1631417.html
+Description: Olympic guesthouse of the Swiss Confederation
+
+The House of Switzerland is the official guesthouse of the Swiss Confederation, which is built, furnished and operated for the duration of the Olympic Games and the Paralympic Games. It is the official meeting point of the Swiss Olympic Team and the venue for the official medal celebrations of the Swiss medalists.
+
+## Burg Neuwolfstein
+QID: Q1013247 | Type: Castle | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-burg-neuwolfstein-q1013247.html
+Description: castle
+country: Germany
+located in: Wolfstein
+inception: 1300-01-01
+New Wolfstein Castle is a ruined hill castle on a 238-metre-high hill above the town of Wolfstein in the county of Kusel in the German state of Rhineland-Palatinate. Today the ruins are a cultural monument
+
+## French ship Vengeur du Peuple
+QID: Q1582476 | Type: Ship | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-french-ship-vengeur-du-peuple-q1582476.html
+Description: ship
+instance of: ship
+inception: 1766-01-01
+manufacturer: Toulon
+Vengeur du Peuple was a 74-gun ship of the line of the French Navy. Funded by a don des vaisseaux donation from the Chamber of Commerce of Marseille, she was launched in 1766 as the Marseillois. She took part in the naval operations in the American Revolutionary War in the French fleet under Admiral Charles Henri Hector, Count of Estaing, duelling HMS Preston in a single-ship action on 11 August 1778, taking part in the Battle of the Chesapeake where she duelled HMS Intrepid, and supporting the flagship Ville de Paris at the Battle of the Saintes. She also took part in the Battle of Saint Kitts.
+
+## Hufen-Oberlyzeum
+QID: Q1634069 | Type: Building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/building-hufen-oberlyzeum-q1634069.html
+Description: school
+country: Russia
+located in: Kaliningrad
+The Hufen-Oberlyzeum was a girls' gymnasium in Königsberg, Germany.
+
+## Harvest Queen
+QID: Q1587863 | Type: Ship | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-harvest-queen-q1587863.html
+Description: ship
+instance of: ship
+manufacturer: William Henry Webb
+Harvest Queen was a packet ship of the Black Ball Line built in 1854, by William H. Webb, which sank in a collision with the steamer Adriatic at 3 a.m. on 31 December 1875.
+
+## Analyse Financière
+QID: Q2845221 | Type: Newspaper | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-analyse-financiere-q2845221.html
+Description: European financial research publication
+
+Founded in Paris in 1971, Analyse Financière also known as Revue Analyse Financière is one of Europe's longest running financial research quarterlies, with contributions from leading academics and financial industry professionals as well as policy makers and national and international regulators.
+
+## Lunia: Record of Lunia War
+QID: Q1067578 | Type: Video game | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-lunia-record-of-lunia-war-q1067578.html
+Description: 2007 video game
+date of publication: 2007-05-09
+platform: Microsoft Windows
+genre: action game
+ijji was a free multiplayer game portal website. Games hosted at ijji ranged from traditional shooters and MMORPGs to more accessible casual games, all of which were free to download and play, and with the majority featuring competitive multiplayer gameplay. The ijji website opened on July 7, 2006. The American-based game portal published some well known worldwide titles that include Alliance of Valiant Arms, GunZ, and Soldier Front.
+
+## The Anaconda Standard
+QID: Q2845061 | Type: Newspaper | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-the-anaconda-standard-q2845061.html
+Description: Montana newspaper
+language of work: English
+The Anaconda Standard was a newspaper published in Anaconda, Montana. The first issue was published on September 4, 1889 and the final issue was published on June 20, 1970.
+
+## Gauchebdo
+QID: Q3099356 | Type: Newspaper | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-gauchebdo-q3099356.html
+Description: weekly political magazine in Switzerland
+inception: 1944-01-01
+language of work: French
+Gauchebdo is a Swiss weekly political magazine published in Geneva, Switzerland. Founded in 1944, it is one of the earliest political publications in the country. At the same time it is the last historic title of the Swiss socialist and communist press.
+
+## Cafe Gurzuf
+QID: Q619287 | Type: Painting | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-cafe-gurzuf-q619287.html
+Description: painting by Alexander Nikolayevich Samokhvalov
+creator: Alexander Nikolayevich Samokhvalov
+inception: 1956-01-01
+depicts: sitting
+location: private collection
+movement: realism
+Cafe Gurzuf is a painting by Alexander Nikolayevich Samokhvalov, Russian artist, regarded as one of the founders and brightest representative of the Socialist Realism style. The painting depicts a view of a summer cafe in Gurzuf, Crimea, in the middle of the 1950s.
+
+## British Journal of Anaesthesia
+QID: Q72466 | Type: Academic journal | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/journal-british-journal-of-anaesthesia-q72466.html
+Description: journal
+publisher: Oxford University Press
+language of work: English
+ISSN: 0007-0912
+country of origin: United Kingdom
+The British Journal of Anaesthesia is a monthly peer-reviewed medical journal published by Elsevier. It is affiliated with the Royal College of Anaesthetists, the College of Anaesthesiologists of Ireland, and the Hong Kong College of Anaesthesiologists, for all of which it serves as their official journal.
+
+## Norddalsfjord Bridge
+QID: Q4585940 | Type: Bridge | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-norddalsfjord-bridge-q4585940.html
+Description: bridge in Kinn, Norway
+country: Norway
+located in: Kinn Municipality
+inception: 1987-01-01
+coordinates: 61.6331°, 5.3344°
+Norddalsfjord Bridge is a cantilever bridge that crosses the Norddalsfjorden in Kinn Municipality in Vestland county, Norway. It is the only road (non-ferry) that connects Bremanger Municipality to the rest of the mainland. The bridge is 401 metres (1,316 ft) long, and the longest span is 230 metres (750 ft). The bridge was opened in 1987. It is located about 15 kilometres (9.3 mi) east of the town of Florø, 2.5 kilometres (1.6 mi) north of the village of Grov, and about 3 kilometres (1.9 mi) west of the village of Norddalsfjord.
+
+## De Zonnebloem
+QID: Q1180548 | Type: Ship | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-de-zonnebloem-q1180548.html
+Description: river cruise boat operated in the Netherlands
+instance of: ship
+inception: 2005-01-01
+manufacturer: Royal IHC
+MS De Zonnebloem is a Dutch river cruise ship specially designed to accommodate people with physical disabilities. It was built by IHC Merwede in Kinderdijk and completed in Hardinxveld-Giessendam in 2005. The ship is operated by Motorpassagiersschip De Zonnebloem B.V.. She typically sails 42 cruises annually through the Netherlands, parts of Belgium, and Germany, providing holiday experiences to roughly 2,850 people with physical impairments.
+
+## Benno Geiger
+QID: Q817926 | Type: Person | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/person-benno-geiger-q817926.html
+Description: Austrian art historian, art dealer, author and translator, Nazi (1882-1965)
+date of birth: 1882-02-21
+place of birth: Rodaun
+occupation: art historian
+citizenship: Austria
+place of death: Venice
+Benno Geiger was an Austrian art historian, art dealer, writer and translator, and member of the Nazi Party.
+
+## Golos Armenii
+QID: Q3110315 | Type: Newspaper | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/newspaper-golos-armenii-q3110315.html
+Description: newspaper in Armenia
+country: Armenia
+inception: 1991-01-01
+language of work: Russian
+Golos Armenii, previously known as Kommunist, is a Russian language newspaper published in Yerevan, Armenia.
+
+## USS Aeolus
+QID: Q1547520 | Type: Ship | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-uss-aeolus-q1547520.html
+Description: ship
+instance of: ship
+manufacturer: Schichau-Werke
+USS Aeolus (ID-3005), sometimes also spelled Æolus, was a United States Navy troopship in World War I. She was formerly the North German Lloyd liner Grosser Kurfürst, also spelled Großer Kurfürst, launched in 1899 that sailed regularly between Bremen and New York. At the outset of World War I the ship was interned by the United States and, when the US entered the war in 1917, was seized and converted to a troop transport.
+
+## Schloss Mannsberg
+QID: Q1013074 | Type: Castle | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-schloss-mannsberg-q1013074.html
+Description: castle in Carinthia
+country: Austria
+located in: Kappel am Krappfeld
+Burg Mannsberg is a castle in Carinthia, Austria.
+
+## Morane-Saulnier MoS-50
+QID: Q3324360 | Type: Aircraft | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-morane-saulnier-mos-50-q3324360.html
+Description: type of aircraft
+instance of: aircraft
+manufacturer: Morane-Saulnier
+The Morane-Saulnier MoS-50 was a French parasol configuration
+trainer aircraft built in 1924. The twin-seat aircraft was of wooden construction and was one of the last aircraft to have a rotary engine, a 97 kW (130 hp) Clerget 9B.
+
+## SS Himalaya
+QID: Q1618995 | Type: Ship | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-ss-himalaya-q1618995.html
+Description: ship built in 1949
+instance of: ship
+manufacturer: Vickers
+SS Himalaya was a British passenger ship of P&O, launched in 1948, which operated mainly between Britain and Australia. She was withdrawn from service in 1974 and scrapped the next year.
+
+## Acid Betty
+QID: Q23901592 | Type: Person | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/person-acid-betty-q23901592.html
+Description: American drag queen
+date of birth: 1977-12-10
+place of birth: Riverside
+occupation: drag queen
+citizenship: United States
+Jamin Ruhren, better known by the stage name Acid Betty, is an American drag queen, performer, actor and singer. He rose to national prominence after competing on the eighth season of RuPaul's Drag Race in 2016 and the tenth season of RuPaul's Drag Race All Stars in 2025.
+
+## Tübingen
+QID: Q1536443 | Type: Ship | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-tubingen-q1536443.html
+Description: ship
+instance of: ship
+manufacturer: Société Nouvelle des Forges et Chantiers de la Méditerranée
+HS Tübingen was a German hospital ship of the Second World War. Built in France in 1922, she served as the passenger liner Gouverneur Général Tirman until the fall of France in 1940. In 1943, she was designated a hospital ship by the German authorities and renamed Tübingen. She served on routes between Italy and Greece, transferring sick and wounded troops, though occasionally she was found by British forces to be operating in contravention of the Geneva Conventions by carrying fit personnel. Tübingen was sunk on 18 November 1944 off Croatia by British Beaufighter aircraft after failures to properly identify the vessel and her location. A formal protest over the sinking was raised to the protecting power by the German authorities.
+
+## Gata
+QID: Q258841 | Type: Village | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/village-gata-q258841.html
+Description: village in Cape Verde
+country: Cape Verde
+coordinates: 16.2000°, -22.7167°
+São João Baptista is a freguesia of Cape Verde. It covers the eastern part of the island of Boa Vista. It is named after the church located in Fundo das Figueiras.
+
+## USS Powhatan
+QID: Q1572857 | Type: Ship | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/ship-uss-powhatan-q1572857.html
+Description: originally the SS Hamburg (1899), a transport ship of the United States Navy
+instance of: ship
+manufacturer: AG Vulcan Stettin
+USS Powhatan (ID–3013) was a transport ship for the United States Navy during World War I. She was originally Hamburg, a Barbarossa-class ocean liner built in 1899 by AG Vulkan of Stettin, Germany, for the Hamburg America Line. At the outset of World War I the ship was interned by the United States.
+
+## Donggwoldo
+QID: Q626352 | Type: Painting | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-donggwoldo-q626352.html
+Description: Korean painting
+creator: http://www.wikidata.org/.well-known/genid/2ca091bfbccea6af0366c80f17f0f99c
+inception: 1900-01-01
+depicts: Changgyeonggung
+location: Korea University
+movement: Joseon
+Donggwoldo is a representative Korean painting of the early 19th century, depicting the two royal palaces, Changdeokgung and Changgyeonggung during the Joseon Dynasty. Donggwol is an alternative name of Changdeokgung, located to the East of the main royal palace of the dynasty, Gyeongbokgung. However, the picture also includes Changgyeonggung, an adjacent palace to the former.
+
+## Noroît
+QID: Q25511 | Type: Film | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/film-noroit-q25511.html
+Description: 1976 film by Jacques Rivette
+director: Jacques Rivette
+date of publication: 1977-09-16
+cast member: Élisabeth Lafont
+duration: 145
+Noroît  is a 1976 experimental adventure fantasy drama directed by Jacques Rivette. The title is an alteration of nord-ouest (north-west), meaning the direction or the wind from that direction. The story is loosely based on Thomas Middleton's The Revenger's Tragedy. The film stars Geraldine Chaplin and Bernadette Lafont as pirates. Noroît would have followed Duelle (1976) as the third episode of the intended four-film series Scènes de la vie parallèle.
+
+## Iftekhar Ahmed Chowdhury
+QID: Q3148110 | Type: Person | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/person-iftekhar-ahmed-chowdhury-q3148110.html
+Description: Bangladeshi diplomat
+date of birth: 1946-01-01
+place of birth: Dhaka District
+occupation: politician
+citizenship: Bangladesh
+Iftekhar Ahmed Chowdhury is a former Bangladesh Advisor (Minister) of Foreign Affairs (2007–2009), a position he held after a long career in diplomacy and the Civil Service, starting in Pakistan in 1969, thereafter transferring to Bangladesh after the nation gained independence in 1971.
+
+## Oinochoe by the Shuvalov Painter
+QID: Q834119 | Type: Painting | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-oinochoe-by-the-shuvalov-painter-q834119.html
+Description: famous ancient Greek vase depicting erotic encounter between man and woman
+creator: Shuvalov Painter
+inception: -0430-01-01T00:00:00Z
+depicts: woman
+location: Altes Museum
+inventory number: F 2414
+The oinochoe by the Shuvalov Painter in the collection of Antikensammlung Berlin is an erotic depiction from ancient Greek vase painting.
+
+## Letord Let.1
+QID: Q3236925 | Type: Aircraft | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-letord-let-1-q3236925.html
+Description: French WW1 reconnaissance bomber aircraft
+instance of: aircraft
+manufacturer: Société d'Aviation Letord
+The Letord Let.5 was probably the most numerous of a family of 3-seat reconnaissance bombers, designed and built in France from 1916, originally to an A3 specification from the STAé.
+
+## Caspar David Friedrich in his Studio
+QID: Q832831 | Type: Painting | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/painting-caspar-david-friedrich-in-his-studio-q832831.html
+Description: painting by Georg Friedrich Kersting, c. 1812, Alte Nationalgalerie, Berlin
+creator: Georg Friedrich Kersting
+inception: 1812-01-01
+depicts: Caspar David Friedrich
+location: Alte Nationalgalerie
+inventory number: A I 931
+Caspar David Friedrich in his Studio refers to two paintings by the German romantic artist Georg Friedrich Kersting dated 1811 and 1819. Of these the 1819 version, now in the Alte Nationalgalerie in Berlin, is the best known. In both Kersting depicted fellow German painter Caspar David Friedrich in his studio.
+
+## Ringvassøy Church
+QID: Q1107056 | Type: Church building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/church-ringvass-y-church-q1107056.html
+Description: church in Karlsøy, Norway
+country: Norway
+located in: Karlsøy Municipality
+inception: 1977-01-01
+Ringvassøy Church is a parish church of the Church of Norway in Karlsøy Municipality in Troms county, Norway. It is located in the village of Hansnes on the island of Ringvassøya. It is the main church for the Karlsøy parish which is part of the Tromsø domprosti (arch-deanery) in the Diocese of Nord-Hålogaland.
+
+## Château de Rognac
+QID: Q628587 | Type: Castle | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-rognac-q628587.html
+Description: castle converted to château and mill in France
+country: France
+located in: Bassillac
+architectural style: Renaissance architecture
+The Château de Rognac is a castle converted to a château and mill in the commune of Bassillac, Dordogne, France.
+
+## Kafue Railway Bridge
+QID: Q6346270 | Type: Bridge | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/bridge-kafue-railway-bridge-q6346270.html
+Description: bridge in Zambia
+country: Zambia
+coordinates: -15.7833°, 28.1667°
+The Kafue Railway Bridge was built to carry the Livingstone to Lusaka railway line in what is now Zambia over the Kafue River in 1906. It is a steel girder truss bridge of 13 spans each of 33 metres (108 ft) supported on concrete piers. It was built for Mashonaland Railways, later merged into Rhodesian Railways which operated the line from 1927 until succeeded in Zambia by Zambia Railways in 1966.
+
+## Harrat al Birk
+QID: Q774190 | Type: Mountain | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-harrat-al-birk-q774190.html
+Description: mountain
+country: Saudi Arabia
+elevation: 381
+coordinates: 18.3667°, 41.6333°
+Ḥarrat al-Birk is an ancient lava field located along Saudi Arabia's Red Sea coastline.
+
+## Atlingbo Church
+QID: Q120275 | Type: Church building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/church-atlingbo-church-q120275.html
+Description: building on Gotland, Sweden
+country: Sweden
+located in: Region Gotland
+inception: 1200-01-01
+Atlingbo Church is a medieval church in Atlingbo on the Swedish island Gotland. Atlingbo Church was built in stages during the 13th century, with only the sacristy being of later date. The church contains a decorated Romanesque baptismal font made by the workshop or sculptor known as Byzantios. It is used by the Church of Sweden and lies in the Diocese of Visby.
+
+## British Aircraft Company Drone
+QID: Q3199916 | Type: Aircraft | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-british-aircraft-company-drone-q3199916.html
+Description: aircraft model
+instance of: aircraft
+manufacturer: British Aircraft Company
+The B.A.C. Drone was a British ultralight single-seat aircraft of the 1930s.
+
+## Malenovice Castle
+QID: Q1013071 | Type: Castle | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-malenovice-castle-q1013071.html
+Description: castle in Czech Republic
+country: Czech Republic
+located in: Malenovice
+inception: 1400-01-01
+Malenovice is a castle located in the Malenovice region of the city of Zlín in the Czech Republic. It was built in 1360.
+
+## Castle in Toky
+QID: Q616423 | Type: Castle | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-castle-in-toky-q616423.html
+Description: castle in Toky, Ternopil Oblast, Ukraine
+country: Ukraine
+located in: Toky
+The Toky Castle is located in Toky, Ternopil Oblast, Ukraine. The castle is located on a stone hill of the peninsula, which is surrounded by a pond on the old channel of the Zbruch River, and an architectural monument of local importance.
+
+## Château de Branzac
+QID: Q289894 | Type: Castle | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-chateau-de-branzac-q289894.html
+Description: castle
+country: France
+located in: Pleaux
+The Château de Branzac is a ruined 15th century castle in the commune of Pleaux in the Cantal département of France. Being a massive keep with corner towers, the castle is a picturesque ruin on the end of a promontory.
+
+## Lukov Castle
+QID: Q1013033 | Type: Castle | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/castle-lukov-castle-q1013033.html
+Description: castle
+country: Czech Republic
+located in: Lukov
+inception: 1300-01-01
+Lukov Castle is a large ruins of a Gothic royal castle in Lukov municipality in the Zlín Region of the Czech Republic. It is located in the southwest of Hostýn-Vsetín Mountains. It is one of the largest and oldest Moravian castles.
+
+## Église Notre-Dame-du-Travail
+QID: Q123149 | Type: Church building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/church-eglise-notre-dame-du-travail-q123149.html
+Description: church located in Paris, in France
+country: France
+located in: Plaisance
+architectural style: eclecticism in art
+inception: 1902-01-01
+Notre-Dame-du-Travail is a Roman Catholic church located at 59 rue Vercingetorix in the 14th arrondissement of Paris. It was built between 1897 and 1902 for the largely working-class population of the Plaisance neighborhood. It is notable particularly for its exposed steel framework in the interior, resembling a factory, in contrast to the more traditional exterior. The entire church was registered as an historic monument on July 5, 2016.
+
+## Charisma
+QID: Q25518 | Type: Film | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/film-charisma-q25518.html
+Description: 1999 film by Kiyoshi Kurosawa
+director: Kiyoshi Kurosawa
+date of publication: 1999-01-01
+cast member: Ren Ōsugi
+production company: Nikkatsu
+duration: 104
+Charisma  is a 1999 Japanese philosophical drama film written and directed by Kiyoshi Kurosawa, starring Kōji Yakusho.
+
+## Bald Mountain
+QID: Q748604 | Type: Mountain | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-bald-mountain-q748604.html
+Description: mountain in Blaine County, Idaho, United States
+country: United States
+located in: Blaine County
+elevation: 2789
+coordinates: 43.6550°, -114.4090°
+Bald Mountain is a mountain in the western United States in south central Idaho, adjacent to the city of Ketchum in Blaine County. The mountain has one of the higher summits of the Smoky Mountains of Idaho, located in the Sawtooth National Forest.
+
+## Ballykinler
+QID: Q60757 | Type: Village | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/village-ballykinler-q60757.html
+Description: village in County Down, Northern Ireland, UK
+country: United Kingdom
+located in: County Down
+population: 348
+coordinates: 54.2500°, -5.8000°
+Ballykinler, often transcribed as Ballykinlar, is a village and civil parish in County Down, Northern Ireland. It lies 12 kilometres south west of Downpatrick, in the parish of Tyrella and Dundrum. In the 2001 census it had a population of 348 people. It is within the Newry, Mourne and Down area and runs parallel to the Irish Sea coast. Located within the Lecale Coast Area of Outstanding Natural Beauty, the village is surrounded by low drumlins and marshes. It is also the site of a former British Army base and internment camp known as Abercorn Barracks.
+
+## Atticall
+QID: Q60755 | Type: Village | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/village-atticall-q60755.html
+Description: village in County Down, Northern Ireland, UK
+country: United Kingdom
+located in: Northern Ireland
+coordinates: 54.1090°, -6.0440°
+Attical or Atticall is a small village and townland in the Mourne Mountains of County Down, Northern Ireland. It is situated in the civil parish of Kilkeel and the historic barony of Mourne. In the 2021 census it had a population of 168 people. It lies within the Newry and Mourne District Council area.
+
+## Kurfalija
+QID: Q26194 | Type: Village | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/village-kurfalija-q26194.html
+Description: village in Karbinci, Republic of North Macedonia
+country: North Macedonia
+located in: Karbinci Municipality
+population: 43
+coordinates: 41.7608°, 22.3236°
+Kurfalija is a village in the municipality of Karbinci, North Macedonia.
+
+## Manderfeld
+QID: Q259862 | Type: Village | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/village-manderfeld-q259862.html
+Description: section of Büllingen, Belgium
+country: Belgium
+located in: Büllingen
+coordinates: 50.3306°, 6.3400°
+Manderfeld is a district and village of the municipality of Büllingen, located in the Liège Province in Wallonia, Belgium.
+
+## Yarnfield
+QID: Q593913 | Type: Village | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/village-yarnfield-q593913.html
+Description: village in Staffordshire, England, UK
+country: United Kingdom
+located in: Yarnfield and Cold Meece
+coordinates: 52.8910°, -2.2010°
+Yarnfield is a village in Staffordshire, England. Population details as taken in the 2011 census can be found under Swynnerton It is considered part of historic Stone, and is near to other historic locations such as Eccleshall and Swynnerton.
+
+## Silberen
+QID: Q141362 | Type: Mountain | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-silberen-q141362.html
+Description: mountain
+country: Switzerland
+located in: Canton of Schwyz
+elevation: 2314
+coordinates: 46.9924°, 8.8995°
+mountain range: Glärnisch-Charetalp Group
+The Silberen is a mountain of the Schwyzer Alps, located east of the Pragel Pass in the canton of Schwyz, Switzerland. On its eastern side, the mountain overlooks the lake of Klöntal.
+
+## Krute Ulcinjske
+QID: Q25832 | Type: Village | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/village-krute-ulcinjske-q25832.html
+Description: village in Ulcinj Municipality, Montenegro
+country: Montenegro
+located in: Ulcinj Municipality
+coordinates: 41.9711°, 19.1825°
+Krute Ulcinjske, or just Kruta, is a village in the municipality of Ulcinj, Montenegro.
+
+## Plazenica
+QID: Q143088 | Type: Mountain | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-plazenica-q143088.html
+Description: mountain
+country: Bosnia and Herzegovina
+located in: Federation of Bosnia and Herzegovina
+elevation: 1639
+coordinates: 44.0333°, 17.2500°
+Plazenica is a mountain in the municipality of Kupres, Bosnia and Herzegovina. It has an altitude of 1,765 metres (5,791 ft).
+
+## Epprechtstein
+QID: Q744254 | Type: Mountain | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-epprechtstein-q744254.html
+Description: mountain
+country: Germany
+located in: Kirchenlamitz
+elevation: 797
+coordinates: 50.1458°, 11.9169°
+mountain range: Fichtel Mountains
+The Epprechtstein is a mountain in the northern Fichtel Mountains in northeast Bavaria, Germany, 798 m above sea level (NN). It is mineralogically the most interesting mountain in the entire Fichtel range. Around the summit there are about 20 quarries, in three of which Epprechtstein granite is quarried. The others are closed and partially overgrown.
+
+## Irchel
+QID: Q15259 | Type: Mountain | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-irchel-q15259.html
+Description: elevation in the Canton of Zürich
+country: Switzerland
+located in: Canton of Zurich
+elevation: 694
+coordinates: 47.5500°, 8.5833°
+mountain range: Swiss Plateau
+The Irchel is an elevation in the Canton of Zürich, located at the Rhine between the Töss and Thur rivers, on the territory of Buch am Irchel, Berg am Irchel and Freienstein-Teufen, separating the Andelfingen and Bülach districts.
+It is an outlying ridge of the Jura Mountains, rising to 694 m, lying east of the Lägern. Historically, it was part of the Germanic Limes. The name is from a Helvetic word for "stag".
+
+## Golem Gaber
+QID: Q26277 | Type: Village | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/village-golem-gaber-q26277.html
+Description: village in the Republic of Macedonia
+country: North Macedonia
+located in: Karbinci Municipality
+population: 32
+coordinates: 41.7508°, 22.3039°
+Golem Gaber is a village in the municipality of Karbinci, North Macedonia.
+
+## North Barrule
+QID: Q147429 | Type: Mountain | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-north-barrule-q147429.html
+Description: 565m high mountain in Isle of Man
+country: Isle of Man
+located in: Isle of Man
+elevation: 561.4
+coordinates: 54.2800°, -4.4030°
+North Barrule is the second highest peak in the Isle of Man at 565 metres (1,854 ft). From the summit the northern plain of the Isle of Man can be viewed along with the coastlines of Ireland, Cumbria, Wales and Scotland.
+
+## Darklands
+QID: Q1068006 | Type: Video game | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/video-game-darklands-q1068006.html
+Description: 1992 video game
+developer: MicroProse
+date of publication: 1992-01-01
+platform: macOS
+genre: role-playing video game
+Darklands is a historical fantasy role-playing video game developed and published by MicroProse in 1992 for MS-DOS. The game is set in the Holy Roman Empire during the 15th century. While the geographic setting is historically accurate, the game features many supernatural elements.
+
+## Mount Cangyan
+QID: Q775345 | Type: Mountain | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/mountain-mount-cangyan-q775345.html
+Description: mountain in Hebei province, China
+country: People's Republic of China
+located in: Jingxing County
+elevation: 1000
+coordinates: 37.8294°, 114.1366°
+mountain range: Taihang Mountains
+Mount Cangyan is a scenic area in Jingxing County, Hebei Province, China, famous for its combination of natural mountain scenery with historical man-made structures. It is located approximately 50 kilometres (31 mi) southwest of the provincial capital Shijiazhuang and close to the border with Shanxi Province.
+
+## Landévennec Abbey
+QID: Q199979 | Type: Organisation | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-landevennec-abbey-q199979.html
+Description: abbey located in Finistère, in France
+country: France
+headquarters: Landévennec
+Landévennec Abbey is a Benedictine monastery at Landévennec in Brittany, in the department of Finistère, France. The present monastery is a modern foundation at the site of an early mediaeval monastery, of which only ruins survive.
+
+## église abbatiale Saint-Pierre de Solignac
+QID: Q334417 | Type: Church building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/church-eglise-abbatiale-saint-pierre-de-solignac-q334417.html
+Description: church located in Haute-Vienne, in France
+country: France
+located in: Solignac
+architectural style: Romanesque architecture
+Solignac Abbey, or the Abbey of Saint Peter and Saint Paul of Solignac, is an abbey in Solignac, near Limoges, in Haute-Vienne.
+It was founded around 631 AD by Saint Eligius (Éloi).
+The present buildings date to the 12th century, but have been modified many times since then.
+The abbey was dissolved during the French Revolution and the buildings were put to new uses, including a prison, boarding school, porcelain factory and seminary.
+As of 2021 there were plans to restore it back to its original function as a monastery.
+
+## 111594 Ráktanya
+QID: Q634151 | Type: Telescope | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-111594-raktanya-q634151.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Zsuzsanna Heiner
+astronomical code: Piszkéstető Station
+
+
+## Avro Avenger
+QID: Q2874610 | Type: Aircraft | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-avro-avenger-q2874610.html
+Description: biplane fighter design
+instance of: aircraft
+manufacturer: Avro
+The Avro 566 Avenger was a prototype British fighter of the 1920s, designed and built by Avro. It was a single-seat, single-engine biplane of wood and fabric construction. Although it was a streamlined and advanced design, it never entered production.
+
+## Funk B
+QID: Q3090937 | Type: Aircraft | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-funk-b-q3090937.html
+Description: airplane with a United States military designation of "UC-92"
+instance of: aircraft
+The Funk Model B is a 1930s American two-seat cabin monoplane designed by Howard and Joe Funk. Originally built by the Akron Aircraft Company later renamed Funk Aircraft Company.
+
+## BAT Baboon
+QID: Q2876617 | Type: Aircraft | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-bat-baboon-q2876617.html
+Description: British two-seat training biplane
+instance of: aircraft
+manufacturer: British Aerial Transport
+The BAT F.K.24 Baboon was a British two-seat training biplane produced by British Aerial Transport Company Limited of London during World War I.
+
+## Karlsøy Church
+QID: Q1107033 | Type: Church building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/church-karls-y-church-q1107033.html
+Description: church in Karlsøy, Norway
+country: Norway
+located in: Karlsøy Municipality
+inception: 1854-01-01
+Karlsøy Church is a historic parish church of the Church of Norway in Karlsøy Municipality in Troms county, Norway. It is located on the island of Karlsøya. It is the former main church for the Karlsøy parish which is part of the Tromsø domprosti (arch-deanery) in the Diocese of Nord-Hålogaland. The church is no longer in regular use, since it is on a remote island that is now sparsely populated. The church holds special services occasionally, including one summer service each year. The white, wooden church was built in a long church style using plans drawn up by the architect Hans Linstow. The church seats about 570 people.
+
+## Sengskroken Church
+QID: Q1107038 | Type: Church building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/church-sengskroken-church-q1107038.html
+Description: church in Karlsøy, Norway
+country: Norway
+located in: Karlsøy Municipality
+inception: 1962-01-01
+Sengskroken Church is a parish church of the Church of Norway in Karlsøy Municipality in Troms county, Norway. It is located on the western coast of the island of Vanna. It is an annex church for the Karlsøy parish which is part of the Tromsø domprosti (arch-deanery) in the Diocese of Nord-Hålogaland. The white, wooden church was built in a long church style in 1962 by the architect Knut P. Bugge. The church seats about 225 people.
+
+## Bartel BM-6
+QID: Q2885910 | Type: Aircraft | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-bartel-bm-6-q2885910.html
+Description: Polish trainer fighter aircraft
+instance of: aircraft
+manufacturer: Samolot
+The Bartel BM 6 was a Polish biplane trainer fighter aircraft of 1930. It did not advance beyond the prototype stage.
+
+## Belair National Park
+QID: Q643818 | Type: Protected area | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-belair-national-park-q643818.html
+Description: national park in Australia
+country: Australia
+located in: South Australia
+inception: 1891-01-01
+coordinates: -35.0131°, 138.6558°
+area: 8.37261108398437
+Belair National Park is a protected area in Belair, South Australia, 9 kilometres southeast of Adelaide city centre; it covers an area of 835 hectares. It was proclaimed in 1891 and was the first national park in South Australia, second in Australia and the tenth in the world. The national park lies within the Adelaide Hills and Mitcham council area, and forms part of a chain of protected areas located along the Adelaide Hills Face Zone. The national park is administered by the Department of Environment, Water and Natural Resources.
+
+## Antoinette military monoplane
+QID: Q2878438 | Type: Aircraft | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/aircraft-antoinette-military-monoplane-q2878438.html
+Description: 1910s French military aircraft prototype
+instance of: aircraft
+manufacturer: Antoinette
+The Antoinette military monoplane, also known as the Antoinette Monobloc or the Antoinette-Latham, was an early 3-seat monoplane built in France in 1911 by the Antoinette company in the hope of attracting orders from the French military. It featured a futuristic and aerodynamic design with innovative elements that were ahead of its time, including unbraced cantilever wings, an enclosed fuselage and wheel fairings, and an engine with steam cooling and direct fuel injection. However, due to an under-powered engine, it was barely able to fly and failed to attract orders.
+
+## Rocky Cape National Park
+QID: Q655191 | Type: Protected area | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-rocky-cape-national-park-q655191.html
+Description: national park in Australia
+country: Australia
+located in: Tasmania
+inception: 2002-01-01
+coordinates: -40.8997°, 145.5358°
+area: 30.9763364377618
+Rocky Cape National Park is a national park on the North West Coast of Tasmania, Australia. It is located at a geographical headland and surrounds the town of Sisters Beach. It is located approximately 365 km by car northwest of State Capital Hobart. In 2016, the official name of the cape was changed to pinmatik / Rocky Cape.
+
+## Lukusuzi National Park
+QID: Q503879 | Type: Protected area | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-lukusuzi-national-park-q503879.html
+Description: national park of Zambia
+country: Zambia
+coordinates: -12.8690°, 32.4400°
+Lukusuzi National Park is located in eastern Luangwa Valley in Zambia.
+
+## 28538 Ruisong
+QID: Q638365 | Type: Telescope | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-28538-ruisong-q638365.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Lincoln Near-Earth Asteroid Research
+astronomical code: Experimental Test Site
+
+
+## Helgøy Church
+QID: Q1107024 | Type: Church building | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/church-helg-y-church-q1107024.html
+Description: historic church in Karlsøy, Norway
+country: Norway
+located in: Karlsøy Municipality
+inception: 1742-01-01
+Helgøy Church is a historic parish church of the Church of Norway in Karlsøy Municipality in Troms county, Norway. It is located on the small unpopulated island of Helgøya. It is a little-used annex church for the Karlsøy parish which is part of the Tromsø domprosti (arch-deanery) in the Diocese of Nord-Hålogaland. The 350-seat church is no longer in regular use since the island of Helgøya is no longer populated. The last confirmation class at the church was confirmed in 1966. The population of the island decreased steadily until it no longer had permanent residents. Today, the island is used for summer vacation homes and the church is now only used on occasion for special services, including one summer service each year.
+
+## 28508 Kishore
+QID: Q638362 | Type: Telescope | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-28508-kishore-q638362.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Lincoln Near-Earth Asteroid Research
+astronomical code: Experimental Test Site
+
+
+## 37592 Pauljackson
+QID: Q547082 | Type: Telescope | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-37592-pauljackson-q547082.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Lutz D. Schmadel
+astronomical code: Karl Schwarzschild Observatory
+
+
+## 22488 Martyschwartz
+QID: Q638003 | Type: Telescope | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-22488-martyschwartz-q638003.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Lincoln Near-Earth Asteroid Research
+astronomical code: Experimental Test Site
+
+
+## Mweru Wantipa National Park
+QID: Q649651 | Type: Protected area | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-mweru-wantipa-national-park-q649651.html
+Description: national park of Zambia
+country: Zambia
+coordinates: -8.7500°, 29.5000°
+area: 3134
+Mweru Wantipa National Park is named after Lake Mweru Wantipa in the Northern Province of Zambia. Once hosting abundant wildlife including lion, elephant, and black rhinoceros, it has had no management and protection for several decades, and lacks visitor facilities. Consequently, its wildlife population has been much reduced in recent years, the black rhinoceros is extinct in the area and elephant and lion are probably also wiped out.
+
+## J. A. Prestwich Industries
+QID: Q173712 | Type: Organisation | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-j-a-prestwich-industries-q173712.html
+Description: English company
+country: United Kingdom
+inception: 1895-01-01
+headquarters: Northumberland Park
+founder: John Alfred Prestwich
+J. A. Prestwich Industries, was a British engineering equipment manufacturing company named after founder John Alfred Prestwich, which was formed in 1951 by the amalgamation of J. A. Prestwich and Company Limited and Pencils Ltd.
+
+## 16th Street Baptist Church
+QID: Q197238 | Type: Organisation | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-16th-street-baptist-church-q197238.html
+Description: church in Birmingham, Alabama
+country: United States
+inception: 1911-01-01
+The 16th Street Baptist Church is a Baptist church in Birmingham, Alabama, United States.
+
+## Continental Barum
+QID: Q81510 | Type: Organisation | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-continental-barum-q81510.html
+Description: company in the Czech Republic
+country: Czech Republic
+inception: 1924-01-01
+headquarters: Otrokovice
+member of: Czech Automotive Industry Association
+Continental Barum s.r.o. is a Czech tyre manufacturer based in Otrokovice and part of the Continental group. The Otrokovice factory makes tyres for cars, trucks and industrial vehicles for several brands, including Barum and Continental. The Otrokovice plant is one of Continental's largest tyre production sites worldwide.
+
+## Mazeppa National Park
+QID: Q137928 | Type: Protected area | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/protected-area-mazeppa-national-park-q137928.html
+Description: national park in Australia
+country: Australia
+located in: Queensland
+inception: 1972-01-01
+coordinates: -22.2317°, 147.2911°
+area: 41.256220703125
+Mazeppa is a national park in Central Queensland, Australia, 821 km northwest of Brisbane, and 75 km north-west of Clermont. Named after Hetman Ivan Mazepa, the hero of the poem Mazeppa by Lord Byron. The predominant vegetation is gidgee scrub with some brigalow scrub and open eucalypt woodland.
+
+## 26940 Quintero
+QID: Q609833 | Type: Telescope | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/telescope-26940-quintero-q609833.html
+Description: asteroid
+instance of: asteroid
+discoverer or inventor: Lincoln Near-Earth Asteroid Research
+astronomical code: Experimental Test Site
+
+
+## Interfrisian Council
+QID: Q28261 | Type: Organisation | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-interfrisian-council-q28261.html
+Description: organization that represents the common interests of the Frisians
+country: Germany
+inception: 1956-01-01
+The Interfrisian Council is a geopolitical organization that represents the common interests of the Frisians. The organization consists of three regional councils or "sections": North Frisia, East Frisia and West Frisia. Every three years, the presidency of the Interfrisian Council is handed over to another section. The council was established in 1956.
+
+## Zomi Revolutionary Army
+QID: Q34830 | Type: Organisation | Day: 2027-01-02
+URL: https://feng20100326.github.io/rare-atlas/entries/organisation-zomi-revolutionary-army-q34830.html
+Description: Zomi nationalist armed group fighting against India in its northeast and for the junta in the Myanmar civil war
+inception: 1993-01-01
+The Zomi Revolutionary Army (ZRA) is a Zomi nationalist militant group formed in 1997, following an increase in ethnic tensions between the Thadou-Kuki people and the Paite people in Churachandpur district of Manipur, India. Its parent organisation, the Zomi Re-unification Organisation, was founded in April 1993. The organization is led by Thanglianpau Guite.

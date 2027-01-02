@@ -1,0 +1,79 @@
+{
+  "id": "film/Q25518",
+  "qid": "Q25518",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Charisma",
+  "titleZh": "神木",
+  "description": "1999 film by Kiyoshi Kurosawa",
+  "descriptionZh": null,
+  "extract": "Charisma  is a 1999 Japanese philosophical drama film written and directed by Kiyoshi Kurosawa, starring Kōji Yakusho.",
+  "categories": [
+    "1999 Japanese-language films",
+    "1999 Japanese films",
+    "1999 drama films",
+    "1999 films",
+    "All articles with unsourced statements",
+    "Articles containing Japanese-language text",
+    "Articles with Japanese-language sources (ja)",
+    "Articles with short description",
+    "Articles with unsourced statements from August 2013",
+    "Existentialist films",
+    "Films about trees",
+    "Films directed by Kiyoshi Kurosawa"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Kiyoshi Kurosawa"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1999-01-01"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Ren Ōsugi"
+    },
+    {
+      "prop": "P272",
+      "label": "production company",
+      "value": "Nikkatsu"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "104"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 53,
+  "articleChars": 7759,
+  "articleTitle": "Charisma (film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charisma_(film)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fe/Charisma-poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-charisma-q25518",
+  "collectedAt": "2027-01-02T08:03:12.399Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-charisma-q25518.html",
+  "cite": "Rare Atlas. \"Charisma.\" Entry Q25518, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/film-charisma-q25518.html. Sources: Wikidata Q25518; Wikipedia, \"Charisma (film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25518",
+      "url": "https://www.wikidata.org/wiki/Q25518",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Charisma (film)",
+      "url": "https://en.wikipedia.org/wiki/Charisma_(film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

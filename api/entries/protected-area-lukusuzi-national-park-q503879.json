@@ -1,0 +1,64 @@
+{
+  "id": "protected-area/Q503879",
+  "qid": "Q503879",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Lukusuzi National Park",
+  "titleZh": "盧庫蘇濟國家公園",
+  "description": "national park of Zambia",
+  "descriptionZh": null,
+  "extract": "Lukusuzi National Park is located in eastern Luangwa Valley in Zambia.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Geography articles needing translation from German Wikipedia",
+    "Geography of Eastern Province, Zambia",
+    "IUCN Category II",
+    "Important Bird Areas of Zambia",
+    "National parks of Zambia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Tourist attractions in Eastern Province, Zambia"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Zambia"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-12.8690°, 32.4400°"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 35,
+  "articleChars": 1071,
+  "articleTitle": "Lukusuzi National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lukusuzi_National_Park",
+  "thumbnail": null,
+  "slug": "protected-area-lukusuzi-national-park-q503879",
+  "collectedAt": "2027-01-02T08:04:11.758Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-lukusuzi-national-park-q503879.html",
+  "cite": "Rare Atlas. \"Lukusuzi National Park.\" Entry Q503879, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/protected-area-lukusuzi-national-park-q503879.html. Sources: Wikidata Q503879; Wikipedia, \"Lukusuzi National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q503879",
+      "url": "https://www.wikidata.org/wiki/Q503879",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Lukusuzi National Park",
+      "url": "https://en.wikipedia.org/wiki/Lukusuzi_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

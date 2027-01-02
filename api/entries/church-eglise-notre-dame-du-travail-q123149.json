@@ -1,0 +1,69 @@
+{
+  "id": "church/Q123149",
+  "qid": "Q123149",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Église Notre-Dame-du-Travail",
+  "titleZh": null,
+  "description": "church located in Paris, in France",
+  "descriptionZh": null,
+  "extract": "Notre-Dame-du-Travail is a Roman Catholic church located at 59 rue Vercingetorix in the 14th arrondissement of Paris. It was built between 1897 and 1902 for the largely working-class population of the Plaisance neighborhood. It is notable particularly for its exposed steel framework in the interior, resembling a factory, in contrast to the more traditional exterior. The entire church was registered as an historic monument on July 5, 2016.",
+  "categories": [
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Roman Catholic church buildings in the 14th arrondissement of Paris",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Plaisance"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "eclecticism in art"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1902-01-01"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 8,
+  "articleChars": 17535,
+  "articleTitle": "Notre-Dame-du-Travail, Paris",
+  "wikipedia": "https://en.wikipedia.org/wiki/Notre-Dame-du-Travail,_Paris",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Notre-Dame-du-Travail%2C_Paris_2025-09-02_01.jpg/330px-Notre-Dame-du-Travail%2C_Paris_2025-09-02_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-eglise-notre-dame-du-travail-q123149",
+  "collectedAt": "2027-01-02T08:03:10.832Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-eglise-notre-dame-du-travail-q123149.html",
+  "cite": "Rare Atlas. \"Église Notre-Dame-du-Travail.\" Entry Q123149, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/church-eglise-notre-dame-du-travail-q123149.html. Sources: Wikidata Q123149; Wikipedia, \"Notre-Dame-du-Travail, Paris\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q123149",
+      "url": "https://www.wikidata.org/wiki/Q123149",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Notre-Dame-du-Travail, Paris",
+      "url": "https://en.wikipedia.org/wiki/Notre-Dame-du-Travail,_Paris",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "newspaper/Q2845061",
+  "qid": "Q2845061",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "The Anaconda Standard",
+  "titleZh": null,
+  "description": "Montana newspaper",
+  "descriptionZh": null,
+  "extract": "The Anaconda Standard was a newspaper published in Anaconda, Montana. The first issue was published on September 4, 1889 and the final issue was published on June 20, 1970.",
+  "categories": [
+    "1889 establishments in Montana",
+    "1970 disestablishments in Montana",
+    "Anaconda, Montana",
+    "Anaconda Copper",
+    "Articles with short description",
+    "Defunct newspapers published in Montana",
+    "Newspapers disestablished in 1970",
+    "Newspapers established in 1889",
+    "Newspapers published in Montana",
+    "Short description is different from Wikidata",
+    "Use mdy dates from February 2025"
+  ],
+  "facts": [
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "English"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 21,
+  "articleChars": 2521,
+  "articleTitle": "Anaconda Standard",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anaconda_Standard",
+  "thumbnail": null,
+  "slug": "newspaper-the-anaconda-standard-q2845061",
+  "collectedAt": "2027-01-02T08:02:02.191Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-the-anaconda-standard-q2845061.html",
+  "cite": "Rare Atlas. \"The Anaconda Standard.\" Entry Q2845061, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/newspaper-the-anaconda-standard-q2845061.html. Sources: Wikidata Q2845061; Wikipedia, \"Anaconda Standard\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2845061",
+      "url": "https://www.wikidata.org/wiki/Q2845061",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Anaconda Standard",
+      "url": "https://en.wikipedia.org/wiki/Anaconda_Standard",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

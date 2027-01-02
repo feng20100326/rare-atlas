@@ -1,0 +1,69 @@
+{
+  "id": "church/Q120275",
+  "qid": "Q120275",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Atlingbo Church",
+  "titleZh": null,
+  "description": "building on Gotland, Sweden",
+  "descriptionZh": null,
+  "extract": "Atlingbo Church is a medieval church in Atlingbo on the Swedish island Gotland. Atlingbo Church was built in stages during the 13th century, with only the sacristy being of later date. The church contains a decorated Romanesque baptismal font made by the workshop or sculptor known as Byzantios. It is used by the Church of Sweden and lies in the Diocese of Visby.",
+  "categories": [
+    "13th-century churches in Sweden",
+    "Articles containing Swedish-language text",
+    "Articles with short description",
+    "CS1 Swedish-language sources (sv)",
+    "Churches converted from the Roman Catholic Church to the Church of Sweden",
+    "Churches in Gotland County",
+    "Churches in the Diocese of Visby",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Gothic architecture in Sweden",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Sweden"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Region Gotland"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1200-01-01"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 105,
+  "articleChars": 3953,
+  "articleTitle": "Atlingbo Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atlingbo_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Atlingbo_kyrka_Gotland_Sverige_%282%29.jpg/330px-Atlingbo_kyrka_Gotland_Sverige_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-atlingbo-church-q120275",
+  "collectedAt": "2027-01-02T08:02:57.632Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-atlingbo-church-q120275.html",
+  "cite": "Rare Atlas. \"Atlingbo Church.\" Entry Q120275, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/church-atlingbo-church-q120275.html. Sources: Wikidata Q120275; Wikipedia, \"Atlingbo Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q120275",
+      "url": "https://www.wikidata.org/wiki/Q120275",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Atlingbo Church",
+      "url": "https://en.wikipedia.org/wiki/Atlingbo_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

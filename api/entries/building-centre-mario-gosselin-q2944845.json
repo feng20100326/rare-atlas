@@ -1,0 +1,64 @@
+{
+  "id": "building/Q2944845",
+  "qid": "Q2944845",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Centre Mario Gosselin",
+  "titleZh": null,
+  "description": "building in Quebec, Canada",
+  "descriptionZh": null,
+  "extract": "The Centre Mario Gosselin is a multi-purpose arena in Thetford Mines, Quebec. It was built in 1964 and has a capacity of 2,500. It was first called the Centre des Loisirs but, in the middle of the 80's, it was renamed for NHL and Team Canada goalie Mario Gosselin, who was born in Thetford Mines and helped Canada finish fourth at the 1984 Winter Olympics. It is home to the Thetford Assurancia of the Ligue Nord-Américaine de Hockey.",
+  "categories": [
+    "1964 establishments in Quebec",
+    "All stub articles",
+    "Articles with short description",
+    "Building and structure articles needing translation from French Wikipedia",
+    "Buildings and structures in Chaudière-Appalaches",
+    "CS1 French-language sources (fr)",
+    "Canadian ice hockey venue stubs",
+    "Coordinates on Wikidata",
+    "Ice hockey venues in Quebec",
+    "Indoor arenas in Quebec",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Quebec"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 11,
+  "articleChars": 1674,
+  "articleTitle": "Centre Mario Gosselin",
+  "wikipedia": "https://en.wikipedia.org/wiki/Centre_Mario_Gosselin",
+  "thumbnail": null,
+  "slug": "building-centre-mario-gosselin-q2944845",
+  "collectedAt": "2027-01-02T08:01:32.026Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-centre-mario-gosselin-q2944845.html",
+  "cite": "Rare Atlas. \"Centre Mario Gosselin.\" Entry Q2944845, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/building-centre-mario-gosselin-q2944845.html. Sources: Wikidata Q2944845; Wikipedia, \"Centre Mario Gosselin\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2944845",
+      "url": "https://www.wikidata.org/wiki/Q2944845",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Centre Mario Gosselin",
+      "url": "https://en.wikipedia.org/wiki/Centre_Mario_Gosselin",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

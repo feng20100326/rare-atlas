@@ -1,0 +1,63 @@
+{
+  "id": "aircraft/Q3236925",
+  "qid": "Q3236925",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Letord Let.1",
+  "titleZh": null,
+  "description": "French WW1 reconnaissance bomber aircraft",
+  "descriptionZh": null,
+  "extract": "The Letord Let.5 was probably the most numerous of a family of 3-seat reconnaissance bombers, designed and built in France from 1916, originally to an A3 specification from the STAé.",
+  "categories": [
+    "1910s French bomber aircraft",
+    "1910s French military reconnaissance aircraft",
+    "Aircraft first flown in 1916",
+    "Aircraft with fixed conventional landing gear",
+    "Articles with short description",
+    "Biplanes with negative stagger",
+    "CS1 French-language sources (fr)",
+    "CS1 Russian-language sources (ru)",
+    "Letord aircraft",
+    "Short description matches Wikidata",
+    "Twin piston-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Société d'Aviation Letord"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 19,
+  "articleChars": 8185,
+  "articleTitle": "Letord Let.5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Letord_Let.5",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Dugny._Biplan_Letord_-_Fonds_Berthel%C3%A9_-_49Fi653.jpg/330px-Dugny._Biplan_Letord_-_Fonds_Berthel%C3%A9_-_49Fi653.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-letord-let-1-q3236925",
+  "collectedAt": "2027-01-02T08:02:44.090Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-letord-let-1-q3236925.html",
+  "cite": "Rare Atlas. \"Letord Let.1.\" Entry Q3236925, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/aircraft-letord-let-1-q3236925.html. Sources: Wikidata Q3236925; Wikipedia, \"Letord Let.5\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3236925",
+      "url": "https://www.wikidata.org/wiki/Q3236925",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Letord Let.5",
+      "url": "https://en.wikipedia.org/wiki/Letord_Let.5",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "building/Q1621600",
+  "qid": "Q1621600",
+  "type": "building",
+  "typeLabel": "Building",
+  "title": "Arcisstraße 4",
+  "titleZh": null,
+  "description": "demolished building in Munich, Germany",
+  "descriptionZh": null,
+  "extract": "Wohnhaus Reinemann is located in Maxvorstadt, Munich, Bavaria, Germany.",
+  "categories": [
+    "All articles needing additional references",
+    "All stub articles",
+    "Articles needing additional references from November 2025",
+    "Articles with short description",
+    "Bavaria building and structure stubs",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Buildings and structures in Munich",
+    "Coordinates on Wikidata",
+    "Maxvorstadt",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Munich"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Maxvorstadt"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 1,
+  "articleChars": 671,
+  "articleTitle": "Wohnhaus Reinemann",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wohnhaus_Reinemann",
+  "thumbnail": null,
+  "slug": "building-arcisstra-e-4-q1621600",
+  "collectedAt": "2027-01-02T08:01:35.744Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/building-arcisstra-e-4-q1621600.html",
+  "cite": "Rare Atlas. \"Arcisstraße 4.\" Entry Q1621600, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/building-arcisstra-e-4-q1621600.html. Sources: Wikidata Q1621600; Wikipedia, \"Wohnhaus Reinemann\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1621600",
+      "url": "https://www.wikidata.org/wiki/Q1621600",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Wohnhaus Reinemann",
+      "url": "https://en.wikipedia.org/wiki/Wohnhaus_Reinemann",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

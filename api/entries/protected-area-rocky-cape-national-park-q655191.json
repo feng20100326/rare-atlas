@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q655191",
+  "qid": "Q655191",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Rocky Cape National Park",
+  "titleZh": null,
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Rocky Cape National Park is a national park on the North West Coast of Tasmania, Australia. It is located at a geographical headland and surrounds the town of Sisters Beach. It is located approximately 365 km by car northwest of State Capital Hobart. In 2016, the official name of the cape was changed to pinmatik / Rocky Cape.",
+  "categories": [
+    "1967 establishments in Australia",
+    "All Wikipedia articles written in Australian English",
+    "All stub articles",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of Tasmania",
+    "Official website not in Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Tasmania geography stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Tasmania"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "2002-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-40.8997°, 145.5358°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "30.9763364377618"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 42,
+  "articleChars": 4228,
+  "articleTitle": "Rocky Cape National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rocky_Cape_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Rocky_Cape_2009.jpg/330px-Rocky_Cape_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-rocky-cape-national-park-q655191",
+  "collectedAt": "2027-01-02T08:04:09.621Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-rocky-cape-national-park-q655191.html",
+  "cite": "Rare Atlas. \"Rocky Cape National Park.\" Entry Q655191, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/protected-area-rocky-cape-national-park-q655191.html. Sources: Wikidata Q655191; Wikipedia, \"Rocky Cape National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q655191",
+      "url": "https://www.wikidata.org/wiki/Q655191",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Rocky Cape National Park",
+      "url": "https://en.wikipedia.org/wiki/Rocky_Cape_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

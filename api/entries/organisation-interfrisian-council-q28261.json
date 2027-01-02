@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q28261",
+  "qid": "Q28261",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Interfrisian Council",
+  "titleZh": "菲仕蘭理事會",
+  "description": "organization that represents the common interests of the Frisians",
+  "descriptionZh": null,
+  "extract": "The Interfrisian Council is a geopolitical organization that represents the common interests of the Frisians. The organization consists of three regional councils or \"sections\": North Frisia, East Frisia and West Frisia. Every three years, the presidency of the Interfrisian Council is handed over to another section. The council was established in 1956.",
+  "categories": [
+    "1956 establishments in the Netherlands",
+    "Articles containing Dutch-language text",
+    "Articles containing German-language text",
+    "Articles containing Low German-language text",
+    "Articles containing North Frisian-language text",
+    "Articles containing Saterland Frisian-language text",
+    "Articles containing West Frisian-language text",
+    "Articles with short description",
+    "CS1 German-language sources (de)",
+    "Frisia",
+    "Organizations established in 1956",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Germany"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1956-01-01"
+    }
+  ],
+  "sitelinks": 12,
+  "inboundLinks": 8,
+  "articleChars": 8866,
+  "articleTitle": "Interfrisian Council",
+  "wikipedia": "https://en.wikipedia.org/wiki/Interfrisian_Council",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Interfrisian_Flag.svg/330px-Interfrisian_Flag.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-interfrisian-council-q28261",
+  "collectedAt": "2027-01-02T08:04:35.296Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-interfrisian-council-q28261.html",
+  "cite": "Rare Atlas. \"Interfrisian Council.\" Entry Q28261, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/organisation-interfrisian-council-q28261.html. Sources: Wikidata Q28261; Wikipedia, \"Interfrisian Council\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q28261",
+      "url": "https://www.wikidata.org/wiki/Q28261",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Interfrisian Council",
+      "url": "https://en.wikipedia.org/wiki/Interfrisian_Council",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

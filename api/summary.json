@@ -1,18 +1,18 @@
 {
  "site": "Rare Atlas",
  "baseUrl": "https://feng20100326.github.io/rare-atlas",
- "generatedAt": "2027-01-01T08:04:51.836Z",
- "totalEntries": 2366,
+ "generatedAt": "2027-01-02T08:04:41.595Z",
+ "totalEntries": 2464,
  "types": [
   {
    "type": "organisation",
    "label": "Organisation",
-   "count": 161
+   "count": 167
   },
   {
    "type": "newspaper",
    "label": "Newspaper",
-   "count": 170
+   "count": 177
   },
   {
    "type": "spacecraft",
@@ -22,12 +22,12 @@
   {
    "type": "ship",
    "label": "Ship",
-   "count": 179
+   "count": 187
   },
   {
    "type": "bridge",
    "label": "Bridge",
-   "count": 169
+   "count": 176
   },
   {
    "type": "instrument",
@@ -37,12 +37,12 @@
   {
    "type": "village",
    "label": "Village",
-   "count": 95
+   "count": 103
   },
   {
    "type": "person",
    "label": "Person",
-   "count": 97
+   "count": 100
   },
   {
    "type": "book",
@@ -57,17 +57,17 @@
   {
    "type": "castle",
    "label": "Castle",
-   "count": 175
+   "count": 182
   },
   {
    "type": "aircraft",
    "label": "Aircraft",
-   "count": 182
+   "count": 190
   },
   {
    "type": "journal",
    "label": "Academic journal",
-   "count": 69
+   "count": 72
   },
   {
    "type": "compound",
@@ -77,42 +77,42 @@
   {
    "type": "building",
    "label": "Building",
-   "count": 172
+   "count": 179
   },
   {
    "type": "film",
    "label": "Film",
-   "count": 36
+   "count": 38
   },
   {
    "type": "video-game",
    "label": "Video game",
-   "count": 73
+   "count": 75
   },
   {
    "type": "church",
    "label": "Church building",
-   "count": 157
+   "count": 164
   },
   {
    "type": "protected-area",
    "label": "Protected area",
-   "count": 69
+   "count": 74
   },
   {
    "type": "mountain",
    "label": "Mountain",
-   "count": 105
+   "count": 113
   },
   {
    "type": "painting",
    "label": "Painting",
-   "count": 43
+   "count": 47
   },
   {
    "type": "telescope",
    "label": "Telescope",
-   "count": 63
+   "count": 69
   },
   {
    "type": "musical-work",
@@ -216,7 +216,11 @@
   {
    "day": "2027-01-01",
    "count": 93
+  },
+  {
+   "day": "2027-01-02",
+   "count": 98
   }
  ],
- "latestDay": "2027-01-01"
+ "latestDay": "2027-01-02"
 }

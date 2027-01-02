@@ -1,0 +1,64 @@
+{
+  "id": "castle/Q1013074",
+  "qid": "Q1013074",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Schloss Mannsberg",
+  "titleZh": null,
+  "description": "castle in Carinthia",
+  "descriptionZh": null,
+  "extract": "Burg Mannsberg is a castle in Carinthia, Austria.",
+  "categories": [
+    "All articles lacking sources",
+    "All stub articles",
+    "Articles lacking sources from October 2025",
+    "Articles with short description",
+    "Austrian castle stubs",
+    "Building and structure articles needing translation from German Wikipedia",
+    "Carinthia geography stubs",
+    "Castles in Carinthia",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Austria"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kappel am Krappfeld"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 210,
+  "articleChars": 1214,
+  "articleTitle": "Burg Mannsberg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Burg_Mannsberg",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Kappel_am_Krappfeld_Mannsberg_Burg_15102006_01.jpg/330px-Kappel_am_Krappfeld_Mannsberg_Burg_15102006_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-schloss-mannsberg-q1013074",
+  "collectedAt": "2027-01-02T08:02:21.796Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-schloss-mannsberg-q1013074.html",
+  "cite": "Rare Atlas. \"Schloss Mannsberg.\" Entry Q1013074, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/castle-schloss-mannsberg-q1013074.html. Sources: Wikidata Q1013074; Wikipedia, \"Burg Mannsberg\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1013074",
+      "url": "https://www.wikidata.org/wiki/Q1013074",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Burg Mannsberg",
+      "url": "https://en.wikipedia.org/wiki/Burg_Mannsberg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

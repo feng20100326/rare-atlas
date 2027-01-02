@@ -1,0 +1,70 @@
+{
+  "id": "mountain/Q143088",
+  "qid": "Q143088",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Plazenica",
+  "titleZh": null,
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "Plazenica is a mountain in the municipality of Kupres, Bosnia and Herzegovina. It has an altitude of 1,765 metres (5,791 ft).",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Central Bosnia Canton geography stubs",
+    "Coordinates on Wikidata",
+    "Europe mountain stubs",
+    "Mountains of Bosnia and Herzegovina",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Bosnia and Herzegovina"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Federation of Bosnia and Herzegovina"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1639"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "44.0333°, 17.2500°"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 1,
+  "articleChars": 875,
+  "articleTitle": "Plazenica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Plazenica",
+  "thumbnail": null,
+  "slug": "mountain-plazenica-q143088",
+  "collectedAt": "2027-01-02T08:03:32.266Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-plazenica-q143088.html",
+  "cite": "Rare Atlas. \"Plazenica.\" Entry Q143088, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/mountain-plazenica-q143088.html. Sources: Wikidata Q143088; Wikipedia, \"Plazenica\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q143088",
+      "url": "https://www.wikidata.org/wiki/Q143088",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Plazenica",
+      "url": "https://en.wikipedia.org/wiki/Plazenica",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

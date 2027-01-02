@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q6138627",
+  "qid": "Q6138627",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "James MacDonald Bridge",
+  "titleZh": "詹姆斯·麦克唐纳桥",
+  "description": "bridge in Edmonton, Alberta, Canada",
+  "descriptionZh": "加拿大橋樑",
+  "extract": "The James MacDonald Bridge is a bridge that spans the North Saskatchewan River in Edmonton, Alberta, Canada. Construction of the bridge began in the early 1960s and was completed in October 1971. The bridge was named after city engineer James Dugald Alexander MacDonald.",
+  "categories": [
+    "1971 establishments in Alberta",
+    "Alberta building and structure stubs",
+    "Alberta transport stubs",
+    "All Wikipedia articles written in Canadian English",
+    "All stub articles",
+    "Articles with short description",
+    "Bridges completed in 1971",
+    "Bridges in Edmonton",
+    "CS1 maint: deprecated archival service",
+    "Canadian bridge (structure) stubs",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Canada"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Edmonton"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "53.5358°, -113.4881°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 22,
+  "articleChars": 4005,
+  "articleTitle": "James MacDonald Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_MacDonald_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2008-06-03_James_MacDonald_Bridge_2.jpg/330px-2008-06-03_James_MacDonald_Bridge_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-james-macdonald-bridge-q6138627",
+  "collectedAt": "2027-01-02T08:01:39.597Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-james-macdonald-bridge-q6138627.html",
+  "cite": "Rare Atlas. \"James MacDonald Bridge.\" Entry Q6138627, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/bridge-james-macdonald-bridge-q6138627.html. Sources: Wikidata Q6138627; Wikipedia, \"James MacDonald Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6138627",
+      "url": "https://www.wikidata.org/wiki/Q6138627",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "James MacDonald Bridge",
+      "url": "https://en.wikipedia.org/wiki/James_MacDonald_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

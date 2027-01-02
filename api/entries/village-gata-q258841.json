@@ -1,0 +1,53 @@
+{
+  "id": "village/Q258841",
+  "qid": "Q258841",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Gata",
+  "titleZh": null,
+  "description": "village in Cape Verde",
+  "descriptionZh": null,
+  "extract": "São João Baptista is a freguesia of Cape Verde. It covers the eastern part of the island of Boa Vista. It is named after the church located in Fundo das Figueiras.",
+  "categories": [
+    "Redirects connected to a Wikidata item"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Cape Verde"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "16.2000°, -22.7167°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 68,
+  "articleTitle": "Gata, Cape Verde",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gata,_Cape_Verde",
+  "thumbnail": null,
+  "slug": "village-gata-q258841",
+  "collectedAt": "2027-01-02T08:02:32.609Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-gata-q258841.html",
+  "cite": "Rare Atlas. \"Gata.\" Entry Q258841, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/village-gata-q258841.html. Sources: Wikidata Q258841; Wikipedia, \"Gata, Cape Verde\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q258841",
+      "url": "https://www.wikidata.org/wiki/Q258841",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Gata, Cape Verde",
+      "url": "https://en.wikipedia.org/wiki/Gata,_Cape_Verde",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

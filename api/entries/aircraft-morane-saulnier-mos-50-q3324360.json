@@ -1,0 +1,64 @@
+{
+  "id": "aircraft/Q3324360",
+  "qid": "Q3324360",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Morane-Saulnier MoS-50",
+  "titleZh": null,
+  "description": "type of aircraft",
+  "descriptionZh": null,
+  "extract": "The Morane-Saulnier MoS-50 was a French parasol configuration\ntrainer aircraft built in 1924. The twin-seat aircraft was of wooden construction and was one of the last aircraft to have a rotary engine, a 97 kW (130 hp) Clerget 9B.",
+  "categories": [
+    "1920s French military trainer aircraft",
+    "Aircraft first flown in 1924",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from August 2017",
+    "Articles with unsourced statements from April 2017",
+    "CS1 French-language sources (fr)",
+    "Commons category link is on Wikidata",
+    "Morane-Saulnier aircraft",
+    "Parasol-wing aircraft",
+    "Rotary-engined aircraft",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Morane-Saulnier"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 72,
+  "articleChars": 6499,
+  "articleTitle": "Morane-Saulnier MoS-50",
+  "wikipedia": "https://en.wikipedia.org/wiki/Morane-Saulnier_MoS-50",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Morane-Saulnier_MS_50C_%28MS-52%29_K-SIM_02.jpg/330px-Morane-Saulnier_MS_50C_%28MS-52%29_K-SIM_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-morane-saulnier-mos-50-q3324360",
+  "collectedAt": "2027-01-02T08:02:23.363Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-morane-saulnier-mos-50-q3324360.html",
+  "cite": "Rare Atlas. \"Morane-Saulnier MoS-50.\" Entry Q3324360, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/aircraft-morane-saulnier-mos-50-q3324360.html. Sources: Wikidata Q3324360; Wikipedia, \"Morane-Saulnier MoS-50\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3324360",
+      "url": "https://www.wikidata.org/wiki/Q3324360",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Morane-Saulnier MoS-50",
+      "url": "https://en.wikipedia.org/wiki/Morane-Saulnier_MoS-50",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

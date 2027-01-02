@@ -1,0 +1,62 @@
+{
+  "id": "bridge/Q6346270",
+  "qid": "Q6346270",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Kafue Railway Bridge",
+  "titleZh": null,
+  "description": "bridge in Zambia",
+  "descriptionZh": null,
+  "extract": "The Kafue Railway Bridge was built to carry the Livingstone to Lusaka railway line in what is now Zambia over the Kafue River in 1906. It is a steel girder truss bridge of 13 spans each of 33 metres (108 ft) supported on concrete piers. It was built for Mashonaland Railways, later merged into Rhodesian Railways which operated the line from 1927 until succeeded in Zambia by Zambia Railways in 1966.",
+  "categories": [
+    "1906 establishments in the British Empire",
+    "African bridge (structure) stubs",
+    "All stub articles",
+    "Articles with short description",
+    "Bridges completed in 1906",
+    "Bridges in Zambia",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Railway bridges in Zambia",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Zambia"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-15.7833°, 28.1667°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 17,
+  "articleChars": 1892,
+  "articleTitle": "Kafue Railway Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kafue_Railway_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/The_Kafue_River%2C_Zambia.jpg/330px-The_Kafue_River%2C_Zambia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-kafue-railway-bridge-q6346270",
+  "collectedAt": "2027-01-02T08:02:51.640Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-kafue-railway-bridge-q6346270.html",
+  "cite": "Rare Atlas. \"Kafue Railway Bridge.\" Entry Q6346270, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/bridge-kafue-railway-bridge-q6346270.html. Sources: Wikidata Q6346270; Wikipedia, \"Kafue Railway Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6346270",
+      "url": "https://www.wikidata.org/wiki/Q6346270",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kafue Railway Bridge",
+      "url": "https://en.wikipedia.org/wiki/Kafue_Railway_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

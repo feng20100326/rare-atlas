@@ -1,0 +1,71 @@
+{
+  "id": "village/Q26277",
+  "qid": "Q26277",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Golem Gaber",
+  "titleZh": null,
+  "description": "village in the Republic of Macedonia",
+  "descriptionZh": null,
+  "extract": "Golem Gaber is a village in the municipality of Karbinci, North Macedonia.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Macedonian-language text",
+    "Articles with short description",
+    "Eastern Statistical Region geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Turkish communities in North Macedonia",
+    "Villages in Karbinci Municipality"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "North Macedonia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Karbinci Municipality"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "32"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.7508°, 22.3039°"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 23,
+  "articleChars": 6053,
+  "articleTitle": "Golem Gaber",
+  "wikipedia": "https://en.wikipedia.org/wiki/Golem_Gaber",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%93%D0%BE%D0%BB%D0%B5%D0%BC_%D0%93%D0%B0%D0%B1%D0%B5%D1%80_2.jpg/330px-%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%93%D0%BE%D0%BB%D0%B5%D0%BC_%D0%93%D0%B0%D0%B1%D0%B5%D1%80_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-golem-gaber-q26277",
+  "collectedAt": "2027-01-02T08:03:37.987Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-golem-gaber-q26277.html",
+  "cite": "Rare Atlas. \"Golem Gaber.\" Entry Q26277, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/village-golem-gaber-q26277.html. Sources: Wikidata Q26277; Wikipedia, \"Golem Gaber\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q26277",
+      "url": "https://www.wikidata.org/wiki/Q26277",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Golem Gaber",
+      "url": "https://en.wikipedia.org/wiki/Golem_Gaber",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

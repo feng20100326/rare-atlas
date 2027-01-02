@@ -1,0 +1,79 @@
+{
+  "id": "painting/Q626352",
+  "qid": "Q626352",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Donggwoldo",
+  "titleZh": null,
+  "description": "Korean painting",
+  "descriptionZh": null,
+  "extract": "Donggwoldo is a representative Korean painting of the early 19th century, depicting the two royal palaces, Changdeokgung and Changgyeonggung during the Joseon Dynasty. Donggwol is an alternative name of Changdeokgung, located to the East of the main royal palace of the dynasty, Gyeongbokgung. However, the picture also includes Changgyeonggung, an adjacent palace to the former.",
+  "categories": [
+    "19th-century paintings",
+    "19th century in Korea",
+    "All articles with dead external links",
+    "Anonymous paintings",
+    "Articles containing Korean-language text",
+    "Articles with dead external links from December 2016",
+    "Articles with permanently dead external links",
+    "Articles with short description",
+    "CS1 Korean-language sources (ko)",
+    "CS1 uses Korean-language script (ko)",
+    "Changdeokgung",
+    "Commons category link from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "http://www.wikidata.org/.well-known/genid/2ca091bfbccea6af0366c80f17f0f99c"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1900-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "Changgyeonggung"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "Korea University"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "Joseon"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 37,
+  "articleChars": 6841,
+  "articleTitle": "Donggwoldo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Donggwoldo",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Korean_art-Donggwoldo-Changdeokgung_and_Changgyeonggung-Dong-A_University-01.jpg/330px-Korean_art-Donggwoldo-Changdeokgung_and_Changgyeonggung-Dong-A_University-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "painting-donggwoldo-q626352",
+  "collectedAt": "2027-01-02T08:02:36.394Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-donggwoldo-q626352.html",
+  "cite": "Rare Atlas. \"Donggwoldo.\" Entry Q626352, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/painting-donggwoldo-q626352.html. Sources: Wikidata Q626352; Wikipedia, \"Donggwoldo\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q626352",
+      "url": "https://www.wikidata.org/wiki/Q626352",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Donggwoldo",
+      "url": "https://en.wikipedia.org/wiki/Donggwoldo",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

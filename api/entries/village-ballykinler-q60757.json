@@ -1,0 +1,74 @@
+{
+  "id": "village/Q60757",
+  "qid": "Q60757",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Ballykinler",
+  "titleZh": null,
+  "description": "village in County Down, Northern Ireland, UK",
+  "descriptionZh": null,
+  "extract": "Ballykinler, often transcribed as Ballykinlar, is a village and civil parish in County Down, Northern Ireland. It lies 12 kilometres south west of Downpatrick, in the parish of Tyrella and Dundrum. In the 2001 census it had a population of 348 people. It is within the Newry, Mourne and Down area and runs parallel to the Irish Sea coast. Located within the Lecale Coast Area of Outstanding Natural Beauty, the village is surrounded by low drumlins and marshes. It is also the site of a former British Army base and internment camp known as Abercorn Barracks.",
+  "categories": [
+    "All articles with unsourced statements",
+    "Articles containing Irish-language text",
+    "Articles with short description",
+    "Articles with unsourced statements from February 2019",
+    "Articles with unsourced statements from November 2023",
+    "Civil parish of Ballykinler",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Untranslated Irish place names",
+    "Use dmy dates from October 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "County Down"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "348"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.2500°, -5.8000°"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 300,
+  "articleChars": 7744,
+  "articleTitle": "Ballykinler",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ballykinler",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/View_west_along_Commons_Road_in_the_village_of_Ballykinler_-_geograph.org.uk_-_2789727.jpg/330px-View_west_along_Commons_Road_in_the_village_of_Ballykinler_-_geograph.org.uk_-_2789727.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-ballykinler-q60757",
+  "collectedAt": "2027-01-02T08:03:17.440Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-ballykinler-q60757.html",
+  "cite": "Rare Atlas. \"Ballykinler.\" Entry Q60757, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/village-ballykinler-q60757.html. Sources: Wikidata Q60757; Wikipedia, \"Ballykinler\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q60757",
+      "url": "https://www.wikidata.org/wiki/Q60757",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ballykinler",
+      "url": "https://en.wikipedia.org/wiki/Ballykinler",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "aircraft/Q3199916",
+  "qid": "Q3199916",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "British Aircraft Company Drone",
+  "titleZh": null,
+  "description": "aircraft model",
+  "descriptionZh": null,
+  "extract": "The B.A.C. Drone was a British ultralight single-seat aircraft of the 1930s.",
+  "categories": [
+    "1930s British sport aircraft",
+    "Aircraft first flown in 1932",
+    "All Wikipedia articles written in British English",
+    "British Aircraft Company aircraft",
+    "Commons category link is on Wikidata",
+    "High-wing aircraft",
+    "Single-engined piston aircraft",
+    "Single-engined tractor aircraft",
+    "Use British English from December 2016",
+    "Use dmy dates from May 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "British Aircraft Company"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 25,
+  "articleChars": 7349,
+  "articleTitle": "British Aircraft Company Drone",
+  "wikipedia": "https://en.wikipedia.org/wiki/British_Aircraft_Company_Drone",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/BAC_Super_Drone_G-AEDB_Duxford_1982.jpg/330px-BAC_Super_Drone_G-AEDB_Duxford_1982.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-british-aircraft-company-drone-q3199916",
+  "collectedAt": "2027-01-02T08:02:59.207Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-british-aircraft-company-drone-q3199916.html",
+  "cite": "Rare Atlas. \"British Aircraft Company Drone.\" Entry Q3199916, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/aircraft-british-aircraft-company-drone-q3199916.html. Sources: Wikidata Q3199916; Wikipedia, \"British Aircraft Company Drone\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3199916",
+      "url": "https://www.wikidata.org/wiki/Q3199916",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "British Aircraft Company Drone",
+      "url": "https://en.wikipedia.org/wiki/British_Aircraft_Company_Drone",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

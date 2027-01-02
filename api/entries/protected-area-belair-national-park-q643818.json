@@ -1,0 +1,79 @@
+{
+  "id": "protected-area/Q643818",
+  "qid": "Q643818",
+  "type": "protected-area",
+  "typeLabel": "Protected area",
+  "title": "Belair National Park",
+  "titleZh": "百立活郊野公園",
+  "description": "national park in Australia",
+  "descriptionZh": null,
+  "extract": "Belair National Park is a protected area in Belair, South Australia, 9 kilometres southeast of Adelaide city centre; it covers an area of 835 hectares. It was proclaimed in 1891 and was the first national park in South Australia, second in Australia and the tenth in the world. The national park lies within the Adelaide Hills and Mitcham council area, and forms part of a chain of protected areas located along the Adelaide Hills Face Zone. The national park is administered by the Department of Environment, Water and Natural Resources.",
+  "categories": [
+    "1891 establishments in Australia",
+    "Adelaide Hills",
+    "All Wikipedia articles written in Australian English",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "IUCN Category II",
+    "National parks of South Australia",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Protected areas established in 1891",
+    "Protected areas in Adelaide"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Australia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "South Australia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1891-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "-35.0131°, 138.6558°"
+    },
+    {
+      "prop": "P2046",
+      "label": "area",
+      "value": "8.37261108398437"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 409,
+  "articleChars": 20286,
+  "articleTitle": "Belair National Park",
+  "wikipedia": "https://en.wikipedia.org/wiki/Belair_National_Park",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Landscape_-_belair_national_park.jpg/330px-Landscape_-_belair_national_park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "protected-area-belair-national-park-q643818",
+  "collectedAt": "2027-01-02T08:04:06.157Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/protected-area-belair-national-park-q643818.html",
+  "cite": "Rare Atlas. \"Belair National Park.\" Entry Q643818, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/protected-area-belair-national-park-q643818.html. Sources: Wikidata Q643818; Wikipedia, \"Belair National Park\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q643818",
+      "url": "https://www.wikidata.org/wiki/Q643818",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Belair National Park",
+      "url": "https://en.wikipedia.org/wiki/Belair_National_Park",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

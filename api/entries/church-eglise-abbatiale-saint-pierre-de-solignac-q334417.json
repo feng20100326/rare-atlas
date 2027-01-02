@@ -1,0 +1,69 @@
+{
+  "id": "church/Q334417",
+  "qid": "Q334417",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "église abbatiale Saint-Pierre de Solignac",
+  "titleZh": null,
+  "description": "church located in Haute-Vienne, in France",
+  "descriptionZh": null,
+  "extract": "Solignac Abbey, or the Abbey of Saint Peter and Saint Paul of Solignac, is an abbey in Solignac, near Limoges, in Haute-Vienne.\nIt was founded around 631 AD by Saint Eligius (Éloi).\nThe present buildings date to the 12th century, but have been modified many times since then.\nThe abbey was dissolved during the French Revolution and the buildings were put to new uses, including a prison, boarding school, porcelain factory and seminary.\nAs of 2021 there were plans to restore it back to its original function as a monastery.",
+  "categories": [
+    "7th century in Francia",
+    "Articles with short description",
+    "Benedictine monasteries in France",
+    "Buildings and structures in Haute-Vienne",
+    "CS1: long volume value",
+    "CS1 French-language sources (fr)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Monasteries used as prisons",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Solignac"
+    },
+    {
+      "prop": "P149",
+      "label": "architectural style",
+      "value": "Romanesque architecture"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 26,
+  "articleChars": 26030,
+  "articleTitle": "Solignac Abbey",
+  "wikipedia": "https://en.wikipedia.org/wiki/Solignac_Abbey",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Solignac_-_Eglise_abbatiale_-_Ext%C3%A9rieur_avec_fa%C3%A7ade_occidentale.JPG/330px-Solignac_-_Eglise_abbatiale_-_Ext%C3%A9rieur_avec_fa%C3%A7ade_occidentale.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-eglise-abbatiale-saint-pierre-de-solignac-q334417",
+  "collectedAt": "2027-01-02T08:03:50.389Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-eglise-abbatiale-saint-pierre-de-solignac-q334417.html",
+  "cite": "Rare Atlas. \"église abbatiale Saint-Pierre de Solignac.\" Entry Q334417, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/church-eglise-abbatiale-saint-pierre-de-solignac-q334417.html. Sources: Wikidata Q334417; Wikipedia, \"Solignac Abbey\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q334417",
+      "url": "https://www.wikidata.org/wiki/Q334417",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Solignac Abbey",
+      "url": "https://en.wikipedia.org/wiki/Solignac_Abbey",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

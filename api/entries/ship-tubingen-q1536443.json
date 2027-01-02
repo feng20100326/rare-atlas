@@ -1,0 +1,60 @@
+{
+  "id": "ship/Q1536443",
+  "qid": "Q1536443",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Tübingen",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "HS Tübingen was a German hospital ship of the Second World War. Built in France in 1922, she served as the passenger liner Gouverneur Général Tirman until the fall of France in 1940. In 1943, she was designated a hospital ship by the German authorities and renamed Tübingen. She served on routes between Italy and Greece, transferring sick and wounded troops, though occasionally she was found by British forces to be operating in contravention of the Geneva Conventions by carrying fit personnel. Tübingen was sunk on 18 November 1944 off Croatia by British Beaufighter aircraft after failures to properly identify the vessel and her location. A formal protest over the sinking was raised to the protecting power by the German authorities.",
+  "categories": [
+    "1922 ships",
+    "Articles containing German-language text",
+    "Articles with short description",
+    "Hospital ships in World War II",
+    "Maritime incidents in November 1944",
+    "Passenger ships of France",
+    "Ships built in La Seyne-sur-Mer",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Société Nouvelle des Forges et Chantiers de la Méditerranée"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 105,
+  "articleChars": 10501,
+  "articleTitle": "HS Tübingen",
+  "wikipedia": "https://en.wikipedia.org/wiki/HS_T%C3%BCbingen",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/ON194_Garitan_port_vandres_tirman1941.JPG/330px-ON194_Garitan_port_vandres_tirman1941.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-tubingen-q1536443",
+  "collectedAt": "2027-01-02T08:02:29.596Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-tubingen-q1536443.html",
+  "cite": "Rare Atlas. \"Tübingen.\" Entry Q1536443, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/ship-tubingen-q1536443.html. Sources: Wikidata Q1536443; Wikipedia, \"HS Tübingen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1536443",
+      "url": "https://www.wikidata.org/wiki/Q1536443",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "HS Tübingen",
+      "url": "https://en.wikipedia.org/wiki/HS_T%C3%BCbingen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

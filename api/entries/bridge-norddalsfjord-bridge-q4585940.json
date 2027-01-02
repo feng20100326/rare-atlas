@@ -1,0 +1,74 @@
+{
+  "id": "bridge/Q4585940",
+  "qid": "Q4585940",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Norddalsfjord Bridge",
+  "titleZh": null,
+  "description": "bridge in Kinn, Norway",
+  "descriptionZh": null,
+  "extract": "Norddalsfjord Bridge is a cantilever bridge that crosses the Norddalsfjorden in Kinn Municipality in Vestland county, Norway. It is the only road (non-ferry) that connects Bremanger Municipality to the rest of the mainland. The bridge is 401 metres (1,316 ft) long, and the longest span is 230 metres (750 ft). The bridge was opened in 1987. It is located about 15 kilometres (9.3 mi) east of the town of Florø, 2.5 kilometres (1.6 mi) north of the village of Grov, and about 3 kilometres (1.9 mi) west of the village of Norddalsfjord.",
+  "categories": [
+    "1987 establishments in Norway",
+    "All stub articles",
+    "Articles containing Norwegian-language text",
+    "Articles with short description",
+    "Bridges completed in 1987",
+    "Bridges in Vestland",
+    "Kinn Municipality",
+    "Norwegian bridge (structure) stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox bridge with empty coordinates parameter",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Norway"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Kinn Municipality"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1987-01-01"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "61.6331°, 5.3344°"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 2433,
+  "articleTitle": "Norddalsfjord Bridge",
+  "wikipedia": "https://en.wikipedia.org/wiki/Norddalsfjord_Bridge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Norddalsfjordbru.jpg/330px-Norddalsfjordbru.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-norddalsfjord-bridge-q4585940",
+  "collectedAt": "2027-01-02T08:02:10.733Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-norddalsfjord-bridge-q4585940.html",
+  "cite": "Rare Atlas. \"Norddalsfjord Bridge.\" Entry Q4585940, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/bridge-norddalsfjord-bridge-q4585940.html. Sources: Wikidata Q4585940; Wikipedia, \"Norddalsfjord Bridge\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q4585940",
+      "url": "https://www.wikidata.org/wiki/Q4585940",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Norddalsfjord Bridge",
+      "url": "https://en.wikipedia.org/wiki/Norddalsfjord_Bridge",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

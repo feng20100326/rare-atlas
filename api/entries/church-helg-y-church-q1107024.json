@@ -1,0 +1,69 @@
+{
+  "id": "church/Q1107024",
+  "qid": "Q1107024",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Helgøy Church",
+  "titleZh": null,
+  "description": "historic church in Karlsøy, Norway",
+  "descriptionZh": null,
+  "extract": "Helgøy Church is a historic parish church of the Church of Norway in Karlsøy Municipality in Troms county, Norway. It is located on the small unpopulated island of Helgøya. It is a little-used annex church for the Karlsøy parish which is part of the Tromsø domprosti (arch-deanery) in the Diocese of Nord-Hålogaland. The 350-seat church is no longer in regular use since the island of Helgøya is no longer populated. The last confirmation class at the church was confirmed in 1966. The population of the island decreased steadily until it no longer had permanent residents. Today, the island is used for summer vacation homes and the church is now only used on occasion for special services, including one summer service each year.",
+  "categories": [
+    "15th-century establishments in Norway",
+    "18th-century Church of Norway church buildings",
+    "Articles containing Norwegian-language text",
+    "Articles with short description",
+    "CS1 Norwegian-language sources (no)",
+    "Churches completed in 1741",
+    "Churches completed in 1889",
+    "Churches in Troms",
+    "Coordinates on Wikidata",
+    "Karlsøy Municipality",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Norway"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Karlsøy Municipality"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1742-01-01"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 24,
+  "articleChars": 5000,
+  "articleTitle": "Helgøy Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Helg%C3%B8y_Church",
+  "thumbnail": null,
+  "slug": "church-helg-y-church-q1107024",
+  "collectedAt": "2027-01-02T08:04:15.276Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-helg-y-church-q1107024.html",
+  "cite": "Rare Atlas. \"Helgøy Church.\" Entry Q1107024, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/church-helg-y-church-q1107024.html. Sources: Wikidata Q1107024; Wikipedia, \"Helgøy Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1107024",
+      "url": "https://www.wikidata.org/wiki/Q1107024",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Helgøy Church",
+      "url": "https://en.wikipedia.org/wiki/Helg%C3%B8y_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

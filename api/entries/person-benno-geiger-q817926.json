@@ -1,0 +1,79 @@
+{
+  "id": "person/Q817926",
+  "qid": "Q817926",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Benno Geiger",
+  "titleZh": null,
+  "description": "Austrian art historian, art dealer, author and translator, Nazi (1882-1965)",
+  "descriptionZh": null,
+  "extract": "Benno Geiger was an Austrian art historian, art dealer, writer and translator, and member of the Nazi Party.",
+  "categories": [
+    "1882 births",
+    "1965 deaths",
+    "Articles with short description",
+    "Austrian Nazis",
+    "Austrian art dealers",
+    "Austrian art historians",
+    "CS1 German-language sources (de)",
+    "Nazi Party members",
+    "Short description is different from Wikidata",
+    "Translators from Italian",
+    "Translators of Dante Alighieri",
+    "Translators to German"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1882-02-21"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Rodaun"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "art historian"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "Austria"
+    },
+    {
+      "prop": "P20",
+      "label": "place of death",
+      "value": "Venice"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 6,
+  "articleChars": 11646,
+  "articleTitle": "Benno Geiger",
+  "wikipedia": "https://en.wikipedia.org/wiki/Benno_Geiger",
+  "thumbnail": null,
+  "slug": "person-benno-geiger-q817926",
+  "collectedAt": "2027-01-02T08:02:14.914Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-benno-geiger-q817926.html",
+  "cite": "Rare Atlas. \"Benno Geiger.\" Entry Q817926, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/person-benno-geiger-q817926.html. Sources: Wikidata Q817926; Wikipedia, \"Benno Geiger\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q817926",
+      "url": "https://www.wikidata.org/wiki/Q817926",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Benno Geiger",
+      "url": "https://en.wikipedia.org/wiki/Benno_Geiger",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

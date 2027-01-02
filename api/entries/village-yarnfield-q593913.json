@@ -1,0 +1,69 @@
+{
+  "id": "village/Q593913",
+  "qid": "Q593913",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Yarnfield",
+  "titleZh": null,
+  "description": "village in Staffordshire, England, UK",
+  "descriptionZh": null,
+  "extract": "Yarnfield is a village in Staffordshire, England. Population details as taken in the 2011 census can be found under Swynnerton It is considered part of historic Stone, and is near to other historic locations such as Eccleshall and Swynnerton.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "All articles with dead external links",
+    "Articles with dead external links from January 2026",
+    "Articles with short description",
+    "Borough of Stafford",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Pages using gadget WikiMiniAtlas",
+    "Short description is different from Wikidata",
+    "Stone, Staffordshire",
+    "Use British English from February 2026",
+    "Use dmy dates from August 2019"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Yarnfield and Cold Meece"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "52.8910°, -2.2010°"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 36,
+  "articleChars": 4737,
+  "articleTitle": "Yarnfield",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yarnfield",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Labour_in_vain_-_geograph.org.uk_-_277776.jpg/330px-Labour_in_vain_-_geograph.org.uk_-_277776.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-yarnfield-q593913",
+  "collectedAt": "2027-01-02T08:03:26.764Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-yarnfield-q593913.html",
+  "cite": "Rare Atlas. \"Yarnfield.\" Entry Q593913, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/village-yarnfield-q593913.html. Sources: Wikidata Q593913; Wikipedia, \"Yarnfield\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q593913",
+      "url": "https://www.wikidata.org/wiki/Q593913",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Yarnfield",
+      "url": "https://en.wikipedia.org/wiki/Yarnfield",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

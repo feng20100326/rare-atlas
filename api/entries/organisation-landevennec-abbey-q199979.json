@@ -1,0 +1,64 @@
+{
+  "id": "organisation/Q199979",
+  "qid": "Q199979",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Landévennec Abbey",
+  "titleZh": "朗代韦内克修道院",
+  "description": "abbey located in Finistère, in France",
+  "descriptionZh": null,
+  "extract": "Landévennec Abbey is a Benedictine monastery at Landévennec in Brittany, in the department of Finistère, France. The present monastery is a modern foundation at the site of an early mediaeval monastery, of which only ruins survive.",
+  "categories": [
+    "Articles containing French-language text",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "Benedictine monasteries in France",
+    "Building and structure articles needing translation from French Wikipedia",
+    "Buildings and structures in Finistère",
+    "Carolingian architecture",
+    "Coordinates on Wikidata",
+    "Monuments historiques of Finistère",
+    "Pages using gadget WikiMiniAtlas",
+    "Ruins in Brittany",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P159",
+      "label": "headquarters",
+      "value": "Landévennec"
+    }
+  ],
+  "sitelinks": 11,
+  "inboundLinks": 43,
+  "articleChars": 2824,
+  "articleTitle": "Landévennec Abbey",
+  "wikipedia": "https://en.wikipedia.org/wiki/Land%C3%A9vennec_Abbey",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Abbaye_de_Land%C3%A9vennec.jpg/330px-Abbaye_de_Land%C3%A9vennec.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-landevennec-abbey-q199979",
+  "collectedAt": "2027-01-02T08:03:47.751Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-landevennec-abbey-q199979.html",
+  "cite": "Rare Atlas. \"Landévennec Abbey.\" Entry Q199979, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/organisation-landevennec-abbey-q199979.html. Sources: Wikidata Q199979; Wikipedia, \"Landévennec Abbey\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q199979",
+      "url": "https://www.wikidata.org/wiki/Q199979",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Landévennec Abbey",
+      "url": "https://en.wikipedia.org/wiki/Land%C3%A9vennec_Abbey",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

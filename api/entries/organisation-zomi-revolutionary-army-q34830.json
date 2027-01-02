@@ -1,0 +1,57 @@
+{
+  "id": "organisation/Q34830",
+  "qid": "Q34830",
+  "type": "organisation",
+  "typeLabel": "Organisation",
+  "title": "Zomi Revolutionary Army",
+  "titleZh": "佐米革命军",
+  "description": "Zomi nationalist armed group fighting against India in its northeast and for the junta in the Myanmar civil war",
+  "descriptionZh": null,
+  "extract": "The Zomi Revolutionary Army (ZRA) is a Zomi nationalist militant group formed in 1997, following an increase in ethnic tensions between the Thadou-Kuki people and the Paite people in Churachandpur district of Manipur, India. Its parent organisation, the Zomi Re-unification Organisation, was founded in April 1993. The organization is led by Thanglianpau Guite.",
+  "categories": [
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Ethnic armed organisations in Myanmar",
+    "Indian organisations established in 1993",
+    "Rebel groups in India",
+    "Short description is different from Wikidata",
+    "Use British English from November 2015",
+    "Use dmy dates from November 2015",
+    "Webarchive template wayback links",
+    "Wikipedia extended-confirmed-protected pages"
+  ],
+  "facts": [
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1993-01-01"
+    }
+  ],
+  "sitelinks": 12,
+  "inboundLinks": 177,
+  "articleChars": 30704,
+  "articleTitle": "Zomi Revolutionary Army",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zomi_Revolutionary_Army",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Zomi_Re-unification_Organisation.svg/330px-Flag_of_Zomi_Re-unification_Organisation.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "organisation-zomi-revolutionary-army-q34830",
+  "collectedAt": "2027-01-02T08:04:37.406Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/organisation-zomi-revolutionary-army-q34830.html",
+  "cite": "Rare Atlas. \"Zomi Revolutionary Army.\" Entry Q34830, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/organisation-zomi-revolutionary-army-q34830.html. Sources: Wikidata Q34830; Wikipedia, \"Zomi Revolutionary Army\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q34830",
+      "url": "https://www.wikidata.org/wiki/Q34830",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Zomi Revolutionary Army",
+      "url": "https://en.wikipedia.org/wiki/Zomi_Revolutionary_Army",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

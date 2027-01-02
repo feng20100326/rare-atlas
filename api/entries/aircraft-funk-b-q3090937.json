@@ -1,0 +1,57 @@
+{
+  "id": "aircraft/Q3090937",
+  "qid": "Q3090937",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Funk B",
+  "titleZh": null,
+  "description": "airplane with a United States military designation of \"UC-92\"",
+  "descriptionZh": null,
+  "extract": "The Funk Model B is a 1930s American two-seat cabin monoplane designed by Howard and Joe Funk. Originally built by the Akron Aircraft Company later renamed Funk Aircraft Company.",
+  "categories": [
+    "1930s United States sport aircraft",
+    "Aircraft first flown in 1933",
+    "Aircraft specs templates using more performance parameter",
+    "Aircraft with fixed conventional landing gear",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Funk aircraft",
+    "High-wing aircraft",
+    "Short description is different from Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    }
+  ],
+  "sitelinks": 6,
+  "inboundLinks": 215,
+  "articleChars": 5530,
+  "articleTitle": "Funk B",
+  "wikipedia": "https://en.wikipedia.org/wiki/Funk_B",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Funk_B75L_%28N284EW%29.jpg/330px-Funk_B75L_%28N284EW%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-funk-b-q3090937",
+  "collectedAt": "2027-01-02T08:03:56.589Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-funk-b-q3090937.html",
+  "cite": "Rare Atlas. \"Funk B.\" Entry Q3090937, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/aircraft-funk-b-q3090937.html. Sources: Wikidata Q3090937; Wikipedia, \"Funk B\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3090937",
+      "url": "https://www.wikidata.org/wiki/Q3090937",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Funk B",
+      "url": "https://en.wikipedia.org/wiki/Funk_B",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "ship/Q1582476",
+  "qid": "Q1582476",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "French ship Vengeur du Peuple",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "Vengeur du Peuple was a 74-gun ship of the line of the French Navy. Funded by a don des vaisseaux donation from the Chamber of Commerce of Marseille, she was launched in 1766 as the Marseillois. She took part in the naval operations in the American Revolutionary War in the French fleet under Admiral Charles Henri Hector, Count of Estaing, duelling HMS Preston in a single-ship action on 11 August 1778, taking part in the Battle of the Chesapeake where she duelled HMS Intrepid, and supporting the flagship Ville de Paris at the Battle of the Saintes. She also took part in the Battle of Saint Kitts.",
+  "categories": [
+    "1766 ships",
+    "Articles containing French-language text",
+    "Articles with French-language sources (fr)",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Deprecated archive template links",
+    "Don des vaisseaux",
+    "Good articles",
+    "Maritime incidents in 1794",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1766-01-01"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Toulon"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 157,
+  "articleChars": 55566,
+  "articleTitle": "French ship Vengeur du Peuple",
+  "wikipedia": "https://en.wikipedia.org/wiki/French_ship_Vengeur_du_Peuple",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Marseillois_IMG_5944-white_%28cropped%29.jpg/330px-Marseillois_IMG_5944-white_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-french-ship-vengeur-du-peuple-q1582476",
+  "collectedAt": "2027-01-02T08:01:51.239Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-french-ship-vengeur-du-peuple-q1582476.html",
+  "cite": "Rare Atlas. \"French ship Vengeur du Peuple.\" Entry Q1582476, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/ship-french-ship-vengeur-du-peuple-q1582476.html. Sources: Wikidata Q1582476; Wikipedia, \"French ship Vengeur du Peuple\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1582476",
+      "url": "https://www.wikidata.org/wiki/Q1582476",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "French ship Vengeur du Peuple",
+      "url": "https://en.wikipedia.org/wiki/French_ship_Vengeur_du_Peuple",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

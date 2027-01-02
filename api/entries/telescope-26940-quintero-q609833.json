@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q609833",
+  "qid": "Q609833",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "26940 Quintero",
+  "titleZh": "小行星26940",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 1997",
+    "Background asteroids",
+    "Discoveries by LINEAR",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Lincoln Near-Earth Asteroid Research"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Experimental Test Site"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 9,
+  "articleChars": 278,
+  "articleTitle": "26940 Quintero",
+  "wikipedia": "https://en.wikipedia.org/wiki/26940_Quintero",
+  "thumbnail": null,
+  "slug": "telescope-26940-quintero-q609833",
+  "collectedAt": "2027-01-02T08:04:33.737Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-26940-quintero-q609833.html",
+  "cite": "Rare Atlas. \"26940 Quintero.\" Entry Q609833, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/telescope-26940-quintero-q609833.html. Sources: Wikidata Q609833; Wikipedia, \"26940 Quintero\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q609833",
+      "url": "https://www.wikidata.org/wiki/Q609833",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "26940 Quintero",
+      "url": "https://en.wikipedia.org/wiki/26940_Quintero",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

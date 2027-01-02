@@ -1,0 +1,49 @@
+{
+  "id": "newspaper/Q2845221",
+  "qid": "Q2845221",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Analyse Financière",
+  "titleZh": null,
+  "description": "European financial research publication",
+  "descriptionZh": null,
+  "extract": "Founded in Paris in 1971, Analyse Financière also known as Revue Analyse Financière is one of Europe's longest running financial research quarterlies, with contributions from leading academics and financial industry professionals as well as policy makers and national and international regulators.",
+  "categories": [
+    "All stub articles",
+    "Analyst societies",
+    "Articles with short description",
+    "Economics journal stubs",
+    "Finance journals",
+    "Finance stubs",
+    "Financial regulation",
+    "Short description matches Wikidata"
+  ],
+  "facts": [],
+  "sitelinks": 2,
+  "inboundLinks": 5,
+  "articleChars": 1040,
+  "articleTitle": "Analyse Financière",
+  "wikipedia": "https://en.wikipedia.org/wiki/Analyse_Financi%C3%A8re",
+  "thumbnail": null,
+  "slug": "newspaper-analyse-financiere-q2845221",
+  "collectedAt": "2027-01-02T08:01:57.055Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-analyse-financiere-q2845221.html",
+  "cite": "Rare Atlas. \"Analyse Financière.\" Entry Q2845221, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/newspaper-analyse-financiere-q2845221.html. Sources: Wikidata Q2845221; Wikipedia, \"Analyse Financière\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2845221",
+      "url": "https://www.wikidata.org/wiki/Q2845221",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Analyse Financière",
+      "url": "https://en.wikipedia.org/wiki/Analyse_Financi%C3%A8re",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

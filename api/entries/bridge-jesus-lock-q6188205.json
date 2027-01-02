@@ -1,0 +1,69 @@
+{
+  "id": "bridge/Q6188205",
+  "qid": "Q6188205",
+  "type": "bridge",
+  "typeLabel": "Bridge",
+  "title": "Jesus Lock",
+  "titleZh": null,
+  "description": "bridge in Cambridge, Cambridgeshire, England, UK",
+  "descriptionZh": null,
+  "extract": "Jesus Lock is a lock on the River Cam in the north of central Cambridge, England. This is Lock No. 1 on the navigable portion of the River Cam. It was built in 1836 and is the only lock in the city. Jesus Green Lock Cottage, the former lock-keeper's cottage, is by the lock on Jesus Green. It was formerly owned by the Conservators of the River Cam and rented out to students. In 2016 permission to convert it into a café was refused; it was sold in 2021 to private buyers.",
+  "categories": [
+    "1836 establishments in England",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Bridges across the River Cam",
+    "Bridges completed in 1892",
+    "Bridges in Cambridge",
+    "Buildings and structures in Cambridge",
+    "Coordinates on Wikidata",
+    "Jesus College, Cambridge",
+    "Locks of Cambridgeshire",
+    "Pages using gadget WikiMiniAtlas",
+    "River Cam"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United Kingdom"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Cambridge"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "52.2127°, 0.1208°"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 19,
+  "articleChars": 4357,
+  "articleTitle": "Jesus Lock",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jesus_Lock",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/JesusGreenLock-Cambridge.jpg/330px-JesusGreenLock-Cambridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "bridge-jesus-lock-q6188205",
+  "collectedAt": "2027-01-02T08:01:37.299Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/bridge-jesus-lock-q6188205.html",
+  "cite": "Rare Atlas. \"Jesus Lock.\" Entry Q6188205, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/bridge-jesus-lock-q6188205.html. Sources: Wikidata Q6188205; Wikipedia, \"Jesus Lock\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q6188205",
+      "url": "https://www.wikidata.org/wiki/Q6188205",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Jesus Lock",
+      "url": "https://en.wikipedia.org/wiki/Jesus_Lock",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

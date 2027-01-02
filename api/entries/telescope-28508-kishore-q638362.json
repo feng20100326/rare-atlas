@@ -1,0 +1,66 @@
+{
+  "id": "telescope/Q638362",
+  "qid": "Q638362",
+  "type": "telescope",
+  "typeLabel": "Telescope",
+  "title": "28508 Kishore",
+  "titleZh": "小行星28508",
+  "description": "asteroid",
+  "descriptionZh": "小行星",
+  "extract": "",
+  "categories": [
+    "Astronomical objects discovered in 2000",
+    "Background asteroids",
+    "Discoveries by LINEAR",
+    "Minor planet object redirects (numbered)",
+    "Named minor planets",
+    "Redirects connected to a Wikidata item",
+    "Redirects to embedded anchors",
+    "Redirects to list entries",
+    "Unprintworthy redirects"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "asteroid"
+    },
+    {
+      "prop": "P61",
+      "label": "discoverer or inventor",
+      "value": "Lincoln Near-Earth Asteroid Research"
+    },
+    {
+      "prop": "P65",
+      "label": "astronomical code",
+      "value": "Experimental Test Site"
+    }
+  ],
+  "sitelinks": 8,
+  "inboundLinks": 9,
+  "articleChars": 277,
+  "articleTitle": "28508 Kishore",
+  "wikipedia": "https://en.wikipedia.org/wiki/28508_Kishore",
+  "thumbnail": null,
+  "slug": "telescope-28508-kishore-q638362",
+  "collectedAt": "2027-01-02T08:04:16.889Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/telescope-28508-kishore-q638362.html",
+  "cite": "Rare Atlas. \"28508 Kishore.\" Entry Q638362, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/telescope-28508-kishore-q638362.html. Sources: Wikidata Q638362; Wikipedia, \"28508 Kishore\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q638362",
+      "url": "https://www.wikidata.org/wiki/Q638362",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "28508 Kishore",
+      "url": "https://en.wikipedia.org/wiki/28508_Kishore",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

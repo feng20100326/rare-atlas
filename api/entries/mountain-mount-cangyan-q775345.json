@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q775345",
+  "qid": "Q775345",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Mount Cangyan",
+  "titleZh": "苍岩山",
+  "description": "mountain in Hebei province, China",
+  "descriptionZh": null,
+  "extract": "Mount Cangyan is a scenic area in Jingxing County, Hebei Province, China, famous for its combination of natural mountain scenery with historical man-made structures. It is located approximately 50 kilometres (31 mi) southwest of the provincial capital Shijiazhuang and close to the border with Shanxi Province.",
+  "categories": [
+    "All articles needing additional references",
+    "Articles containing Chinese-language text",
+    "Articles containing simplified Chinese-language text",
+    "Articles needing additional references from May 2024",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Mountains of Hebei",
+    "National parks of China",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Shijiazhuang",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "People's Republic of China"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Jingxing County"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "1000"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "37.8294°, 114.1366°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Taihang Mountains"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 70,
+  "articleChars": 4401,
+  "articleTitle": "Mount Cangyan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mount_Cangyan",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mount_cangyan_2007.jpg/330px-Mount_cangyan_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-mount-cangyan-q775345",
+  "collectedAt": "2027-01-02T08:03:46.177Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-mount-cangyan-q775345.html",
+  "cite": "Rare Atlas. \"Mount Cangyan.\" Entry Q775345, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/mountain-mount-cangyan-q775345.html. Sources: Wikidata Q775345; Wikipedia, \"Mount Cangyan\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q775345",
+      "url": "https://www.wikidata.org/wiki/Q775345",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Mount Cangyan",
+      "url": "https://en.wikipedia.org/wiki/Mount_Cangyan",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "village/Q259862",
+  "qid": "Q259862",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Manderfeld",
+  "titleZh": null,
+  "description": "section of Büllingen, Belgium",
+  "descriptionZh": null,
+  "extract": "Manderfeld is a district and village of the municipality of Büllingen, located in the Liège Province in Wallonia, Belgium.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Commons category link from Wikidata",
+    "Liège Province geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Liège Province",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Belgium"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Büllingen"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "50.3306°, 6.3400°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 9,
+  "articleChars": 1999,
+  "articleTitle": "Manderfeld",
+  "wikipedia": "https://en.wikipedia.org/wiki/Manderfeld",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/St._Lambertus_%28Manderfeld%29_05.jpg/330px-St._Lambertus_%28Manderfeld%29_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-manderfeld-q259862",
+  "collectedAt": "2027-01-02T08:03:24.975Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-manderfeld-q259862.html",
+  "cite": "Rare Atlas. \"Manderfeld.\" Entry Q259862, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/village-manderfeld-q259862.html. Sources: Wikidata Q259862; Wikipedia, \"Manderfeld\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q259862",
+      "url": "https://www.wikidata.org/wiki/Q259862",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Manderfeld",
+      "url": "https://en.wikipedia.org/wiki/Manderfeld",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

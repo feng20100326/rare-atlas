@@ -1,0 +1,78 @@
+{
+  "id": "mountain/Q15259",
+  "qid": "Q15259",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Irchel",
+  "titleZh": "伊謝爾山",
+  "description": "elevation in the Canton of Zürich",
+  "descriptionZh": "瑞士苏黎世州山峰",
+  "extract": "The Irchel is an elevation in the Canton of Zürich, located at the Rhine between the Töss and Thur rivers, on the territory of Buch am Irchel, Berg am Irchel and Freienstein-Teufen, separating the Andelfingen and Bülach districts.\nIt is an outlying ridge of the Jura Mountains, rising to 694 m, lying east of the Lägern. Historically, it was part of the Germanic Limes. The name is from a Helvetic word for \"stag\".",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "Canton of Zurich geography stubs",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Mountains of Switzerland under 1000 metres",
+    "Mountains of the canton of Zurich",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata",
+    "Switzerland mountain stubs"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Zurich"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "694"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "47.5500°, 8.5833°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Swiss Plateau"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 13,
+  "articleChars": 2124,
+  "articleTitle": "Irchel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Irchel",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Hochwacht_Irchel.jpg/330px-Hochwacht_Irchel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-irchel-q15259",
+  "collectedAt": "2027-01-02T08:03:36.373Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-irchel-q15259.html",
+  "cite": "Rare Atlas. \"Irchel.\" Entry Q15259, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/mountain-irchel-q15259.html. Sources: Wikidata Q15259; Wikipedia, \"Irchel\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q15259",
+      "url": "https://www.wikidata.org/wiki/Q15259",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Irchel",
+      "url": "https://en.wikipedia.org/wiki/Irchel",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

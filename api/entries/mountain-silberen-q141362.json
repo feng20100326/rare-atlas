@@ -1,0 +1,79 @@
+{
+  "id": "mountain/Q141362",
+  "qid": "Q141362",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Silberen",
+  "titleZh": "錫爾貝倫山",
+  "description": "mountain",
+  "descriptionZh": null,
+  "extract": "The Silberen is a mountain of the Schwyzer Alps, located east of the Pragel Pass in the canton of Schwyz, Switzerland. On its eastern side, the mountain overlooks the lake of Klöntal.",
+  "categories": [
+    "All stub articles",
+    "Articles with short description",
+    "CS1 Swiss High German-language sources (de-ch)",
+    "Canton of Schwyz geography stubs",
+    "Commons category link from Wikidata",
+    "Coordinates on Wikidata",
+    "Mountains of Switzerland",
+    "Mountains of the Alps",
+    "Mountains of the canton of Schwyz",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Switzerland"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Canton of Schwyz"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2314"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "46.9924°, 8.8995°"
+    },
+    {
+      "prop": "P4552",
+      "label": "mountain range",
+      "value": "Glärnisch-Charetalp Group"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 6,
+  "articleChars": 1892,
+  "articleTitle": "Silberen",
+  "wikipedia": "https://en.wikipedia.org/wiki/Silberen",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Silberen1.jpg/330px-Silberen1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-silberen-q141362",
+  "collectedAt": "2027-01-02T08:03:28.335Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-silberen-q141362.html",
+  "cite": "Rare Atlas. \"Silberen.\" Entry Q141362, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/mountain-silberen-q141362.html. Sources: Wikidata Q141362; Wikipedia, \"Silberen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q141362",
+      "url": "https://www.wikidata.org/wiki/Q141362",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Silberen",
+      "url": "https://en.wikipedia.org/wiki/Silberen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

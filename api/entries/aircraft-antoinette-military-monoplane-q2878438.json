@@ -1,0 +1,62 @@
+{
+  "id": "aircraft/Q2878438",
+  "qid": "Q2878438",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "Antoinette military monoplane",
+  "titleZh": null,
+  "description": "1910s French military aircraft prototype",
+  "descriptionZh": null,
+  "extract": "The Antoinette military monoplane, also known as the Antoinette Monobloc or the Antoinette-Latham, was an early 3-seat monoplane built in France in 1911 by the Antoinette company in the hope of attracting orders from the French military. It featured a futuristic and aerodynamic design with innovative elements that were ahead of its time, including unbraced cantilever wings, an enclosed fuselage and wheel fairings, and an engine with steam cooling and direct fuel injection. However, due to an under-powered engine, it was barely able to fly and failed to attract orders.",
+  "categories": [
+    "1910s French experimental aircraft",
+    "Aircraft first flown in 1911",
+    "Aircraft specs templates hiding performance section",
+    "Antoinette aircraft",
+    "Articles with short description",
+    "CS1 French-language sources (fr)",
+    "Commons category link is on Wikidata",
+    "Low-wing aircraft",
+    "Short description matches Wikidata",
+    "Single-engined tractor aircraft"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Antoinette"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 29,
+  "articleChars": 12686,
+  "articleTitle": "Antoinette military monoplane",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antoinette_military_monoplane",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Antoinette_Military_Monoplane_1911.JPG/330px-Antoinette_Military_Monoplane_1911.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-antoinette-military-monoplane-q2878438",
+  "collectedAt": "2027-01-02T08:04:07.719Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-antoinette-military-monoplane-q2878438.html",
+  "cite": "Rare Atlas. \"Antoinette military monoplane.\" Entry Q2878438, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/aircraft-antoinette-military-monoplane-q2878438.html. Sources: Wikidata Q2878438; Wikipedia, \"Antoinette military monoplane\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2878438",
+      "url": "https://www.wikidata.org/wiki/Q2878438",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Antoinette military monoplane",
+      "url": "https://en.wikipedia.org/wiki/Antoinette_military_monoplane",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "church/Q1107056",
+  "qid": "Q1107056",
+  "type": "church",
+  "typeLabel": "Church building",
+  "title": "Ringvassøy Church",
+  "titleZh": null,
+  "description": "church in Karlsøy, Norway",
+  "descriptionZh": null,
+  "extract": "Ringvassøy Church is a parish church of the Church of Norway in Karlsøy Municipality in Troms county, Norway. It is located in the village of Hansnes on the island of Ringvassøya. It is the main church for the Karlsøy parish which is part of the Tromsø domprosti (arch-deanery) in the Diocese of Nord-Hålogaland.",
+  "categories": [
+    "1977 establishments in Norway",
+    "20th-century Church of Norway church buildings",
+    "Articles containing Norwegian-language text",
+    "Articles with short description",
+    "CS1 Norwegian-language sources (no)",
+    "Churches completed in 1977",
+    "Churches in Troms",
+    "Concrete churches in Norway",
+    "Coordinates on Wikidata",
+    "Fan-shaped churches in Norway",
+    "Karlsøy Municipality",
+    "Pages using gadget WikiMiniAtlas"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Norway"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Karlsøy Municipality"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1977-01-01"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 20,
+  "articleChars": 4089,
+  "articleTitle": "Ringvassøy Church",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ringvass%C3%B8y_Church",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ringvass%C3%B8y_kirke.jpg/330px-Ringvass%C3%B8y_kirke.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "church-ringvass-y-church-q1107056",
+  "collectedAt": "2027-01-02T08:02:47.237Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/church-ringvass-y-church-q1107056.html",
+  "cite": "Rare Atlas. \"Ringvassøy Church.\" Entry Q1107056, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/church-ringvass-y-church-q1107056.html. Sources: Wikidata Q1107056; Wikipedia, \"Ringvassøy Church\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1107056",
+      "url": "https://www.wikidata.org/wiki/Q1107056",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Ringvassøy Church",
+      "url": "https://en.wikipedia.org/wiki/Ringvass%C3%B8y_Church",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "castle/Q616423",
+  "qid": "Q616423",
+  "type": "castle",
+  "typeLabel": "Castle",
+  "title": "Castle in Toky",
+  "titleZh": null,
+  "description": "castle in Toky, Ternopil Oblast, Ukraine",
+  "descriptionZh": null,
+  "extract": "The Toky Castle is located in Toky, Ternopil Oblast, Ukraine. The castle is located on a stone hill of the peninsula, which is surrounded by a pond on the old channel of the Zbruch River, and an architectural monument of local importance.",
+  "categories": [
+    "Articles containing Ukrainian-language text",
+    "Articles with Polish-language sources (pl)",
+    "Articles with Ukrainian-language sources (uk)",
+    "Articles with short description",
+    "Castles in Ternopil Oblast",
+    "Landmarks in Ternopil Oblast",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata",
+    "Pages using the Kartographer extension",
+    "Ruined castles in Ukraine",
+    "Short description matches Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Ukraine"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Toky"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 100,
+  "articleChars": 3092,
+  "articleTitle": "Toky Castle",
+  "wikipedia": "https://en.wikipedia.org/wiki/Toky_Castle",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%D0%A2%D0%BE%D0%BA%D0%B8_%D0%97%D0%B0%D0%BC%D0%BE%D0%BA_1.jpg/330px-%D0%A2%D0%BE%D0%BA%D0%B8_%D0%97%D0%B0%D0%BC%D0%BE%D0%BA_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "castle-castle-in-toky-q616423",
+  "collectedAt": "2027-01-02T08:03:04.210Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/castle-castle-in-toky-q616423.html",
+  "cite": "Rare Atlas. \"Castle in Toky.\" Entry Q616423, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/castle-castle-in-toky-q616423.html. Sources: Wikidata Q616423; Wikipedia, \"Toky Castle\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q616423",
+      "url": "https://www.wikidata.org/wiki/Q616423",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Toky Castle",
+      "url": "https://en.wikipedia.org/wiki/Toky_Castle",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "newspaper/Q2853248",
+  "qid": "Q2853248",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Antilla",
+  "titleZh": null,
+  "description": "magazine",
+  "descriptionZh": null,
+  "extract": "Antilla is a weekly French-language political and economic magazine from Martinique. The founder of the magazine, Henri Pied, has headed it since its creation in 1981. From 1990 until his death in 2024, Tony Delsham was its editor-in-chief. Written in French, the articles often have Creole headlines. However, the publication occasionally prints solely Creole articles.",
+  "categories": [
+    "CS1 French-language sources (fr)",
+    "French-language newspapers published in North America",
+    "Newspapers published in Martinique"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "France"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1981-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "French"
+    }
+  ],
+  "sitelinks": 2,
+  "inboundLinks": 3,
+  "articleChars": 3204,
+  "articleTitle": "Antilla (magazine)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antilla_(magazine)",
+  "thumbnail": null,
+  "slug": "newspaper-antilla-q2853248",
+  "collectedAt": "2027-01-02T08:01:12.928Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-antilla-q2853248.html",
+  "cite": "Rare Atlas. \"Antilla.\" Entry Q2853248, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/newspaper-antilla-q2853248.html. Sources: Wikidata Q2853248; Wikipedia, \"Antilla (magazine)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2853248",
+      "url": "https://www.wikidata.org/wiki/Q2853248",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Antilla (magazine)",
+      "url": "https://en.wikipedia.org/wiki/Antilla_(magazine)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

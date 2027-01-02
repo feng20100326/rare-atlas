@@ -1,0 +1,62 @@
+{
+  "id": "aircraft/Q2876617",
+  "qid": "Q2876617",
+  "type": "aircraft",
+  "typeLabel": "Aircraft",
+  "title": "BAT Baboon",
+  "titleZh": null,
+  "description": "British two-seat training biplane",
+  "descriptionZh": null,
+  "extract": "The BAT F.K.24 Baboon was a British two-seat training biplane produced by British Aerial Transport Company Limited of London during World War I.",
+  "categories": [
+    "1910s British military trainer aircraft",
+    "Aircraft first flown in 1918",
+    "All Wikipedia articles written in British English",
+    "Biplanes",
+    "British Aerial Transport aircraft",
+    "Commons category link from Wikidata",
+    "Koolhoven aircraft",
+    "Single-engined tractor aircraft",
+    "Use British English from April 2017",
+    "Use dmy dates from April 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "aircraft"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "British Aerial Transport"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 58,
+  "articleChars": 7886,
+  "articleTitle": "BAT Baboon",
+  "wikipedia": "https://en.wikipedia.org/wiki/BAT_Baboon",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/BAT_F.K.24_Baboon_010120_p19.jpg/330px-BAT_F.K.24_Baboon_010120_p19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "aircraft-bat-baboon-q2876617",
+  "collectedAt": "2027-01-02T08:03:58.956Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/aircraft-bat-baboon-q2876617.html",
+  "cite": "Rare Atlas. \"BAT Baboon.\" Entry Q2876617, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/aircraft-bat-baboon-q2876617.html. Sources: Wikidata Q2876617; Wikipedia, \"BAT Baboon\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q2876617",
+      "url": "https://www.wikidata.org/wiki/Q2876617",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "BAT Baboon",
+      "url": "https://en.wikipedia.org/wiki/BAT_Baboon",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

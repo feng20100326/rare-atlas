@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q748604",
+  "qid": "Q748604",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "Bald Mountain",
+  "titleZh": null,
+  "description": "mountain in Blaine County, Idaho, United States",
+  "descriptionZh": null,
+  "extract": "Bald Mountain is a mountain in the western United States in south central Idaho, adjacent to the city of Ketchum in Blaine County. The mountain has one of the higher summits of the Smoky Mountains of Idaho, located in the Sawtooth National Forest.",
+  "categories": [
+    "All Wikipedia articles written in American English",
+    "All articles needing additional references",
+    "Articles needing additional references from January 2021",
+    "Articles with short description",
+    "Commons category link is on Wikidata",
+    "Coordinates on Wikidata",
+    "Mountains of Blaine County, Idaho",
+    "Mountains of Idaho",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Sawtooth National Forest",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "United States"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Blaine County"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "2789"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "43.6550°, -114.4090°"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 247,
+  "articleChars": 5988,
+  "articleTitle": "Bald Mountain (Idaho)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bald_Mountain_(Idaho)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Baldmountainid.jpg/330px-Baldmountainid.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-bald-mountain-q748604",
+  "collectedAt": "2027-01-02T08:03:14.904Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-bald-mountain-q748604.html",
+  "cite": "Rare Atlas. \"Bald Mountain.\" Entry Q748604, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/mountain-bald-mountain-q748604.html. Sources: Wikidata Q748604; Wikipedia, \"Bald Mountain (Idaho)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q748604",
+      "url": "https://www.wikidata.org/wiki/Q748604",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Bald Mountain (Idaho)",
+      "url": "https://en.wikipedia.org/wiki/Bald_Mountain_(Idaho)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

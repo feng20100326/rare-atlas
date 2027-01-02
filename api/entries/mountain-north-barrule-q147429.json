@@ -1,0 +1,74 @@
+{
+  "id": "mountain/Q147429",
+  "qid": "Q147429",
+  "type": "mountain",
+  "typeLabel": "Mountain",
+  "title": "North Barrule",
+  "titleZh": null,
+  "description": "565m high mountain in Isle of Man",
+  "descriptionZh": null,
+  "extract": "North Barrule is the second highest peak in the Isle of Man at 565 metres (1,854 ft). From the summit the northern plain of the Isle of Man can be viewed along with the coastlines of Ireland, Cumbria, Wales and Scotland.",
+  "categories": [
+    "All articles needing additional references",
+    "All articles with dead external links",
+    "Articles containing Manx-language text",
+    "Articles containing Old Norse-language text",
+    "Articles needing additional references from December 2018",
+    "Articles with dead external links from December 2018",
+    "Articles with short description",
+    "Coordinates on Wikidata",
+    "Maughold (parish)",
+    "Mountains and hills of the Isle of Man",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using infobox mapframe without shape links in Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Isle of Man"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Isle of Man"
+    },
+    {
+      "prop": "P2044",
+      "label": "elevation",
+      "value": "561.4"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "54.2800°, -4.4030°"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 20,
+  "articleChars": 4065,
+  "articleTitle": "North Barrule",
+  "wikipedia": "https://en.wikipedia.org/wiki/North_Barrule",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/North_Barrule.jpeg/330px-North_Barrule.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "mountain-north-barrule-q147429",
+  "collectedAt": "2027-01-02T08:03:40.996Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/mountain-north-barrule-q147429.html",
+  "cite": "Rare Atlas. \"North Barrule.\" Entry Q147429, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/mountain-north-barrule-q147429.html. Sources: Wikidata Q147429; Wikipedia, \"North Barrule\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q147429",
+      "url": "https://www.wikidata.org/wiki/Q147429",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "North Barrule",
+      "url": "https://en.wikipedia.org/wiki/North_Barrule",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

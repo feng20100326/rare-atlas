@@ -1,0 +1,65 @@
+{
+  "id": "newspaper/Q3110315",
+  "qid": "Q3110315",
+  "type": "newspaper",
+  "typeLabel": "Newspaper",
+  "title": "Golos Armenii",
+  "titleZh": null,
+  "description": "newspaper in Armenia",
+  "descriptionZh": null,
+  "extract": "Golos Armenii, previously known as Kommunist, is a Russian language newspaper published in Yerevan, Armenia.",
+  "categories": [
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "CS1 maint: numeric names: authors list",
+    "Newspapers established in 1934",
+    "Russian-language newspapers published in Armenia",
+    "Short description is different from Wikidata",
+    "Webarchive template archiveis links",
+    "Webarchive template wayback links"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Armenia"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1991-01-01"
+    },
+    {
+      "prop": "P407",
+      "label": "language of work",
+      "value": "Russian"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 48,
+  "articleChars": 8000,
+  "articleTitle": "Golos Armenii",
+  "wikipedia": "https://en.wikipedia.org/wiki/Golos_Armenii",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c2/Cover_of_Golos_Armenii_%28Voice_of_Armenia%2C_Russian-language_newspaper_from_Yerevan%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "newspaper-golos-armenii-q3110315",
+  "collectedAt": "2027-01-02T08:02:17.632Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/newspaper-golos-armenii-q3110315.html",
+  "cite": "Rare Atlas. \"Golos Armenii.\" Entry Q3110315, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/newspaper-golos-armenii-q3110315.html. Sources: Wikidata Q3110315; Wikipedia, \"Golos Armenii\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q3110315",
+      "url": "https://www.wikidata.org/wiki/Q3110315",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Golos Armenii",
+      "url": "https://en.wikipedia.org/wiki/Golos_Armenii",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

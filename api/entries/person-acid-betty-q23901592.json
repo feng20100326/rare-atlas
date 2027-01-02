@@ -1,0 +1,74 @@
+{
+  "id": "person/Q23901592",
+  "qid": "Q23901592",
+  "type": "person",
+  "typeLabel": "Person",
+  "title": "Acid Betty",
+  "titleZh": null,
+  "description": "American drag queen",
+  "descriptionZh": null,
+  "extract": "Jamin Ruhren, better known by the stage name Acid Betty, is an American drag queen, performer, actor and singer. He rose to national prominence after competing on the eighth season of RuPaul's Drag Race in 2016 and the tenth season of RuPaul's Drag Race All Stars in 2025.",
+  "categories": [
+    "1977 births",
+    "20th-century American LGBTQ people",
+    "21st-century American LGBTQ people",
+    "All articles with unsourced statements",
+    "American drag queens",
+    "Articles with hCards",
+    "Articles with short description",
+    "Articles with unsourced statements from December 2026",
+    "Artists from Brooklyn",
+    "CS1 maint: numeric names: authors list",
+    "Commons category link from Wikidata",
+    "Drag performers from California"
+  ],
+  "facts": [
+    {
+      "prop": "P569",
+      "label": "date of birth",
+      "value": "1977-12-10"
+    },
+    {
+      "prop": "P19",
+      "label": "place of birth",
+      "value": "Riverside"
+    },
+    {
+      "prop": "P106",
+      "label": "occupation",
+      "value": "drag queen"
+    },
+    {
+      "prop": "P27",
+      "label": "citizenship",
+      "value": "United States"
+    }
+  ],
+  "sitelinks": 5,
+  "inboundLinks": 500,
+  "articleChars": 21094,
+  "articleTitle": "Acid Betty",
+  "wikipedia": "https://en.wikipedia.org/wiki/Acid_Betty",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Dragcon2-SAT-50_%2847937170542%29_%28cropped%29.jpg/330px-Dragcon2-SAT-50_%2847937170542%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "person-acid-betty-q23901592",
+  "collectedAt": "2027-01-02T08:02:27.687Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/person-acid-betty-q23901592.html",
+  "cite": "Rare Atlas. \"Acid Betty.\" Entry Q23901592, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/person-acid-betty-q23901592.html. Sources: Wikidata Q23901592; Wikipedia, \"Acid Betty\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q23901592",
+      "url": "https://www.wikidata.org/wiki/Q23901592",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Acid Betty",
+      "url": "https://en.wikipedia.org/wiki/Acid_Betty",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "village/Q26194",
+  "qid": "Q26194",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Kurfalija",
+  "titleZh": null,
+  "description": "village in Karbinci, Republic of North Macedonia",
+  "descriptionZh": null,
+  "extract": "Kurfalija is a village in the municipality of Karbinci, North Macedonia.",
+  "categories": [
+    "All stub articles",
+    "Articles containing Macedonian-language text",
+    "Articles with short description",
+    "Eastern Statistical Region geography stubs",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Short description is different from Wikidata",
+    "Turkish communities in North Macedonia",
+    "Villages in Karbinci Municipality"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "North Macedonia"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Karbinci Municipality"
+    },
+    {
+      "prop": "P1082",
+      "label": "population",
+      "value": "43"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.7608°, 22.3236°"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 25,
+  "articleChars": 6045,
+  "articleTitle": "Kurfalija",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kurfalija",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9A%D1%83%D1%80%D1%84%D0%B0%D0%BB%D0%B8%D1%98%D0%B0.jpg/330px-%D0%9F%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%9A%D1%83%D1%80%D1%84%D0%B0%D0%BB%D0%B8%D1%98%D0%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "village-kurfalija-q26194",
+  "collectedAt": "2027-01-02T08:03:23.091Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-kurfalija-q26194.html",
+  "cite": "Rare Atlas. \"Kurfalija.\" Entry Q26194, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/village-kurfalija-q26194.html. Sources: Wikidata Q26194; Wikipedia, \"Kurfalija\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q26194",
+      "url": "https://www.wikidata.org/wiki/Q26194",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Kurfalija",
+      "url": "https://en.wikipedia.org/wiki/Kurfalija",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

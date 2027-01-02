@@ -1,0 +1,74 @@
+{
+  "id": "film/Q25511",
+  "qid": "Q25511",
+  "type": "film",
+  "typeLabel": "Film",
+  "title": "Noroît",
+  "titleZh": "諾華",
+  "description": "1976 film by Jacques Rivette",
+  "descriptionZh": null,
+  "extract": "Noroît  is a 1976 experimental adventure fantasy drama directed by Jacques Rivette. The title is an alteration of nord-ouest (north-west), meaning the direction or the wind from that direction. The story is loosely based on Thomas Middleton's The Revenger's Tragedy. The film stars Geraldine Chaplin and Bernadette Lafont as pirates. Noroît would have followed Duelle (1976) as the third episode of the intended four-film series Scènes de la vie parallèle.",
+  "categories": [
+    "1970s French film stubs",
+    "1970s avant-garde and experimental films",
+    "1970s drama film stubs",
+    "1976 French-language films",
+    "1976 French films",
+    "1976 drama films",
+    "1976 films",
+    "All stub articles",
+    "Articles with short description",
+    "Films directed by Jacques Rivette",
+    "French-language drama films",
+    "French avant-garde and experimental films"
+  ],
+  "facts": [
+    {
+      "prop": "P57",
+      "label": "director",
+      "value": "Jacques Rivette"
+    },
+    {
+      "prop": "P577",
+      "label": "date of publication",
+      "value": "1977-09-16"
+    },
+    {
+      "prop": "P161",
+      "label": "cast member",
+      "value": "Élisabeth Lafont"
+    },
+    {
+      "prop": "P2047",
+      "label": "duration",
+      "value": "145"
+    }
+  ],
+  "sitelinks": 7,
+  "inboundLinks": 43,
+  "articleChars": 5225,
+  "articleTitle": "Noroît (film)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Noro%C3%AEt_(film)",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b9/Noroitposter.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "film-noroit-q25511",
+  "collectedAt": "2027-01-02T08:02:38.684Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/film-noroit-q25511.html",
+  "cite": "Rare Atlas. \"Noroît.\" Entry Q25511, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/film-noroit-q25511.html. Sources: Wikidata Q25511; Wikipedia, \"Noroît (film)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25511",
+      "url": "https://www.wikidata.org/wiki/Q25511",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Noroît (film)",
+      "url": "https://en.wikipedia.org/wiki/Noro%C3%AEt_(film)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

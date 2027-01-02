@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1547520",
+  "qid": "Q1547520",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "USS Aeolus",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "USS Aeolus (ID-3005), sometimes also spelled Æolus, was a United States Navy troopship in World War I. She was formerly the North German Lloyd liner Grosser Kurfürst, also spelled Großer Kurfürst, launched in 1899 that sailed regularly between Bremen and New York. At the outset of World War I the ship was interned by the United States and, when the US entered the war in 1917, was seized and converted to a troop transport.",
+  "categories": [
+    "1899 ships",
+    "All articles needing additional references",
+    "All articles with unsourced statements",
+    "Articles needing additional references from August 2016",
+    "Articles with short description",
+    "Articles with unsourced statements from March 2019",
+    "Commons link from Wikidata",
+    "Ships built by Schichau",
+    "Ships built in Danzig",
+    "Ships of Norddeutscher Lloyd",
+    "Short description is different from Wikidata",
+    "Transports of the United States Navy"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Schichau-Werke"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 282,
+  "articleChars": 15413,
+  "articleTitle": "USS Aeolus (ID-3005)",
+  "wikipedia": "https://en.wikipedia.org/wiki/USS_Aeolus_(ID-3005)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Grosser_Kurfurst_%28ship%29_January_1903_%28cropped%29.jpg/330px-Grosser_Kurfurst_%28ship%29_January_1903_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-uss-aeolus-q1547520",
+  "collectedAt": "2027-01-02T08:02:19.543Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-uss-aeolus-q1547520.html",
+  "cite": "Rare Atlas. \"USS Aeolus.\" Entry Q1547520, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/ship-uss-aeolus-q1547520.html. Sources: Wikidata Q1547520; Wikipedia, \"USS Aeolus (ID-3005)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1547520",
+      "url": "https://www.wikidata.org/wiki/Q1547520",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "USS Aeolus (ID-3005)",
+      "url": "https://en.wikipedia.org/wiki/USS_Aeolus_(ID-3005)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

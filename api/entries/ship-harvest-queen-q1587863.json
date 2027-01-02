@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1587863",
+  "qid": "Q1587863",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Harvest Queen",
+  "titleZh": null,
+  "description": "ship",
+  "descriptionZh": null,
+  "extract": "Harvest Queen was a packet ship of the Black Ball Line built in 1854, by William H. Webb, which sank in a collision with the steamer Adriatic at 3 a.m. on 31 December 1875.",
+  "categories": [
+    "1854 ships",
+    "Barques",
+    "CS1: unfit URL",
+    "Maritime incidents in December 1875",
+    "Packet boats",
+    "Passenger ships of the United States",
+    "Sailing ships of the United States",
+    "Ships built by William H. Webb",
+    "Ships built in New York City",
+    "Ships lost with all hands",
+    "Ships sunk in collisions",
+    "Shipwrecks in the Irish Sea"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "William Henry Webb"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 73,
+  "articleChars": 6946,
+  "articleTitle": "Harvest Queen",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harvest_Queen",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Harvest_Queen_Hughes.jpg/330px-Harvest_Queen_Hughes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-harvest-queen-q1587863",
+  "collectedAt": "2027-01-02T08:01:54.438Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-harvest-queen-q1587863.html",
+  "cite": "Rare Atlas. \"Harvest Queen.\" Entry Q1587863, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/ship-harvest-queen-q1587863.html. Sources: Wikidata Q1587863; Wikipedia, \"Harvest Queen\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1587863",
+      "url": "https://www.wikidata.org/wiki/Q1587863",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Harvest Queen",
+      "url": "https://en.wikipedia.org/wiki/Harvest_Queen",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ship/Q1618995",
+  "qid": "Q1618995",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "SS Himalaya",
+  "titleZh": null,
+  "description": "ship built in 1949",
+  "descriptionZh": null,
+  "extract": "SS Himalaya was a British passenger ship of P&O, launched in 1948, which operated mainly between Britain and Australia. She was withdrawn from service in 1974 and scrapped the next year.",
+  "categories": [
+    "1948 ships",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "IMO numbers",
+    "Ships built in Barrow-in-Furness",
+    "Ships of P&O",
+    "Short description is different from Wikidata",
+    "Steam turbine-powered ships",
+    "Use British English from January 2017",
+    "Use dmy dates from January 2017"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P176",
+      "label": "manufacturer",
+      "value": "Vickers"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 23,
+  "articleChars": 5846,
+  "articleTitle": "SS Himalaya (1948)",
+  "wikipedia": "https://en.wikipedia.org/wiki/SS_Himalaya_(1948)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/64/Himalaya-02.jpg/330px-Himalaya-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-ss-himalaya-q1618995",
+  "collectedAt": "2027-01-02T08:02:24.916Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-ss-himalaya-q1618995.html",
+  "cite": "Rare Atlas. \"SS Himalaya.\" Entry Q1618995, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/ship-ss-himalaya-q1618995.html. Sources: Wikidata Q1618995; Wikipedia, \"SS Himalaya (1948)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1618995",
+      "url": "https://www.wikidata.org/wiki/Q1618995",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "SS Himalaya (1948)",
+      "url": "https://en.wikipedia.org/wiki/SS_Himalaya_(1948)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

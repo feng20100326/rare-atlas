@@ -1,0 +1,73 @@
+{
+  "id": "painting/Q619287",
+  "qid": "Q619287",
+  "type": "painting",
+  "typeLabel": "Painting",
+  "title": "Cafe Gurzuf",
+  "titleZh": null,
+  "description": "painting by Alexander Nikolayevich Samokhvalov",
+  "descriptionZh": null,
+  "extract": "Cafe Gurzuf is a painting by Alexander Nikolayevich Samokhvalov, Russian artist, regarded as one of the founders and brightest representative of the Socialist Realism style. The painting depicts a view of a summer cafe in Gurzuf, Crimea, in the middle of the 1950s.",
+  "categories": [
+    "1956 paintings",
+    "Articles containing Russian-language text",
+    "Articles with short description",
+    "Pages using infobox mapframe with missing coordinates",
+    "Paintings by Alexander Nikolayevich Samokhvalov",
+    "Short description is different from Wikidata"
+  ],
+  "facts": [
+    {
+      "prop": "P170",
+      "label": "creator",
+      "value": "Alexander Nikolayevich Samokhvalov"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1956-01-01"
+    },
+    {
+      "prop": "P180",
+      "label": "depicts",
+      "value": "sitting"
+    },
+    {
+      "prop": "P276",
+      "label": "location",
+      "value": "private collection"
+    },
+    {
+      "prop": "P135",
+      "label": "movement",
+      "value": "realism"
+    }
+  ],
+  "sitelinks": 3,
+  "inboundLinks": 215,
+  "articleChars": 8410,
+  "articleTitle": "Cafe Gurzuf",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cafe_Gurzuf",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/62/Cafe_Gurzuf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "slug": "painting-cafe-gurzuf-q619287",
+  "collectedAt": "2027-01-02T08:02:06.094Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/painting-cafe-gurzuf-q619287.html",
+  "cite": "Rare Atlas. \"Cafe Gurzuf.\" Entry Q619287, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/painting-cafe-gurzuf-q619287.html. Sources: Wikidata Q619287; Wikipedia, \"Cafe Gurzuf\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q619287",
+      "url": "https://www.wikidata.org/wiki/Q619287",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Cafe Gurzuf",
+      "url": "https://en.wikipedia.org/wiki/Cafe_Gurzuf",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

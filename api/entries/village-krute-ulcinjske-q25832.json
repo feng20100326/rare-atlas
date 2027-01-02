@@ -1,0 +1,69 @@
+{
+  "id": "village/Q25832",
+  "qid": "Q25832",
+  "type": "village",
+  "typeLabel": "Village",
+  "title": "Krute Ulcinjske",
+  "titleZh": null,
+  "description": "village in Ulcinj Municipality, Montenegro",
+  "descriptionZh": null,
+  "extract": "Krute Ulcinjske, or just Kruta, is a village in the municipality of Ulcinj, Montenegro.",
+  "categories": [
+    "Albanian communities in Montenegro",
+    "All stub articles",
+    "Articles containing Albanian-language text",
+    "Articles containing Montenegrin-language text",
+    "Articles with short description",
+    "CS1 foreign language sources (ISO 639-2)",
+    "Coordinates on Wikidata",
+    "Montenegro geography stubs",
+    "Pages using Lang-xx templates",
+    "Pages using gadget WikiMiniAtlas",
+    "Pages using the Kartographer extension",
+    "Populated places in Ulcinj Municipality"
+  ],
+  "facts": [
+    {
+      "prop": "P17",
+      "label": "country",
+      "value": "Montenegro"
+    },
+    {
+      "prop": "P131",
+      "label": "located in",
+      "value": "Ulcinj Municipality"
+    },
+    {
+      "prop": "P625",
+      "label": "coordinates",
+      "value": "41.9711°, 19.1825°"
+    }
+  ],
+  "sitelinks": 9,
+  "inboundLinks": 59,
+  "articleChars": 3238,
+  "articleTitle": "Krute Ulcinjske",
+  "wikipedia": "https://en.wikipedia.org/wiki/Krute_Ulcinjske",
+  "thumbnail": null,
+  "slug": "village-krute-ulcinjske-q25832",
+  "collectedAt": "2027-01-02T08:03:30.513Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/village-krute-ulcinjske-q25832.html",
+  "cite": "Rare Atlas. \"Krute Ulcinjske.\" Entry Q25832, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/village-krute-ulcinjske-q25832.html. Sources: Wikidata Q25832; Wikipedia, \"Krute Ulcinjske\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q25832",
+      "url": "https://www.wikidata.org/wiki/Q25832",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Krute Ulcinjske",
+      "url": "https://en.wikipedia.org/wiki/Krute_Ulcinjske",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

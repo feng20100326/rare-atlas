@@ -1,0 +1,64 @@
+{
+  "id": "ship/Q1626223",
+  "qid": "Q1626223",
+  "type": "ship",
+  "typeLabel": "Ship",
+  "title": "Scarborough",
+  "titleZh": null,
+  "description": "British ship",
+  "descriptionZh": null,
+  "extract": "Scarborough was a double-decked, three-masted, ship-rigged, copper-sheathed, barque that participated in the First Fleet, assigned to transport convicts for the European colonisation of Australia in 1788. Also, the British East India company (EIC) chartered Scarborough to take a cargo of tea back to Britain after her two voyages transporting convicts. She spent much of her career as a West Indiaman, trading between London and the West Indies, but did perform a third voyage in 1801–02 to Bengal for the EIC. In January 1805 she repelled a French privateer of superior force in a single-ship action, before foundering in April.",
+  "categories": [
+    "1782 ships",
+    "Age of Sail merchant ships",
+    "All Wikipedia articles written in British English",
+    "Articles with short description",
+    "Maritime incidents in 1805",
+    "Merchant ships of the United Kingdom",
+    "Mutinies",
+    "Pages with broken anchors",
+    "Sail ships of Australia",
+    "Ships built in North Yorkshire",
+    "Ships of the British East India Company",
+    "Ships of the First Fleet"
+  ],
+  "facts": [
+    {
+      "prop": "P31",
+      "label": "instance of",
+      "value": "ship"
+    },
+    {
+      "prop": "P571",
+      "label": "inception",
+      "value": "1782-01-01"
+    }
+  ],
+  "sitelinks": 4,
+  "inboundLinks": 127,
+  "articleChars": 18925,
+  "articleTitle": "Scarborough (1782 ship)",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scarborough_(1782_ship)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/99/Scarborough_%281782_ship%29.jpg/330px-Scarborough_%281782_ship%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "slug": "ship-scarborough-q1626223",
+  "collectedAt": "2027-01-02T08:01:29.763Z",
+  "day": "2027-01-02",
+  "url": "https://feng20100326.github.io/rare-atlas/entries/ship-scarborough-q1626223.html",
+  "cite": "Rare Atlas. \"Scarborough.\" Entry Q1626223, published 2027-01-02. https://feng20100326.github.io/rare-atlas/entries/ship-scarborough-q1626223.html. Sources: Wikidata Q1626223; Wikipedia, \"Scarborough (1782 ship)\".",
+  "publisher": "Rare Atlas",
+  "license": "CC BY-SA 4.0",
+  "sources": [
+    {
+      "type": "wikidata",
+      "id": "Q1626223",
+      "url": "https://www.wikidata.org/wiki/Q1626223",
+      "license": "CC0"
+    },
+    {
+      "type": "wikipedia",
+      "title": "Scarborough (1782 ship)",
+      "url": "https://en.wikipedia.org/wiki/Scarborough_(1782_ship)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
